@@ -4850,8 +4850,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Nine seconds before the deadline"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0YWJWMD1": {
+      "ts": 1795891944,
+      "at": "2026-11-29T02:52:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write one original, friendly tagline (under 10 words) for a fictional neighborhood bakery. Plain text only; no images. The poster will choose one winning entry; only the selected …"
     }
   },
-  "updated_at": "2026-11-29T02:37:20+0800",
+  "updated_at": "2026-11-29T02:52:24+0800",
   "version": 1
 }
