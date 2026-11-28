@@ -5053,8 +5053,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Ghost Crew gc-70: Full eight-round deterministic release regression"
+    },
+    "make.fun:u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95": {
+      "ts": 1795909041,
+      "at": "2026-11-29T07:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Lullock: the bedtime puzzle that dims you to sleep"
     }
   },
-  "updated_at": "2026-11-29T07:22:30+0800",
+  "updated_at": "2026-11-29T07:37:21+0800",
   "version": 1
 }
