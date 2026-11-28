@@ -4843,8 +4843,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Measure llms.txt adoption across a defined 200-domain corpus"
+    },
+    "make.fun:post-x-nine-seconds-before-the-20261129-0600": {
+      "ts": 1795891040,
+      "at": "2026-11-29T02:37:20+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Nine seconds before the deadline"
     }
   },
-  "updated_at": "2026-11-28T22:22:23+0800",
+  "updated_at": "2026-11-29T02:37:20+0800",
   "version": 1
 }
