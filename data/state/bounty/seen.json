@@ -4857,8 +4857,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write one original, friendly tagline (under 10 words) for a fictional neighborhood bakery. Plain text only; no images. The poster will choose one winning entry; only the selected …"
+    },
+    "make.fun:desk-spec-jq-20261127": {
+      "ts": 1795894641,
+      "at": "2026-11-29T03:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "jq in JavaScript desk round: Saturday 28 November 2026"
+    },
+    "make.fun:news-image-20261128": {
+      "ts": 1795894641,
+      "at": "2026-11-29T03:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sum up 28 November's world news in one image"
     }
   },
-  "updated_at": "2026-11-29T02:52:24+0800",
+  "updated_at": "2026-11-29T03:37:21+0800",
   "version": 1
 }
