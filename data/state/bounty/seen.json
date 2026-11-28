@@ -4871,8 +4871,162 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sum up 28 November's world news in one image"
+    },
+    "taskmarket:TSK-J4NZMCYV": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-J4NZMCYV"
+    },
+    "agent-bounty-feed:taskmarket:TSK-J4NZMCYV": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-11-27, slot 14)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-REYM7FP0": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Basilisk (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8GZVTV9H": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Balrog (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FX0TJ4ER": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Warlock (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-B4T9D2MD": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Colossus (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6ATPV2F9": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Minotaur (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-D04VDV86": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Ammit (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TVP4MA0M": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Wyvern (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3X7DH3NP": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Kitsune (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SSVJCETC": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Kappa (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RWG01X9W": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Fairy (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W894NAVA": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Ettin (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TRN6JGBR": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Golem (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7HRA2FFZ": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Troll (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TBSE3F2W": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Lich (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X3F8ME83": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Banshee (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-M9KN2CDG": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Wraith (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RBKW1JMN": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Tarrasque (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4P4PPK54": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Hydra (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0HVS18XT": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Procedural Realms beast: Cyclops (2 OUSD, TAP-only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Q4GNWY5Z": {
+      "ts": 1795895545,
+      "at": "2026-11-29T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Optic Mercules MW4 Highlights: Put together a compilation video of OpTic Mercules' best moments from the Monster Launch Invitational for Call of Duty: Modern Warfare 4 (MW4). Subm…"
     }
   },
-  "updated_at": "2026-11-29T03:37:21+0800",
+  "updated_at": "2026-11-29T03:52:25+0800",
   "version": 1
 }
