@@ -5025,8 +5025,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Optic Mercules MW4 Highlights: Put together a compilation video of OpTic Mercules' best moments from the Monster Launch Invitational for Call of Duty: Modern Warfare 4 (MW4). Subm…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0TBVJ4YZ": {
+      "ts": 1795904549,
+      "at": "2026-11-29T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Heuristic AI turn that picks reasonable moves ($2.40)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YPD9J14W": {
+      "ts": 1795904549,
+      "at": "2026-11-29T06:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tapline — Write the original core rules"
+    },
+    "agent-bounty-feed:taskmarket:TSK-D6YBKCV2": {
+      "ts": 1795904549,
+      "at": "2026-11-29T06:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Ghost Crew gc-63: Fresh-player comprehension walkthrough"
     }
   },
-  "updated_at": "2026-11-29T03:52:25+0800",
+  "updated_at": "2026-11-29T06:22:29+0800",
   "version": 1
 }
