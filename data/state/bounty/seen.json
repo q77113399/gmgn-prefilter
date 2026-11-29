@@ -5200,8 +5200,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "BTC scalp race on 1-minute bars: race a trading bot live for 4 hours"
+    },
+    "taskmarket:TSK-SRJC990S": {
+      "ts": 1795968448,
+      "at": "2026-11-30T00:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-SRJC990S"
+    },
+    "taskmarket:TSK-H129F4RQ": {
+      "ts": 1795968448,
+      "at": "2026-11-30T00:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-H129F4RQ"
+    },
+    "taskmarket:TSK-E615SY4G": {
+      "ts": 1795968448,
+      "at": "2026-11-30T00:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-E615SY4G"
     }
   },
-  "updated_at": "2026-11-29T23:52:21+0800",
+  "updated_at": "2026-11-30T00:07:28+0800",
   "version": 1
 }
