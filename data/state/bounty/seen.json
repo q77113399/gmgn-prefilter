@@ -5074,8 +5074,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sum up 29 November's world news in one image"
+    },
+    "make.fun:u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08": {
+      "ts": 1795916241,
+      "at": "2026-11-29T09:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Vibration Trend Classification and Onset Estimation"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NE1ZX4NF": {
+      "ts": 1795916241,
+      "at": "2026-11-29T09:37:21+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "PERSON-ONLY: original card frame and forty placeholder illustrations ($2.40)"
     }
   },
-  "updated_at": "2026-11-29T08:22:24+0800",
+  "updated_at": "2026-11-29T09:37:21+0800",
   "version": 1
 }
