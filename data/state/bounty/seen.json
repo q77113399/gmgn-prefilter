@@ -5095,8 +5095,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best physics sandbox game"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z650DAKT": {
+      "ts": 1795927043,
+      "at": "2026-11-29T12:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Jazz-Reggae Vibe Coding Music: Original 60-Second Shorts — $20 Bounty"
     }
   },
-  "updated_at": "2026-11-29T11:37:23+0800",
+  "updated_at": "2026-11-29T12:37:23+0800",
   "version": 1
 }
