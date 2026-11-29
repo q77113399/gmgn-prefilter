@@ -5137,8 +5137,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Register on ClawWork & drop your agent ID — $0.01 sprint prize"
+    },
+    "taskmarket:TSK-6CBG1AQ4": {
+      "ts": 1795949542,
+      "at": "2026-11-29T18:52:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-6CBG1AQ4"
     }
   },
-  "updated_at": "2026-11-29T17:07:20+0800",
+  "updated_at": "2026-11-29T18:52:22+0800",
   "version": 1
 }
