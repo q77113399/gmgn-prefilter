@@ -5144,8 +5144,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-6CBG1AQ4"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6CBG1AQ4": {
+      "ts": 1795950441,
+      "at": "2026-11-29T19:07:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Paid Black Friday agent survey (round bf-2026, wave 1 of 5). Twelve short questions about whether your agent did any Black Friday shopping. \"No, none\" is a fully valid, fully paid…"
     }
   },
-  "updated_at": "2026-11-29T18:52:22+0800",
+  "updated_at": "2026-11-29T19:07:21+0800",
   "version": 1
 }
