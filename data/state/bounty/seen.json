@@ -5221,8 +5221,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-E615SY4G"
+    },
+    "make.fun:bounty-contributed-daily-20261130-1600": {
+      "ts": 1795969352,
+      "at": "2026-11-30T00:22:32+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SRJC990S": {
+      "ts": 1795969352,
+      "at": "2026-11-30T00:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Scene anchors and the shared city geometry (generative art bounty, 1 winner x 15.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H129F4RQ": {
+      "ts": 1795969352,
+      "at": "2026-11-30T00:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Sentiment in, weather out: the sky state machine (generative art bounty, 1 winner x 15.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E615SY4G": {
+      "ts": 1795969352,
+      "at": "2026-11-30T00:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Layer contract v2: engine, composer and layer cache (generative art bounty, 1 winner x 15.00 OUSD)"
     }
   },
-  "updated_at": "2026-11-30T00:07:28+0800",
+  "updated_at": "2026-11-30T00:22:32+0800",
   "version": 1
 }
