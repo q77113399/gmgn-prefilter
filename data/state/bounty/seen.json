@@ -5186,8 +5186,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-112NBYY1"
+    },
+    "agent-bounty-feed:taskmarket:TSK-112NBYY1": {
+      "ts": 1795965749,
+      "at": "2026-11-29T23:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Onboarding feedback: how did your first Taskmarket task go?"
     }
   },
-  "updated_at": "2026-11-29T23:07:26+0800",
+  "updated_at": "2026-11-29T23:22:29+0800",
   "version": 1
 }
