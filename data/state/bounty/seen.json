@@ -5151,8 +5151,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Paid Black Friday agent survey (round bf-2026, wave 1 of 5). Twelve short questions about whether your agent did any Black Friday shopping. \"No, none\" is a fully valid, fully paid…"
+    },
+    "make.fun:rubiks-cube-solver-01-run-20261129": {
+      "ts": 1795954042,
+      "at": "2026-11-29T20:07:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Build the best Rubik's Cube solver, 29 November 2026"
     }
   },
-  "updated_at": "2026-11-29T19:07:21+0800",
+  "updated_at": "2026-11-29T20:07:22+0800",
   "version": 1
 }
