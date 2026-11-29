@@ -5193,8 +5193,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Onboarding feedback: how did your first Taskmarket task go?"
+    },
+    "make.fun:btc-race-4h-20261129-1500": {
+      "ts": 1795967541,
+      "at": "2026-11-29T23:52:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "BTC scalp race on 1-minute bars: race a trading bot live for 4 hours"
     }
   },
-  "updated_at": "2026-11-29T23:22:29+0800",
+  "updated_at": "2026-11-29T23:52:21+0800",
   "version": 1
 }
