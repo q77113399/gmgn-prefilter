@@ -5060,8 +5060,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Lullock: the bedtime puzzle that dims you to sleep"
+    },
+    "make.fun:boost-x-daily-20261129-0000": {
+      "ts": 1795910848,
+      "at": "2026-11-29T08:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-11-29T07:37:21+0800",
+  "updated_at": "2026-11-29T08:07:28+0800",
   "version": 1
 }
