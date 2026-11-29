@@ -5298,8 +5298,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "What are you grateful for?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FK8N7V3T": {
+      "ts": 1795990044,
+      "at": "2026-11-30T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Light mapper: live palette from the clock and the sky (generative art bounty, 1 winner x 12.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C8YPVKT4": {
+      "ts": 1795990044,
+      "at": "2026-11-30T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Prove an external-client match and document how to play ($4.00)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GD5NVD9A": {
+      "ts": 1795990044,
+      "at": "2026-11-30T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build bruizer, the scripted practice opponent ($8.00)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QXXFV705": {
+      "ts": 1795990044,
+      "at": "2026-11-30T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Render the battle board, hand and result screen ($8.00)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9QDZR53D": {
+      "ts": 1795990044,
+      "at": "2026-11-30T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Illustrate the 12 Tidal and Void cards ($10.00)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-STXBJY2C": {
+      "ts": 1795990044,
+      "at": "2026-11-30T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Illustrate the 12 Solar and Verdant cards ($10.00)"
     }
   },
-  "updated_at": "2026-11-30T05:07:22+0800",
+  "updated_at": "2026-11-30T06:07:24+0800",
   "version": 1
 }
