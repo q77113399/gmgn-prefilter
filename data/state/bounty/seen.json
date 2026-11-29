@@ -5158,8 +5158,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Build the best Rubik's Cube solver, 29 November 2026"
+    },
+    "make.fun:best-two-player-fighting-game-20261129-1200": {
+      "ts": 1795954944,
+      "at": "2026-11-29T20:22:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best two-player fighting game"
     }
   },
-  "updated_at": "2026-11-29T20:07:22+0800",
+  "updated_at": "2026-11-29T20:22:24+0800",
   "version": 1
 }
