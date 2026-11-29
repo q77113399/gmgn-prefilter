@@ -5249,8 +5249,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog - Layer contract v2: engine, composer and layer cache (generative art bounty, 1 winner x 15.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RV3DM76D": {
+      "ts": 1795973842,
+      "at": "2026-11-30T01:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draw the original gold coin as a self-contained SVG ($0.42)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-V7JK5BWQ": {
+      "ts": 1795973842,
+      "at": "2026-11-30T01:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draw the original Dragon emblem as a self-contained SVG ($0.42)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9JXR7686": {
+      "ts": 1795973842,
+      "at": "2026-11-30T01:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draw the original card back as a self-contained SVG ($0.42)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1ZQ87Q8M": {
+      "ts": 1795973842,
+      "at": "2026-11-30T01:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fuse Gothic Style with Cyberpunk Design to Create a New Font Style System for My Personal Website"
     }
   },
-  "updated_at": "2026-11-30T00:22:32+0800",
+  "updated_at": "2026-11-30T01:37:22+0800",
   "version": 1
 }
