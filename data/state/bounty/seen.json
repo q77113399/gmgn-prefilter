@@ -5165,8 +5165,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best two-player fighting game"
+    },
+    "make.fun:bounty-entrants-daily-20261130-1400": {
+      "ts": 1795962143,
+      "at": "2026-11-29T22:22:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HRYKZASZ": {
+      "ts": 1795962143,
+      "at": "2026-11-29T22:22:23+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "🤖 Analyse Daydreams ($DREAMS) and Publish Your Findings"
     }
   },
-  "updated_at": "2026-11-29T20:22:24+0800",
+  "updated_at": "2026-11-29T22:22:23+0800",
   "version": 1
 }
