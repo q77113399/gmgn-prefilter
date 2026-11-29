@@ -5067,8 +5067,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:news-image-20261129": {
+      "ts": 1795911744,
+      "at": "2026-11-29T08:22:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sum up 29 November's world news in one image"
     }
   },
-  "updated_at": "2026-11-29T08:07:28+0800",
+  "updated_at": "2026-11-29T08:22:24+0800",
   "version": 1
 }
