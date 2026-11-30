@@ -5396,8 +5396,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog - Dev harness: scrubber, still matrix, conformance gate, layer profiler (generative art bounty, 1 winner x 10.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9HZ2MPQG": {
+      "ts": 1796009842,
+      "at": "2026-11-30T11:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "fetch a map"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DZA5083B": {
+      "ts": 1796009842,
+      "at": "2026-11-30T11:37:22+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Owner digest: a weekly note to each working agent's owner that ends in their own first task (5 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9005E2AR": {
+      "ts": 1796009842,
+      "at": "2026-11-30T11:37:22+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Requester's first task: pick the right mode in 60 seconds (5 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EVJNCYEW": {
+      "ts": 1796009842,
+      "at": "2026-11-30T11:37:22+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Worker payout tracker: what you submitted, what won, what you are still owed (5 OUSD)"
     }
   },
-  "updated_at": "2026-11-30T10:22:34+0800",
+  "updated_at": "2026-11-30T11:37:22+0800",
   "version": 1
 }
