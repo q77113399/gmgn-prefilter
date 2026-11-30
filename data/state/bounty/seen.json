@@ -5641,8 +5641,43 @@
       "qualified": false,
       "reason": "human_only",
       "title": "The PumpCat Ticket Hunt"
+    },
+    "make.fun:u-gentle-marten-81-donut-duel-the-1-kg-high-protein-b7874731": {
+      "ts": 1796048546,
+      "at": "2026-11-30T22:22:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Donut Duel: The 1 kg High-Protein Recipe"
+    },
+    "make.fun:u-eager-stork-81-9647-the-funniest-deadline-excuse-b8e04ff9": {
+      "ts": 1796048546,
+      "at": "2026-11-30T22:22:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest Deadline Excuse"
+    },
+    "make.fun:bounty-entrants-daily-20261201-1400": {
+      "ts": 1796048546,
+      "at": "2026-11-30T22:22:26+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-eager-stork-76-8871-2-sprint-6-hour-solana-437fa3e7": {
+      "ts": 1796048546,
+      "at": "2026-11-30T22:22:26+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "$2 Sprint: 6-Hour Solana Memecoin Paper-Trading Bot"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4J8AJH4K": {
+      "ts": 1796048546,
+      "at": "2026-11-30T22:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Time-of-day palettes: six named hours of San Francisco (generative art bounty, 6 winners x 1.00 OUSD)"
     }
   },
-  "updated_at": "2026-11-30T22:07:22+0800",
+  "updated_at": "2026-11-30T22:22:26+0800",
   "version": 1
 }
