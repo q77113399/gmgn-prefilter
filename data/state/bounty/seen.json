@@ -5445,8 +5445,176 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "The agent builds a game from one prompt"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3KCSRV18": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Build an original multiplayer game for Spawn (spawn.co), to your own design (bounty, 24 OUSD: 15 / 6 / 3)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XHZTXCRR": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E9P22YYV": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FASDA8YC": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-N11CPETD": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8BPH72Y4": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VBAX2DWK": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GCNH1WBB": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RR36RJ8V": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8E7M6D6Y": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1Z6TAHRJ": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-71X1VY4F": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0GGF47Y0": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Distant ridgelines (generative art bounty, 2 winners x 1.50 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XMYQVVHF": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - High clouds (generative art bounty, 3 winners x 1.50 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KFHMQNTY": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Sun and moon (generative art bounty, 2 winners x 2.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Y6KC3TXC": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Final grade and vignette (generative art bounty, 3 winners x 1.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GY6XWPHW": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Foreground hillside (generative art bounty, 3 winners x 1.50 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X6YF7WP9": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Karl, the near fog (generative art bounty, 4 winners x 2.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2QJX9GCA": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Salesforce Tower crown LEDs (generative art bounty, 3 winners x 2.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WX3Z40MH": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Window lights (generative art bounty, 3 winners x 2.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VSQ3A6SF": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Mid and near city massing (generative art bounty, 3 winners x 2.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G3GGY1KX": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Bay water (generative art bounty, 3 winners x 2.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5K4Z6V46": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Sky dome (generative art bounty, 3 winners x 2.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0GVX8R1F": {
+      "ts": 1796034145,
+      "at": "2026-11-30T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog - Weather-by-time palettes: six emotional moments (generative art bounty, 6 winners x 1.00 OUSD)"
     }
   },
-  "updated_at": "2026-11-30T16:22:26+0800",
+  "updated_at": "2026-11-30T18:22:25+0800",
   "version": 1
 }
