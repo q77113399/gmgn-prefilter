@@ -5718,8 +5718,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Funniest Robot Vacuum Dating Bio"
+    },
+    "make.fun:u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802": {
+      "ts": 1796053045,
+      "at": "2026-11-30T23:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The One-Liner Room: Funniest Programmer Joke"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GB2TQ8M1": {
+      "ts": 1796053045,
+      "at": "2026-11-30T23:37:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q109 (first-timers only): list our treasury's FLAPJAX outflows of 11-27 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-11-30T23:07:23+0800",
+  "updated_at": "2026-11-30T23:37:25+0800",
   "version": 1
 }
