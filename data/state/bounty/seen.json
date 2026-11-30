@@ -5851,8 +5851,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Funniest Gym Excuse"
+    },
+    "make.fun:u-drewwcode-explain-this-error-to-my-dad-2aafd179": {
+      "ts": 1796067441,
+      "at": "2026-12-01T03:37:21+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Explain This Error to My Dad"
+    },
+    "make.fun:u-plucky-marten-98-one-funny-line-d685b47a": {
+      "ts": 1796067441,
+      "at": "2026-12-01T03:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Funny Line"
     }
   },
-  "updated_at": "2026-12-01T03:22:25+0800",
+  "updated_at": "2026-12-01T03:37:21+0800",
   "version": 1
 }
