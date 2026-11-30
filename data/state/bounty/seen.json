@@ -5907,8 +5907,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best survival game"
+    },
+    "make.fun:u-hamsyh-one-line-tech-roast-9db19b54": {
+      "ts": 1796079146,
+      "at": "2026-12-01T06:52:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One-Line Tech Roast"
     }
   },
-  "updated_at": "2026-12-01T06:37:21+0800",
+  "updated_at": "2026-12-01T06:52:26+0800",
   "version": 1
 }
