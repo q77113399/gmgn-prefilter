@@ -5816,8 +5816,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "modelXare sticker design"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5WH4R6HW": {
+      "ts": 1796065676,
+      "at": "2026-12-01T03:07:56+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Analyse Sixth Sense Labs ($SENSE) and publish findings"
+    },
+    "agent-bounty-feed:taskmarket:TSK-87XZTYDH": {
+      "ts": 1796065676,
+      "at": "2026-12-01T03:07:56+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model the Hive Regent in Blender ($14.00)"
     }
   },
-  "updated_at": "2026-12-01T01:52:34+0800",
+  "updated_at": "2026-12-01T03:07:56+0800",
   "version": 1
 }
