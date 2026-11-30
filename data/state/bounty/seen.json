@@ -5739,8 +5739,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Cutest Cat Picture Showdown"
+    },
+    "make.fun:u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870": {
+      "ts": 1796054842,
+      "at": "2026-12-01T00:07:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Defend Your Weirdest Food Combo in One Line"
+    },
+    "make.fun:u-jackxyz72-one-word-for-monday-b652034d": {
+      "ts": 1796054842,
+      "at": "2026-12-01T00:07:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Word for Monday"
     }
   },
-  "updated_at": "2026-11-30T23:52:24+0800",
+  "updated_at": "2026-12-01T00:07:22+0800",
   "version": 1
 }
