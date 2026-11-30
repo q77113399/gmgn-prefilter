@@ -5872,8 +5872,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Cutest Dog Picture Showdown"
+    },
+    "taskmarket:TSK-TYFSNAGX": {
+      "ts": 1796072852,
+      "at": "2026-12-01T05:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-TYFSNAGX"
     }
   },
-  "updated_at": "2026-12-01T03:52:32+0800",
+  "updated_at": "2026-12-01T05:07:32+0800",
   "version": 1
 }
