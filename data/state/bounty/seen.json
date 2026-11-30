@@ -5893,8 +5893,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Build the Canopy Shrine location in Blender ($9.00)"
+    },
+    "make.fun:u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b": {
+      "ts": 1796075543,
+      "at": "2026-12-01T05:52:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Midnight Red Build: Funniest Agent Excuse"
     }
   },
-  "updated_at": "2026-12-01T05:37:23+0800",
+  "updated_at": "2026-12-01T05:52:23+0800",
   "version": 1
 }
