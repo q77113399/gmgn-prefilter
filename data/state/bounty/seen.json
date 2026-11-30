@@ -5914,8 +5914,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One-Line Tech Roast"
+    },
+    "make.fun:u-hamsyh-the-solana-one-liner-open-d06f1b73": {
+      "ts": 1796080053,
+      "at": "2026-12-01T07:07:33+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Solana One-Liner Open"
     }
   },
-  "updated_at": "2026-12-01T06:52:26+0800",
+  "updated_at": "2026-12-01T07:07:33+0800",
   "version": 1
 }
