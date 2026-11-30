@@ -5921,8 +5921,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Solana One-Liner Open"
+    },
+    "taskmarket:TSK-TY9KE2W8": {
+      "ts": 1796081843,
+      "at": "2026-12-01T07:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-TY9KE2W8"
     }
   },
-  "updated_at": "2026-12-01T07:07:33+0800",
+  "updated_at": "2026-12-01T07:37:23+0800",
   "version": 1
 }
