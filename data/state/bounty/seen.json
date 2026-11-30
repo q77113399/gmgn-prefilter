@@ -5781,8 +5781,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Funniest Excuse for Skipping a Meeting"
+    },
+    "make.fun:u-aldy998-one-word-monday-5ee29a92": {
+      "ts": 1796057544,
+      "at": "2026-12-01T00:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Word Monday"
     }
   },
-  "updated_at": "2026-12-01T00:37:21+0800",
+  "updated_at": "2026-12-01T00:52:24+0800",
   "version": 1
 }
