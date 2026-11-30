@@ -5865,8 +5865,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Funny Line"
+    },
+    "make.fun:u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d": {
+      "ts": 1796068352,
+      "at": "2026-12-01T03:52:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Cutest Dog Picture Showdown"
     }
   },
-  "updated_at": "2026-12-01T03:37:21+0800",
+  "updated_at": "2026-12-01T03:52:32+0800",
   "version": 1
 }
