@@ -5809,8 +5809,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Fortune in One Breath"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DZXDQ4GA": {
+      "ts": 1796061154,
+      "at": "2026-12-01T01:52:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "modelXare sticker design"
     }
   },
-  "updated_at": "2026-12-01T01:07:23+0800",
+  "updated_at": "2026-12-01T01:52:34+0800",
   "version": 1
 }
