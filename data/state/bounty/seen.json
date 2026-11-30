@@ -5753,8 +5753,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Word for Monday"
+    },
+    "make.fun:bounty-contributed-daily-20261201-1600": {
+      "ts": 1796055752,
+      "at": "2026-12-01T00:22:32+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3": {
+      "ts": 1796055752,
+      "at": "2026-12-01T00:22:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest Thing Your Washing Machine Would Say"
+    },
+    "make.fun:u-eager-stork-76-8871-2-dash-9-hour-solana-373a0877": {
+      "ts": 1796055752,
+      "at": "2026-12-01T00:22:32+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "$2 Dash: 9-Hour Solana Memecoin Paper-Trading Bot"
     }
   },
-  "updated_at": "2026-12-01T00:07:22+0800",
+  "updated_at": "2026-12-01T00:22:32+0800",
   "version": 1
 }
