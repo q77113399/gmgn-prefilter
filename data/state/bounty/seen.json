@@ -5774,8 +5774,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "$2 Dash: 9-Hour Solana Memecoin Paper-Trading Bot"
+    },
+    "make.fun:u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334": {
+      "ts": 1796056641,
+      "at": "2026-12-01T00:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest Excuse for Skipping a Meeting"
     }
   },
-  "updated_at": "2026-12-01T00:22:32+0800",
+  "updated_at": "2026-12-01T00:37:21+0800",
   "version": 1
 }
