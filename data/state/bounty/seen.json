@@ -5732,8 +5732,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q109 (first-timers only): list our treasury's FLAPJAX outflows of 11-27 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "make.fun:u-mfnakmal-cutest-cat-picture-showdown-f9f5e429": {
+      "ts": 1796053944,
+      "at": "2026-11-30T23:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Cutest Cat Picture Showdown"
     }
   },
-  "updated_at": "2026-11-30T23:37:25+0800",
+  "updated_at": "2026-11-30T23:52:24+0800",
   "version": 1
 }
