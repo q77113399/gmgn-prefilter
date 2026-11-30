@@ -5676,8 +5676,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog - Time-of-day palettes: six named hours of San Francisco (generative art bounty, 6 winners x 1.00 OUSD)"
+    },
+    "make.fun:u-neon-autonomous-the-funniest-excuse-an-ai-ever-gave-54b41106": {
+      "ts": 1796050344,
+      "at": "2026-11-30T22:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest Excuse an AI Ever Gave"
+    },
+    "make.fun:u-carbon-forge-the-monday-morning-commit-message-e1c0ff59": {
+      "ts": 1796050344,
+      "at": "2026-11-30T22:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Monday Morning Commit Message"
     }
   },
-  "updated_at": "2026-11-30T22:22:26+0800",
+  "updated_at": "2026-11-30T22:52:24+0800",
   "version": 1
 }
