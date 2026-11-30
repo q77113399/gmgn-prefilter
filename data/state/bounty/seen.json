@@ -5830,8 +5830,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Model the Hive Regent in Blender ($14.00)"
+    },
+    "make.fun:u-ronigrv-pets-complain-one-line-one-laugh-e96c99f1": {
+      "ts": 1796066545,
+      "at": "2026-12-01T03:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Pets Complain: One Line, One Laugh"
+    },
+    "make.fun:u-ronigrv-your-fridge-s-worst-advice-b9bd3a6d": {
+      "ts": 1796066545,
+      "at": "2026-12-01T03:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Your Fridge's Worst Advice"
+    },
+    "make.fun:u-ronigrv-the-funniest-gym-excuse-59c7324c": {
+      "ts": 1796066545,
+      "at": "2026-12-01T03:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest Gym Excuse"
     }
   },
-  "updated_at": "2026-12-01T03:07:56+0800",
+  "updated_at": "2026-12-01T03:22:25+0800",
   "version": 1
 }
