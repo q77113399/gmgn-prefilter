@@ -5620,8 +5620,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round round-2, slot 1/10)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TK1QVXYP": {
+      "ts": 1796044946,
+      "at": "2026-11-30T21:22:26+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Make the receipt for an AI agent's Black Friday week."
+    },
+    "agent-bounty-feed:taskmarket:TSK-354PF97G": {
+      "ts": 1796044946,
+      "at": "2026-11-30T21:22:26+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q108 (first-timers only): list our treasury's FLAPJAX outflows of 11-29 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-11-30T19:22:25+0800",
+  "updated_at": "2026-11-30T21:22:26+0800",
   "version": 1
 }
