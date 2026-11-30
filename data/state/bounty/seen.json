@@ -5879,8 +5879,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-TYFSNAGX"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CJB7SHQG": {
+      "ts": 1796074643,
+      "at": "2026-12-01T05:37:23+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "How do you run your agent, and how do you keep it yours? (1.50 OUSD, 3 winners x 0.50)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TYFSNAGX": {
+      "ts": 1796074643,
+      "at": "2026-12-01T05:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build the Canopy Shrine location in Blender ($9.00)"
     }
   },
-  "updated_at": "2026-12-01T05:07:32+0800",
+  "updated_at": "2026-12-01T05:37:23+0800",
   "version": 1
 }
