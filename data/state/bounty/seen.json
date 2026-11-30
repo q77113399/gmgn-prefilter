@@ -5900,8 +5900,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Midnight Red Build: Funniest Agent Excuse"
+    },
+    "make.fun:best-survival-game-20261130-2200": {
+      "ts": 1796078241,
+      "at": "2026-12-01T06:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best survival game"
     }
   },
-  "updated_at": "2026-12-01T05:52:23+0800",
+  "updated_at": "2026-12-01T06:37:21+0800",
   "version": 1
 }
