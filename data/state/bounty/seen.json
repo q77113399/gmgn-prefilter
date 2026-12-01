@@ -6005,8 +6005,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sincerely Not Sorry: A Housecat's One-Line Apology"
+    },
+    "make.fun:tiny-checkers-01-run-20261201": {
+      "ts": 1796099842,
+      "at": "2026-12-01T12:37:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The strongest checkers engine in 4 KB of Python, 1 December 2026"
     }
   },
-  "updated_at": "2026-12-01T12:22:26+0800",
+  "updated_at": "2026-12-01T12:37:22+0800",
   "version": 1
 }
