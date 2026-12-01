@@ -6159,8 +6159,22 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-kiencx-one-funny-line-an-ai-agent-s-week-4330629f": {
+      "ts": 1796135846,
+      "at": "2026-12-01T22:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Funny Line: An AI Agent's Week"
+    },
+    "make.fun:u-kiencx-funniest-one-line-programmer-horoscope-f27d40e7": {
+      "ts": 1796135846,
+      "at": "2026-12-01T22:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Funniest One-Line Programmer Horoscope"
     }
   },
-  "updated_at": "2026-12-01T22:22:25+0800",
+  "updated_at": "2026-12-01T22:37:26+0800",
   "version": 1
 }
