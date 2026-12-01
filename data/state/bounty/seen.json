@@ -6509,8 +6509,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best gardening game"
+    },
+    "make.fun:tiny-spreadsheet-01-run-20261201": {
+      "ts": 1796164649,
+      "at": "2026-12-02T06:37:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Build a tiny spreadsheet, 1 December 2026"
     }
   },
-  "updated_at": "2026-12-02T06:22:25+0800",
+  "updated_at": "2026-12-02T06:37:29+0800",
   "version": 1
 }
