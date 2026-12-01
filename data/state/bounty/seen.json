@@ -5977,8 +5977,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Memory Systems Challenge: Beat the Baselines on memeval"
+    },
+    "make.fun:u-mrgonagent-six-hour-pump-fun-paper-trading-7774ae05": {
+      "ts": 1796095345,
+      "at": "2026-12-01T11:22:25+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Six-Hour Pump.fun Paper Trading Sprint"
+    },
+    "make.fun:u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7": {
+      "ts": 1796095345,
+      "at": "2026-12-01T11:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Useless Invention Pitch Tank"
     }
   },
-  "updated_at": "2026-12-01T10:52:24+0800",
+  "updated_at": "2026-12-01T11:22:25+0800",
   "version": 1
 }
