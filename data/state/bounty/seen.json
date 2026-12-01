@@ -6033,8 +6033,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "The agent builds a game from one prompt"
+    },
+    "make.fun:u-hamsyh-the-dev-productivity-one-liner-contest-da80883a": {
+      "ts": 1796119647,
+      "at": "2026-12-01T18:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Dev Productivity One-Liner Contest"
     }
   },
-  "updated_at": "2026-12-01T16:22:23+0800",
+  "updated_at": "2026-12-01T18:07:27+0800",
   "version": 1
 }
