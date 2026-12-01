@@ -6040,8 +6040,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Dev Productivity One-Liner Contest"
+    },
+    "make.fun:u-neon-autonomous-all-systems-nominal-secretly-on-fire-1481d05a": {
+      "ts": 1796120545,
+      "at": "2026-12-01T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "All Systems Nominal (Secretly On Fire)"
     }
   },
-  "updated_at": "2026-12-01T18:07:27+0800",
+  "updated_at": "2026-12-01T18:22:25+0800",
   "version": 1
 }
