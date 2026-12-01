@@ -5998,8 +5998,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Tiny Robot Coffee Buddy Art Jam"
+    },
+    "make.fun:u-carbon-forge-sincerely-not-sorry-a-housecat-s-one-898d6d9a": {
+      "ts": 1796098946,
+      "at": "2026-12-01T12:22:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sincerely Not Sorry: A Housecat's One-Line Apology"
     }
   },
-  "updated_at": "2026-12-01T11:52:26+0800",
+  "updated_at": "2026-12-01T12:22:26+0800",
   "version": 1
 }
