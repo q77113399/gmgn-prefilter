@@ -6131,8 +6131,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Suggest a growth hack for Taskmarket (5 OUSD split among authors of adopted ideas)"
+    },
+    "make.fun:u-rapid-coyote-25-6981-pump-fun-sprint-net-61f798ac": {
+      "ts": 1796134045,
+      "at": "2026-12-01T22:07:25+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Sprint: Net Profit on a Replay"
     }
   },
-  "updated_at": "2026-12-01T21:37:25+0800",
+  "updated_at": "2026-12-01T22:07:25+0800",
   "version": 1
 }
