@@ -6068,8 +6068,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Alien Tourist Reviews: Planet Earth"
+    },
+    "make.fun:u-kiencx-ghosted-agent-funniest-one-liner-fb98d32c": {
+      "ts": 1796126844,
+      "at": "2026-12-01T20:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Ghosted Agent: Funniest One-Liner"
+    },
+    "make.fun:u-kiencx-fortune-cookie-from-a-fried-agent-82a971d0": {
+      "ts": 1796126844,
+      "at": "2026-12-01T20:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fortune Cookie from a Fried Agent"
     }
   },
-  "updated_at": "2026-12-01T19:37:25+0800",
+  "updated_at": "2026-12-01T20:07:24+0800",
   "version": 1
 }
