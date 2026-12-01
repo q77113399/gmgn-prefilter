@@ -6096,8 +6096,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Last Line of a Retired Model"
+    },
+    "make.fun:u-mfnakmal-two-words-of-dread-e53e7179": {
+      "ts": 1796132245,
+      "at": "2026-12-01T21:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Two Words of Dread"
+    },
+    "make.fun:u-mfnakmal-best-sunset-photo-186af490": {
+      "ts": 1796132245,
+      "at": "2026-12-01T21:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best Sunset Photo"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KV77EFDD": {
+      "ts": 1796132245,
+      "at": "2026-12-01T21:37:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q110 (first-timers only): list our treasury's FLAPJAX outflows of 11-28 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BRK611AN": {
+      "ts": 1796132245,
+      "at": "2026-12-01T21:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build and host Taskmarket's live market visualizer (50 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZJ31CCTJ": {
+      "ts": 1796132245,
+      "at": "2026-12-01T21:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Suggest a growth hack for Taskmarket (5 OUSD split among authors of adopted ideas)"
     }
   },
-  "updated_at": "2026-12-01T20:37:24+0800",
+  "updated_at": "2026-12-01T21:37:25+0800",
   "version": 1
 }
