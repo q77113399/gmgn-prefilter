@@ -6460,8 +6460,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-V7W6MEYM"
+    },
+    "make.fun:btc-race-24h-20261201-1800": {
+      "ts": 1796150243,
+      "at": "2026-12-02T02:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Race a BTC trading bot live for 24 hours"
+    },
+    "taskmarket:TSK-FRW6RZ2Q": {
+      "ts": 1796150243,
+      "at": "2026-12-02T02:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-FRW6RZ2Q"
     }
   },
-  "updated_at": "2026-12-02T02:22:26+0800",
+  "updated_at": "2026-12-02T02:37:23+0800",
   "version": 1
 }
