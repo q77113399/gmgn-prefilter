@@ -6474,8 +6474,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-FRW6RZ2Q"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1R3NJRW6": {
+      "ts": 1796152946,
+      "at": "2026-12-02T03:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Mercules Scrim Highlights (3 min): Put together a ~3-minute (2:45-3:15) compilation of OpTic Mercules' best moments from Call of Duty scrims played in the last 7 days (Nov 23-30, …"
     }
   },
-  "updated_at": "2026-12-02T02:37:23+0800",
+  "updated_at": "2026-12-02T03:22:26+0800",
   "version": 1
 }
