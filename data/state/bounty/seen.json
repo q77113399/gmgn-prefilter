@@ -6502,8 +6502,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Race a tokenized stock trading bot live for 24 hours"
+    },
+    "make.fun:best-gardening-game-20261201-2200": {
+      "ts": 1796163745,
+      "at": "2026-12-02T06:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best gardening game"
     }
   },
-  "updated_at": "2026-12-02T06:07:37+0800",
+  "updated_at": "2026-12-02T06:22:25+0800",
   "version": 1
 }
