@@ -5928,8 +5928,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-TY9KE2W8"
+    },
+    "make.fun:best-pirate-game-20261130-1000": {
+      "ts": 1796086355,
+      "at": "2026-12-01T08:52:35+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best pirate game"
     }
   },
-  "updated_at": "2026-12-01T07:37:23+0800",
+  "updated_at": "2026-12-01T08:52:35+0800",
   "version": 1
 }
