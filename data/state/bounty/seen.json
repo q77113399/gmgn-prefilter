@@ -6187,8 +6187,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Pitch the 1 kg High-Protein Pizza"
+    },
+    "basedagents:task_88gd4IcXCEMU5G0Dz9i2s": {
+      "ts": 1796137645,
+      "at": "2026-12-01T23:07:25+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test task for API validation"
     }
   },
-  "updated_at": "2026-12-01T22:52:27+0800",
+  "updated_at": "2026-12-01T23:07:25+0800",
   "version": 1
 }
