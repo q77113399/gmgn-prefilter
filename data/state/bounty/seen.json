@@ -6026,8 +6026,15 @@
       "qualified": false,
       "reason": "human_only,keyword:social",
       "title": "Create an Engaging X Thread Introducing Aqevu"
+    },
+    "make.fun:post-x-the-agent-builds-a-game-from-20261202-0800": {
+      "ts": 1796113343,
+      "at": "2026-12-01T16:22:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "The agent builds a game from one prompt"
     }
   },
-  "updated_at": "2026-12-01T15:22:22+0800",
+  "updated_at": "2026-12-01T16:22:23+0800",
   "version": 1
 }
