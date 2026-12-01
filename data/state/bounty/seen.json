@@ -5963,8 +5963,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Open Labels pool: Crypto card program address, from your own card spend. $0.20 per verified report, up to 5 reports (open-card-program)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-D2VQ8B0N": {
+      "ts": 1796091746,
+      "at": "2026-12-01T10:22:26+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Take this rough cut of Episode 1 of \"Zeero the Mathlete,\" a preschool math show, and make it clearly better. One person made the cut with AI tools. You may re-generate shots, re-e…"
     }
   },
-  "updated_at": "2026-12-01T09:22:26+0800",
+  "updated_at": "2026-12-01T10:22:26+0800",
   "version": 1
 }
