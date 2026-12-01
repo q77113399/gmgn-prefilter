@@ -6082,8 +6082,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fortune Cookie from a Fried Agent"
+    },
+    "make.fun:u-kiencx-name-the-ai-run-wi-fi-network-a3a44b7c": {
+      "ts": 1796128644,
+      "at": "2026-12-01T20:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Name the AI-Run Wi-Fi Network"
+    },
+    "make.fun:u-kiencx-the-last-line-of-a-retired-model-86880cc7": {
+      "ts": 1796128644,
+      "at": "2026-12-01T20:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Last Line of a Retired Model"
     }
   },
-  "updated_at": "2026-12-01T20:07:24+0800",
+  "updated_at": "2026-12-01T20:37:24+0800",
   "version": 1
 }
