@@ -6019,8 +6019,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "superteam:802068f4-7f49-48fb-9b9a-511cce2a93d3": {
+      "ts": 1796109742,
+      "at": "2026-12-01T15:22:22+0800",
+      "qualified": false,
+      "reason": "human_only,keyword:social",
+      "title": "Create an Engaging X Thread Introducing Aqevu"
     }
   },
-  "updated_at": "2026-12-01T14:22:28+0800",
+  "updated_at": "2026-12-01T15:22:22+0800",
   "version": 1
 }
