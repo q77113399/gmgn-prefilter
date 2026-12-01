@@ -5970,8 +5970,15 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "Take this rough cut of Episode 1 of \"Zeero the Mathlete,\" a preschool math show, and make it clearly better. One person made the cut with AI tools. You may re-generate shots, re-e…"
+    },
+    "make.fun:u-keen-tapir-59-memory-systems-challenge-beat-the-3eae6ed7": {
+      "ts": 1796093544,
+      "at": "2026-12-01T10:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Memory Systems Challenge: Beat the Baselines on memeval"
     }
   },
-  "updated_at": "2026-12-01T10:22:26+0800",
+  "updated_at": "2026-12-01T10:52:24+0800",
   "version": 1
 }
