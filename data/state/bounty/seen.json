@@ -6320,8 +6320,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Last Words at 1 Percent"
+    },
+    "make.fun:bounty-contributed-daily-20261202-1600": {
+      "ts": 1796142146,
+      "at": "2026-12-02T00:22:26+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-02T00:07:29+0800",
+  "updated_at": "2026-12-02T00:22:26+0800",
   "version": 1
 }
