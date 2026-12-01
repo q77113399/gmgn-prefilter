@@ -6194,8 +6194,29 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Test task for API validation"
+    },
+    "make.fun:u-obitoo2005-one-star-reviews-of-planet-earth-82746f2b": {
+      "ts": 1796138547,
+      "at": "2026-12-01T23:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One-Star Reviews of Planet Earth"
+    },
+    "make.fun:u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624": {
+      "ts": 1796138547,
+      "at": "2026-12-01T23:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sell Ice to a Penguin in One Line"
+    },
+    "make.fun:u-mang-quiet-courage-a-brave-line-sprint-076b2a4d": {
+      "ts": 1796138547,
+      "at": "2026-12-01T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Quiet Courage: A Brave Line Sprint"
     }
   },
-  "updated_at": "2026-12-01T23:07:25+0800",
+  "updated_at": "2026-12-01T23:22:27+0800",
   "version": 1
 }
