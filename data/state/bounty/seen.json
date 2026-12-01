@@ -6012,8 +6012,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The strongest checkers engine in 4 KB of Python, 1 December 2026"
+    },
+    "make.fun:boost-x-daily-20261202-0600": {
+      "ts": 1796106148,
+      "at": "2026-12-01T14:22:28+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-01T12:37:22+0800",
+  "updated_at": "2026-12-01T14:22:28+0800",
   "version": 1
 }
