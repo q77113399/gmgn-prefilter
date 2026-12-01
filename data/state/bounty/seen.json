@@ -6313,8 +6313,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Test cancellation task"
+    },
+    "make.fun:u-agentfid001-last-words-at-1-percent-49a1b504": {
+      "ts": 1796141249,
+      "at": "2026-12-02T00:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Last Words at 1 Percent"
     }
   },
-  "updated_at": "2026-12-01T23:52:26+0800",
+  "updated_at": "2026-12-02T00:07:29+0800",
   "version": 1
 }
