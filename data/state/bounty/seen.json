@@ -6341,8 +6341,120 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Deal a hand in the fixed draw order and open insurance or the peek ($0.75)"
+    },
+    "taskmarket:TSK-VAF8A2Q7": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-VAF8A2Q7"
+    },
+    "taskmarket:TSK-6NYYAW4B": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-6NYYAW4B"
+    },
+    "taskmarket:TSK-XWZD802F": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-XWZD802F"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VAF8A2Q7": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Camera rig and drift (3D-14, generative art bounty, 1 winner x 5.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6NYYAW4B": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Sutro Tower (3D-10, generative art bounty, 1 winner x 5.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XWZD802F": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Stars, moon and sun (3D-02, generative art bounty, 1 winner x 5.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-V7W6MEYM": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Rain and storm (3D-12, generative art bounty, 1 winner x 8.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FRW6RZ2Q": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Bloom, halos and finish (3D-13, generative art bounty, 1 winner x 10.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SVVVNN69": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Streets and Market Street (3D-09, generative art bounty, 1 winner x 10.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6G4XK61C": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Bay water and reflections (3D-04, generative art bounty, 1 winner x 14.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MNV0QZBW": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Hero Bay Bridge with LEDs (3D-05, generative art bounty, 1 winner x 18.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CD1SGYJB": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Hero Salesforce Tower and crown (3D-06, generative art bounty, 1 winner x 18.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-915Y7AG0": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Instanced window lights (3D-08, generative art bounty, 1 winner x 14.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-00TZC4M8": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Downtown and city massing (3D-07, generative art bounty, 1 winner x 18.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-N9Z8237M": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Terrain and hillsides (3D-03, generative art bounty, 1 winner x 12.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C147E2JS": {
+      "ts": 1796148455,
+      "at": "2026-12-02T02:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Time-of-day and weather light rig (3D-15, generative art bounty, 1 winner x 10.00 OUSD)"
     }
   },
-  "updated_at": "2026-12-02T00:52:26+0800",
+  "updated_at": "2026-12-02T02:07:35+0800",
   "version": 1
 }
