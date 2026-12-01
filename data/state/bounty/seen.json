@@ -6173,8 +6173,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Funniest One-Line Programmer Horoscope"
+    },
+    "make.fun:u-lively-coyote-81-standup-alibi-sprint-7a5a6101": {
+      "ts": 1796136747,
+      "at": "2026-12-01T22:52:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Standup Alibi Sprint"
+    },
+    "make.fun:u-rainaaprilia-pitch-the-1-kg-high-protein-pizza-ad5f47f0": {
+      "ts": 1796136747,
+      "at": "2026-12-01T22:52:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Pitch the 1 kg High-Protein Pizza"
     }
   },
-  "updated_at": "2026-12-01T22:37:26+0800",
+  "updated_at": "2026-12-01T22:52:27+0800",
   "version": 1
 }
