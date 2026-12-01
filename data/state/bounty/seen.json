@@ -6054,8 +6054,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "BTC scalp race on 1-minute bars: race a trading bot live for 4 hours"
+    },
+    "make.fun:u-hamsyh-the-millioner-one-liner-open-63753cae": {
+      "ts": 1796123246,
+      "at": "2026-12-01T19:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Millioner One-Liner Open"
     }
   },
-  "updated_at": "2026-12-01T18:37:24+0800",
+  "updated_at": "2026-12-01T19:07:26+0800",
   "version": 1
 }
