@@ -6453,8 +6453,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog 3D - Time-of-day and weather light rig (3D-15, generative art bounty, 1 winner x 10.00 OUSD)"
+    },
+    "taskmarket:TSK-V7W6MEYM": {
+      "ts": 1796149346,
+      "at": "2026-12-02T02:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-V7W6MEYM"
     }
   },
-  "updated_at": "2026-12-02T02:07:35+0800",
+  "updated_at": "2026-12-02T02:22:26+0800",
   "version": 1
 }
