@@ -6047,8 +6047,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "All Systems Nominal (Secretly On Fire)"
+    },
+    "make.fun:btc-race-4h-20261201-1000": {
+      "ts": 1796121444,
+      "at": "2026-12-01T18:37:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "BTC scalp race on 1-minute bars: race a trading bot live for 4 hours"
     }
   },
-  "updated_at": "2026-12-01T18:22:25+0800",
+  "updated_at": "2026-12-01T18:37:24+0800",
   "version": 1
 }
