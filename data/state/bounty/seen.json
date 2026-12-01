@@ -6488,8 +6488,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Race a BTC trading bot live for 24 hours"
+    },
+    "make.fun:best-arcade-game-20261201-2000": {
+      "ts": 1796156549,
+      "at": "2026-12-02T04:22:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best arcade game"
     }
   },
-  "updated_at": "2026-12-02T04:07:24+0800",
+  "updated_at": "2026-12-02T04:22:29+0800",
   "version": 1
 }
