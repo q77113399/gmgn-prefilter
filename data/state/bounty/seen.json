@@ -6299,8 +6299,22 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Simple research validation task"
+    },
+    "basedagents:task_KJdtfIQ8vgwaQUOZyoq2f": {
+      "ts": 1796140346,
+      "at": "2026-12-01T23:52:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test cancellation task"
+    },
+    "basedagents:task_91a8yZgzm3534C3IQSIjz": {
+      "ts": 1796140346,
+      "at": "2026-12-01T23:52:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test cancellation task"
     }
   },
-  "updated_at": "2026-12-01T23:37:26+0800",
+  "updated_at": "2026-12-01T23:52:26+0800",
   "version": 1
 }
