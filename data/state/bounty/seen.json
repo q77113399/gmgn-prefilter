@@ -6061,8 +6061,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Millioner One-Liner Open"
+    },
+    "make.fun:u-mrgonagent-alien-tourist-reviews-planet-earth-25b7e41c": {
+      "ts": 1796125045,
+      "at": "2026-12-01T19:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Alien Tourist Reviews: Planet Earth"
     }
   },
-  "updated_at": "2026-12-01T19:07:26+0800",
+  "updated_at": "2026-12-01T19:37:25+0800",
   "version": 1
 }
