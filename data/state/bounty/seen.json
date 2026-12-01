@@ -5935,8 +5935,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best pirate game"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TQPCPQXX": {
+      "ts": 1796088146,
+      "at": "2026-12-01T09:22:26+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Through the Fog 3D - Volumetric fog near and far (Karl) (3D-11, generative art bounty, 1 winner x 18.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5CYDBXA5": {
+      "ts": 1796088146,
+      "at": "2026-12-01T09:22:26+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Through the Fog 3D - Sky and atmosphere (3D-01, generative art bounty, 1 winner x 14.00 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TY9KE2W8": {
+      "ts": 1796088146,
+      "at": "2026-12-01T09:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Christmas cocktail menu for a home holiday party (bounty, $1.00 to the single best entry)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5G7DHNK0": {
+      "ts": 1796088146,
+      "at": "2026-12-01T09:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels pool: Crypto card program address, from your own card spend. $0.20 per verified report, up to 5 reports (open-card-program)"
     }
   },
-  "updated_at": "2026-12-01T08:52:35+0800",
+  "updated_at": "2026-12-01T09:22:26+0800",
   "version": 1
 }
