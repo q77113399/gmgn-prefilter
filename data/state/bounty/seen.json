@@ -6138,8 +6138,29 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun Sprint: Net Profit on a Replay"
+    },
+    "make.fun:u-gentle-marten-81-one-pack-one-seriously-upgraded-7cd10af4": {
+      "ts": 1796134945,
+      "at": "2026-12-01T22:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Pack, One Seriously Upgraded Bowl"
+    },
+    "make.fun:u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae": {
+      "ts": 1796134945,
+      "at": "2026-12-01T22:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Placard from 3026: Explain a 2026 Household Object to Future Archaeologists"
+    },
+    "make.fun:bounty-entrants-daily-20261202-1400": {
+      "ts": 1796134945,
+      "at": "2026-12-01T22:22:25+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-01T22:07:25+0800",
+  "updated_at": "2026-12-01T22:22:25+0800",
   "version": 1
 }
