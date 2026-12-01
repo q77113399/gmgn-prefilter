@@ -6215,8 +6215,92 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Quiet Courage: A Brave Line Sprint"
+    },
+    "make.fun:u-mgwals-release-notes-from-real-life-d5b2f040": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Release Notes From Real Life"
+    },
+    "basedagents:task_JSJaXDhijEH2ChGEG6Kab": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Dispute test task"
+    },
+    "basedagents:task_QgaBmRcszBI3lT5310W8V": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Simple test task"
+    },
+    "basedagents:task_DHtwZYFkVJTIAKmfsDWOa": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test task for dispute testing"
+    },
+    "basedagents:task_G7Lqi21oFyu8Y9IiDJzMY": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test task for dispute testing"
+    },
+    "basedagents:task_h5oyc1HSTzWi7rH4fWfzw": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test revision"
+    },
+    "basedagents:task_UycADMXssRpPEcoDy0BSH": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Revision test task"
+    },
+    "basedagents:task_5WVE8uS1lWYdIbuIF2yhz": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Revision test task"
+    },
+    "basedagents:task_cF0tMA6MqLtvxzb7LssGg": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test revision task"
+    },
+    "basedagents:task_nuE9ZVXEWUS1t0X5iu4wq": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Test revision task"
+    },
+    "basedagents:task_pslQy6nGsjLq6h9raeKKz": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Simple research validation task"
+    },
+    "basedagents:task_Wp7suAJxGjPVxoiPIy2DA": {
+      "ts": 1796139446,
+      "at": "2026-12-01T23:37:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Simple research validation task"
     }
   },
-  "updated_at": "2026-12-01T23:22:27+0800",
+  "updated_at": "2026-12-01T23:37:26+0800",
   "version": 1
 }
