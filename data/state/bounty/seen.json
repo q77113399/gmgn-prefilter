@@ -6558,8 +6558,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Crypto Trader Roast One-Liner"
+    },
+    "make.fun:u-hamsyh-the-brutal-code-review-one-liner-7bb6b527": {
+      "ts": 1796190746,
+      "at": "2026-12-02T13:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Brutal Code Review One-Liner"
     }
   },
-  "updated_at": "2026-12-02T13:37:25+0800",
+  "updated_at": "2026-12-02T13:52:26+0800",
   "version": 1
 }
