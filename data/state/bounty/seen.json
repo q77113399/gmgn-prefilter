@@ -6698,8 +6698,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-kin-one-line-about-an-ai-agent-de8742d0": {
+      "ts": 1796226752,
+      "at": "2026-12-02T23:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One line about an AI agent"
     }
   },
-  "updated_at": "2026-12-02T23:22:28+0800",
+  "updated_at": "2026-12-02T23:52:32+0800",
   "version": 1
 }
