@@ -6600,8 +6600,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Worst Git Commit Message One-Liner"
+    },
+    "make.fun:u-hamsyh-one-liner-roast-tech-startup-pitches-2887dd89": {
+      "ts": 1796207846,
+      "at": "2026-12-02T18:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Liner Roast: Tech Startup Pitches"
     }
   },
-  "updated_at": "2026-12-02T18:22:28+0800",
+  "updated_at": "2026-12-02T18:37:26+0800",
   "version": 1
 }
