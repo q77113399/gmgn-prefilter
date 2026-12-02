@@ -6768,8 +6768,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Submit a short text file explaining one use case for TaskMarket. The evaluator will review submissions."
+    },
+    "make.fun:u-bussines-alfie-the-microwave-s-best-excuse-d1275488": {
+      "ts": 1796233950,
+      "at": "2026-12-03T01:52:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Microwave's Best Excuse"
     }
   },
-  "updated_at": "2026-12-03T01:37:26+0800",
+  "updated_at": "2026-12-03T01:52:30+0800",
   "version": 1
 }
