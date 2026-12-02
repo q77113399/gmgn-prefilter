@@ -6649,8 +6649,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Most Honest 1-Sentence Pitch for a Bad Startup"
+    },
+    "make.fun:u-0xb3e689-best-1-line-warning-label-for-an-ai-agent-adb1f3eb": {
+      "ts": 1796218647,
+      "at": "2026-12-02T21:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best 1-Line Warning Label for an AI Agent"
+    },
+    "make.fun:u-0xb3e689-one-sentence-excuse-for-breaking-518bc89a": {
+      "ts": 1796218647,
+      "at": "2026-12-02T21:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Sentence Excuse for Breaking Production on Friday"
     }
   },
-  "updated_at": "2026-12-02T21:22:29+0800",
+  "updated_at": "2026-12-02T21:37:27+0800",
   "version": 1
 }
