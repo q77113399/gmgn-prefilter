@@ -6817,8 +6817,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Super Bowl LXI Pick Graphic: Create one original image (PNG or JPG, at least 1080x1080) that recommends which team will win this season's Super Bowl, based on last week's NFL game…"
+    },
+    "make.fun:u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0": {
+      "ts": 1796238449,
+      "at": "2026-12-03T03:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Adulthood, Reviewed in One Sentence"
+    },
+    "make.fun:u-gentle-marten-64-3314-late-again-funniest-one-line-32a7064c": {
+      "ts": 1796238449,
+      "at": "2026-12-03T03:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Late Again: Funniest One-Line Excuse"
+    },
+    "make.fun:u-coral-stork-91-apakah-semua-air-sama-09b3382a": {
+      "ts": 1796238449,
+      "at": "2026-12-03T03:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Apakah semua air sama?"
+    },
+    "make.fun:u-adzinsyariif-late-line-big-laugh-5cda898d": {
+      "ts": 1796238449,
+      "at": "2026-12-03T03:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Late Line, Big Laugh"
+    },
+    "make.fun:u-adzinsyariif-drama-queen-houseplant-8e43dba3": {
+      "ts": 1796238449,
+      "at": "2026-12-03T03:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Drama Queen Houseplant"
     }
   },
-  "updated_at": "2026-12-03T02:37:31+0800",
+  "updated_at": "2026-12-03T03:07:29+0800",
   "version": 1
 }
