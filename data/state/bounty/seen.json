@@ -6684,8 +6684,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Midnight Toast Recipe Contest"
+    },
+    "make.fun:u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb": {
+      "ts": 1796224948,
+      "at": "2026-12-02T23:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Houseplant's Complaint, One Line"
+    },
+    "make.fun:boost-x-daily-20261203-0800": {
+      "ts": 1796224948,
+      "at": "2026-12-02T23:22:28+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-02T22:22:41+0800",
+  "updated_at": "2026-12-02T23:22:28+0800",
   "version": 1
 }
