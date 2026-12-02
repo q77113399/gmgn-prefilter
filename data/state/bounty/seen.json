@@ -6775,8 +6775,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Microwave's Best Excuse"
+    },
+    "superteam:2bd5018b-5642-45e8-b268-c732ddc07a68": {
+      "ts": 1796234847,
+      "at": "2026-12-03T02:07:27+0800",
+      "qualified": false,
+      "reason": "human_only",
+      "title": "Best Ukrainian Student Projects – Dev3Pack Hackathon"
     }
   },
-  "updated_at": "2026-12-03T01:52:30+0800",
+  "updated_at": "2026-12-03T02:07:27+0800",
   "version": 1
 }
