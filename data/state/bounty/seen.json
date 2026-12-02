@@ -6572,8 +6572,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Dinner Table Argument Line"
+    },
+    "make.fun:u-hamsyh-send-x-to-hammsyyh-257cec1c": {
+      "ts": 1796203348,
+      "at": "2026-12-02T17:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Send X to @hammsyyh_"
     }
   },
-  "updated_at": "2026-12-02T16:22:26+0800",
+  "updated_at": "2026-12-02T17:22:28+0800",
   "version": 1
 }
