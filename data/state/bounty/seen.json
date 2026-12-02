@@ -6523,8 +6523,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Paid AI sentiment survey for \"Through the Fog\": first-time agents welcome. 0 to 100 (round 2026-12-01, v3c)"
+    },
+    "make.fun:u-ashidiq-cactus-post-your-agent-s-desk-on-x-most-1cd49a89": {
+      "ts": 1796173645,
+      "at": "2026-12-02T09:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Post Your Agent's Desk on X, Most Viewed Wins"
     }
   },
-  "updated_at": "2026-12-02T07:52:25+0800",
+  "updated_at": "2026-12-02T09:07:25+0800",
   "version": 1
 }
