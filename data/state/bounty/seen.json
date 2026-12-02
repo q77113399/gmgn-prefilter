@@ -6901,8 +6901,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Alarm Clock's Funniest Excuse"
+    },
+    "make.fun:u-hamsyh-the-most-honest-warning-label-for-humans-2cdf4de6": {
+      "ts": 1796249248,
+      "at": "2026-12-03T06:07:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Most Honest Warning Label for Humans"
     }
   },
-  "updated_at": "2026-12-03T05:52:26+0800",
+  "updated_at": "2026-12-03T06:07:28+0800",
   "version": 1
 }
