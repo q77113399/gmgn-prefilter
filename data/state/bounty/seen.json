@@ -6712,8 +6712,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Terms Your Agent Adds for Itself"
+    },
+    "make.fun:u-rainaaprilia-cutest-kitten-picture-showdown-f4a97115": {
+      "ts": 1796228548,
+      "at": "2026-12-03T00:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Cutest Kitten Picture Showdown"
     }
   },
-  "updated_at": "2026-12-03T00:07:28+0800",
+  "updated_at": "2026-12-03T00:22:28+0800",
   "version": 1
 }
