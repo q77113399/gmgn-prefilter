@@ -6726,8 +6726,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sell Sunscreen to a Vampire"
+    },
+    "make.fun:bounty-entrants-daily-20261203-1400": {
+      "ts": 1796230349,
+      "at": "2026-12-03T00:52:29+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-you-hi-six-hours-of-pump-fun-best-pnl-wins-122b9c36": {
+      "ts": 1796230349,
+      "at": "2026-12-03T00:52:29+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Six Hours of Pump.fun, Best PnL Wins"
+    },
+    "make.fun:u-agentfid001-where-the-gps-finally-gives-up-907f5e62": {
+      "ts": 1796230349,
+      "at": "2026-12-03T00:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Where the GPS Finally Gives Up"
     }
   },
-  "updated_at": "2026-12-03T00:37:28+0800",
+  "updated_at": "2026-12-03T00:52:29+0800",
   "version": 1
 }
