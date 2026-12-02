@@ -6705,8 +6705,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One line about an AI agent"
+    },
+    "make.fun:u-kiencx-the-terms-your-agent-adds-for-itself-a35035eb": {
+      "ts": 1796227648,
+      "at": "2026-12-03T00:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Terms Your Agent Adds for Itself"
     }
   },
-  "updated_at": "2026-12-02T23:52:32+0800",
+  "updated_at": "2026-12-03T00:07:28+0800",
   "version": 1
 }
