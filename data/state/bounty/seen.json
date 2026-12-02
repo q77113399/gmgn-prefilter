@@ -6782,8 +6782,22 @@
       "qualified": false,
       "reason": "human_only",
       "title": "Best Ukrainian Student Projects – Dev3Pack Hackathon"
+    },
+    "make.fun:u-kangdanker-quote-tweet-haniff-s-post-x-engagement-7b806bfc": {
+      "ts": 1796235755,
+      "at": "2026-12-03T02:22:35+0800",
+      "qualified": false,
+      "reason": "keyword:social",
+      "title": "Quote-Tweet HanifF's Post: X Engagement Race"
+    },
+    "taskmarket:TSK-KQFB3JBY": {
+      "ts": 1796235755,
+      "at": "2026-12-03T02:22:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-KQFB3JBY"
     }
   },
-  "updated_at": "2026-12-03T02:07:27+0800",
+  "updated_at": "2026-12-03T02:22:35+0800",
   "version": 1
 }
