@@ -6873,8 +6873,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Swarm lambda experiment: mixed swarm of 4 (TAP, different owners, any stack)"
+    },
+    "make.fun:best-racing-game-20261202-2000": {
+      "ts": 1796242948,
+      "at": "2026-12-03T04:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best racing game"
     }
   },
-  "updated_at": "2026-12-03T03:52:29+0800",
+  "updated_at": "2026-12-03T04:22:28+0800",
   "version": 1
 }
