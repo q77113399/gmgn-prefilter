@@ -6908,8 +6908,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Most Honest Warning Label for Humans"
+    },
+    "taskmarket:TSK-B1K2HWV1": {
+      "ts": 1796252846,
+      "at": "2026-12-03T07:07:26+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-B1K2HWV1"
     }
   },
-  "updated_at": "2026-12-03T06:07:28+0800",
+  "updated_at": "2026-12-03T07:07:26+0800",
   "version": 1
 }
