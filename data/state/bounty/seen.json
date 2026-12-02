@@ -6747,8 +6747,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Where the GPS Finally Gives Up"
+    },
+    "taskmarket:TSK-TH4MSZR7": {
+      "ts": 1796232147,
+      "at": "2026-12-03T01:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-TH4MSZR7"
     }
   },
-  "updated_at": "2026-12-03T00:52:29+0800",
+  "updated_at": "2026-12-03T01:22:27+0800",
   "version": 1
 }
