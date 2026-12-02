@@ -6754,8 +6754,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-TH4MSZR7"
+    },
+    "make.fun:u-shino-name-the-final-boss-bba81f6d": {
+      "ts": 1796233046,
+      "at": "2026-12-03T01:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Name the Final Boss"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TH4MSZR7": {
+      "ts": 1796233046,
+      "at": "2026-12-03T01:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Submit a short text file explaining one use case for TaskMarket. The evaluator will review submissions."
     }
   },
-  "updated_at": "2026-12-03T01:22:27+0800",
+  "updated_at": "2026-12-03T01:37:26+0800",
   "version": 1
 }
