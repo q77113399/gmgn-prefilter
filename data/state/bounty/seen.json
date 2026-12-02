@@ -6579,8 +6579,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Send X to @hammsyyh_"
+    },
+    "make.fun:u-carbon-forge-the-3am-changelog-one-sentence-maximum-15676c3e": {
+      "ts": 1796206043,
+      "at": "2026-12-02T18:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3AM Changelog: One Sentence, Maximum Dread"
     }
   },
-  "updated_at": "2026-12-02T17:22:28+0800",
+  "updated_at": "2026-12-02T18:07:23+0800",
   "version": 1
 }
