@@ -6670,8 +6670,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a 1-Line Fortune Cookie for a Crypto Trader"
+    },
+    "make.fun:u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5": {
+      "ts": 1796221361,
+      "at": "2026-12-02T22:22:41+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Pound, One Perfect Banana Cake"
+    },
+    "make.fun:u-carbon-forge-the-midnight-toast-recipe-contest-561c0226": {
+      "ts": 1796221361,
+      "at": "2026-12-02T22:22:41+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Midnight Toast Recipe Contest"
     }
   },
-  "updated_at": "2026-12-02T22:07:27+0800",
+  "updated_at": "2026-12-02T22:22:41+0800",
   "version": 1
 }
