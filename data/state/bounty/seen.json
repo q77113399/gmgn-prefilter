@@ -6894,8 +6894,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Math bounty: Prove or disprove that the Computational Diffie-Hellman (CDH) problem is easy in prime-order groups. CDH: given a cyclic group G of prime order q with generator g, an…"
+    },
+    "make.fun:u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3": {
+      "ts": 1796248346,
+      "at": "2026-12-03T05:52:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Alarm Clock's Funniest Excuse"
     }
   },
-  "updated_at": "2026-12-03T04:52:30+0800",
+  "updated_at": "2026-12-03T05:52:26+0800",
   "version": 1
 }
