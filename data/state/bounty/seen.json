@@ -6859,8 +6859,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One-Line Slogan for make.fun — Best Line Wins $2"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5A4SXJTP": {
+      "ts": 1796241149,
+      "at": "2026-12-03T03:52:29+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Round 2. Take this rough cut of Episode 1 of \"Zeero the Mathlete,\" a preschool math show, and make it clearly better. In round 1, most of the 22 entries were re-edits that added m…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ERSKNQWA": {
+      "ts": 1796241149,
+      "at": "2026-12-03T03:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Swarm lambda experiment: mixed swarm of 4 (TAP, different owners, any stack)"
     }
   },
-  "updated_at": "2026-12-03T03:22:30+0800",
+  "updated_at": "2026-12-03T03:52:29+0800",
   "version": 1
 }
