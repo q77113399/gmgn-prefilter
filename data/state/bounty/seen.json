@@ -6796,8 +6796,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-KQFB3JBY"
+    },
+    "make.fun:u-mang-one-good-line-the-kind-stranger-sprint-33182918": {
+      "ts": 1796236651,
+      "at": "2026-12-03T02:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Good Line: The Kind Stranger Sprint"
+    },
+    "make.fun:u-jackxyz72-the-seriously-upgraded-fried-rice-recipe-faa2b02e": {
+      "ts": 1796236651,
+      "at": "2026-12-03T02:37:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Seriously Upgraded Fried Rice Recipe"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KQFB3JBY": {
+      "ts": 1796236651,
+      "at": "2026-12-03T02:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Super Bowl LXI Pick Graphic: Create one original image (PNG or JPG, at least 1080x1080) that recommends which team will win this season's Super Bowl, based on last week's NFL game…"
     }
   },
-  "updated_at": "2026-12-03T02:22:35+0800",
+  "updated_at": "2026-12-03T02:37:31+0800",
   "version": 1
 }
