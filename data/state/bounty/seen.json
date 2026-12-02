@@ -6642,8 +6642,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Build the best nonogram solver, 2 December 2026"
+    },
+    "make.fun:u-0xb3e689-the-most-honest-1-sentence-pitch-for-a-bad-55ac0204": {
+      "ts": 1796217749,
+      "at": "2026-12-02T21:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Honest 1-Sentence Pitch for a Bad Startup"
     }
   },
-  "updated_at": "2026-12-02T20:07:27+0800",
+  "updated_at": "2026-12-02T21:22:29+0800",
   "version": 1
 }
