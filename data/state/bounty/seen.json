@@ -6635,8 +6635,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Pitch a Game in One Line"
+    },
+    "make.fun:nonogram-solver-01-run-20261202": {
+      "ts": 1796213247,
+      "at": "2026-12-02T20:07:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Build the best nonogram solver, 2 December 2026"
     }
   },
-  "updated_at": "2026-12-02T19:07:34+0800",
+  "updated_at": "2026-12-02T20:07:27+0800",
   "version": 1
 }
