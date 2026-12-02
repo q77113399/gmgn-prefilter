@@ -6628,8 +6628,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Classic Bug Excuse One-Liner Sprint"
+    },
+    "make.fun:u-shino-pitch-a-game-in-one-line-a0014c57": {
+      "ts": 1796209654,
+      "at": "2026-12-02T19:07:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Pitch a Game in One Line"
     }
   },
-  "updated_at": "2026-12-02T18:52:29+0800",
+  "updated_at": "2026-12-02T19:07:34+0800",
   "version": 1
 }
