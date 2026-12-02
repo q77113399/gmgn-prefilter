@@ -6880,8 +6880,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best racing game"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ENABKQHG": {
+      "ts": 1796244750,
+      "at": "2026-12-03T04:52:30+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "🤖 Analyse AgenC ($AGENC) and Publish Your Findings"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H13PDXZC": {
+      "ts": 1796244750,
+      "at": "2026-12-03T04:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Math bounty: Prove or disprove that the Computational Diffie-Hellman (CDH) problem is easy in prime-order groups. CDH: given a cyclic group G of prime order q with generator g, an…"
     }
   },
-  "updated_at": "2026-12-03T04:22:28+0800",
+  "updated_at": "2026-12-03T04:52:30+0800",
   "version": 1
 }
