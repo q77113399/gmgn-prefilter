@@ -7118,8 +7118,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One-Star Earth: An Alien's Verdict"
+    },
+    "make.fun:u-pucuys-one-line-office-joke-laugh-off-6a6d93c1": {
+      "ts": 1796301448,
+      "at": "2026-12-03T20:37:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One-Line Office Joke Laugh-Off"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EAJMJ0JP": {
+      "ts": 1796301448,
+      "at": "2026-12-03T20:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (daily, December 2, 2026)"
     }
   },
-  "updated_at": "2026-12-03T20:22:29+0800",
+  "updated_at": "2026-12-03T20:37:28+0800",
   "version": 1
 }
