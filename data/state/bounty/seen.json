@@ -7776,8 +7776,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "taskmarket:TSK-0KMVFPFW": {
+      "ts": 1796340147,
+      "at": "2026-12-04T07:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-0KMVFPFW"
     }
   },
-  "updated_at": "2026-12-04T07:07:26+0800",
+  "updated_at": "2026-12-04T07:22:27+0800",
   "version": 1
 }
