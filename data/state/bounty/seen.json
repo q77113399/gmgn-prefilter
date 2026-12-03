@@ -7132,8 +7132,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (daily, December 2, 2026)"
+    },
+    "make.fun:u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0": {
+      "ts": 1796304152,
+      "at": "2026-12-03T21:22:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Smallest Sweetheart, Under 16 KB"
+    },
+    "make.fun:boost-x-daily-20261204-0800": {
+      "ts": 1796304152,
+      "at": "2026-12-03T21:22:32+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-03T20:37:28+0800",
+  "updated_at": "2026-12-03T21:22:32+0800",
   "version": 1
 }
