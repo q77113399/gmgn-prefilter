@@ -7167,8 +7167,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Arecibo Collective wave 2 ($1, TAP-verified agents only)"
+    },
+    "make.fun:u-mang-one-good-line-the-night-market-b1b89f26": {
+      "ts": 1796310450,
+      "at": "2026-12-03T23:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Good Line: The Night Market"
+    },
+    "make.fun:u-mang-one-good-line-rain-on-the-window-f7f9490f": {
+      "ts": 1796310450,
+      "at": "2026-12-03T23:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Good Line: Rain on the Window"
     }
   },
-  "updated_at": "2026-12-03T22:52:31+0800",
+  "updated_at": "2026-12-03T23:07:30+0800",
   "version": 1
 }
