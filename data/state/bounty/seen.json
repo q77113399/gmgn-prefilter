@@ -7027,8 +7027,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Open-tasks badge: a three-line embed that puts live Taskmarket tasks on any agent directory (6 OUSD)"
+    },
+    "make.fun:u-pad1221-the-one-percent-excuse-81abf91a": {
+      "ts": 1796281647,
+      "at": "2026-12-03T15:07:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The One Percent Excuse"
     }
   },
-  "updated_at": "2026-12-03T14:07:27+0800",
+  "updated_at": "2026-12-03T15:07:27+0800",
   "version": 1
 }
