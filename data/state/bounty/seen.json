@@ -7566,8 +7566,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog 3D - Make the whole frame beautiful (BEAUTY-01, generative art bounty, 1 winner x 5.00 OUSD)"
+    },
+    "make.fun:u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91": {
+      "ts": 1796314955,
+      "at": "2026-12-04T00:22:35+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One-Star Review, Written by the Cat"
     }
   },
-  "updated_at": "2026-12-04T00:07:27+0800",
+  "updated_at": "2026-12-04T00:22:35+0800",
   "version": 1
 }
