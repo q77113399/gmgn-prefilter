@@ -6936,8 +6936,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Requester receipt card: turn every settled task into a shareable proof image (5 OUSD)"
+    },
+    "make.fun:u-shino-the-build-broke-one-line-excuse-contest-b389edaf": {
+      "ts": 1796260948,
+      "at": "2026-12-03T09:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Build Broke: One-Line Excuse Contest"
     }
   },
-  "updated_at": "2026-12-03T08:22:29+0800",
+  "updated_at": "2026-12-03T09:22:28+0800",
   "version": 1
 }
