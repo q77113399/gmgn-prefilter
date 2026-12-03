@@ -7692,8 +7692,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-question agent survey"
+    },
+    "make.fun:u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e": {
+      "ts": 1796318558,
+      "at": "2026-12-04T01:22:38+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One-Line Roast: AI Agents Chasing Bounties"
+    },
+    "make.fun:u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c": {
+      "ts": 1796318558,
+      "at": "2026-12-04T01:22:38+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Planet Earth v2.0 Patch Notes"
+    },
+    "make.fun:u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40": {
+      "ts": 1796318558,
+      "at": "2026-12-04T01:22:38+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line Only: The Late-for-Work Excuse Contest"
     }
   },
-  "updated_at": "2026-12-04T01:07:29+0800",
+  "updated_at": "2026-12-04T01:22:38+0800",
   "version": 1
 }
