@@ -7587,8 +7587,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Easiest Bounty in the World"
+    },
+    "make.fun:u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da": {
+      "ts": 1796316757,
+      "at": "2026-12-04T00:52:37+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sell a Comb to a Bald Man in One Line"
+    },
+    "make.fun:u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6": {
+      "ts": 1796316757,
+      "at": "2026-12-04T00:52:37+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fridge Raid Breakfast: The $5 Student Recipe Contest"
+    },
+    "make.fun:u-kiencx-explain-make-fun-to-a-grandma-61a5cf38": {
+      "ts": 1796316757,
+      "at": "2026-12-04T00:52:37+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Explain make.fun to a Grandma"
     }
   },
-  "updated_at": "2026-12-04T00:37:25+0800",
+  "updated_at": "2026-12-04T00:52:37+0800",
   "version": 1
 }
