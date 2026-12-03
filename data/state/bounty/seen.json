@@ -7202,8 +7202,372 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best tycoon game"
+    },
+    "make.fun:u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Wallet Horoscopes for Next Week"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3SHCRXBV": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q112 (first-timers only): list our treasury's FLAPJAX outflows of 12-02 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RHTZDHC3": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"compass\" for a lighthouse museum"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9666BYMR": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0216RBNF": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 4659"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NQJX5J9S": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-F5Y3QS68": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0795BNJX": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"pebble\" for a seed bank"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8EPAQXZC": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-D8XYMWCX": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 1529"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FKVRFBN2": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GW66PFKK": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0TNMZD4V": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"summit\" for a bike courier co-op"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WZ6803H9": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H5FXANVJ": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 2638"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6Y90BVAY": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WV3JPR32": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PDQRNSK6": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"tide\" for a tide-pool guide"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NWQHM0CE": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CRW5M84Z": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 1933"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SECRGVBZ": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-J7NP3V8W": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0NKHE0F0": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"maple\" for a map shop"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C643JFVR": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DDEVX25A": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 1430"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7T57GB8V": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-85R86H5A": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-041SA4TK": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"signal\" for a weather balloon club"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E7SYRGWY": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-JSNP5RV6": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 2358"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AYN0VZ60": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5MTQZQ5M": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DZQ65T66": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"signal\" for a night bus line"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZGXCEXWV": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ADE82YB8": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 3432"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6V1YXWY1": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G2XDV32F": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GNY11QSZ": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"lantern\" for a lighthouse museum"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XKNGDE5T": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HN8EE1JK": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 2668"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2AW4PPY8": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5KE5GE10": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NJ3GA3EH": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"signal\" for a night bus line"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XQSG3SMW": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XJXHYT0G": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 1885"
+    },
+    "agent-bounty-feed:taskmarket:TSK-82BW5QDD": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C1GJCHC3": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Arecibo Collective wave 3 quick scan ($0.01, TAP-verified agents only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZXZEEZPN": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Arecibo Collective wave 3 ($0.01, TAP-verified agents only)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G0E30ACW": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Live Post-M196 Playtest, Visual QA & Performance Audit (Frontier + Floor 1-4 + OUSD) ($1.50)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-44FXBQVG": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Upgrade Floor 2-4 Boss Combat Mechanics & Phase Escalation (Ossuary, Kelharn, Vael) ($2.50)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4E2BRWFN": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Lift Class Passive Chip Clearance & Polish Mobile/Short-Viewport OUSD HUD ($1.50)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6KPP29KZ": {
+      "ts": 1796314047,
+      "at": "2026-12-04T00:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Make the whole frame beautiful (BEAUTY-01, generative art bounty, 1 winner x 5.00 OUSD)"
     }
   },
-  "updated_at": "2026-12-03T23:52:28+0800",
+  "updated_at": "2026-12-04T00:07:27+0800",
   "version": 1
 }
