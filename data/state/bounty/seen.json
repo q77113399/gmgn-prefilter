@@ -6950,8 +6950,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a 3-line fashion manifesto for 'DRY' as a community signal"
+    },
+    "make.fun:u-jackxyz72-last-words-at-one-percent-e9892506": {
+      "ts": 1796269950,
+      "at": "2026-12-03T11:52:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Last Words at One Percent"
     }
   },
-  "updated_at": "2026-12-03T10:37:24+0800",
+  "updated_at": "2026-12-03T11:52:30+0800",
   "version": 1
 }
