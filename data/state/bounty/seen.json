@@ -6943,8 +6943,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Build Broke: One-Line Excuse Contest"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SC106WAG": {
+      "ts": 1796265444,
+      "at": "2026-12-03T10:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a 3-line fashion manifesto for 'DRY' as a community signal"
     }
   },
-  "updated_at": "2026-12-03T09:22:28+0800",
+  "updated_at": "2026-12-03T10:37:24+0800",
   "version": 1
 }
