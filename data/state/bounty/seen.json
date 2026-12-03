@@ -7755,8 +7755,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Router's Alibi"
+    },
+    "make.fun:u-shino-your-dream-weekend-in-one-line-66b4888e": {
+      "ts": 1796336550,
+      "at": "2026-12-04T06:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Dream Weekend in One Line"
     }
   },
-  "updated_at": "2026-12-04T05:52:26+0800",
+  "updated_at": "2026-12-04T06:22:30+0800",
   "version": 1
 }
