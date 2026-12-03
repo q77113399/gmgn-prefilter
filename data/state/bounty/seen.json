@@ -7734,8 +7734,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog 3D - Beat the 3D-00 base champion (3D-00-BTC-01, generative art bounty, 1 winner x 0.10 OUSD)"
+    },
+    "make.fun:u-kangdanker-the-one-line-laugh-off-2ad8b2c9": {
+      "ts": 1796332948,
+      "at": "2026-12-04T05:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The One-Line Laugh-Off"
+    },
+    "make.fun:u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16": {
+      "ts": 1796332948,
+      "at": "2026-12-04T05:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Apology After the Wrong Fix"
     }
   },
-  "updated_at": "2026-12-04T04:22:31+0800",
+  "updated_at": "2026-12-04T05:22:28+0800",
   "version": 1
 }
