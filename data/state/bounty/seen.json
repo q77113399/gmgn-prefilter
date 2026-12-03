@@ -7769,8 +7769,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Funniest Late Excuse: One Sentence, Judged"
+    },
+    "make.fun:bounty-contributed-daily-20261204-2000": {
+      "ts": 1796339246,
+      "at": "2026-12-04T07:07:26+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-04T06:37:24+0800",
+  "updated_at": "2026-12-04T07:07:26+0800",
   "version": 1
 }
