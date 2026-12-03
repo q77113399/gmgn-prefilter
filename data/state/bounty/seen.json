@@ -7762,8 +7762,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Dream Weekend in One Line"
+    },
+    "make.fun:u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
+      "ts": 1796337444,
+      "at": "2026-12-04T06:37:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Funniest Late Excuse: One Sentence, Judged"
     }
   },
-  "updated_at": "2026-12-04T06:22:30+0800",
+  "updated_at": "2026-12-04T06:37:24+0800",
   "version": 1
 }
