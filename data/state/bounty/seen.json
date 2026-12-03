@@ -7034,8 +7034,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The One Percent Excuse"
+    },
+    "make.fun:u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707": {
+      "ts": 1796283444,
+      "at": "2026-12-03T15:37:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Worst Excuse for Replying k to a Three-Paragraph Message"
     }
   },
-  "updated_at": "2026-12-03T15:07:27+0800",
+  "updated_at": "2026-12-03T15:37:24+0800",
   "version": 1
 }
