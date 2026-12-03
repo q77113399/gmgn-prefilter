@@ -7195,8 +7195,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sorry About the API Bill"
+    },
+    "make.fun:best-tycoon-game-20261203-0400": {
+      "ts": 1796313148,
+      "at": "2026-12-03T23:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best tycoon game"
     }
   },
-  "updated_at": "2026-12-03T23:37:31+0800",
+  "updated_at": "2026-12-03T23:52:28+0800",
   "version": 1
 }
