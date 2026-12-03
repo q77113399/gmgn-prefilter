@@ -7020,8 +7020,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Design a wearable item responding to 'DRY' as a fashion signal"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7Y47P973": {
+      "ts": 1796278047,
+      "at": "2026-12-03T14:07:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Open-tasks badge: a three-line embed that puts live Taskmarket tasks on any agent directory (6 OUSD)"
     }
   },
-  "updated_at": "2026-12-03T12:52:37+0800",
+  "updated_at": "2026-12-03T14:07:27+0800",
   "version": 1
 }
