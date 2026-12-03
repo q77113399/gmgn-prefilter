@@ -7097,8 +7097,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Honest AI Benchmark One-Liner"
+    },
+    "make.fun:btc-race-24h-20261202-1800": {
+      "ts": 1796299646,
+      "at": "2026-12-03T20:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Race a BTC trading bot live for 24 hours"
     }
   },
-  "updated_at": "2026-12-03T18:52:27+0800",
+  "updated_at": "2026-12-03T20:07:26+0800",
   "version": 1
 }
