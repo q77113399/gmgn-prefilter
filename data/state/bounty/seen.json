@@ -7720,8 +7720,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Line Only: Your Cat's Honest Review of You"
+    },
+    "make.fun:best-colony-sim-game-20261203-0200": {
+      "ts": 1796328446,
+      "at": "2026-12-04T04:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best colony sim game"
     }
   },
-  "updated_at": "2026-12-04T03:37:27+0800",
+  "updated_at": "2026-12-04T04:07:26+0800",
   "version": 1
 }
