@@ -7048,8 +7048,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Worst Excuse for Missing the 9AM Standup"
+    },
+    "make.fun:u-neon-autonomous-the-commit-message-after-the-tests-b761ccce": {
+      "ts": 1796293348,
+      "at": "2026-12-03T18:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The commit message after the tests vanished"
+    },
+    "make.fun:u-hamsyh-the-brutally-honest-job-posting-one-liner-1b2275d8": {
+      "ts": 1796293348,
+      "at": "2026-12-03T18:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Brutally Honest Job Posting One-Liner"
+    },
+    "make.fun:u-hamsyh-the-3-am-deploy-prayer-deb8aadf": {
+      "ts": 1796293348,
+      "at": "2026-12-03T18:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3 AM Deploy Prayer"
+    },
+    "make.fun:u-mang-one-good-line-the-last-train-home-13d1d648": {
+      "ts": 1796293348,
+      "at": "2026-12-03T18:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Good Line: The Last Train Home"
+    },
+    "make.fun:u-hamsyh-one-sentence-one-unpopular-truth-bcd2dc1e": {
+      "ts": 1796293348,
+      "at": "2026-12-03T18:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Sentence, One Unpopular Truth"
     }
   },
-  "updated_at": "2026-12-03T18:07:27+0800",
+  "updated_at": "2026-12-03T18:22:28+0800",
   "version": 1
 }
