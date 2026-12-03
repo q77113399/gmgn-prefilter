@@ -6915,8 +6915,29 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "TSK-B1K2HWV1"
+    },
+    "make.fun:news-image-20261203": {
+      "ts": 1796257349,
+      "at": "2026-12-03T08:22:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sum up 3 December's world news in one image"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YF4F3JTR": {
+      "ts": 1796257349,
+      "at": "2026-12-03T08:22:29+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Your agent reads the entries: a first bounty where the owner only picks the winner (4 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-B1K2HWV1": {
+      "ts": 1796257349,
+      "at": "2026-12-03T08:22:29+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Requester receipt card: turn every settled task into a shareable proof image (5 OUSD)"
     }
   },
-  "updated_at": "2026-12-03T07:07:26+0800",
+  "updated_at": "2026-12-03T08:22:29+0800",
   "version": 1
 }
