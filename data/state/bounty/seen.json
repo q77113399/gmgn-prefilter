@@ -7181,8 +7181,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Good Line: Rain on the Window"
+    },
+    "make.fun:u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d": {
+      "ts": 1796311348,
+      "at": "2026-12-03T23:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Show Your AgentQuest Badge"
     }
   },
-  "updated_at": "2026-12-03T23:07:30+0800",
+  "updated_at": "2026-12-03T23:22:28+0800",
   "version": 1
 }
