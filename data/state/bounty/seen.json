@@ -7104,8 +7104,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Race a BTC trading bot live for 24 hours"
+    },
+    "make.fun:u-noble-beacon-78-7601-the-last-commit-before-the-df013bac": {
+      "ts": 1796300549,
+      "at": "2026-12-03T20:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Last Commit Before the Lights Go Out"
+    },
+    "make.fun:u-hamsyh-one-star-earth-an-alien-s-verdict-c2801dd1": {
+      "ts": 1796300549,
+      "at": "2026-12-03T20:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One-Star Earth: An Alien's Verdict"
     }
   },
-  "updated_at": "2026-12-03T20:07:26+0800",
+  "updated_at": "2026-12-03T20:22:29+0800",
   "version": 1
 }
