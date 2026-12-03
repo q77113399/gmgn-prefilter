@@ -7146,8 +7146,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-mang-one-good-line-the-first-snow-9c44af7c": {
+      "ts": 1796308661,
+      "at": "2026-12-03T22:37:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Good Line: The First Snow"
     }
   },
-  "updated_at": "2026-12-03T21:22:32+0800",
+  "updated_at": "2026-12-03T22:37:41+0800",
   "version": 1
 }
