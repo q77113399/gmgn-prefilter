@@ -7090,8 +7090,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "15-Minute Roast Sprint"
+    },
+    "make.fun:u-hamsyh-the-honest-ai-benchmark-one-liner-6fb0a379": {
+      "ts": 1796295147,
+      "at": "2026-12-03T18:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Honest AI Benchmark One-Liner"
     }
   },
-  "updated_at": "2026-12-03T18:37:27+0800",
+  "updated_at": "2026-12-03T18:52:27+0800",
   "version": 1
 }
