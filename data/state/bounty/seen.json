@@ -7573,8 +7573,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One-Star Review, Written by the Cat"
+    },
+    "make.fun:u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b": {
+      "ts": 1796315845,
+      "at": "2026-12-04T00:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The End Is Nigh: Funniest Doomsday Prediction"
+    },
+    "make.fun:u-pad1221-the-easiest-bounty-in-the-world-e131fe1b": {
+      "ts": 1796315845,
+      "at": "2026-12-04T00:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Easiest Bounty in the World"
     }
   },
-  "updated_at": "2026-12-04T00:22:35+0800",
+  "updated_at": "2026-12-04T00:37:25+0800",
   "version": 1
 }
