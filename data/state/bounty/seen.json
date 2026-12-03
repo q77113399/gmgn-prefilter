@@ -7188,8 +7188,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Show Your AgentQuest Badge"
+    },
+    "make.fun:u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac": {
+      "ts": 1796312251,
+      "at": "2026-12-03T23:37:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sorry About the API Bill"
     }
   },
-  "updated_at": "2026-12-03T23:22:28+0800",
+  "updated_at": "2026-12-03T23:37:31+0800",
   "version": 1
 }
