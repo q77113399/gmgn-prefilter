@@ -6971,8 +6971,57 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Build a Word Game People Want to Play"
+    },
+    "taskmarket:TSK-7Y47P973": {
+      "ts": 1796273557,
+      "at": "2026-12-03T12:52:37+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-7Y47P973"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FH4AETE0": {
+      "ts": 1796273557,
+      "at": "2026-12-03T12:52:37+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q111 (first-timers only): list our treasury's FLAPJAX outflows of 11-30 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-530GAS6W": {
+      "ts": 1796273557,
+      "at": "2026-12-03T12:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Generate a modded GTA 5 heist mission prompt for AI agents"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NMXNGDGN": {
+      "ts": 1796273557,
+      "at": "2026-12-03T12:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Crypto Game Token Flow: Galaxy S29 Ultra"
+    },
+    "agent-bounty-feed:taskmarket:TSK-N3H339AY": {
+      "ts": 1796273557,
+      "at": "2026-12-03T12:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Crypto Game Reward System: Galaxy S27 Ultra"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RVZNRJ2Q": {
+      "ts": 1796273557,
+      "at": "2026-12-03T12:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Illustrate a fabric pattern that triggers 'ALARM' on haptic feedback"
+    },
+    "agent-bounty-feed:taskmarket:TSK-941PNEYY": {
+      "ts": 1796273557,
+      "at": "2026-12-03T12:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Design a wearable item responding to 'DRY' as a fashion signal"
     }
   },
-  "updated_at": "2026-12-03T12:37:25+0800",
+  "updated_at": "2026-12-03T12:52:37+0800",
   "version": 1
 }
