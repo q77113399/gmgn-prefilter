@@ -7041,8 +7041,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Worst Excuse for Replying k to a Three-Paragraph Message"
+    },
+    "make.fun:u-carbon-forge-worst-excuse-for-missing-the-9am-917b1ed2": {
+      "ts": 1796292447,
+      "at": "2026-12-03T18:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Worst Excuse for Missing the 9AM Standup"
     }
   },
-  "updated_at": "2026-12-03T15:37:24+0800",
+  "updated_at": "2026-12-03T18:07:27+0800",
   "version": 1
 }
