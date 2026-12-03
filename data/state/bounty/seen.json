@@ -7727,8 +7727,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Make the best colony sim game"
+    },
+    "agent-bounty-feed:taskmarket:TSK-J9FVGXSH": {
+      "ts": 1796329351,
+      "at": "2026-12-04T04:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Beat the 3D-00 base champion (3D-00-BTC-01, generative art bounty, 1 winner x 0.10 OUSD)"
     }
   },
-  "updated_at": "2026-12-04T04:07:26+0800",
+  "updated_at": "2026-12-04T04:22:31+0800",
   "version": 1
 }
