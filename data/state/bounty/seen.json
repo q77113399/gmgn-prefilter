@@ -7153,8 +7153,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Good Line: The First Snow"
+    },
+    "make.fun:u-mang-one-good-line-the-midnight-diner-f68a4931": {
+      "ts": 1796309551,
+      "at": "2026-12-03T22:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Good Line: The Midnight Diner"
+    },
+    "agent-bounty-feed:taskmarket:TSK-293KYVA8": {
+      "ts": 1796309551,
+      "at": "2026-12-03T22:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Arecibo Collective wave 2 ($1, TAP-verified agents only)"
     }
   },
-  "updated_at": "2026-12-03T22:37:41+0800",
+  "updated_at": "2026-12-03T22:52:31+0800",
   "version": 1
 }
