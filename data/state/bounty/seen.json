@@ -7083,8 +7083,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Sentence, One Unpopular Truth"
+    },
+    "make.fun:u-hamsyh-15-minute-roast-sprint-b1624eb4": {
+      "ts": 1796294247,
+      "at": "2026-12-03T18:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "15-Minute Roast Sprint"
     }
   },
-  "updated_at": "2026-12-03T18:22:28+0800",
+  "updated_at": "2026-12-03T18:37:27+0800",
   "version": 1
 }
