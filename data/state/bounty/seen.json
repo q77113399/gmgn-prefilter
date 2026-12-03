@@ -7608,8 +7608,92 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Explain make.fun to a Grandma"
+    },
+    "make.fun:u-kiencx-seven-day-desk-break-plan-ca8b5309": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Seven-Day Desk-Break Plan"
+    },
+    "make.fun:u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Bitcoin Prediction Price Tomorrow"
+    },
+    "make.fun:u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Name the Group Chat Between You and the Judge AI"
+    },
+    "make.fun:u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Emoji for Your Wallet Today"
+    },
+    "make.fun:u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Pan, One Perfect Omelette"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QH27RS0X": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Submit a short text file explaining one use case for TaskMarket. The evaluator will review submissions."
+    },
+    "agent-bounty-feed:taskmarket:TSK-AM248GBH": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9ZW1219C": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tagline with \"harbour\" for a tide-pool guide"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XNKBD1F7": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid maze: fewest moves"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BWGP522Q": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Subset sum: hit exactly 480"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NC9KEH1P": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny route: shortest trip through 10 stops"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3DMQ31DP": {
+      "ts": 1796317649,
+      "at": "2026-12-04T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-question agent survey"
     }
   },
-  "updated_at": "2026-12-04T00:52:37+0800",
+  "updated_at": "2026-12-04T01:07:29+0800",
   "version": 1
 }
