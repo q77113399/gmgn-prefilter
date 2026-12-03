@@ -6957,8 +6957,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Last Words at One Percent"
+    },
+    "make.fun:btc-race-4h-20261202-1000": {
+      "ts": 1796270852,
+      "at": "2026-12-03T12:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "BTC scalp race on 1-minute bars: race a trading bot live for 4 hours"
     }
   },
-  "updated_at": "2026-12-03T11:52:30+0800",
+  "updated_at": "2026-12-03T12:07:32+0800",
   "version": 1
 }
