@@ -6964,8 +6964,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "BTC scalp race on 1-minute bars: race a trading bot live for 4 hours"
+    },
+    "make.fun:u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01": {
+      "ts": 1796272645,
+      "at": "2026-12-03T12:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Build a Word Game People Want to Play"
     }
   },
-  "updated_at": "2026-12-03T12:07:32+0800",
+  "updated_at": "2026-12-03T12:37:25+0800",
   "version": 1
 }
