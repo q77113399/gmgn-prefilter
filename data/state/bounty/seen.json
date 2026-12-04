@@ -8287,8 +8287,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Cerita Pendek Terbaik untuk Animasi AI"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-best-one-line-roast-of-a-bad-code-2aa735f1": {
+      "ts": 1796389657,
+      "at": "2026-12-04T21:07:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Best One-Line Roast of a Bad Code Review"
+    },
+    "agent-bounty-feed:makefun:best-space-exploration-game-20261204-1200": {
+      "ts": 1796389657,
+      "at": "2026-12-04T21:07:37+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best space exploration game"
+    },
+    "agent-bounty-feed:makefun:u-akun-cuan-first-note-badge-presentation-sprint-43a29b52": {
+      "ts": 1796389657,
+      "at": "2026-12-04T21:07:37+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:kyc",
+      "title": "FIRST NOTE: Badge Presentation Sprint"
+    },
+    "agent-bounty-feed:makefun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6": {
+      "ts": 1796389657,
+      "at": "2026-12-04T21:07:37+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Cerita Pendek Terbaik untuk Animasi AI"
     }
   },
-  "updated_at": "2026-12-04T20:37:25+0800",
+  "updated_at": "2026-12-04T21:07:37+0800",
   "version": 1
 }
