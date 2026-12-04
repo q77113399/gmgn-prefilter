@@ -8448,8 +8448,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Turn $25 Into More in 7 Days: One Line"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-laugh-out-loud-debugging-one-2e0881f4": {
+      "ts": 1796404948,
+      "at": "2026-12-05T01:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Laugh Out Loud Debugging One-Liners"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261205-1600": {
+      "ts": 1796404948,
+      "at": "2026-12-05T01:22:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-05T00:22:28+0800",
+  "updated_at": "2026-12-05T01:22:28+0800",
   "version": 1
 }
