@@ -8392,8 +8392,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Headline From Crypto's Last Day"
+    },
+    "make.fun:u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e": {
+      "ts": 1796398644,
+      "at": "2026-12-04T23:37:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Turn $25 Into More in 7 Days: One Line"
     }
   },
-  "updated_at": "2026-12-04T23:22:29+0800",
+  "updated_at": "2026-12-04T23:37:24+0800",
   "version": 1
 }
