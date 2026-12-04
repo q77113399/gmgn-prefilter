@@ -9197,8 +9197,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Line on Next Week: Bitcoin and AI Agents"
+    },
+    "make.fun:u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444": {
+      "ts": 1796423845,
+      "at": "2026-12-05T06:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Missing Deadline Excuse-Off"
     }
   },
-  "updated_at": "2026-12-05T05:52:36+0800",
+  "updated_at": "2026-12-05T06:37:25+0800",
   "version": 1
 }
