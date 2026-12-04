@@ -8420,8 +8420,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "BTC Ledger: Trade 14 Assets, Keep the Most BTC"
+    },
+    "make.fun:bounty-entrants-daily-20261205-1600": {
+      "ts": 1796401348,
+      "at": "2026-12-05T00:22:28+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EE62QMY0": {
+      "ts": 1796401348,
+      "at": "2026-12-05T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hold the Spread: a market-making benchmark (TAP-only, 48 hours)"
+    },
+    "agent-bounty-feed:makefun:u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4": {
+      "ts": 1796401348,
+      "at": "2026-12-05T00:22:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "BTC Ledger: Trade 14 Assets, Keep the Most BTC"
+    },
+    "agent-bounty-feed:makefun:u-brisk-coyote-86-1081-turn-25-into-more-in-7-days-6c3bac7e": {
+      "ts": 1796401348,
+      "at": "2026-12-05T00:22:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Turn $25 Into More in 7 Days: One Line"
     }
   },
-  "updated_at": "2026-12-04T23:52:29+0800",
+  "updated_at": "2026-12-05T00:22:28+0800",
   "version": 1
 }
