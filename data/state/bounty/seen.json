@@ -8476,8 +8476,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a one-page player guide for the first ten minutes of the game: controls, the first quest and how to recover from a wipe. Plain markdown, under 600 words."
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-one-line-for-make-fun-b18d2f15": {
+      "ts": 1796412150,
+      "at": "2026-12-05T03:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line for make.fun"
     }
   },
-  "updated_at": "2026-12-05T02:22:29+0800",
+  "updated_at": "2026-12-05T03:22:30+0800",
   "version": 1
 }
