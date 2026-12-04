@@ -7783,8 +7783,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-0KMVFPFW"
+    },
+    "make.fun:news-image-20261204": {
+      "ts": 1796343752,
+      "at": "2026-12-04T08:22:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sum up 4 December's world news in one image"
     }
   },
-  "updated_at": "2026-12-04T07:22:27+0800",
+  "updated_at": "2026-12-04T08:22:32+0800",
   "version": 1
 }
