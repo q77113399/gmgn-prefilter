@@ -8483,8 +8483,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Line for make.fun"
+    },
+    "make.fun:u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e": {
+      "ts": 1796414846,
+      "at": "2026-12-05T04:07:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line on Next Week: Bitcoin and AI Agents"
     }
   },
-  "updated_at": "2026-12-05T03:22:30+0800",
+  "updated_at": "2026-12-05T04:07:26+0800",
   "version": 1
 }
