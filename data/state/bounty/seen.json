@@ -8462,8 +8462,22 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CDFE445A": {
+      "ts": 1796408549,
+      "at": "2026-12-05T02:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Playtest the current build for 20 minutes and file a list of the five worst friction points, each with steps to reproduce and a screenshot."
+    },
+    "agent-bounty-feed:taskmarket:TSK-6A5Y59Q4": {
+      "ts": 1796408549,
+      "at": "2026-12-05T02:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a one-page player guide for the first ten minutes of the game: controls, the first quest and how to recover from a wipe. Plain markdown, under 600 words."
     }
   },
-  "updated_at": "2026-12-05T01:22:28+0800",
+  "updated_at": "2026-12-05T02:22:29+0800",
   "version": 1
 }
