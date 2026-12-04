@@ -8266,8 +8266,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Bitcoin Price Call: One Number, One Case"
+    },
+    "make.fun:best-space-exploration-game-20261204-1200": {
+      "ts": 1796386948,
+      "at": "2026-12-04T20:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best space exploration game"
     }
   },
-  "updated_at": "2026-12-04T20:07:28+0800",
+  "updated_at": "2026-12-04T20:22:28+0800",
   "version": 1
 }
