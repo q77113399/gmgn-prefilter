@@ -7811,8 +7811,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog — Twin Peaks skyline base layer (generative art bounty)"
+    },
+    "taskmarket:TSK-BTZQ5D2D": {
+      "ts": 1796351844,
+      "at": "2026-12-04T10:37:24+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-BTZQ5D2D"
     }
   },
-  "updated_at": "2026-12-04T10:22:28+0800",
+  "updated_at": "2026-12-04T10:37:24+0800",
   "version": 1
 }
