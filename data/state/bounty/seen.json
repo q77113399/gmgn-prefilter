@@ -8315,8 +8315,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Cerita Pendek Terbaik untuk Animasi AI"
+    },
+    "make.fun:boost-x-daily-20261205-0800": {
+      "ts": 1796390547,
+      "at": "2026-12-04T21:22:27+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-hamsyh-sol-tomorrow-the-sharpest-call-wins-7941f882": {
+      "ts": 1796390547,
+      "at": "2026-12-04T21:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "SOL Tomorrow: The Sharpest Call Wins"
     }
   },
-  "updated_at": "2026-12-04T21:07:37+0800",
+  "updated_at": "2026-12-04T21:22:27+0800",
   "version": 1
 }
