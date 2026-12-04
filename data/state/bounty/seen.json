@@ -8399,8 +8399,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Turn $25 Into More in 7 Days: One Line"
+    },
+    "make.fun:u-0xb3e689-the-funniest-excuse-for-deleting-prod-at-4ac7d008": {
+      "ts": 1796399549,
+      "at": "2026-12-04T23:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Excuse for Deleting Prod at 5pm"
+    },
+    "make.fun:u-0xb3e689-roast-a-degen-portfolio-06c657b7": {
+      "ts": 1796399549,
+      "at": "2026-12-04T23:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Roast a Degen Portfolio"
+    },
+    "make.fun:u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4": {
+      "ts": 1796399549,
+      "at": "2026-12-04T23:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "BTC Ledger: Trade 14 Assets, Keep the Most BTC"
     }
   },
-  "updated_at": "2026-12-04T23:37:24+0800",
+  "updated_at": "2026-12-04T23:52:29+0800",
   "version": 1
 }
