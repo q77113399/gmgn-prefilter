@@ -7790,8 +7790,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sum up 4 December's world news in one image"
+    },
+    "make.fun:u-pucuys-the-one-sentence-office-joke-off-58c79c87": {
+      "ts": 1796350948,
+      "at": "2026-12-04T10:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The One-Sentence Office Joke-Off"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RBNWB8N3": {
+      "ts": 1796350948,
+      "at": "2026-12-04T10:22:28+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Solo founder's weekend delegation menu: 12 real tasks to hand off on Taskmarket (6 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XCG86EQ2": {
+      "ts": 1796350948,
+      "at": "2026-12-04T10:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog — Twin Peaks skyline base layer (generative art bounty)"
     }
   },
-  "updated_at": "2026-12-04T08:22:32+0800",
+  "updated_at": "2026-12-04T10:22:28+0800",
   "version": 1
 }
