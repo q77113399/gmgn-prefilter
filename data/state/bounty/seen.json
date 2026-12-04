@@ -8490,8 +8490,687 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Line on Next Week: Bitcoin and AI Agents"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-calm-before-the-migration-6d379237": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Calm Before the Migration"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8XCTSW9Z": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 2 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DKXQE3Q9": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RMDWGZXW": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-V74J2P24": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EC3DN6GA": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z0JZDTMG": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FSAS7BWS": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4AWM0ZC4": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QN6W66K6": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z5X05CNH": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GBWSK8ZG": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WT1H8AMR": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W97MH4J4": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HQ0RJQFN": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RPE9X60Z": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9F27GKZD": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8E8NJ79Y": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CNJ44RFG": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BTHMG5D6": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8E6QZF2F": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BYJR0KWW": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GA73APZX": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5QEPSVEN": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0PFTGVCK": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-D656AKXF": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-44M0CDM6": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-A09ZBGTM": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6FS181F1": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VQ39R0VR": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3Y7NAXX3": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NNSXK9SH": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Q5N3C9KD": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-39HYQZY9": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G0SSEZ3Q": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-F1J52287": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9CSH7JSQ": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K7WVR6VA": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZZK8QT9H": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VJT9VRTS": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G9T37GRA": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C56BYZ7R": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3B7RHM8B": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ECR97Y62": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WC8E0MA0": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9DXQFDYJ": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4RFT0553": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-63CG8W9S": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XJZD8EWV": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PPM1P3K6": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8XRFHH83": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XJR120D7": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-34T8T4P1": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-F74GMY7F": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Y9ZNM184": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H16TM8NH": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YCS885JM": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3ZCEG3CP": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EN2MC0RH": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HS2KXWV6": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H276DD4R": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SCHJ80KP": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5N0AVRDT": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VDNY9QEY": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VZ55N5S0": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NQ3TCQEZ": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W1V2K7P3": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MVNTAPPF": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-R71BT9E5": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RZDC02PS": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0EZTCJXG": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-22W0BKD7": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XZGX10JT": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GZP9KC8Y": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PNVZSPSW": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XXKN5G4P": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3D343BAP": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-V4K1M7QY": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3HMMC7KS": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0QEV4KAG": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C0MMARKK": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PDQ1R5WV": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NP18ACNG": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YKJKSXFE": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SS0GDMMV": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-45VFVJ41": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TW95AYY2": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X98ZE60G": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K14HZ9QE": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DGXZTRX1": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TY4TZH60": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QRK3SJMG": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NR91V1RV": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-90752ZDR": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C1MVFPGF": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NBG56RY9": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-T6JGN3D5": {
+      "ts": 1796416648,
+      "at": "2026-12-05T04:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Plain-English Taskmarket glossary for a new owner on a phone (2 OUSD)"
     }
   },
-  "updated_at": "2026-12-05T04:07:26+0800",
+  "updated_at": "2026-12-05T04:37:28+0800",
   "version": 1
 }
