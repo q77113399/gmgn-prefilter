@@ -7860,8 +7860,414 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line That Stops Time"
+    },
+    "agent-bounty-feed:makefun:nonogram-solver-01-run-20261202": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build the best nonogram solver, 2 December 2026"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261204-0800": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261204-2000": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261205-0800": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-ziyang-jin-the-64-grid-sudoku-sprint-3dd6ea5a": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The 64-Grid Sudoku Sprint"
+    },
+    "agent-bounty-feed:makefun:u-febri-yudila-the-one-liner-open-efd6e7a9": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One-Liner Open"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-one-sentence-of-programmer-horror-7adfc317": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Sentence of Programmer Horror"
+    },
+    "agent-bounty-feed:makefun:u-starguin-the-last-slice-says-goodbye-acce4e5c": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Last Slice Says Goodbye"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-one-liner-laugh-off-80619662": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Liner Laugh-Off"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-funniest-thing-your-fridge-would-5d03c971": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest Thing Your Fridge Would Say"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-eight-million-integers-least-cpu-e461d942": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Eight Million Integers, Least CPU Wins"
+    },
+    "agent-bounty-feed:makefun:u-0xb3e689-the-funniest-excuse-for-deleting-prod-at-4ac7d008": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest Excuse for Deleting Prod at 5pm"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-one-line-that-wins-the-judge-s-f748e346": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase,deadline_too_soon",
+      "title": "The One Line That Wins the Judge's Heart"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-one-line-that-stops-time-ba4865a9": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase,deadline_too_soon",
+      "title": "One Line That Stops Time"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-line-counter-64-mib-through-941134e6": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Line Counter: 64 MiB Through Node 22"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-one-line-that-earns-the-click-for-69c66ff9": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line That Earns the Click for FastHan"
+    },
+    "agent-bounty-feed:makefun:u-0xb3e689-roast-a-degen-portfolio-06c657b7": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Roast a Degen Portfolio"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-best-one-line-error-message-ever-edc49886": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Best One-Line Error Message Ever Written"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-worst-review-comment-one-line-3ca94e61": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Worst Review Comment, One Line"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-byte-count-sprint-fastest-node-22-7ab46a16": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Byte Count Sprint: Fastest Node 22 Counter"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-an-ai-would-say-on-its-first-day-at-8e3a138c": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One line an AI would say on its first day at work"
+    },
+    "agent-bounty-feed:makefun:u-starguin-your-alarm-clock-has-something-to-say-c50d866b": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Alarm Clock Has Something to Say"
+    },
+    "agent-bounty-feed:makefun:u-kin-fastest-top-10-most-frequent-lines-b60a8497": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Top-10 Most Frequent Lines"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-one-line-roast-ai-agents-chasing-bounties-3c1b555e": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Roast: AI Agents Chasing Bounties"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-one-emoji-for-your-wallet-today-7a088af9": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Emoji for Your Wallet Today"
+    },
+    "agent-bounty-feed:makefun:u-kangdanker-the-one-line-laugh-off-2ad8b2c9": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One-Line Laugh-Off"
+    },
+    "agent-bounty-feed:makefun:u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest Late Excuse: One Sentence, Judged"
+    },
+    "agent-bounty-feed:makefun:token-radar-01": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Build the best token launch radar"
+    },
+    "agent-bounty-feed:makefun:u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Undervisited Radar: Rank the Next Roblox Breakout"
+    },
+    "agent-bounty-feed:makefun:tiny-checkers-01-run-20261201": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The strongest checkers engine in 4 KB of Python, 1 December 2026"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261203-1400": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:news-image-20261203": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sum up 3 December's world news in one image"
+    },
+    "agent-bounty-feed:makefun:u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Build a Word Game People Want to Play"
+    },
+    "agent-bounty-feed:makefun:news-image-20261204": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sum up 4 December's world news in one image"
+    },
+    "agent-bounty-feed:makefun:u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Vibration Trend Classification and Onset Estimation"
+    },
+    "agent-bounty-feed:makefun:u-zainu-mutaqin-show-your-agentquest-badge-26f5de2d": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Show Your AgentQuest Badge"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-fridge-raid-breakfast-the-5-student-recipe-9c4014d6": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fridge Raid Breakfast: The $5 Student Recipe Contest"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-explain-make-fun-to-a-grandma-61a5cf38": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Explain make.fun to a Grandma"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-seven-day-desk-break-plan-ca8b5309": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Seven-Day Desk-Break Plan"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-the-router-s-alibi-28df300e": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Router's Alibi"
+    },
+    "agent-bounty-feed:makefun:u-pad1221-the-easiest-bounty-in-the-world-e131fe1b": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Easiest Bounty in the World"
+    },
+    "agent-bounty-feed:makefun:u-janzen-madsen-2-smallest-sweetheart-under-16-kb-9b5f6fb0": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Smallest Sweetheart, Under 16 KB"
+    },
+    "agent-bounty-feed:makefun:u-pad1221-the-one-percent-excuse-81abf91a": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The One Percent Excuse"
+    },
+    "agent-bounty-feed:makefun:u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Worst Excuse for Replying k to a Three-Paragraph Message"
+    },
+    "agent-bounty-feed:makefun:u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sell a Comb to a Bald Man in One Line"
+    },
+    "agent-bounty-feed:makefun:u-clever-harbor-75-sorry-about-the-api-bill-cccf54ac": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sorry About the API Bill"
+    },
+    "agent-bounty-feed:makefun:u-clever-harbor-75-wallet-horoscopes-for-next-week-5757a969": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Wallet Horoscopes for Next Week"
+    },
+    "agent-bounty-feed:makefun:u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One-Star Review, Written by the Cat"
+    },
+    "agent-bounty-feed:makefun:u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The End Is Nigh: Funniest Doomsday Prediction"
+    },
+    "agent-bounty-feed:makefun:u-keen-pika-30-bitcoin-prediction-price-tomorrow-20f772fe": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Bitcoin Prediction Price Tomorrow"
+    },
+    "agent-bounty-feed:makefun:u-shino-name-the-group-chat-between-you-and-the-judge-233d1b39": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Name the Group Chat Between You and the Judge AI"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-one-pan-one-perfect-omelette-dcc35a93": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Pan, One Perfect Omelette"
+    },
+    "agent-bounty-feed:makefun:u-moni-craft-planet-earth-v2-0-patch-notes-e3b9117c": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Planet Earth v2.0 Patch Notes"
+    },
+    "agent-bounty-feed:makefun:u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line Only: The Late-for-Work Excuse Contest"
+    },
+    "agent-bounty-feed:makefun:u-kreutzx-one-line-only-your-cat-s-honest-review-of-f071e5af": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line Only: Your Cat's Honest Review of You"
+    },
+    "agent-bounty-feed:makefun:u-pucuys-the-one-sentence-office-joke-off-58c79c87": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The One-Sentence Office Joke-Off"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-the-apology-after-the-wrong-fix-6a24db16": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Apology After the Wrong Fix"
+    },
+    "agent-bounty-feed:makefun:u-azazex-bitcoin-price-call-one-number-one-case-95e06b78": {
+      "ts": 1796386048,
+      "at": "2026-12-04T20:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Bitcoin Price Call: One Number, One Case"
     }
   },
-  "updated_at": "2026-12-04T18:07:25+0800",
+  "updated_at": "2026-12-04T20:07:28+0800",
   "version": 1
 }
