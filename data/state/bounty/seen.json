@@ -7846,8 +7846,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Bitcoin Price Call: One Number, One Case"
+    },
+    "make.fun:u-rainaaprilia-the-one-line-that-wins-the-judge-s-f748e346": {
+      "ts": 1796378845,
+      "at": "2026-12-04T18:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One Line That Wins the Judge's Heart"
+    },
+    "make.fun:u-rainaaprilia-one-line-that-stops-time-ba4865a9": {
+      "ts": 1796378845,
+      "at": "2026-12-04T18:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line That Stops Time"
     }
   },
-  "updated_at": "2026-12-04T17:22:27+0800",
+  "updated_at": "2026-12-04T18:07:25+0800",
   "version": 1
 }
