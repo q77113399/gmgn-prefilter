@@ -8273,8 +8273,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best space exploration game"
+    },
+    "make.fun:u-akun-cuan-first-note-badge-presentation-sprint-43a29b52": {
+      "ts": 1796387845,
+      "at": "2026-12-04T20:37:25+0800",
+      "qualified": false,
+      "reason": "keyword:kyc",
+      "title": "FIRST NOTE: Badge Presentation Sprint"
+    },
+    "make.fun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6": {
+      "ts": 1796387845,
+      "at": "2026-12-04T20:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Cerita Pendek Terbaik untuk Animasi AI"
     }
   },
-  "updated_at": "2026-12-04T20:22:28+0800",
+  "updated_at": "2026-12-04T20:37:25+0800",
   "version": 1
 }
