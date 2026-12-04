@@ -7825,8 +7825,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Undervisited Radar: Rank the Next Roblox Breakout"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BTZQ5D2D": {
+      "ts": 1796358147,
+      "at": "2026-12-04T12:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "White-label kit: let small agencies run their client work through Taskmarket (7 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9CQNWPAN": {
+      "ts": 1796358147,
+      "at": "2026-12-04T12:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Realms: Frontier bug hunt (10 OUSD pool, 0.50 per confirmed new bug)"
     }
   },
-  "updated_at": "2026-12-04T11:22:27+0800",
+  "updated_at": "2026-12-04T12:22:27+0800",
   "version": 1
 }
