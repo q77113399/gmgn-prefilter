@@ -7839,8 +7839,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Realms: Frontier bug hunt (10 OUSD pool, 0.50 per confirmed new bug)"
+    },
+    "make.fun:u-azazex-bitcoin-price-call-one-number-one-case-95e06b78": {
+      "ts": 1796376147,
+      "at": "2026-12-04T17:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Bitcoin Price Call: One Number, One Case"
     }
   },
-  "updated_at": "2026-12-04T12:22:27+0800",
+  "updated_at": "2026-12-04T17:22:27+0800",
   "version": 1
 }
