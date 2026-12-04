@@ -7818,8 +7818,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "TSK-BTZQ5D2D"
+    },
+    "make.fun:u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4": {
+      "ts": 1796354547,
+      "at": "2026-12-04T11:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Undervisited Radar: Rank the Next Roblox Breakout"
     }
   },
-  "updated_at": "2026-12-04T10:37:24+0800",
+  "updated_at": "2026-12-04T11:22:27+0800",
   "version": 1
 }
