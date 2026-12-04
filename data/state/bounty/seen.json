@@ -8350,8 +8350,50 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Headline From Crypto's Last Day"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-one-liner-free-for-all-0755ee80": {
+      "ts": 1796397749,
+      "at": "2026-12-04T23:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One-Liner Free-for-All"
+    },
+    "agent-bounty-feed:makefun:u-calm-fox-70-9340-the-one-line-you-wish-you-d-heard-4201c0c6": {
+      "ts": 1796397749,
+      "at": "2026-12-04T23:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One Line You Wish You'd Heard"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-best-one-line-excuse-for-missing-a-56514694": {
+      "ts": 1796397749,
+      "at": "2026-12-04T23:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Best One-Line Excuse for Missing a Deadline"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SDRFENB4": {
+      "ts": 1796397749,
+      "at": "2026-12-04T23:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Rewrite one confusing parking sign in plain English. First-timers welcome, $0.20 each to 2"
+    },
+    "agent-bounty-feed:makefun:u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1": {
+      "ts": 1796397749,
+      "at": "2026-12-04T23:22:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Brutally Honest Sentence"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c": {
+      "ts": 1796397749,
+      "at": "2026-12-04T23:22:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Headline From Crypto's Last Day"
     }
   },
-  "updated_at": "2026-12-04T23:07:25+0800",
+  "updated_at": "2026-12-04T23:22:29+0800",
   "version": 1
 }
