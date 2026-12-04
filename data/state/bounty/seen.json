@@ -8336,8 +8336,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "SOL Tomorrow: The Sharpest Call Wins"
+    },
+    "make.fun:u-coral-puffin-64-5894-one-brutally-honest-sentence-c9fedea1": {
+      "ts": 1796395046,
+      "at": "2026-12-04T22:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Brutally Honest Sentence"
     }
   },
-  "updated_at": "2026-12-04T22:07:37+0800",
+  "updated_at": "2026-12-04T22:37:26+0800",
   "version": 1
 }
