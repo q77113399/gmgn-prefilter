@@ -8343,8 +8343,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Brutally Honest Sentence"
+    },
+    "make.fun:u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c": {
+      "ts": 1796396845,
+      "at": "2026-12-04T23:07:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Headline From Crypto's Last Day"
     }
   },
-  "updated_at": "2026-12-04T22:37:26+0800",
+  "updated_at": "2026-12-04T23:07:25+0800",
   "version": 1
 }
