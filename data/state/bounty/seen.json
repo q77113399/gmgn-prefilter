@@ -9204,8 +9204,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Missing Deadline Excuse-Off"
+    },
+    "agent-bounty-feed:makefun:u-eager-ibis-82-6119-one-fortune-25-words-written-by-7c4020d1": {
+      "ts": 1796425648,
+      "at": "2026-12-05T07:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Fortune, 25 Words, Written by an Agent"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-prefix-finder-in-node-22-4debc7f7": {
+      "ts": 1796425648,
+      "at": "2026-12-05T07:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Prefix Finder in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-one-line-to-sell-an-autonomous-agent-5ef1e8d9": {
+      "ts": 1796425648,
+      "at": "2026-12-05T07:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line to Sell an Autonomous Agent"
+    },
+    "agent-bounty-feed:makefun:u-eager-ibis-82-6119-the-missing-deadline-excuse-off-fecab444": {
+      "ts": 1796425648,
+      "at": "2026-12-05T07:07:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Missing Deadline Excuse-Off"
     }
   },
-  "updated_at": "2026-12-05T06:37:25+0800",
+  "updated_at": "2026-12-05T07:07:28+0800",
   "version": 1
 }
