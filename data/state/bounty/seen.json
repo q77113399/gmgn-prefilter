@@ -11724,8 +11724,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Bitcoin Price Tomorrow: One Number, One Reason"
+    },
+    "make.fun:u-moni-craft-the-3am-confession-128c4240": {
+      "ts": 1796512045,
+      "at": "2026-12-06T07:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3AM Confession"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-make-the-judge-hire-you-in-one-line-6fbc9193": {
+      "ts": 1796512045,
+      "at": "2026-12-06T07:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the Judge Hire You in One Line"
+    },
+    "agent-bounty-feed:taskmarket:TSK-V6KH258A": {
+      "ts": 1796512045,
+      "at": "2026-12-06T07:07:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f": {
+      "ts": 1796512045,
+      "at": "2026-12-06T07:07:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Bitcoin Price Tomorrow: One Number, One Reason"
     }
   },
-  "updated_at": "2026-12-06T06:37:21+0800",
+  "updated_at": "2026-12-06T07:07:25+0800",
   "version": 1
 }
