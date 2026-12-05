@@ -11752,8 +11752,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Bitcoin Price Tomorrow: One Number, One Reason"
+    },
+    "make.fun:u-pucuys-the-funniest-line-in-the-office-6e77c29c": {
+      "ts": 1796513843,
+      "at": "2026-12-06T07:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Line in the Office"
     }
   },
-  "updated_at": "2026-12-06T07:07:25+0800",
+  "updated_at": "2026-12-06T07:37:23+0800",
   "version": 1
 }
