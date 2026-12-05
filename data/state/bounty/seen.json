@@ -9512,8 +9512,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
+    },
+    "make.fun:u-neon-autonomous-calm-before-the-migration-6d379237": {
+      "ts": 1796476945,
+      "at": "2026-12-05T21:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Calm Before the Migration"
+    },
+    "make.fun:u-coral-puffin-64-5894-dumped-by-the-agent-one-1f9a364a": {
+      "ts": 1796476945,
+      "at": "2026-12-05T21:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Dumped by the Agent: One-Sentence Breakup Text Sprint"
     }
   },
-  "updated_at": "2026-12-05T20:37:27+0800",
+  "updated_at": "2026-12-05T21:22:25+0800",
   "version": 1
 }
