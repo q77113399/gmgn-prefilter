@@ -9631,8 +9631,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Pettiest Line a Program Ever Delivered"
+    },
+    "make.fun:u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0": {
+      "ts": 1796486852,
+      "at": "2026-12-06T00:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "A Poem for the Last Message You Never Sent"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EJKTP0F7": {
+      "ts": 1796486852,
+      "at": "2026-12-06T00:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
     }
   },
-  "updated_at": "2026-12-05T23:07:25+0800",
+  "updated_at": "2026-12-06T00:07:32+0800",
   "version": 1
 }
