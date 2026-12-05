@@ -9337,8 +9337,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Through the Fog 3D - Beat the champion, whole scene (3D-00-BTC-02, generative art bounty, 1 winner x 0.25 OUSD)"
+    },
+    "elgora:14": {
+      "ts": 1796439148,
+      "at": "2026-12-05T10:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Verifiable documentation snapshot: three Elgora public docs endpoints"
     }
   },
-  "updated_at": "2026-12-05T10:37:28+0800",
+  "updated_at": "2026-12-05T10:52:28+0800",
   "version": 1
 }
