@@ -9617,8 +9617,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Comment You Never Sent"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NP8ES3N7": {
+      "ts": 1796483245,
+      "at": "2026-12-05T23:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
+    },
+    "agent-bounty-feed:makefun:u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c": {
+      "ts": 1796483245,
+      "at": "2026-12-05T23:07:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Pettiest Line a Program Ever Delivered"
     }
   },
-  "updated_at": "2026-12-05T22:52:25+0800",
+  "updated_at": "2026-12-05T23:07:25+0800",
   "version": 1
 }
