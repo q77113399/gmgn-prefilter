@@ -9414,8 +9414,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Funniest Line in the Office"
+    },
+    "make.fun:u-calm-fox-70-9340-the-one-line-you-wish-you-d-heard-4201c0c6": {
+      "ts": 1796457147,
+      "at": "2026-12-05T15:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One Line You Wish You'd Heard"
     }
   },
-  "updated_at": "2026-12-05T15:07:26+0800",
+  "updated_at": "2026-12-05T15:52:27+0800",
   "version": 1
 }
