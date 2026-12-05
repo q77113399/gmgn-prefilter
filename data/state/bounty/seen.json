@@ -9421,8 +9421,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The One Line You Wish You'd Heard"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7T360M3D": {
+      "ts": 1796458047,
+      "at": "2026-12-05T16:07:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q113 (first-timers only): list our treasury's FLAPJAX outflows of 11-23 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-12-05T15:52:27+0800",
+  "updated_at": "2026-12-05T16:07:27+0800",
   "version": 1
 }
