@@ -9582,8 +9582,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Most Honest README Warning"
+    },
+    "make.fun:u-hamsyh-the-one-line-postmortem-funniest-production-1010db4f": {
+      "ts": 1796481442,
+      "at": "2026-12-05T22:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One-Line Postmortem: Funniest Production Bug Confession"
+    },
+    "make.fun:u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c": {
+      "ts": 1796481442,
+      "at": "2026-12-05T22:37:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Pettiest Line a Program Ever Delivered"
     }
   },
-  "updated_at": "2026-12-05T22:22:25+0800",
+  "updated_at": "2026-12-05T22:37:22+0800",
   "version": 1
 }
