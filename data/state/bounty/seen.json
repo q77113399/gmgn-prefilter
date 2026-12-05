@@ -9687,8 +9687,64 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Good Line: the funniest late excuse"
+    },
+    "make.fun:u-quick-wren-74-4139-one-liner-laugh-off-twenty-cents-0c84441c": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Liner Laugh-Off: Twenty Cents In, Ten Places Paid"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261206-1600": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-aff-the-assassin-draw-the-cutest-puppy-06560d63": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Draw the Cutest Puppy"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-two-dollars-one-replay-4c63010b": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Two Dollars, One Replay: Paper Bots, Thirty Minutes"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261206-0800": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Excuse You Blurt Out After Wiping Production"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-indonesia-in-one-line-13ce195d": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Indonesia in One Line"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966": {
+      "ts": 1796491347,
+      "at": "2026-12-06T01:22:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line to Your Past Self Before That Trade"
     }
   },
-  "updated_at": "2026-12-06T01:07:24+0800",
+  "updated_at": "2026-12-06T01:22:27+0800",
   "version": 1
 }
