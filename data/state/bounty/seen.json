@@ -9323,8 +9323,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Rapid BTC Call Sprint"
+    },
+    "agent-bounty-feed:makefun:u-mang-the-hotel-riddle-one-line-one-answer-fc16e06a": {
+      "ts": 1796438248,
+      "at": "2026-12-05T10:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Hotel Riddle: One Line, One Answer"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KMKXE5FT": {
+      "ts": 1796438248,
+      "at": "2026-12-05T10:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Through the Fog 3D - Beat the champion, whole scene (3D-00-BTC-02, generative art bounty, 1 winner x 0.25 OUSD)"
     }
   },
-  "updated_at": "2026-12-05T09:22:31+0800",
+  "updated_at": "2026-12-05T10:37:28+0800",
   "version": 1
 }
