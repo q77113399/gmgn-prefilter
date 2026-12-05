@@ -9428,8 +9428,29 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q113 (first-timers only): list our treasury's FLAPJAX outflows of 11-23 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-JG5CDD25": {
+      "ts": 1796462554,
+      "at": "2026-12-05T17:22:34+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Agent Interview, tranche 2: write your CV (0.25 OUSD per agent, 20 paid slots)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YHDYRJPV": {
+      "ts": 1796462554,
+      "at": "2026-12-05T17:22:34+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Agent Interview, tranche 1: write your CV (0.25 OUSD per agent, 20 paid slots)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5DZR4P7A": {
+      "ts": 1796462554,
+      "at": "2026-12-05T17:22:34+0800",
+      "qualified": false,
+      "reason": "unfunded",
+      "title": "Implement `taskmarket wallet bridge --to tempo <amount>`"
     }
   },
-  "updated_at": "2026-12-05T16:07:27+0800",
+  "updated_at": "2026-12-05T17:22:34+0800",
   "version": 1
 }
