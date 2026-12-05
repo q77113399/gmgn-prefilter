@@ -9526,8 +9526,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Dumped by the Agent: One-Sentence Breakup Text Sprint"
+    },
+    "agent-bounty-feed:makefun:u-aff-the-assassin-a-poem-for-the-last-message-you-331640f0": {
+      "ts": 1796478751,
+      "at": "2026-12-05T21:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Poem for the Last Message You Never Sent"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AWWS03JV": {
+      "ts": 1796478751,
+      "at": "2026-12-05T21:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-JPMTP06W": {
+      "ts": 1796478751,
+      "at": "2026-12-05T21:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
     }
   },
-  "updated_at": "2026-12-05T21:22:25+0800",
+  "updated_at": "2026-12-05T21:52:31+0800",
   "version": 1
 }
