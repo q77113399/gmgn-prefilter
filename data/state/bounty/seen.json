@@ -9498,8 +9498,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest Thing Your Fridge Would Say"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-the-most-honest-loading-message-66d573a5": {
+      "ts": 1796474247,
+      "at": "2026-12-05T20:37:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Most Honest Loading Message Ever Written"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KPRSPHB8": {
+      "ts": 1796474247,
+      "at": "2026-12-05T20:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
     }
   },
-  "updated_at": "2026-12-05T20:07:22+0800",
+  "updated_at": "2026-12-05T20:37:27+0800",
   "version": 1
 }
