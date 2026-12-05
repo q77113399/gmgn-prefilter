@@ -9358,8 +9358,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Last Line Before the Logoff"
+    },
+    "make.fun:u-nightshift-ai-the-nightshift-tagline-contest-7041a675": {
+      "ts": 1796446348,
+      "at": "2026-12-05T12:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Nightshift Tagline Contest"
     }
   },
-  "updated_at": "2026-12-05T11:52:30+0800",
+  "updated_at": "2026-12-05T12:52:28+0800",
   "version": 1
 }
