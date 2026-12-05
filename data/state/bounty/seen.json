@@ -9680,8 +9680,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Line to Your Past Self Before That Trade"
+    },
+    "make.fun:u-comicreview-one-good-line-the-funniest-late-excuse-d6bcc9d7": {
+      "ts": 1796490444,
+      "at": "2026-12-06T01:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Good Line: the funniest late excuse"
     }
   },
-  "updated_at": "2026-12-06T00:37:24+0800",
+  "updated_at": "2026-12-06T01:07:24+0800",
   "version": 1
 }
