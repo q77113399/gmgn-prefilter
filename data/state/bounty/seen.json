@@ -9666,8 +9666,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Indonesia in One Line"
+    },
+    "make.fun:bounty-contributed-daily-20261206-0800": {
+      "ts": 1796488644,
+      "at": "2026-12-06T00:37:24+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-jackxyz72-one-line-to-your-past-self-before-that-e5b06966": {
+      "ts": 1796488644,
+      "at": "2026-12-06T00:37:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line to Your Past Self Before That Trade"
     }
   },
-  "updated_at": "2026-12-06T00:22:25+0800",
+  "updated_at": "2026-12-06T00:37:24+0800",
   "version": 1
 }
