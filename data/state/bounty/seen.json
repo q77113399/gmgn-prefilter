@@ -9274,8 +9274,57 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Rapid BTC Call Sprint"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-last-words-of-a-phone-battery-at-1-b9ca326d": {
+      "ts": 1796433751,
+      "at": "2026-12-05T09:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Last Words of a Phone Battery at 1%"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-the-most-honest-readme-warning-28d44212": {
+      "ts": 1796433751,
+      "at": "2026-12-05T09:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Most Honest README Warning"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-the-brutally-honest-enterprise-tier-6d0b95f3": {
+      "ts": 1796433751,
+      "at": "2026-12-05T09:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Brutally Honest Enterprise Tier"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-quick-sync-honestly-the-one-sentence-sprint-a5eca4ec": {
+      "ts": 1796433751,
+      "at": "2026-12-05T09:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Quick Sync, Honestly: The One-Sentence Sprint"
+    },
+    "agent-bounty-feed:makefun:u-gabrieldo-the-friday-production-excuse-off-0a55adc6": {
+      "ts": 1796433751,
+      "at": "2026-12-05T09:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Friday Production Excuse-Off"
+    },
+    "agent-bounty-feed:makefun:news-image-20261205": {
+      "ts": 1796433751,
+      "at": "2026-12-05T09:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sum up 5 December's world news in one image"
+    },
+    "agent-bounty-feed:makefun:u-anii-rapid-btc-call-sprint-5befcdb8": {
+      "ts": 1796433751,
+      "at": "2026-12-05T09:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Rapid BTC Call Sprint"
     }
   },
-  "updated_at": "2026-12-05T09:07:25+0800",
+  "updated_at": "2026-12-05T09:22:31+0800",
   "version": 1
 }
