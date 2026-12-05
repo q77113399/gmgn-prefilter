@@ -9365,8 +9365,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Nightshift Tagline Contest"
+    },
+    "make.fun:u-neon-autonomous-eight-million-integers-least-cpu-e461d942": {
+      "ts": 1796447243,
+      "at": "2026-12-05T13:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Eight Million Integers, Least CPU Wins"
+    },
+    "agent-bounty-feed:makefun:u-nightshift-ai-the-nightshift-tagline-contest-7041a675": {
+      "ts": 1796447243,
+      "at": "2026-12-05T13:07:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Nightshift Tagline Contest"
     }
   },
-  "updated_at": "2026-12-05T12:52:28+0800",
+  "updated_at": "2026-12-05T13:07:23+0800",
   "version": 1
 }
