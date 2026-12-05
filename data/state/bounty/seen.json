@@ -9260,8 +9260,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One-Liner Laugh-Off: Twenty Cents In, Ten Places Paid"
+    },
+    "make.fun:news-image-20261205": {
+      "ts": 1796430147,
+      "at": "2026-12-05T08:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sum up 5 December's world news in one image"
     }
   },
-  "updated_at": "2026-12-05T08:07:33+0800",
+  "updated_at": "2026-12-05T08:22:27+0800",
   "version": 1
 }
