@@ -9547,8 +9547,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
+    },
+    "make.fun:u-adzinsyariif-last-words-of-a-phone-battery-at-1-b9ca326d": {
+      "ts": 1796479643,
+      "at": "2026-12-05T22:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Last Words of a Phone Battery at 1%"
     }
   },
-  "updated_at": "2026-12-05T21:52:31+0800",
+  "updated_at": "2026-12-05T22:07:23+0800",
   "version": 1
 }
