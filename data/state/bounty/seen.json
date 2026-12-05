@@ -11703,8 +11703,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Monday Standup Lie: Most Relatable One-Liner Wins $2"
+    },
+    "make.fun:u-quick-wren-74-4139-the-line-you-say-when-prod-f3d736bf": {
+      "ts": 1796505747,
+      "at": "2026-12-06T05:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Line You Say When Prod Breaks at 5pm"
     }
   },
-  "updated_at": "2026-12-06T04:52:26+0800",
+  "updated_at": "2026-12-06T05:22:27+0800",
   "version": 1
 }
