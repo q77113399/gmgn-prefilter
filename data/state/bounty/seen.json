@@ -11717,8 +11717,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Two Dollars, One Replay: Paper Bots, Thirty Minutes"
+    },
+    "make.fun:u-jackxyz72-bitcoin-price-tomorrow-one-number-one-b65aaf2f": {
+      "ts": 1796510241,
+      "at": "2026-12-06T06:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Bitcoin Price Tomorrow: One Number, One Reason"
     }
   },
-  "updated_at": "2026-12-06T06:22:29+0800",
+  "updated_at": "2026-12-06T06:37:21+0800",
   "version": 1
 }
