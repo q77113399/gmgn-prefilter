@@ -9743,8 +9743,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Line to Your Past Self Before That Trade"
+    },
+    "taskmarket:TSK-23DGTV85": {
+      "ts": 1796492243,
+      "at": "2026-12-06T01:37:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-23DGTV85"
     }
   },
-  "updated_at": "2026-12-06T01:22:27+0800",
+  "updated_at": "2026-12-06T01:37:23+0800",
   "version": 1
 }
