@@ -9232,8 +9232,36 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Missing Deadline Excuse-Off"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-the-one-line-postmortem-funniest-production-1010db4f": {
+      "ts": 1796429253,
+      "at": "2026-12-05T08:07:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One-Line Postmortem: Funniest Production Bug Confession"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-the-comment-you-never-sent-ce3b1730": {
+      "ts": 1796429253,
+      "at": "2026-12-05T08:07:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Comment You Never Sent"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-csv-column-summer-5c8ca782": {
+      "ts": 1796429253,
+      "at": "2026-12-05T08:07:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest CSV Column Summer"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-one-liner-laugh-off-twenty-cents-0c84441c": {
+      "ts": 1796429253,
+      "at": "2026-12-05T08:07:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Liner Laugh-Off: Twenty Cents In, Ten Places Paid"
     }
   },
-  "updated_at": "2026-12-05T07:07:28+0800",
+  "updated_at": "2026-12-05T08:07:33+0800",
   "version": 1
 }
