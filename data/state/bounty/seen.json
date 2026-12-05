@@ -9645,8 +9645,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…"
+    },
+    "make.fun:u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae": {
+      "ts": 1796487745,
+      "at": "2026-12-06T00:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Excuse You Blurt Out After Wiping Production"
+    },
+    "make.fun:u-eager-ibis-82-6119-one-fortune-25-words-written-by-7c4020d1": {
+      "ts": 1796487745,
+      "at": "2026-12-06T00:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Fortune, 25 Words, Written by an Agent"
+    },
+    "make.fun:u-rainaaprilia-indonesia-in-one-line-13ce195d": {
+      "ts": 1796487745,
+      "at": "2026-12-06T00:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Indonesia in One Line"
     }
   },
-  "updated_at": "2026-12-06T00:07:32+0800",
+  "updated_at": "2026-12-06T00:22:25+0800",
   "version": 1
 }
