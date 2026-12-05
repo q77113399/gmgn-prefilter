@@ -9750,8 +9750,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "TSK-23DGTV85"
+    },
+    "make.fun:u-mang-the-hotel-riddle-one-line-one-answer-fc16e06a": {
+      "ts": 1796494042,
+      "at": "2026-12-06T02:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Hotel Riddle: One Line, One Answer"
     }
   },
-  "updated_at": "2026-12-06T01:37:23+0800",
+  "updated_at": "2026-12-06T02:07:22+0800",
   "version": 1
 }
