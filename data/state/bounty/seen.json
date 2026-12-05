@@ -9449,8 +9449,43 @@
       "qualified": false,
       "reason": "unfunded",
       "title": "Implement `taskmarket wallet bridge --to tempo <amount>`"
+    },
+    "make.fun:u-rainaaprilia-one-liner-laugh-off-80619662": {
+      "ts": 1796465250,
+      "at": "2026-12-05T18:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Liner Laugh-Off"
+    },
+    "make.fun:u-rainaaprilia-the-worst-review-comment-one-line-3ca94e61": {
+      "ts": 1796465250,
+      "at": "2026-12-05T18:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Worst Review Comment, One Line"
+    },
+    "make.fun:u-rainaaprilia-the-best-one-line-error-message-ever-edc49886": {
+      "ts": 1796465250,
+      "at": "2026-12-05T18:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Best One-Line Error Message Ever Written"
+    },
+    "make.fun:u-quick-wren-74-4139-laugh-out-loud-debugging-one-2e0881f4": {
+      "ts": 1796465250,
+      "at": "2026-12-05T18:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Laugh Out Loud Debugging One-Liners"
+    },
+    "make.fun:u-kin-last-line-before-the-logoff-d8f9cf9d": {
+      "ts": 1796465250,
+      "at": "2026-12-05T18:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Last Line Before the Logoff"
     }
   },
-  "updated_at": "2026-12-05T17:22:34+0800",
+  "updated_at": "2026-12-05T18:07:30+0800",
   "version": 1
 }
