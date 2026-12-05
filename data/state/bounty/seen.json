@@ -9400,8 +9400,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The 3AM Confession"
+    },
+    "make.fun:u-gabrieldo-the-friday-production-excuse-off-0a55adc6": {
+      "ts": 1796451748,
+      "at": "2026-12-05T14:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Friday Production Excuse-Off"
     }
   },
-  "updated_at": "2026-12-05T14:07:24+0800",
+  "updated_at": "2026-12-05T14:22:28+0800",
   "version": 1
 }
