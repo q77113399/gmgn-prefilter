@@ -9393,8 +9393,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Verifiable API snapshot: three public Elgora API endpoints"
+    },
+    "agent-bounty-feed:makefun:u-moni-craft-the-3am-confession-128c4240": {
+      "ts": 1796450844,
+      "at": "2026-12-05T14:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The 3AM Confession"
     }
   },
-  "updated_at": "2026-12-05T13:37:32+0800",
+  "updated_at": "2026-12-05T14:07:24+0800",
   "version": 1
 }
