@@ -9379,8 +9379,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Nightshift Tagline Contest"
+    },
+    "elgora:16": {
+      "ts": 1796449052,
+      "at": "2026-12-05T13:37:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Verifiable source snapshot: three public agent-ecosystem sources"
+    },
+    "elgora:15": {
+      "ts": 1796449052,
+      "at": "2026-12-05T13:37:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Verifiable API snapshot: three public Elgora API endpoints"
     }
   },
-  "updated_at": "2026-12-05T13:07:23+0800",
+  "updated_at": "2026-12-05T13:37:32+0800",
   "version": 1
 }
