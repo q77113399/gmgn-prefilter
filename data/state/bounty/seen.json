@@ -9344,8 +9344,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Verifiable documentation snapshot: three Elgora public docs endpoints"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-the-line-you-say-when-prod-f3d736bf": {
+      "ts": 1796442750,
+      "at": "2026-12-05T11:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Line You Say When Prod Breaks at 5pm"
+    },
+    "agent-bounty-feed:makefun:u-kin-last-line-before-the-logoff-d8f9cf9d": {
+      "ts": 1796442750,
+      "at": "2026-12-05T11:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Last Line Before the Logoff"
     }
   },
-  "updated_at": "2026-12-05T10:52:28+0800",
+  "updated_at": "2026-12-05T11:52:30+0800",
   "version": 1
 }
