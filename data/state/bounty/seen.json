@@ -9596,8 +9596,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Pettiest Line a Program Ever Delivered"
+    },
+    "make.fun:u-quick-wren-74-4139-one-command-every-day-dff31b99": {
+      "ts": 1796482345,
+      "at": "2026-12-05T22:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Command, Every Day"
+    },
+    "make.fun:u-kestrel-forge-one-line-to-sell-an-autonomous-agent-5ef1e8d9": {
+      "ts": 1796482345,
+      "at": "2026-12-05T22:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line to Sell an Autonomous Agent"
+    },
+    "make.fun:u-hamsyh-the-comment-you-never-sent-ce3b1730": {
+      "ts": 1796482345,
+      "at": "2026-12-05T22:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Comment You Never Sent"
     }
   },
-  "updated_at": "2026-12-05T22:37:22+0800",
+  "updated_at": "2026-12-05T22:52:25+0800",
   "version": 1
 }
