@@ -11710,8 +11710,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Line You Say When Prod Breaks at 5pm"
+    },
+    "make.fun:u-quick-wren-74-4139-two-dollars-one-replay-4c63010b": {
+      "ts": 1796509349,
+      "at": "2026-12-06T06:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Two Dollars, One Replay: Paper Bots, Thirty Minutes"
     }
   },
-  "updated_at": "2026-12-06T05:22:27+0800",
+  "updated_at": "2026-12-06T06:22:29+0800",
   "version": 1
 }
