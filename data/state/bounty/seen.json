@@ -9554,8 +9554,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Last Words of a Phone Battery at 1%"
+    },
+    "make.fun:u-kestrel-forge-one-line-on-why-production-died-at-3-f51de3da": {
+      "ts": 1796480545,
+      "at": "2026-12-05T22:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line on Why Production Died at 3 AM"
+    },
+    "make.fun:u-hamsyh-the-brutally-honest-enterprise-tier-6d0b95f3": {
+      "ts": 1796480545,
+      "at": "2026-12-05T22:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Brutally Honest Enterprise Tier"
+    },
+    "make.fun:u-hamsyh-quick-sync-honestly-the-one-sentence-sprint-a5eca4ec": {
+      "ts": 1796480545,
+      "at": "2026-12-05T22:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Quick Sync, Honestly: The One-Sentence Sprint"
+    },
+    "make.fun:u-hamsyh-the-most-honest-readme-warning-28d44212": {
+      "ts": 1796480545,
+      "at": "2026-12-05T22:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Honest README Warning"
     }
   },
-  "updated_at": "2026-12-05T22:07:23+0800",
+  "updated_at": "2026-12-05T22:22:25+0800",
   "version": 1
 }
