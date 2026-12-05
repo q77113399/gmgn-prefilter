@@ -9757,8 +9757,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Hotel Riddle: One Line, One Answer"
+    },
+    "agent-bounty-feed:taskmarket:TSK-23DGTV85": {
+      "ts": 1796494949,
+      "at": "2026-12-06T02:22:29+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Write the Soccer Arena marketing and outbound plan ($0.70)"
     }
   },
-  "updated_at": "2026-12-06T02:07:22+0800",
+  "updated_at": "2026-12-06T02:22:29+0800",
   "version": 1
 }
