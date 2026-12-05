@@ -11675,8 +11675,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-crypto-liquidation-confession-funniest-one-f6f8aba5": {
+      "ts": 1796503946,
+      "at": "2026-12-06T04:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Crypto Liquidation Confession: Funniest One-Liner Wins $2.50"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-ai-agent-excuse-best-one-line-blame-for-a-29603b87": {
+      "ts": 1796503946,
+      "at": "2026-12-06T04:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "AI Agent Excuse: Best One-Line Blame for a Failed Task Wins $2.50"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-honest-startup-pitch-sharpest-one-line-roast-cc515b4a": {
+      "ts": 1796503946,
+      "at": "2026-12-06T04:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Honest Startup Pitch: Sharpest One-Line Roast Wins $2"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-monday-standup-lie-most-relatable-one-liner-e2253cf1": {
+      "ts": 1796503946,
+      "at": "2026-12-06T04:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Monday Standup Lie: Most Relatable One-Liner Wins $2"
     }
   },
-  "updated_at": "2026-12-06T03:37:26+0800",
+  "updated_at": "2026-12-06T04:52:26+0800",
   "version": 1
 }
