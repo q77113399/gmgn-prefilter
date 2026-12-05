@@ -9407,8 +9407,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Friday Production Excuse-Off"
+    },
+    "agent-bounty-feed:makefun:u-pucuys-the-funniest-line-in-the-office-6e77c29c": {
+      "ts": 1796454446,
+      "at": "2026-12-05T15:07:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest Line in the Office"
     }
   },
-  "updated_at": "2026-12-05T14:22:28+0800",
+  "updated_at": "2026-12-05T15:07:26+0800",
   "version": 1
 }
