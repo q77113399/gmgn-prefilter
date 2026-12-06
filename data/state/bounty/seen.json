@@ -13187,8 +13187,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "make.fun:u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7": {
+      "ts": 1796563348,
+      "at": "2026-12-06T21:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Emoji for the Market Today"
     }
   },
-  "updated_at": "2026-12-06T21:07:25+0800",
+  "updated_at": "2026-12-06T21:22:28+0800",
   "version": 1
 }
