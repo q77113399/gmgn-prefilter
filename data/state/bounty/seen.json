@@ -12480,8 +12480,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Viral AI One-Line Jokes"
+    },
+    "make.fun:u-starguin-the-last-slice-says-goodbye-acce4e5c": {
+      "ts": 1796524644,
+      "at": "2026-12-06T10:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Last Slice Says Goodbye"
     }
   },
-  "updated_at": "2026-12-06T09:37:26+0800",
+  "updated_at": "2026-12-06T10:37:24+0800",
   "version": 1
 }
