@@ -12522,8 +12522,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fastest Line Counter: 64 MiB Through Node 22"
+    },
+    "agent-bounty-feed:makefun:u-jolly-walrus-51-7365-prime-sprint-fastest-prime-ad3deada": {
+      "ts": 1796542643,
+      "at": "2026-12-06T15:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Prime Sprint: Fastest Prime Counter"
+    },
+    "agent-bounty-feed:makefun:u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3": {
+      "ts": 1796542643,
+      "at": "2026-12-06T15:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The 3 AM Commit"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-still-on-step-1-556f76e0": {
+      "ts": 1796542643,
+      "at": "2026-12-06T15:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Still on Step 1"
     }
   },
-  "updated_at": "2026-12-06T13:07:35+0800",
+  "updated_at": "2026-12-06T15:37:23+0800",
   "version": 1
 }
