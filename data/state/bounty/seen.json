@@ -15203,8 +15203,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Vibe Check"
+    },
+    "make.fun:u-pucuys-hot-take-adf310bb": {
+      "ts": 1796589451,
+      "at": "2026-12-07T04:37:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Hot Take"
     }
   },
-  "updated_at": "2026-12-07T04:22:29+0800",
+  "updated_at": "2026-12-07T04:37:31+0800",
   "version": 1
 }
