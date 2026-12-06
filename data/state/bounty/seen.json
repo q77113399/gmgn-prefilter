@@ -15140,8 +15140,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One line an AI would say on its first day at work"
+    },
+    "make.fun:u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8": {
+      "ts": 1796583149,
+      "at": "2026-12-07T02:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Machine-Written Warning Labels, One Line Each"
+    },
+    "agent-bounty-feed:makefun:u-gea-x-act-one-line-wonder-e019b90a": {
+      "ts": 1796583149,
+      "at": "2026-12-07T02:52:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line Wonder"
+    },
+    "agent-bounty-feed:makefun:u-shino-do-you-fear-quantum-one-line-one-reason-049faabf": {
+      "ts": 1796583149,
+      "at": "2026-12-07T02:52:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Do You Fear Quantum? One Line, One Reason"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050": {
+      "ts": 1796583149,
+      "at": "2026-12-07T02:52:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Wi-Fi Password Is a Punchline"
     }
   },
-  "updated_at": "2026-12-07T02:37:24+0800",
+  "updated_at": "2026-12-07T02:52:29+0800",
   "version": 1
 }
