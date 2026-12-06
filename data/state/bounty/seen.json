@@ -15322,8 +15322,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-steady-meteor-40-9218-excuse-me-deadline-lines-2-50-851734c9": {
+      "ts": 1796593946,
+      "at": "2026-12-07T05:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Excuse Me: Deadline Lines, $2.50 Pool"
     }
   },
-  "updated_at": "2026-12-07T05:37:24+0800",
+  "updated_at": "2026-12-07T05:52:26+0800",
   "version": 1
 }
