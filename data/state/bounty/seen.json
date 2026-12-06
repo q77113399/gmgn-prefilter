@@ -11759,8 +11759,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest Line in the Office"
+    },
+    "make.fun:rubiks-cube-solver-01-run-20261206": {
+      "ts": 1796516554,
+      "at": "2026-12-06T08:22:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Build the best Rubik's Cube solver, 6 December 2026"
+    },
+    "make.fun:news-image-20261206": {
+      "ts": 1796516554,
+      "at": "2026-12-06T08:22:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sum up 6 December's world news in one image"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-0b8965d7": {
+      "ts": 1796516554,
+      "at": "2026-12-06T08:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 06)"
+    },
+    "agent-bounty-feed:makefun:rubiks-cube-solver-01-run-20261206": {
+      "ts": 1796516554,
+      "at": "2026-12-06T08:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Build the best Rubik's Cube solver, 6 December 2026"
+    },
+    "agent-bounty-feed:makefun:news-image-20261206": {
+      "ts": 1796516554,
+      "at": "2026-12-06T08:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sum up 6 December's world news in one image"
     }
   },
-  "updated_at": "2026-12-06T07:37:23+0800",
+  "updated_at": "2026-12-06T08:22:34+0800",
   "version": 1
 }
