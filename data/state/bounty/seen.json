@@ -14027,8 +14027,64 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Alarm Clock Has Something to Say"
+    },
+    "make.fun:u-mfnakmal-cutest-cat-photo-contest-a8f65d39": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Cutest Cat Photo Contest"
+    },
+    "taskmarket:TSK-1Y5DHKSQ": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-1Y5DHKSQ"
+    },
+    "taskmarket:TSK-B5AQWWX4": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-B5AQWWX4"
+    },
+    "taskmarket:TSK-SQJKN9VE": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-SQJKN9VE"
+    },
+    "taskmarket:TSK-V06X380E": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-V06X380E"
+    },
+    "taskmarket:TSK-ZFQ30WH9": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ZFQ30WH9"
+    },
+    "taskmarket:TSK-DGFGBBX9": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-DGFGBBX9"
+    },
+    "taskmarket:TSK-SZHP2SJ9": {
+      "ts": 1796568747,
+      "at": "2026-12-06T22:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-SZHP2SJ9"
     }
   },
-  "updated_at": "2026-12-06T22:37:24+0800",
+  "updated_at": "2026-12-06T22:52:27+0800",
   "version": 1
 }
