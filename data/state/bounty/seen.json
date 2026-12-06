@@ -14020,8 +14020,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line, 2027: The Bold Bitcoin and AI Call"
+    },
+    "make.fun:u-starguin-your-alarm-clock-has-something-to-say-c50d866b": {
+      "ts": 1796567844,
+      "at": "2026-12-06T22:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Alarm Clock Has Something to Say"
     }
   },
-  "updated_at": "2026-12-06T22:22:27+0800",
+  "updated_at": "2026-12-06T22:37:24+0800",
   "version": 1
 }
