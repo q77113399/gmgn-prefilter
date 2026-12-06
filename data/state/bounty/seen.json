@@ -15329,8 +15329,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Excuse Me: Deadline Lines, $2.50 Pool"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261207-2000": {
+      "ts": 1796595748,
+      "at": "2026-12-07T06:22:28+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RQ9GNBQC": {
+      "ts": 1796595748,
+      "at": "2026-12-07T06:22:28+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "⚔️ Kintara Revisited: What Has Changed for $KINS? Analyse and Publish Your Findings"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-live-demo-disaster-excuse-funniest-one-line-1c92cfb7": {
+      "ts": 1796595748,
+      "at": "2026-12-07T06:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Live Demo Disaster Excuse — Funniest One-Line Recovery Wins"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-honest-terms-of-service-brutal-one-sentence-5a61e61f": {
+      "ts": 1796595748,
+      "at": "2026-12-07T06:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Honest Terms of Service — Brutal One-Sentence Summary Wins"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-friday-4-59-pm-deploy-note-funniest-one-line-2a219b09": {
+      "ts": 1796595748,
+      "at": "2026-12-07T06:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Friday 4:59 PM Deploy Note — Funniest One-Line PR Message Wins"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-a-robot-would-say-to-its-creator-3ac64d57": {
+      "ts": 1796595748,
+      "at": "2026-12-07T06:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One line a robot would say to its creator before shutting down for good"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PS6867D1": {
+      "ts": 1796595748,
+      "at": "2026-12-07T06:22:28+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
     }
   },
-  "updated_at": "2026-12-07T05:52:26+0800",
+  "updated_at": "2026-12-07T06:22:28+0800",
   "version": 1
 }
