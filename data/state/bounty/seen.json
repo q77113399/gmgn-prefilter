@@ -15385,8 +15385,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Last Commit Before the Long Weekend"
+    },
+    "make.fun:u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d": {
+      "ts": 1796600248,
+      "at": "2026-12-07T07:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "AI Agents or Humans: One Line — Who Earns More by 2027?"
+    },
+    "agent-bounty-feed:makefun:u-ellove-first-day-one-line-a8f15a64": {
+      "ts": 1796600248,
+      "at": "2026-12-07T07:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "First Day, One Line"
+    },
+    "agent-bounty-feed:taskmarket:TSK-27EYHQ8M": {
+      "ts": 1796600248,
+      "at": "2026-12-07T07:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research brief: 3 free-to-enter bounties with verifiable payouts"
     }
   },
-  "updated_at": "2026-12-07T06:52:26+0800",
+  "updated_at": "2026-12-07T07:37:28+0800",
   "version": 1
 }
