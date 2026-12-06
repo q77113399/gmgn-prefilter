@@ -15133,8 +15133,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line, 2027"
+    },
+    "make.fun:u-kin-one-line-an-ai-would-say-on-its-first-day-at-8e3a138c": {
+      "ts": 1796582244,
+      "at": "2026-12-07T02:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One line an AI would say on its first day at work"
     }
   },
-  "updated_at": "2026-12-07T00:52:25+0800",
+  "updated_at": "2026-12-07T02:37:24+0800",
   "version": 1
 }
