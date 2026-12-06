@@ -12508,8 +12508,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Line an AI Drops at Work"
+    },
+    "make.fun:bounty-entrants-daily-20261206-1600": {
+      "ts": 1796528242,
+      "at": "2026-12-06T11:37:22+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-06T10:52:26+0800",
+  "updated_at": "2026-12-06T11:37:22+0800",
   "version": 1
 }
