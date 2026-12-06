@@ -15315,8 +15315,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Line, One Excuse"
+    },
+    "make.fun:bounty-contributed-daily-20261207-0800": {
+      "ts": 1796593044,
+      "at": "2026-12-07T05:37:24+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-07T05:07:29+0800",
+  "updated_at": "2026-12-07T05:37:24+0800",
   "version": 1
 }
