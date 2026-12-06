@@ -15189,8 +15189,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Byte Count Sprint: Fastest Node 22 Counter"
+    },
+    "make.fun:best-point-and-click-game-20261206-2000": {
+      "ts": 1796588549,
+      "at": "2026-12-07T04:22:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best point and click game"
+    },
+    "make.fun:u-pucuys-vibe-check-d15fe71b": {
+      "ts": 1796588549,
+      "at": "2026-12-07T04:22:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Vibe Check"
     }
   },
-  "updated_at": "2026-12-07T04:07:25+0800",
+  "updated_at": "2026-12-07T04:22:29+0800",
   "version": 1
 }
