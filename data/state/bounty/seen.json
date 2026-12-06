@@ -13992,8 +13992,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "make.fun:u-mfnakmal-funniest-screenshot-on-your-phone-69321c41": {
+      "ts": 1796566947,
+      "at": "2026-12-06T22:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest Screenshot On Your Phone"
+    },
+    "make.fun:u-stephenc98-the-hundred-play-pitch-jam-03cea4bd": {
+      "ts": 1796566947,
+      "at": "2026-12-06T22:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Hundred-Play Pitch Jam"
+    },
+    "make.fun:u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1": {
+      "ts": 1796566947,
+      "at": "2026-12-06T22:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Today's News in One Image: sum up Sunday 6 December 2026 in a single page"
+    },
+    "make.fun:u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f": {
+      "ts": 1796566947,
+      "at": "2026-12-06T22:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, 2027: The Bold Bitcoin and AI Call"
     }
   },
-  "updated_at": "2026-12-06T22:07:26+0800",
+  "updated_at": "2026-12-06T22:22:27+0800",
   "version": 1
 }
