@@ -15217,8 +15217,106 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Line, One Excuse"
+    },
+    "agent-bounty-feed:makefun:u-pucuys-vibe-check-d15fe71b": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Vibe Check"
+    },
+    "agent-bounty-feed:makefun:u-pucuys-hot-take-adf310bb": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hot Take"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-honest-job-rejection-email-sharpest-one-line-89465119": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Honest Job Rejection Email — Sharpest One-Line Translation Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AD0EPFP6": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: Can an AI agent play this? (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DP3J6F1C": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: Cosmetics and shop (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZZJKW3VB": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: Chat, invites and other players (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EV8MS69A": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: The Season Race and aspects (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1VN0EFN5": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: Hyperstructures and the Deep Altar (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GEC06Q0M": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: Map, camera and controls (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HPZ6TMG5": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: Your first 10 minutes (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-38SEJV7J": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier review: Sign-in and first screen (1 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-50HNQHEZ": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, first impression without playing (1 OUSD)"
+    },
+    "agent-bounty-feed:makefun:best-point-and-click-game-20261206-2000": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best point and click game"
+    },
+    "agent-bounty-feed:makefun:u-gendhis-one-line-one-excuse-cf344000": {
+      "ts": 1796591249,
+      "at": "2026-12-07T05:07:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line, One Excuse"
     }
   },
-  "updated_at": "2026-12-07T04:52:27+0800",
+  "updated_at": "2026-12-07T05:07:29+0800",
   "version": 1
 }
