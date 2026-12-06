@@ -12767,8 +12767,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Out of Office, Out of Patience"
+    },
+    "make.fun:u-mfnakmal-one-egg-one-legendary-breakfast-92906f22": {
+      "ts": 1796560646,
+      "at": "2026-12-06T20:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Egg, One Legendary Breakfast"
+    },
+    "make.fun:u-neon-autonomous-green-checks-broken-everything-f9950d49": {
+      "ts": 1796560646,
+      "at": "2026-12-06T20:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Green Checks, Broken Everything: Write the Agent's Excuse"
     }
   },
-  "updated_at": "2026-12-06T19:52:27+0800",
+  "updated_at": "2026-12-06T20:37:26+0800",
   "version": 1
 }
