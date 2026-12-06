@@ -15378,8 +15378,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)"
+    },
+    "make.fun:u-gabrieldo-last-commit-before-the-long-weekend-8bf66d7b": {
+      "ts": 1796597546,
+      "at": "2026-12-07T06:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Last Commit Before the Long Weekend"
     }
   },
-  "updated_at": "2026-12-07T06:22:28+0800",
+  "updated_at": "2026-12-07T06:52:26+0800",
   "version": 1
 }
