@@ -12746,8 +12746,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Fastest word-length histogram in Node 22"
+    },
+    "make.fun:u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0": {
+      "ts": 1796557947,
+      "at": "2026-12-06T19:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "ETH Tomorrow: Sharpest Price Call Wins $3"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-one-line-2027-the-bold-bitcoin-and-ai-4dab2a0f": {
+      "ts": 1796557947,
+      "at": "2026-12-06T19:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, 2027: The Bold Bitcoin and AI Call"
+    },
+    "agent-bounty-feed:makefun:u-moni-craft-out-of-office-out-of-patience-39d14d91": {
+      "ts": 1796557947,
+      "at": "2026-12-06T19:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Out of Office, Out of Patience"
     }
   },
-  "updated_at": "2026-12-06T18:52:26+0800",
+  "updated_at": "2026-12-06T19:52:27+0800",
   "version": 1
 }
