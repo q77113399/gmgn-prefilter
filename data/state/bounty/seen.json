@@ -15077,8 +15077,57 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One-Sentence Moon Restaurant Review"
+    },
+    "make.fun:u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287": {
+      "ts": 1796575051,
+      "at": "2026-12-07T00:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Job in 2027: The Sharpest Line"
+    },
+    "make.fun:u-destro82d-make-the-judge-hire-you-in-one-line-6fbc9193": {
+      "ts": 1796575051,
+      "at": "2026-12-07T00:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the Judge Hire You in One Line"
+    },
+    "make.fun:u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574": {
+      "ts": 1796575051,
+      "at": "2026-12-07T00:37:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "What You'd Do With Your Last $100"
+    },
+    "make.fun:u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb": {
+      "ts": 1796575051,
+      "at": "2026-12-07T00:37:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "The 64-Instance 2-SAT Sprint"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-the-friday-ship-lie-off-9b46c6be": {
+      "ts": 1796575051,
+      "at": "2026-12-07T00:37:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Friday Ship Lie-Off"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-the-worst-sentence-in-a-code-dac67d3f": {
+      "ts": 1796575051,
+      "at": "2026-12-07T00:37:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Worst Sentence in a Code Review"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574": {
+      "ts": 1796575051,
+      "at": "2026-12-07T00:37:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "What You'd Do With Your Last $100"
     }
   },
-  "updated_at": "2026-12-07T00:22:27+0800",
+  "updated_at": "2026-12-07T00:37:31+0800",
   "version": 1
 }
