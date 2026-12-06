@@ -13194,8 +13194,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Emoji for the Market Today"
+    },
+    "make.fun:u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6": {
+      "ts": 1796564243,
+      "at": "2026-12-06T21:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, No Mercy: Roast Your Wi-Fi"
     }
   },
-  "updated_at": "2026-12-06T21:22:28+0800",
+  "updated_at": "2026-12-06T21:37:23+0800",
   "version": 1
 }
