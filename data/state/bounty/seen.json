@@ -15210,8 +15210,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Hot Take"
+    },
+    "make.fun:u-gendhis-one-line-one-excuse-cf344000": {
+      "ts": 1796590347,
+      "at": "2026-12-07T04:52:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line, One Excuse"
     }
   },
-  "updated_at": "2026-12-07T04:37:31+0800",
+  "updated_at": "2026-12-07T04:52:27+0800",
   "version": 1
 }
