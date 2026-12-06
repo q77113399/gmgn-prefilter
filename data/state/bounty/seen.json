@@ -12564,8 +12564,71 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Call the Bitcoin number"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261207-0800": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Today's News in One Image: sum up Sunday 6 December 2026 in a single page"
+    },
+    "agent-bounty-feed:makefun:u-steady-meteor-40-9218-excuse-me-deadline-lines-2-50-851734c9": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Excuse Me: Deadline Lines, $2.50 Pool"
+    },
+    "agent-bounty-feed:makefun:u-gabrieldo-last-commit-before-the-long-weekend-8bf66d7b": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Last Commit Before the Long Weekend"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Alarm Clock's Resignation Letter, In One Line"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-green-checks-broken-everything-f9950d49": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Green Checks, Broken Everything: Write the Agent's Excuse"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-last-slice-one-line-12be72c5": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Last Slice, One Line"
+    },
+    "agent-bounty-feed:makefun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-207aabd6": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 2"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-ai-agents-or-humans-one-line-who-9b05558d": {
+      "ts": 1796550746,
+      "at": "2026-12-06T17:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "AI Agents or Humans: One Line — Who Earns More by 2027?"
     }
   },
-  "updated_at": "2026-12-06T16:37:29+0800",
+  "updated_at": "2026-12-06T17:52:26+0800",
   "version": 1
 }
