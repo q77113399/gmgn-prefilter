@@ -12627,8 +12627,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "AI Agents or Humans: One Line — Who Earns More by 2027?"
+    },
+    "make.fun:u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2": {
+      "ts": 1796552545,
+      "at": "2026-12-06T18:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Alarm Clock's Resignation Letter, In One Line"
     }
   },
-  "updated_at": "2026-12-06T17:52:26+0800",
+  "updated_at": "2026-12-06T18:22:25+0800",
   "version": 1
 }
