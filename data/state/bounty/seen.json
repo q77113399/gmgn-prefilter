@@ -12487,8 +12487,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Last Slice Says Goodbye"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-why-prod-died-at-3-am-the-one-liner-96bc68f3": {
+      "ts": 1796525546,
+      "at": "2026-12-06T10:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Why Prod Died at 3 AM: The One-Liner Sprint"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-one-line-done-the-best-breakup-text-9127969c": {
+      "ts": 1796525546,
+      "at": "2026-12-06T10:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line, Done: The Best Breakup Text"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40": {
+      "ts": 1796525546,
+      "at": "2026-12-06T10:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Line an AI Drops at Work"
     }
   },
-  "updated_at": "2026-12-06T10:37:24+0800",
+  "updated_at": "2026-12-06T10:52:26+0800",
   "version": 1
 }
