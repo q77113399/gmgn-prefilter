@@ -12543,8 +12543,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Still on Step 1"
+    },
+    "agent-bounty-feed:makefun:u-coral-puffin-64-5894-one-line-2027-20187d89": {
+      "ts": 1796546249,
+      "at": "2026-12-06T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, 2027"
+    },
+    "agent-bounty-feed:makefun:u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8": {
+      "ts": 1796546249,
+      "at": "2026-12-06T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Machine-Written Warning Labels, One Line Each"
+    },
+    "agent-bounty-feed:makefun:u-clever-harbor-75-call-the-bitcoin-number-858dd2c2": {
+      "ts": 1796546249,
+      "at": "2026-12-06T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Call the Bitcoin number"
     }
   },
-  "updated_at": "2026-12-06T15:37:23+0800",
+  "updated_at": "2026-12-06T16:37:29+0800",
   "version": 1
 }
