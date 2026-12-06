@@ -12781,8 +12781,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Green Checks, Broken Everything: Write the Agent's Excuse"
+    },
+    "make.fun:u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223": {
+      "ts": 1796561546,
+      "at": "2026-12-06T20:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Gold or Bitcoin: One Line, One Year Out"
+    },
+    "make.fun:u-aff-the-assassin-draw-the-cutest-puppy-06560d63": {
+      "ts": 1796561546,
+      "at": "2026-12-06T20:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draw the Cutest Puppy"
+    },
+    "make.fun:u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143": {
+      "ts": 1796561546,
+      "at": "2026-12-06T20:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "What Your Rice Cooker Has Been Waiting to Say"
     }
   },
-  "updated_at": "2026-12-06T20:37:26+0800",
+  "updated_at": "2026-12-06T20:52:26+0800",
   "version": 1
 }
