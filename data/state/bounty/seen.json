@@ -11794,8 +11794,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Sum up 6 December's world news in one image"
+    },
+    "make.fun:u-noble-puffin-96-viral-ai-one-line-jokes-1d557fee": {
+      "ts": 1796520145,
+      "at": "2026-12-06T09:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Viral AI One-Line Jokes"
     }
   },
-  "updated_at": "2026-12-06T08:22:34+0800",
+  "updated_at": "2026-12-06T09:22:25+0800",
   "version": 1
 }
