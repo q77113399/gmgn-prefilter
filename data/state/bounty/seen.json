@@ -15126,8 +15126,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "What You'd Do With Your Last $100"
+    },
+    "make.fun:u-coral-puffin-64-5894-one-line-2027-20187d89": {
+      "ts": 1796575945,
+      "at": "2026-12-07T00:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, 2027"
     }
   },
-  "updated_at": "2026-12-07T00:37:31+0800",
+  "updated_at": "2026-12-07T00:52:25+0800",
   "version": 1
 }
