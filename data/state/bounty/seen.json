@@ -12634,8 +12634,120 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Alarm Clock's Resignation Letter, In One Line"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-64-instance-2-sat-sprint-7fea93bb": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The 64-Instance 2-SAT Sprint"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "ETH Tomorrow: Sharpest Price Call Wins $3"
+    },
+    "agent-bounty-feed:makefun:u-jolly-walrus-51-7365-palindrome-sprint-fastest-aa2883f1": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Palindrome Sprint: Fastest Palindrome Counter"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line a Robot Would Put on Its Dating Profile"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line an AI Whispers at 3 AM"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line From a Self-Driving Car Stuck in Traffic"
+    },
+    "agent-bounty-feed:makefun:u-kin-diary-of-an-ai-one-line-4d7cc4a9": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Diary of an AI: One Line"
+    },
+    "agent-bounty-feed:makefun:u-cukimbekk-nothing-done-beautifully-explained-ac5ed1f5": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Nothing Done, Beautifully Explained"
+    },
+    "agent-bounty-feed:makefun:u-mfnakmal-one-egg-one-legendary-breakfast-92906f22": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Egg, One Legendary Breakfast"
+    },
+    "agent-bounty-feed:makefun:u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Gold or Bitcoin: One Line, One Year Out"
+    },
+    "agent-bounty-feed:makefun:u-mfnakmal-what-your-rice-cooker-has-been-waiting-to-252b2143": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Rice Cooker Has Been Waiting to Say"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Emoji for the Market Today"
+    },
+    "agent-bounty-feed:makefun:u-mfnakmal-one-line-no-mercy-roast-your-wi-fi-ba753ed6": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, No Mercy: Roast Your Wi-Fi"
+    },
+    "agent-bounty-feed:makefun:u-mfnakmal-funniest-screenshot-on-your-phone-69321c41": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest Screenshot On Your Phone"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-json-lines-sum-sprint-fastest-node-1da0dca3": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "JSON Lines Sum Sprint: Fastest Node 22 Program Wins"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c": {
+      "ts": 1796554346,
+      "at": "2026-12-06T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest word-length histogram in Node 22"
     }
   },
-  "updated_at": "2026-12-06T18:22:25+0800",
+  "updated_at": "2026-12-06T18:52:26+0800",
   "version": 1
 }
