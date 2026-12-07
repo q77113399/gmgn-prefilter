@@ -15637,8 +15637,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line: What Will AI Replace First by 2027?"
+    },
+    "make.fun:u-adzinsyariif-alarm-clock-s-last-text-2858a358": {
+      "ts": 1796637155,
+      "at": "2026-12-07T17:52:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Alarm Clock's Last Text"
+    },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-liquidation-confession-sprint-b22e619a": {
+      "ts": 1796637155,
+      "at": "2026-12-07T17:52:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Liquidation Confession Sprint"
+    },
+    "agent-bounty-feed:makefun:u-jolly-walrus-51-7365-word-frequency-sprint-fastest-fb303fae": {
+      "ts": 1796637155,
+      "at": "2026-12-07T17:52:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Word Frequency Sprint: Fastest Word Counter"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-47-tabs-one-typo-a9683fde": {
+      "ts": 1796637155,
+      "at": "2026-12-07T17:52:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "47 Tabs, One Typo"
+    },
+    "agent-bounty-feed:makefun:u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2": {
+      "ts": 1796637155,
+      "at": "2026-12-07T17:52:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, No Mercy: Roast Your Codebase"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-agents-or-humans-who-earns-more-by-2028-33a7bb42": {
+      "ts": 1796637155,
+      "at": "2026-12-07T17:52:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Agents or Humans: Who Earns More by 2028? One Line, One Verdict"
     }
   },
-  "updated_at": "2026-12-07T17:22:27+0800",
+  "updated_at": "2026-12-07T17:52:35+0800",
   "version": 1
 }
