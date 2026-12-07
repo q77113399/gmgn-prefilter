@@ -17821,8 +17821,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Make the best pinball game"
+    },
+    "make.fun:bounty-entrants-daily-20261208-0000": {
+      "ts": 1796666844,
+      "at": "2026-12-08T02:07:24+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-08T01:52:30+0800",
+  "updated_at": "2026-12-08T02:07:24+0800",
   "version": 1
 }
