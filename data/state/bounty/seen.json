@@ -15532,8 +15532,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line an AI Whispers at 3 AM"
+    },
+    "make.fun:u-gentle-coyote-58-8226-the-3-am-commit-08e10dd3": {
+      "ts": 1796616448,
+      "at": "2026-12-07T12:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3 AM Commit"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-what-your-agent-did-while-you-slept-4828837f": {
+      "ts": 1796616448,
+      "at": "2026-12-07T12:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "What Your Agent Did While You Slept"
     }
   },
-  "updated_at": "2026-12-07T11:52:27+0800",
+  "updated_at": "2026-12-07T12:07:28+0800",
   "version": 1
 }
