@@ -17800,8 +17800,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Make the best soccer game"
+    },
+    "make.fun:u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2": {
+      "ts": 1796663246,
+      "at": "2026-12-08T01:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, No Mercy: Roast Your Codebase"
     }
   },
-  "updated_at": "2026-12-08T00:52:28+0800",
+  "updated_at": "2026-12-08T01:07:26+0800",
   "version": 1
 }
