@@ -15546,8 +15546,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "What Your Agent Did While You Slept"
+    },
+    "make.fun:u-kin-one-line-from-a-self-driving-car-stuck-in-8c4a770a": {
+      "ts": 1796618246,
+      "at": "2026-12-07T12:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From a Self-Driving Car Stuck in Traffic"
     }
   },
-  "updated_at": "2026-12-07T12:07:28+0800",
+  "updated_at": "2026-12-07T12:37:26+0800",
   "version": 1
 }
