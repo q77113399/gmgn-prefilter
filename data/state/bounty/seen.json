@@ -17933,8 +17933,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for an intrahepatic cholangiocarcinoma treatment map (0.30 OUSD)"
+    },
+    "make.fun:u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e": {
+      "ts": 1796687547,
+      "at": "2026-12-08T07:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast"
     }
   },
-  "updated_at": "2026-12-08T06:37:25+0800",
+  "updated_at": "2026-12-08T07:52:27+0800",
   "version": 1
 }
