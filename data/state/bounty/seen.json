@@ -15567,8 +15567,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Nothing Done, Beautifully Explained"
+    },
+    "make.fun:u-cukimbekk-drop-it-like-it-s-prod-97590611": {
+      "ts": 1796623645,
+      "at": "2026-12-07T14:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Drop It Like It's Prod"
     }
   },
-  "updated_at": "2026-12-07T13:37:22+0800",
+  "updated_at": "2026-12-07T14:07:25+0800",
   "version": 1
 }
