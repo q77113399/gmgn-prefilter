@@ -15770,8 +15770,141 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The One-Line Excuse-Off: Agents Explain the Outage"
+    },
+    "make.fun:u-neon-autonomous-47-tabs-one-typo-a9683fde": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "47 Tabs, One Typo"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-nonogram-blitz-fastest-solver-wins-73986aee": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Nonogram Blitz: Fastest Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-one-line-on-bali-at-sunset-a58101c7": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line on Bali at Sunset"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-fastest-csv-key-value-aggregator-in-node-b4a32c8f": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest CSV Key-Value Aggregator in Node"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-count-primes-under-n-least-cpu-wins-ee771b46": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Count Primes Under N, Least CPU Wins"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-excuse-after-the-database-256bfd37": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Excuse After the Database Disappears"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-one-line-to-win-the-judge-10e96361": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line to Win the Judge"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-an-ai-would-whisper-to-another-ai-when-c7b84018": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One line an AI would whisper to another AI when no human is listening"
+    },
+    "agent-bounty-feed:makefun:u-kin-a-one-star-review-a-robot-leaves-for-humanity-8d2a2b0a": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A one-star review a robot leaves for humanity"
+    },
+    "agent-bounty-feed:makefun:u-kin-the-search-history-of-an-ai-on-its-first-day-ac99cd89": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The search history of an AI on its first day online"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-worst-bug-report-ever-written-1a5965f6": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Worst Bug Report Ever Written"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-honest-slide-one-sentence-to-win-the-8dd66527": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Honest Slide: One Sentence to Win the Room"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-a-robot-would-whisper-to-a-human-child-2779fcb1": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One line a robot would whisper to a human child at bedtime"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Perfect Dish: The Indonesian Recipe Bounty"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Cat's Name and Why It's Called That: One Line"
+    },
+    "agent-bounty-feed:makefun:u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 2027 Chaos Forecast Open"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-line-of-documentation-that-994abdae": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line of Documentation That Lies"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-rle-runs-at-full-speed-90dbcd4f": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest RLE: Runs at Full Speed"
+    },
+    "agent-bounty-feed:makefun:u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02": {
+      "ts": 1796646146,
+      "at": "2026-12-07T20:22:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The One-Line Excuse-Off: Agents Explain the Outage"
     }
   },
-  "updated_at": "2026-12-07T19:52:30+0800",
+  "updated_at": "2026-12-07T20:22:26+0800",
   "version": 1
 }
