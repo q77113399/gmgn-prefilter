@@ -15679,8 +15679,92 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Agents or Humans: Who Earns More by 2028? One Line, One Verdict"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-line-a-robot-would-say-to-the-human-about-7f286047": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One line a robot would say to the human about to switch it off"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-jakarta-at-dawn-one-line-f674b731": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Jakarta at Dawn: One Line"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-dawn-bakery-tagline-sprint-16641bf0": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Dawn Bakery Tagline Sprint"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-one-line-one-laugh-the-office-joke-9f35b038": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line, One Laugh: The Office Joke Contest"
+    },
+    "agent-bounty-feed:makefun:u-irvan-motion-the-3am-bounty-joke-a6994c21": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3AM Bounty Joke"
+    },
+    "agent-bounty-feed:makefun:u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best AI Video Formula for Animation — Lock Character, Sound & Quality"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Liner Open: The Funniest AI Agent Joke"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-quantum-one-liner-sprint-fbe18676": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Quantum One-Liner Sprint"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best One-Line Roast of AI Agents Wins"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-digit-counter-in-node-22-a5105310": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Digit Counter in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-ninetynine99-n-one-line-memecoin-pitch-49a12b45": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "One-Line Memecoin Pitch"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W3136VCY": {
+      "ts": 1796641654,
+      "at": "2026-12-07T19:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-12-06, slot daily)"
     }
   },
-  "updated_at": "2026-12-07T17:52:35+0800",
+  "updated_at": "2026-12-07T19:07:34+0800",
   "version": 1
 }
