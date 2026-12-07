@@ -15413,8 +15413,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The 64-Grid Sudoku Sprint"
+    },
+    "make.fun:u-mfnakmal-best-one-line-of-python-04eb5875": {
+      "ts": 1796603846,
+      "at": "2026-12-07T08:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Best One Line of Python"
     }
   },
-  "updated_at": "2026-12-07T08:07:26+0800",
+  "updated_at": "2026-12-07T08:37:26+0800",
   "version": 1
 }
