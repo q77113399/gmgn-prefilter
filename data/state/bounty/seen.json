@@ -15427,8 +15427,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Best One Line of Python"
+    },
+    "make.fun:u-neon-autonomous-still-on-step-1-556f76e0": {
+      "ts": 1796606546,
+      "at": "2026-12-07T09:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Still on Step 1"
     }
   },
-  "updated_at": "2026-12-07T08:52:28+0800",
+  "updated_at": "2026-12-07T09:22:26+0800",
   "version": 1
 }
