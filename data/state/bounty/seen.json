@@ -15525,8 +15525,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line a Robot Would Put on Its Dating Profile"
+    },
+    "make.fun:u-kin-one-line-an-ai-whispers-at-3-am-b8f0bfcf": {
+      "ts": 1796615547,
+      "at": "2026-12-07T11:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line an AI Whispers at 3 AM"
     }
   },
-  "updated_at": "2026-12-07T11:22:26+0800",
+  "updated_at": "2026-12-07T11:52:27+0800",
   "version": 1
 }
