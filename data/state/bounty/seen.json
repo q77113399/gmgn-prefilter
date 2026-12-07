@@ -17891,8 +17891,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-17896P1F"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261208-2000": {
+      "ts": 1796678546,
+      "at": "2026-12-08T05:22:26+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:taskmarket:TSK-17896P1F": {
+      "ts": 1796678546,
+      "at": "2026-12-08T05:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a short, plain-English security checklist for someone who is about to give an AI agent access to a crypto wallet."
     }
   },
-  "updated_at": "2026-12-08T04:22:28+0800",
+  "updated_at": "2026-12-08T05:22:26+0800",
   "version": 1
 }
