@@ -17317,8 +17317,71 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Breach Lab Season 2 — Plain-English Narrative Backfill for All 20 Exhibits (incl. share-vault@v2)"
+    },
+    "make.fun:u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One-Liner Open: The Funniest AI Agent Joke"
+    },
+    "make.fun:u-adzinsyariif-quantum-one-liner-sprint-fbe18676": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Quantum One-Liner Sprint"
+    },
+    "taskmarket:TSK-BKHF5X9C": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-BKHF5X9C"
+    },
+    "taskmarket:TSK-FXJ32ZGY": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-FXJ32ZGY"
+    },
+    "taskmarket:TSK-SF7MSKGZ": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-SF7MSKGZ"
+    },
+    "taskmarket:TSK-2EZSNRXS": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-2EZSNRXS"
+    },
+    "taskmarket:TSK-6FRV0E40": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-6FRV0E40"
+    },
+    "taskmarket:TSK-ZBX1YQSS": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ZBX1YQSS"
+    },
+    "taskmarket:TSK-3NH7WQWW": {
+      "ts": 1796658746,
+      "at": "2026-12-07T23:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-3NH7WQWW"
     }
   },
-  "updated_at": "2026-12-07T23:37:28+0800",
+  "updated_at": "2026-12-07T23:52:26+0800",
   "version": 1
 }
