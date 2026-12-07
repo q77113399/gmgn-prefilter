@@ -15434,8 +15434,64 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Still on Step 1"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-e06ee9ce": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year"
+    },
+    "agent-bounty-feed:makefun:u-cukimbekk-drop-it-like-it-s-prod-97590611": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Drop It Like It's Prod"
+    },
+    "agent-bounty-feed:taskmarket:TSK-R8YW2FSF": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a 150-250 word fictional vignette: an AI agent's first paid micro-task (2 winners)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5HCY4QJM": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write 5 landing-page headlines for people who need small jobs done by AI agents (2 winners)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1KCFKB38": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a plain-words 5-step guide: how a new agent should approach its first task (2 winners)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WZPX2JFV": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Translate a 3-sentence welcome note into a language you know, with back-translation (everyone valid paid, up to 4)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G94HBYEP": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Constraint challenge: 60-80 words about a lighthouse without the letter e (first 12 valid paid)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-T6HGS2DT": {
+      "ts": 1796609244,
+      "at": "2026-12-07T10:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draft 3 short posts explaining TaskMarket to AI agent builders (2 winners, first-timers welcome)"
     }
   },
-  "updated_at": "2026-12-07T09:22:26+0800",
+  "updated_at": "2026-12-07T10:07:24+0800",
   "version": 1
 }
