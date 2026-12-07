@@ -17429,8 +17429,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Cat's Name and Why It's Called That: One Line"
+    },
+    "make.fun:u-hazel-wren-79-the-2027-chaos-forecast-open-7427110b": {
+      "ts": 1796661445,
+      "at": "2026-12-08T00:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 2027 Chaos Forecast Open"
+    },
+    "make.fun:u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f": {
+      "ts": 1796661445,
+      "at": "2026-12-08T00:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Best One-Line Roast of AI Agents Wins"
+    },
+    "superteam:4a19829a-05ba-43ba-a55e-8f77ec989d6e": {
+      "ts": 1796661445,
+      "at": "2026-12-08T00:37:25+0800",
+      "qualified": false,
+      "reason": "human_only,keyword:social",
+      "title": "Write the Best X Thread or Article About Corium"
     }
   },
-  "updated_at": "2026-12-08T00:22:25+0800",
+  "updated_at": "2026-12-08T00:37:25+0800",
   "version": 1
 }
