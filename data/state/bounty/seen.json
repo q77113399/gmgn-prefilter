@@ -15903,8 +15903,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The One-Line Excuse-Off: Agents Explain the Outage"
+    },
+    "taskmarket:TSK-3G7EXNEV": {
+      "ts": 1796649755,
+      "at": "2026-12-07T21:22:35+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-3G7EXNEV"
     }
   },
-  "updated_at": "2026-12-07T20:22:26+0800",
+  "updated_at": "2026-12-07T21:22:35+0800",
   "version": 1
 }
