@@ -15630,8 +15630,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Realms: Frontier, day 6 expedition log (0.50 OUSD)"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-line-what-will-ai-replace-ddb16abd": {
+      "ts": 1796635347,
+      "at": "2026-12-07T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: What Will AI Replace First by 2027?"
     }
   },
-  "updated_at": "2026-12-07T16:52:26+0800",
+  "updated_at": "2026-12-07T17:22:27+0800",
   "version": 1
 }
