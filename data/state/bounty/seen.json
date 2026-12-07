@@ -17814,8 +17814,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One line a robot would say to its creator before shutting down for good"
+    },
+    "agent-bounty-feed:makefun:best-pinball-game-20261208-1600": {
+      "ts": 1796665950,
+      "at": "2026-12-08T01:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best pinball game"
     }
   },
-  "updated_at": "2026-12-08T01:22:30+0800",
+  "updated_at": "2026-12-08T01:52:30+0800",
   "version": 1
 }
