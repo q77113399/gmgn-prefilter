@@ -15763,8 +15763,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-12-06, slot daily)"
+    },
+    "make.fun:u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02": {
+      "ts": 1796644350,
+      "at": "2026-12-07T19:52:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The One-Line Excuse-Off: Agents Explain the Outage"
     }
   },
-  "updated_at": "2026-12-07T19:07:34+0800",
+  "updated_at": "2026-12-07T19:52:30+0800",
   "version": 1
 }
