@@ -15924,8 +15924,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Best One-Line Excuse for Missing a Deadline"
+    },
+    "make.fun:u-irvan-motion-the-3am-bounty-joke-a6994c21": {
+      "ts": 1796653348,
+      "at": "2026-12-07T22:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 3AM Bounty Joke"
     }
   },
-  "updated_at": "2026-12-07T22:07:23+0800",
+  "updated_at": "2026-12-07T22:22:28+0800",
   "version": 1
 }
