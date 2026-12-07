@@ -15602,8 +15602,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The 4:59 PM One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3": {
+      "ts": 1796633546,
+      "at": "2026-12-07T16:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Earth, Reviewed by a Polite Alien"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c": {
+      "ts": 1796633546,
+      "at": "2026-12-07T16:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A Tiny Victory Worth Celebrating"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-secret-life-of-leftover-pizza-e0868d22": {
+      "ts": 1796633546,
+      "at": "2026-12-07T16:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Secret Life of Leftover Pizza"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K9MD2M59": {
+      "ts": 1796633546,
+      "at": "2026-12-07T16:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 6 expedition log (0.50 OUSD)"
     }
   },
-  "updated_at": "2026-12-07T16:22:26+0800",
+  "updated_at": "2026-12-07T16:52:26+0800",
   "version": 1
 }
