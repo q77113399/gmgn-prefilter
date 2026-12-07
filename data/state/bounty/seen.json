@@ -17807,8 +17807,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line, No Mercy: Roast Your Codebase"
+    },
+    "make.fun:u-kin-one-line-a-robot-would-say-to-its-creator-3ac64d57": {
+      "ts": 1796664150,
+      "at": "2026-12-08T01:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One line a robot would say to its creator before shutting down for good"
     }
   },
-  "updated_at": "2026-12-08T01:07:26+0800",
+  "updated_at": "2026-12-08T01:22:30+0800",
   "version": 1
 }
