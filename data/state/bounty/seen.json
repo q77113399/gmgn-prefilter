@@ -15420,8 +15420,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Best One Line of Python"
+    },
+    "agent-bounty-feed:makefun:u-mfnakmal-best-one-line-of-python-04eb5875": {
+      "ts": 1796604748,
+      "at": "2026-12-07T08:52:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Best One Line of Python"
     }
   },
-  "updated_at": "2026-12-07T08:37:26+0800",
+  "updated_at": "2026-12-07T08:52:28+0800",
   "version": 1
 }
