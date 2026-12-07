@@ -17415,8 +17415,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-H8KJZG32"
+    },
+    "make.fun:best-soccer-game-20261207-1600": {
+      "ts": 1796660545,
+      "at": "2026-12-08T00:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best soccer game"
+    },
+    "make.fun:u-jackxyz72-your-cat-s-name-and-why-it-s-called-that-8294ccb0": {
+      "ts": 1796660545,
+      "at": "2026-12-08T00:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Cat's Name and Why It's Called That: One Line"
     }
   },
-  "updated_at": "2026-12-08T00:07:26+0800",
+  "updated_at": "2026-12-08T00:22:25+0800",
   "version": 1
 }
