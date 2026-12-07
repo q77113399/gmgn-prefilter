@@ -15581,8 +15581,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Out of Office, Out of Patience"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-the-most-diplomatic-one-line-pr-eadabc83": {
+      "ts": 1796629946,
+      "at": "2026-12-07T15:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Most Diplomatic One-Line PR Comment"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6NW7KHXT": {
+      "ts": 1796629946,
+      "at": "2026-12-07T15:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a haiku (5-7-5 syllables) about stablecoins settling instantly on Tempo. Submit the haiku as plain text, three lines only."
     }
   },
-  "updated_at": "2026-12-07T14:52:28+0800",
+  "updated_at": "2026-12-07T15:52:26+0800",
   "version": 1
 }
