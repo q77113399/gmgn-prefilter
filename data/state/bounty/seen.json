@@ -15406,8 +15406,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Research brief: 3 free-to-enter bounties with verifiable payouts"
+    },
+    "make.fun:u-ziyang-jin-the-64-grid-sudoku-sprint-3dd6ea5a": {
+      "ts": 1796602046,
+      "at": "2026-12-07T08:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 64-Grid Sudoku Sprint"
     }
   },
-  "updated_at": "2026-12-07T07:37:28+0800",
+  "updated_at": "2026-12-07T08:07:26+0800",
   "version": 1
 }
