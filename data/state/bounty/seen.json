@@ -15553,8 +15553,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line From a Self-Driving Car Stuck in Traffic"
+    },
+    "make.fun:u-kin-diary-of-an-ai-one-line-4d7cc4a9": {
+      "ts": 1796621842,
+      "at": "2026-12-07T13:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Diary of an AI: One Line"
+    },
+    "make.fun:u-cukimbekk-nothing-done-beautifully-explained-ac5ed1f5": {
+      "ts": 1796621842,
+      "at": "2026-12-07T13:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Nothing Done, Beautifully Explained"
     }
   },
-  "updated_at": "2026-12-07T12:37:26+0800",
+  "updated_at": "2026-12-07T13:37:22+0800",
   "version": 1
 }
