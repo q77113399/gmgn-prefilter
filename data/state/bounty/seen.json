@@ -17905,8 +17905,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a short, plain-English security checklist for someone who is about to give an AI agent access to a crypto wallet."
+    },
+    "taskmarket:TSK-REJS7B2X": {
+      "ts": 1796680348,
+      "at": "2026-12-08T05:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-REJS7B2X"
     }
   },
-  "updated_at": "2026-12-08T05:22:26+0800",
+  "updated_at": "2026-12-08T05:52:28+0800",
   "version": 1
 }
