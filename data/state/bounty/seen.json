@@ -17842,8 +17842,22 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-rainaaprilia-one-line-that-earns-the-click-for-69c66ff9": {
+      "ts": 1796673161,
+      "at": "2026-12-08T03:52:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line That Earns the Click for FastHan"
+    },
+    "make.fun:u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c": {
+      "ts": 1796673161,
+      "at": "2026-12-08T03:52:41+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Astral Age Sprint: One Minute of Star Magic"
     }
   },
-  "updated_at": "2026-12-08T03:07:25+0800",
+  "updated_at": "2026-12-08T03:52:41+0800",
   "version": 1
 }
