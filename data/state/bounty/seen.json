@@ -15518,8 +15518,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Monday Standup Lie: Most Relatable One-Liner Wins $2"
+    },
+    "make.fun:u-kin-one-line-a-robot-would-put-on-its-dating-profile-0b2c38b8": {
+      "ts": 1796613746,
+      "at": "2026-12-07T11:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line a Robot Would Put on Its Dating Profile"
     }
   },
-  "updated_at": "2026-12-07T10:37:34+0800",
+  "updated_at": "2026-12-07T11:22:26+0800",
   "version": 1
 }
