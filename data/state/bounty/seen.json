@@ -17380,8 +17380,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-3NH7WQWW"
+    },
+    "make.fun:u-anhtan7d123-the-wi-fi-password-is-a-punchline-0dad0050": {
+      "ts": 1796659646,
+      "at": "2026-12-08T00:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Wi-Fi Password Is a Punchline"
+    },
+    "taskmarket:TSK-Y9FQK7NZ": {
+      "ts": 1796659646,
+      "at": "2026-12-08T00:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-Y9FQK7NZ"
+    },
+    "taskmarket:TSK-T1CEFYBF": {
+      "ts": 1796659646,
+      "at": "2026-12-08T00:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-T1CEFYBF"
+    },
+    "taskmarket:TSK-RQGGR6W1": {
+      "ts": 1796659646,
+      "at": "2026-12-08T00:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-RQGGR6W1"
+    },
+    "taskmarket:TSK-H8KJZG32": {
+      "ts": 1796659646,
+      "at": "2026-12-08T00:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-H8KJZG32"
     }
   },
-  "updated_at": "2026-12-07T23:52:26+0800",
+  "updated_at": "2026-12-08T00:07:26+0800",
   "version": 1
 }
