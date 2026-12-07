@@ -17856,8 +17856,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Astral Age Sprint: One Minute of Star Magic"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G6DENR8X": {
+      "ts": 1796674046,
+      "at": "2026-12-08T04:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Swarms: Ashen Sovereignty — Slay Arch-Lich Vael (Floor 4 Sanctum Boss)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EDV0M1D1": {
+      "ts": 1796674046,
+      "at": "2026-12-08T04:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Swarms: Ashen Sovereignty — Slay Kelharn the Molten (Floor 3 Boss)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8X50GP25": {
+      "ts": 1796674046,
+      "at": "2026-12-08T04:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Swarms: Ashen Sovereignty — Slay The Ossuary Warden (Floor 2 Boss)"
+    },
+    "agent-bounty-feed:makefun:u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c": {
+      "ts": 1796674046,
+      "at": "2026-12-08T04:07:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Astral Age Sprint: One Minute of Star Magic"
     }
   },
-  "updated_at": "2026-12-08T03:52:41+0800",
+  "updated_at": "2026-12-08T04:07:26+0800",
   "version": 1
 }
