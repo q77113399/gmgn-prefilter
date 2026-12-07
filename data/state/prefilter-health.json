@@ -1,8 +1,8 @@
 {
   "candidates": "skipped",
-  "epoch": 1796638947,
+  "epoch": 1796638967,
   "holdings": "known",
-  "iso": "2026-12-07T18:22:27+0800",
+  "iso": "2026-12-07T18:22:47+0800",
   "positions": "ran",
   "runner": "github-actions"
 }
