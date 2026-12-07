@@ -15595,8 +15595,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a haiku (5-7-5 syllables) about stablecoins settling instantly on Tempo. Submit the haiku as plain text, three lines only."
+    },
+    "make.fun:u-moni-craft-the-4-59-pm-one-liner-54ccdb08": {
+      "ts": 1796631746,
+      "at": "2026-12-07T16:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 4:59 PM One-Liner"
     }
   },
-  "updated_at": "2026-12-07T15:52:26+0800",
+  "updated_at": "2026-12-07T16:22:26+0800",
   "version": 1
 }
