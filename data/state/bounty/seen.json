@@ -16575,8 +16575,22 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:captcha",
       "title": "Find 5 currently working testnet faucets for Sepolia, Base Sepolia, and Arbitrum Sepolia"
+    },
+    "make.fun:u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3": {
+      "ts": 1796655148,
+      "at": "2026-12-07T22:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Perfect Dish: The Indonesian Recipe Bounty"
+    },
+    "make.fun:u-gea-x-act-one-line-wonder-e019b90a": {
+      "ts": 1796655148,
+      "at": "2026-12-07T22:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line Wonder"
     }
   },
-  "updated_at": "2026-12-07T22:37:27+0800",
+  "updated_at": "2026-12-07T22:52:28+0800",
   "version": 1
 }
