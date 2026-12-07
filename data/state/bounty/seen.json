@@ -15574,8 +15574,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Drop It Like It's Prod"
+    },
+    "make.fun:u-moni-craft-out-of-office-out-of-patience-39d14d91": {
+      "ts": 1796626348,
+      "at": "2026-12-07T14:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Out of Office, Out of Patience"
     }
   },
-  "updated_at": "2026-12-07T14:07:25+0800",
+  "updated_at": "2026-12-07T14:52:28+0800",
   "version": 1
 }
