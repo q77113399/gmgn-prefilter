@@ -18913,8 +18913,15 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "🗿 Gable Guardians Revisited: What’s Next for $GABLE? Analyse and Publish Your Findings"
+    },
+    "elgora:17": {
+      "ts": 1796760448,
+      "at": "2026-12-09T04:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Get other wallets to publish with ABX FS, building on your on-chain site"
     }
   },
-  "updated_at": "2026-12-09T03:37:26+0800",
+  "updated_at": "2026-12-09T04:07:28+0800",
   "version": 1
 }
