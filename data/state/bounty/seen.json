@@ -18059,8 +18059,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One-Shot TypeScript Prompt Formula"
+    },
+    "make.fun:u-cukimbekk-the-daily-solana-research-formula-6210d10f": {
+      "ts": 1796716348,
+      "at": "2026-12-08T15:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Daily Solana Research Formula"
+    },
+    "make.fun:bounty-contributed-daily-20261208-0800": {
+      "ts": 1796716348,
+      "at": "2026-12-08T15:52:28+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-08T15:22:28+0800",
+  "updated_at": "2026-12-08T15:52:28+0800",
   "version": 1
 }
