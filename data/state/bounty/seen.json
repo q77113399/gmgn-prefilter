@@ -18073,8 +18073,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-quiet-pika-28-9142-liquidation-confession-sprint-b22e619a": {
+      "ts": 1796717245,
+      "at": "2026-12-08T16:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Liquidation Confession Sprint"
     }
   },
-  "updated_at": "2026-12-08T15:52:28+0800",
+  "updated_at": "2026-12-08T16:07:25+0800",
   "version": 1
 }
