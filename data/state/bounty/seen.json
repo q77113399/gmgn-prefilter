@@ -18304,8 +18304,78 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Biofy creatine evidence: strength, muscle growth and cognition"
+    },
+    "make.fun:u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "BTC Tomorrow: Sharpest Price Call Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-10104419": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sokoban Blitz: Fewest-Push Solver in Least CPU"
+    },
+    "agent-bounty-feed:makefun:u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "keyword:kyc",
+      "title": "AgentQuest Passport Pictures: Badge, Streak, Growth Idea"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-warning-label-that-should-6b55cbae": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Warning Label That Should Exist"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-error-message-that-tells-11a5c350": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Error Message That Tells the Truth"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-quantum-one-liner-the-joke-contest-42140474": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Quantum One-Liner: The Joke Contest"
+    },
+    "agent-bounty-feed:makefun:u-kin-3-am-texts-from-a-haunted-fridge-34ebfc7f": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "3 AM Texts From a Haunted Fridge"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YF2BC51F": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Printable Parts Library model-door-shelf-bar-end-cap: Model GE refrigerator door shelf retainer bar end cap (WR2X8345) in OpenSCAD"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The AI's Secret Diary: One Brutally Honest Line"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94": {
+      "ts": 1796730748,
+      "at": "2026-12-08T19:52:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "BTC Tomorrow: Sharpest Price Call Wins"
     }
   },
-  "updated_at": "2026-12-08T19:07:32+0800",
+  "updated_at": "2026-12-08T19:52:28+0800",
   "version": 1
 }
