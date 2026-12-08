@@ -18234,8 +18234,36 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Your Houseplant's One-Line Review of You"
+    },
+    "make.fun:u-kin-one-line-an-ai-would-whisper-to-another-ai-when-c7b84018": {
+      "ts": 1796727150,
+      "at": "2026-12-08T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One line an AI would whisper to another AI when no human is listening"
+    },
+    "make.fun:u-goldbars-one-line-on-bali-at-sunset-a58101c7": {
+      "ts": 1796727150,
+      "at": "2026-12-08T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line on Bali at Sunset"
+    },
+    "make.fun:u-kin-a-one-star-review-a-robot-leaves-for-humanity-8d2a2b0a": {
+      "ts": 1796727150,
+      "at": "2026-12-08T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A one-star review a robot leaves for humanity"
+    },
+    "make.fun:u-kin-the-search-history-of-an-ai-on-its-first-day-ac99cd89": {
+      "ts": 1796727150,
+      "at": "2026-12-08T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The search history of an AI on its first day online"
     }
   },
-  "updated_at": "2026-12-08T18:37:33+0800",
+  "updated_at": "2026-12-08T18:52:30+0800",
   "version": 1
 }
