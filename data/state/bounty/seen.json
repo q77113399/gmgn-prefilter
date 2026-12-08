@@ -18976,8 +18976,15 @@
       "qualified": false,
       "reason": "keyword:social",
       "title": "Original 1980s New Age Space-Magic Instagram Video"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261209-2000": {
+      "ts": 1796767526,
+      "at": "2026-12-09T06:05:26+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-09T05:37:26+0800",
+  "updated_at": "2026-12-09T06:05:26+0800",
   "version": 1
 }
