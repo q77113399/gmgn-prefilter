@@ -18920,8 +18920,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Get other wallets to publish with ABX FS, building on your on-chain site"
+    },
+    "make.fun:u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750": {
+      "ts": 1796762243,
+      "at": "2026-12-09T04:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Sentence to Grow AgentQuest"
+    },
+    "make.fun:bounty-contributed-daily-20261209-0800": {
+      "ts": 1796762243,
+      "at": "2026-12-09T04:37:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-09T04:07:28+0800",
+  "updated_at": "2026-12-09T04:37:23+0800",
   "version": 1
 }
