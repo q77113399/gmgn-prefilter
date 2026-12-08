@@ -18479,8 +18479,78 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line, One Laugh: The Office Joke Contest"
+    },
+    "make.fun:u-anhtan7d123-dawn-bakery-tagline-sprint-16641bf0": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Dawn Bakery Tagline Sprint"
+    },
+    "make.fun:boost-x-daily-20261208-2000": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "basedagents:task_1GQ6k5ZpouSmaPfUlNGSz": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Benign API test task"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RB1R2Q5S": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Original satirical song about the current AI bubble"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9E8M71P2": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Teardown-style illustration: where crypto keys live inside a phone"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BG4KPC9F": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draw a hidden ‘silicon doodle’ on a fictional crypto mining chip die"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H19AVPKA": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-image infographic: how a single Nvidia GPU turns electricity into a mined block"
+    },
+    "agent-bounty-feed:taskmarket:TSK-51NK3E6D": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Crypto IQ quiz for Galaxy phone users: 10 sourced questions in one JSON file"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VY7A1WDA": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Generate one pixel-art GTA 6-style car sprite (32x32)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5HQ3B2F8": {
+      "ts": 1796743347,
+      "at": "2026-12-08T23:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "GTA 6 Protagonist Concept: 1 Character Design (Portrait)"
     }
   },
-  "updated_at": "2026-12-08T23:07:25+0800",
+  "updated_at": "2026-12-08T23:22:27+0800",
   "version": 1
 }
