@@ -17940,8 +17940,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Christmas Day Bitcoin Call: The Best-Reasoned BTC Forecast"
+    },
+    "make.fun:u-bryanphan-one-packet-one-genius-upgrade-81ecf7d8": {
+      "ts": 1796690243,
+      "at": "2026-12-08T08:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Packet, One Genius Upgrade"
     }
   },
-  "updated_at": "2026-12-08T07:52:27+0800",
+  "updated_at": "2026-12-08T08:37:23+0800",
   "version": 1
 }
