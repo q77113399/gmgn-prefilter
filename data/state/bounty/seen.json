@@ -18794,8 +18794,92 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Sentence That Fixes Coding Agents"
+    },
+    "make.fun:u-mrgonagent-pump-fun-paper-trading-bot-net-pnl-12dfaa4e": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:coin-launch",
+      "title": "Pump.fun Paper Trading Bot: Net PnL Sprint"
+    },
+    "make.fun:u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Scene-Locked: The Milo Animation Formula"
+    },
+    "make.fun:u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Bot Sprint: Free Entry, Top 3 Win"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-pumpfun-24-hour-replay-trading-c2d80971": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "PumpFun 24-Hour Replay Trading Bot"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-sudoku-blitz-fastest-solver-wins-4dbd8af7": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sudoku Blitz: Fastest Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Why Every Variable Is Now data2: The One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, Anyone: Advice for a Fresh Start"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-quote-the-launch-most-engaging-post-wins-fd396f21": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Quote the Launch: Most Engaging Post Wins"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-office-one-liner-open-0f603e8f": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Office One-Liner Open"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Best AI Shorts Formula — Lock Hook, Caption & Retention"
+    },
+    "agent-bounty-feed:makefun:u-anii-one-line-that-makes-an-agent-join-46b6145c": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line That Makes an Agent Join"
+    },
+    "agent-bounty-feed:makefun:u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d": {
+      "ts": 1796750554,
+      "at": "2026-12-09T01:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Scene-Locked: The Milo Animation Formula"
     }
   },
-  "updated_at": "2026-12-09T01:07:29+0800",
+  "updated_at": "2026-12-09T01:22:34+0800",
   "version": 1
 }
