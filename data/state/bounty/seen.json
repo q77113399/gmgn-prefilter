@@ -18465,8 +18465,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Last Light: The Final Logbook"
+    },
+    "taskmarket:TSK-RB1R2Q5S": {
+      "ts": 1796739755,
+      "at": "2026-12-08T22:22:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Original satirical song about the current AI bubble"
     }
   },
-  "updated_at": "2026-12-08T22:07:29+0800",
+  "updated_at": "2026-12-08T22:22:35+0800",
   "version": 1
 }
