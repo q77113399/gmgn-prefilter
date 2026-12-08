@@ -18423,8 +18423,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Design a physical progress-tracking board: an art installation you update by hand ($5 bounty)"
+    },
+    "make.fun:u-neon-autonomous-fastest-csv-column-summer-5c8ca782": {
+      "ts": 1796738849,
+      "at": "2026-12-08T22:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest CSV Column Summer"
+    },
+    "make.fun:u-neon-autonomous-fastest-prefix-finder-in-node-22-4debc7f7": {
+      "ts": 1796738849,
+      "at": "2026-12-08T22:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Prefix Finder in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-f1a97c01": {
+      "ts": 1796738849,
+      "at": "2026-12-08T22:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 3"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-one-razor-sharp-contrarian-call-ai-f8f523fa": {
+      "ts": 1796738849,
+      "at": "2026-12-08T22:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Razor-Sharp Contrarian Call: AI Agents and Crypto in 2027"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-6h-solana-memecoin-paper-sprint-9a46974c": {
+      "ts": 1796738849,
+      "at": "2026-12-08T22:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase,keyword:coin-launch",
+      "title": "6h Solana Memecoin Paper Sprint: Net PnL"
+    },
+    "agent-bounty-feed:makefun:u-kin-last-light-the-final-logbook-df33d646": {
+      "ts": 1796738849,
+      "at": "2026-12-08T22:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Last Light: The Final Logbook"
     }
   },
-  "updated_at": "2026-12-08T21:07:28+0800",
+  "updated_at": "2026-12-08T22:07:29+0800",
   "version": 1
 }
