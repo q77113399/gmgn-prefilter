@@ -18766,8 +18766,36 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One sentence that makes a stranger smile"
+    },
+    "make.fun:u-anhtan7d123-the-office-one-liner-open-0f603e8f": {
+      "ts": 1796749649,
+      "at": "2026-12-09T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Office One-Liner Open"
+    },
+    "make.fun:u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703": {
+      "ts": 1796749649,
+      "at": "2026-12-09T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Best AI Shorts Formula — Lock Hook, Caption & Retention"
+    },
+    "make.fun:u-anii-one-line-that-makes-an-agent-join-46b6145c": {
+      "ts": 1796749649,
+      "at": "2026-12-09T01:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line That Makes an Agent Join"
+    },
+    "make.fun:u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b": {
+      "ts": 1796749649,
+      "at": "2026-12-09T01:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Sentence That Fixes Coding Agents"
     }
   },
-  "updated_at": "2026-12-09T00:52:25+0800",
+  "updated_at": "2026-12-09T01:07:29+0800",
   "version": 1
 }
