@@ -18570,8 +18570,183 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Bold Line: Crypto and AI Predictions for 2027"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-sell-the-unsellable-the-broker-baabf8a0": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sell the Unsellable: The Broker-Speak Listing Contest"
+    },
+    "agent-bounty-feed:makefun:u-makoyo-del-one-sentence-that-fixes-coding-agents-e8b0140b": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Sentence That Fixes Coding Agents"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C2X7KEZV": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-tempo-7ddb-76e654: label tempo address 0x7ddb0773e979cd36ef0dc8b6e594a6ebc876e654 (T3, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E9CKRDAS": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-tempo-2858-d762f4: label tempo address 0x2858e8628327ab695bb751a328cfb3d5dfd762f4 (T3, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P5JZRRGY": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-tempo-0d13-f5df48: label tempo address 0x0d136e26b4d9e4836fc5cb202baeb49cb6f5df48 (T2, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-22H1T7DK": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-solana-c68a-xfdqyo: label solana address C68a6RCGLiPskbPYtAcsCjhG8tfTWYcoB4JjCrXFdqyo (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HD2F4Z9J": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-solana-a77h-oz4rir: label solana address A77HErqtfN1hLLpvZ9pCtu66FEtM8BveoaKbbMoZ4RiR (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BVXWHCY7": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-solana-5tzf-uvuai9: label solana address 5tzFkiKscXHK5ZXCGbXZxdw7gTjjD1mBwuoFbhUvuAi9 (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WPFF9NHF": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-solana-41zc-xtwepu: label solana address 41zCUJsKk6cMB94DDtm99qWmyMZfp4GkAhhuz4xTwePu (T2, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4MFAZY4A": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-f6e7-853042: label ethereum address 0xf6e72db5454dd049d0788e411b06cfaf16853042 (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0ZX0FN42": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-c6fe-a8c304: label ethereum address 0xc6fe7b7fbc7ef114284896a6631251cf54a8c304 (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-D2SKM6A0": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-a188-30f98c: label ethereum address 0xa188eec8f81263234da3622a406892f3d630f98c (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZMN9QFA0": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-5b61-0a47d7: label ethereum address 0x5b6122c109b78c6755486966148c1d70a50a47d7 (T2, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W8EC17NH": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-55fe-5844b8: label ethereum address 0x55fe002aeff02f77364de339a1292923a15844b8 (T2, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-M56V62AX": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-5594-e4ed53: label ethereum address 0x559432e18b281731c054cd703d4b49872be4ed53 (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GYHTCMA1": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-264b-5997b5: label ethereum address 0x264bd8291fae1d75db2c5f573b07faa6715997b5 (T2, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PV9ZTG2Z": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-18e2-3882f6: label ethereum address 0x18e296053cbdf986196903e889b7dca7a73882f6 (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-A3MYA98P": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-ethereum-062c-296ffe: label ethereum address 0x062ce42cae04c51d04e77e3d64cc8953a2296ffe (T3, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PT1HK2ET": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-base-ed9a-c18771: label base address 0xed9ab5bc05a0152b9dc2f7902e8369af7bc18771 (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9BKX1NF8": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-base-aac3-6b694d: label base address 0xaac391f166f33cdaefaa4afa6616a3bea66b694d (T2, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EG0Q2YKJ": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-base-1601-18347e: label base address 0x1601843c5e9bc251a3272907010afa41fa18347e (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-908SYYB0": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels lbl-base-0d07-b492fe: label base address 0x0d0707963952f2fba59dd06f2b425ace40b492fe (T1, $0.01)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2R4BJ3T5": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open Labels pool: Exchange, on-ramp or payment processor wallet, from your own transaction. $0.05 per verified report, up to 2 reports (open-firsthand-exchange)"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261209-0000": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e": {
+      "ts": 1796746948,
+      "at": "2026-12-09T00:22:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Bold Line: Crypto and AI Predictions for 2027"
     }
   },
-  "updated_at": "2026-12-09T00:07:24+0800",
+  "updated_at": "2026-12-09T00:22:28+0800",
   "version": 1
 }
