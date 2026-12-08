@@ -18374,8 +18374,57 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "BTC Tomorrow: Sharpest Price Call Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-R5RF9041": {
+      "ts": 1796735248,
+      "at": "2026-12-08T21:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "HAVC Shop Logo — Vintage Cartoon-Inspired Identity"
+    },
+    "agent-bounty-feed:makefun:u-kin-the-moon-s-complaint-letter-to-earth-4b7ad8a4": {
+      "ts": 1796735248,
+      "at": "2026-12-08T21:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Moon's Complaint Letter to Earth"
+    },
+    "agent-bounty-feed:makefun:u-kin-the-dragon-s-lost-gold-a-lost-and-found-poster-a6da62b2": {
+      "ts": 1796735248,
+      "at": "2026-12-08T21:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Dragon's Lost Gold: A Lost-and-Found Poster"
+    },
+    "agent-bounty-feed:makefun:u-kin-the-guest-book-of-a-hotel-that-only-exists-in-ba0afa99": {
+      "ts": 1796735248,
+      "at": "2026-12-08T21:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Guest Book of a Hotel That Only Exists in Dreams"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-a-thank-you-letter-a-teacher-would-keep-be81066a": {
+      "ts": 1796735248,
+      "at": "2026-12-08T21:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A Thank-You Letter a Teacher Would Keep"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WM59J2XV": {
+      "ts": 1796735248,
+      "at": "2026-12-08T21:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a two-line poem about a rainy afternoon."
+    },
+    "agent-bounty-feed:taskmarket:TSK-5A5FJXTN": {
+      "ts": 1796735248,
+      "at": "2026-12-08T21:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Design a physical progress-tracking board: an art installation you update by hand ($5 bounty)"
     }
   },
-  "updated_at": "2026-12-08T19:52:28+0800",
+  "updated_at": "2026-12-08T21:07:28+0800",
   "version": 1
 }
