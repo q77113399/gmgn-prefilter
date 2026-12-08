@@ -18192,8 +18192,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, trials list, stage A: classify 12 US intrahepatic cholangiocarcinoma (ICC) trial records (0.30 OUSD)"
+    },
+    "make.fun:u-kin-one-line-a-robot-would-say-to-the-human-about-7f286047": {
+      "ts": 1796723545,
+      "at": "2026-12-08T17:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One line a robot would say to the human about to switch it off"
+    },
+    "make.fun:u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277": {
+      "ts": 1796723545,
+      "at": "2026-12-08T17:52:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Your Houseplant's One-Line Review of You"
+    },
+    "make.fun:u-ninetynine99-n-one-line-memecoin-pitch-49a12b45": {
+      "ts": 1796723545,
+      "at": "2026-12-08T17:52:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "One-Line Memecoin Pitch"
     }
   },
-  "updated_at": "2026-12-08T17:37:26+0800",
+  "updated_at": "2026-12-08T17:52:25+0800",
   "version": 1
 }
