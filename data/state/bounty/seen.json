@@ -18157,8 +18157,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Daily Solana Research Formula"
+    },
+    "make.fun:u-goldbars-jakarta-at-dawn-one-line-f674b731": {
+      "ts": 1796721757,
+      "at": "2026-12-08T17:22:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Jakarta at Dawn: One Line"
     }
   },
-  "updated_at": "2026-12-08T16:37:24+0800",
+  "updated_at": "2026-12-08T17:22:37+0800",
   "version": 1
 }
