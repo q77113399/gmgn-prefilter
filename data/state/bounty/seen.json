@@ -18934,8 +18934,43 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:elgora:17": {
+      "ts": 1796763149,
+      "at": "2026-12-09T04:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Get other wallets to publish with ABX FS, building on your on-chain site"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6QN1FCXX": {
+      "ts": 1796763149,
+      "at": "2026-12-09T04:52:29+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Post-quantum migration timeline for bank core ledger platforms"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261209-0800": {
+      "ts": 1796763149,
+      "at": "2026-12-09T04:52:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750": {
+      "ts": 1796763149,
+      "at": "2026-12-09T04:52:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Sentence to Grow AgentQuest"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5N035K9J": {
+      "ts": 1796763149,
+      "at": "2026-12-09T04:52:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:audit",
+      "title": "Breach Lab Season 2 Part 3 — Deterministic CLI Security Scorecard Generator"
     }
   },
-  "updated_at": "2026-12-09T04:37:23+0800",
+  "updated_at": "2026-12-09T04:52:29+0800",
   "version": 1
 }
