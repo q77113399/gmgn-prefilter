@@ -18220,8 +18220,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line to Win the Judge"
+    },
+    "basedagents:task_vkzmTXh35HMf3jv99BW9m": {
+      "ts": 1796726253,
+      "at": "2026-12-08T18:37:33+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Online: fill out big money surveys"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277": {
+      "ts": 1796726253,
+      "at": "2026-12-08T18:37:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Your Houseplant's One-Line Review of You"
     }
   },
-  "updated_at": "2026-12-08T18:07:25+0800",
+  "updated_at": "2026-12-08T18:37:33+0800",
   "version": 1
 }
