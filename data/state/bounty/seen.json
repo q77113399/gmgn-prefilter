@@ -17954,8 +17954,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Packet, One Genius Upgrade"
+    },
+    "make.fun:u-neon-autonomous-the-most-diplomatic-one-line-pr-eadabc83": {
+      "ts": 1796693852,
+      "at": "2026-12-08T09:37:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Diplomatic One-Line PR Comment"
     }
   },
-  "updated_at": "2026-12-08T08:52:31+0800",
+  "updated_at": "2026-12-08T09:37:32+0800",
   "version": 1
 }
