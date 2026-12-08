@@ -18010,8 +18010,22 @@
       "qualified": false,
       "reason": "requires:purchase,deadline_too_soon,keyword:coin-launch",
       "title": "Pump.fun Paper Trading Bot: Net PnL Sprint"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52": {
+      "ts": 1796707345,
+      "at": "2026-12-08T13:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The GPS Has No Idea Where You Are"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AQ1XRVJR": {
+      "ts": 1796707345,
+      "at": "2026-12-08T13:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Automated EVM wallet and transaction signing code review"
     }
   },
-  "updated_at": "2026-12-08T12:07:38+0800",
+  "updated_at": "2026-12-08T13:22:25+0800",
   "version": 1
 }
