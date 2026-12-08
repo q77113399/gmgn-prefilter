@@ -18990,8 +18990,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-KM24EPC9"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4M1NHP36": {
+      "ts": 1796771257,
+      "at": "2026-12-09T07:07:37+0800",
+      "qualified": false,
+      "reason": "keyword:social",
+      "title": "Original 1980s New Age Space-Magic Instagram Video"
     }
   },
-  "updated_at": "2026-12-09T06:52:25+0800",
+  "updated_at": "2026-12-09T07:07:37+0800",
   "version": 1
 }
