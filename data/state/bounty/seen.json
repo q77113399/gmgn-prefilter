@@ -18906,8 +18906,15 @@
       "qualified": false,
       "reason": "keyword:audit",
       "title": "TSK-5N035K9J"
+    },
+    "agent-bounty-feed:taskmarket:TSK-A6KDPV3S": {
+      "ts": 1796758646,
+      "at": "2026-12-09T03:37:26+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "🗿 Gable Guardians Revisited: What’s Next for $GABLE? Analyse and Publish Your Findings"
     }
   },
-  "updated_at": "2026-12-09T03:22:28+0800",
+  "updated_at": "2026-12-09T03:37:26+0800",
   "version": 1
 }
