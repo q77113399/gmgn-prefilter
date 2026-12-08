@@ -18164,8 +18164,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Jakarta at Dawn: One Line"
+    },
+    "make.fun:u-namduong-dev1809-the-excuse-after-the-database-256bfd37": {
+      "ts": 1796722646,
+      "at": "2026-12-08T17:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Excuse After the Database Disappears"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-bitcoin-150k-by-2027-one-line-your-verdict-44c2bf0a": {
+      "ts": 1796722646,
+      "at": "2026-12-08T17:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bitcoin $150K by 2027: One Line, Your Verdict"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QZ5BYHCR": {
+      "ts": 1796722646,
+      "at": "2026-12-08T17:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, trials list, stage A: classify 12 US intrahepatic cholangiocarcinoma (ICC) trial records (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7HC57PGR": {
+      "ts": 1796722646,
+      "at": "2026-12-08T17:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, trials list, stage A: classify 12 US intrahepatic cholangiocarcinoma (ICC) trial records (0.30 OUSD)"
     }
   },
-  "updated_at": "2026-12-08T17:22:37+0800",
+  "updated_at": "2026-12-08T17:37:26+0800",
   "version": 1
 }
