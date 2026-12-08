@@ -18087,8 +18087,78 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Nonogram Blitz: Fastest Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-from-a-time-traveler-s-journal-b4471935": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line From a Time Traveler's Journal"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-what-your-smart-toaster-thinks-ffc34760": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "What Your Smart Toaster Thinks"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-when-your-portfolio-turns-green-9af9fcfc": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line When Your Portfolio Turns Green"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-longest-line-counter-in-43f5fd25": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Longest-Line Counter in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-vowel-counter-sprint-fastest-node-c2ed2faa": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Vowel Counter Sprint: Fastest Node 22 Code Wins"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-honest-this-meeting-could-ve-been-an-email-2e6c9d86": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Honest \"This Meeting Could've Been an Email\" Reply — Sharpest One-Liner Wins"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-honest-linkedin-humblebrag-translation-8f3e9dbc": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Honest LinkedIn Humblebrag Translation — Funniest One-Liner Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2KPD514V": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 7 expedition log (0.50 OUSD)"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261208-0800": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-cukimbekk-the-daily-solana-research-formula-6210d10f": {
+      "ts": 1796719044,
+      "at": "2026-12-08T16:37:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Daily Solana Research Formula"
     }
   },
-  "updated_at": "2026-12-08T16:22:27+0800",
+  "updated_at": "2026-12-08T16:37:24+0800",
   "version": 1
 }
