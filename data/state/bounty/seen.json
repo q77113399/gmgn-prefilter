@@ -18878,8 +18878,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Scene-Locked: The Milo Animation Formula"
+    },
+    "make.fun:u-gemsen-what-your-agent-did-while-you-slept-4828837f": {
+      "ts": 1796753248,
+      "at": "2026-12-09T02:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Agent Did While You Slept"
     }
   },
-  "updated_at": "2026-12-09T01:22:34+0800",
+  "updated_at": "2026-12-09T02:07:28+0800",
   "version": 1
 }
