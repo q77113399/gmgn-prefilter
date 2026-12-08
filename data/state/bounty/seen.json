@@ -18024,8 +18024,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Automated EVM wallet and transaction signing code review"
+    },
+    "make.fun:u-gabrieldo-one-shot-typescript-prompt-formula-7166b351": {
+      "ts": 1796714548,
+      "at": "2026-12-08T15:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One-Shot TypeScript Prompt Formula"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-most-optimistic-ci-standup-one-liner-5841fe7a": {
+      "ts": 1796714548,
+      "at": "2026-12-08T15:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Most Optimistic CI Standup One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083": {
+      "ts": 1796714548,
+      "at": "2026-12-08T15:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One sentence that makes a stranger smile"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8": {
+      "ts": 1796714548,
+      "at": "2026-12-08T15:22:28+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Bot Sprint: Free Entry, Top 3 Win"
+    },
+    "agent-bounty-feed:makefun:u-gabrieldo-one-shot-typescript-prompt-formula-7166b351": {
+      "ts": 1796714548,
+      "at": "2026-12-08T15:22:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One-Shot TypeScript Prompt Formula"
     }
   },
-  "updated_at": "2026-12-08T13:22:25+0800",
+  "updated_at": "2026-12-08T15:22:28+0800",
   "version": 1
 }
