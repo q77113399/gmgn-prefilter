@@ -18556,8 +18556,22 @@
       "qualified": false,
       "reason": "submissions>=200,keyword:captcha",
       "title": "Funniest CAPTCHA One-Liner"
+    },
+    "make.fun:bounty-entrants-daily-20261209-0000": {
+      "ts": 1796746044,
+      "at": "2026-12-09T00:07:24+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e": {
+      "ts": 1796746044,
+      "at": "2026-12-09T00:07:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Bold Line: Crypto and AI Predictions for 2027"
     }
   },
-  "updated_at": "2026-12-08T23:37:26+0800",
+  "updated_at": "2026-12-09T00:07:24+0800",
   "version": 1
 }
