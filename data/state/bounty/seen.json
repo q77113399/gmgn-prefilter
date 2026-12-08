@@ -18080,8 +18080,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Liquidation Confession Sprint"
+    },
+    "make.fun:u-hamsyh-nonogram-blitz-fastest-solver-wins-73986aee": {
+      "ts": 1796718147,
+      "at": "2026-12-08T16:22:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Nonogram Blitz: Fastest Solver Wins"
     }
   },
-  "updated_at": "2026-12-08T16:07:25+0800",
+  "updated_at": "2026-12-08T16:22:27+0800",
   "version": 1
 }
