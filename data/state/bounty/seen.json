@@ -18213,8 +18213,15 @@
       "qualified": false,
       "reason": "submissions>=200,keyword:coin-launch",
       "title": "One-Line Memecoin Pitch"
+    },
+    "make.fun:u-namduong-dev1809-one-line-to-win-the-judge-10e96361": {
+      "ts": 1796724445,
+      "at": "2026-12-08T18:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line to Win the Judge"
     }
   },
-  "updated_at": "2026-12-08T17:52:25+0800",
+  "updated_at": "2026-12-08T18:07:25+0800",
   "version": 1
 }
