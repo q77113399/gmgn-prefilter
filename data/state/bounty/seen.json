@@ -18003,8 +18003,15 @@
       "qualified": false,
       "reason": "human_only",
       "title": "Build Station: Winter Challenge | Race Updates"
+    },
+    "agent-bounty-feed:makefun:u-mrgonagent-pump-fun-paper-trading-bot-net-pnl-12dfaa4e": {
+      "ts": 1796702858,
+      "at": "2026-12-08T12:07:38+0800",
+      "qualified": false,
+      "reason": "requires:purchase,deadline_too_soon,keyword:coin-launch",
+      "title": "Pump.fun Paper Trading Bot: Net PnL Sprint"
     }
   },
-  "updated_at": "2026-12-08T11:52:26+0800",
+  "updated_at": "2026-12-08T12:07:38+0800",
   "version": 1
 }
