@@ -18759,8 +18759,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Quote the Launch: Most Engaging Post Wins"
+    },
+    "make.fun:u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083": {
+      "ts": 1796748745,
+      "at": "2026-12-09T00:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One sentence that makes a stranger smile"
     }
   },
-  "updated_at": "2026-12-09T00:37:32+0800",
+  "updated_at": "2026-12-09T00:52:25+0800",
   "version": 1
 }
