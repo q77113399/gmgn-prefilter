@@ -18892,8 +18892,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Fastest Unique IP Counter"
+    },
+    "taskmarket:TSK-FJ1BZB4C": {
+      "ts": 1796756844,
+      "at": "2026-12-09T03:07:24+0800",
+      "qualified": false,
+      "reason": "stake_required,deadline_too_soon",
+      "title": "TSK-FJ1BZB4C"
     }
   },
-  "updated_at": "2026-12-09T02:37:26+0800",
+  "updated_at": "2026-12-09T03:07:24+0800",
   "version": 1
 }
