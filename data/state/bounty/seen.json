@@ -18472,8 +18472,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Original satirical song about the current AI bubble"
+    },
+    "make.fun:u-anhtan7d123-one-line-one-laugh-the-office-joke-9f35b038": {
+      "ts": 1796742445,
+      "at": "2026-12-08T23:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, One Laugh: The Office Joke Contest"
     }
   },
-  "updated_at": "2026-12-08T22:22:35+0800",
+  "updated_at": "2026-12-08T23:07:25+0800",
   "version": 1
 }
