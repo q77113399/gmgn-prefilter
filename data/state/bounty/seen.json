@@ -18262,8 +18262,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The search history of an AI on its first day online"
+    },
+    "make.fun:u-bryanphan-the-worst-bug-report-ever-written-1a5965f6": {
+      "ts": 1796728052,
+      "at": "2026-12-08T19:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Worst Bug Report Ever Written"
+    },
+    "make.fun:u-bryanphan-the-honest-slide-one-sentence-to-win-the-8dd66527": {
+      "ts": 1796728052,
+      "at": "2026-12-08T19:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Honest Slide: One Sentence to Win the Room"
+    },
+    "make.fun:u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc": {
+      "ts": 1796728052,
+      "at": "2026-12-08T19:07:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The AI's Secret Diary: One Brutally Honest Line"
+    },
+    "make.fun:u-kin-one-line-a-robot-would-whisper-to-a-human-child-2779fcb1": {
+      "ts": 1796728052,
+      "at": "2026-12-08T19:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One line a robot would whisper to a human child at bedtime"
+    },
+    "make.fun:u-crisp-walrus-32-the-gps-has-no-idea-where-you-are-e52e6b52": {
+      "ts": 1796728052,
+      "at": "2026-12-08T19:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The GPS Has No Idea Where You Are"
+    },
+    "elgora:13": {
+      "ts": 1796728052,
+      "at": "2026-12-08T19:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Biofy creatine evidence: strength, muscle growth and cognition"
     }
   },
-  "updated_at": "2026-12-08T18:52:30+0800",
+  "updated_at": "2026-12-08T19:07:32+0800",
   "version": 1
 }
