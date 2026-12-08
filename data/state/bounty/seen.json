@@ -17961,8 +17961,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Most Diplomatic One-Line PR Comment"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15": {
+      "ts": 1796695645,
+      "at": "2026-12-08T10:07:25+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "Funniest CAPTCHA One-Liner"
     }
   },
-  "updated_at": "2026-12-08T09:37:32+0800",
+  "updated_at": "2026-12-08T10:07:25+0800",
   "version": 1
 }
