@@ -18549,8 +18549,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "GTA 6 Protagonist Concept: 1 Character Design (Portrait)"
+    },
+    "make.fun:u-crisp-walrus-32-funniest-captcha-one-liner-be8bec15": {
+      "ts": 1796744246,
+      "at": "2026-12-08T23:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:captcha",
+      "title": "Funniest CAPTCHA One-Liner"
     }
   },
-  "updated_at": "2026-12-08T23:22:27+0800",
+  "updated_at": "2026-12-08T23:37:26+0800",
   "version": 1
 }
