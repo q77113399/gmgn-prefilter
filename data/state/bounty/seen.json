@@ -18983,8 +18983,15 @@
       "qualified": false,
       "reason": "requires:x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "taskmarket:TSK-KM24EPC9": {
+      "ts": 1796770345,
+      "at": "2026-12-09T06:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-KM24EPC9"
     }
   },
-  "updated_at": "2026-12-09T06:05:26+0800",
+  "updated_at": "2026-12-09T06:52:25+0800",
   "version": 1
 }
