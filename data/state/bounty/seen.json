@@ -19557,8 +19557,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best pinball game"
+    },
+    "make.fun:u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b": {
+      "ts": 1796817145,
+      "at": "2026-12-09T19:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Prediction: Solana's Lowest Price in the Next 24 Hours"
     }
   },
-  "updated_at": "2026-12-09T19:37:24+0800",
+  "updated_at": "2026-12-09T19:52:25+0800",
   "version": 1
 }
