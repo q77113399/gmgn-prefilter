@@ -19648,8 +19648,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Late Again: The One-Line Excuse-Off"
+    },
+    "make.fun:u-rainaaprilia-the-one-liner-free-for-all-0755ee80": {
+      "ts": 1796825243,
+      "at": "2026-12-09T22:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One-Liner Free-for-All"
+    },
+    "make.fun:u-rainaaprilia-one-line-for-make-fun-b18d2f15": {
+      "ts": 1796825243,
+      "at": "2026-12-09T22:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line for make.fun"
     }
   },
-  "updated_at": "2026-12-09T21:52:29+0800",
+  "updated_at": "2026-12-09T22:07:23+0800",
   "version": 1
 }
