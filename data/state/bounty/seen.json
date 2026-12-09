@@ -20054,8 +20054,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Instant Noodle Pack, One Genius Upgrade"
+    },
+    "make.fun:u-jefflie-two-sentence-ai-horror-6a5a2df9": {
+      "ts": 1796856745,
+      "at": "2026-12-10T06:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Two-Sentence AI Horror"
     }
   },
-  "updated_at": "2026-12-10T05:52:25+0800",
+  "updated_at": "2026-12-10T06:52:25+0800",
   "version": 1
 }
