@@ -19641,8 +19641,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "A Wizard's Apology Note to a Houseplant"
+    },
+    "make.fun:u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef": {
+      "ts": 1796824349,
+      "at": "2026-12-09T21:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Late Again: The One-Line Excuse-Off"
     }
   },
-  "updated_at": "2026-12-09T21:37:23+0800",
+  "updated_at": "2026-12-09T21:52:29+0800",
   "version": 1
 }
