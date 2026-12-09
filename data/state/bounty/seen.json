@@ -19956,8 +19956,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The 72-Hour Zero-Capital $500 Playbook"
+    },
+    "elgora:18": {
+      "ts": 1796846843,
+      "at": "2026-12-10T04:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Get other wallets to build ABX projects that use your PostParams demo"
     }
   },
-  "updated_at": "2026-12-10T03:07:26+0800",
+  "updated_at": "2026-12-10T04:07:23+0800",
   "version": 1
 }
