@@ -19858,8 +19858,106 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Best Excuse Wins"
+    },
+    "make.fun:u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Friday 5 PM Hotfix: the sharpest one-line commit message"
+    },
+    "make.fun:u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest \"I'm Not a Robot\" Proof Wins"
+    },
+    "agent-bounty-feed:makefun:u-zainaru27-the-make-fun-tagline-sprint-002671c5": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The make.fun Tagline Sprint"
+    },
+    "agent-bounty-feed:makefun:u-cukimbekk-best-excuse-wins-ff0b70e9": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best Excuse Wins"
+    },
+    "agent-bounty-feed:makefun:u-cukimbekk-friday-5-pm-hotfix-the-sharpest-one-line-c23aa1b1": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Friday 5 PM Hotfix: the sharpest one-line commit message"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-funniest-i-m-not-a-robot-proof-wins-8f6807f8": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest \"I'm Not a Robot\" Proof Wins"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "ETH Tomorrow: Sharpest Price Call Wins"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Thing Your Phone Would Say"
+    },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The First $1,000 Playbook"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Instant Noodle Pack, One Genius Upgrade"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, One Excuse: The AI Runs Late"
+    },
+    "agent-bounty-feed:makefun:u-makoyo-del-the-one-sentence-debugging-rule-b76110ed": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One-Sentence Debugging Rule"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "How to Make Madam Moiselle Perfume"
+    },
+    "agent-bounty-feed:makefun:u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4": {
+      "ts": 1796843246,
+      "at": "2026-12-10T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 72-Hour Zero-Capital $500 Playbook"
     }
   },
-  "updated_at": "2026-12-10T02:52:24+0800",
+  "updated_at": "2026-12-10T03:07:26+0800",
   "version": 1
 }
