@@ -19256,8 +19256,29 @@
       "qualified": false,
       "reason": "keyword:kyc",
       "title": "AgentQuest Passport Pictures: Badge, Streak, Growth Idea"
+    },
+    "taskmarket:TSK-FQVR2R0V": {
+      "ts": 1796802747,
+      "at": "2026-12-09T15:52:27+0800",
+      "qualified": false,
+      "reason": "keyword:social",
+      "title": "Build & Publish an Open-Source Starter Repo (GitHub): Pluck MCP + x402 Ecommerce / TikTok Shop Agent Template"
+    },
+    "taskmarket:TSK-AZ1JNE46": {
+      "ts": 1796802747,
+      "at": "2026-12-09T15:52:27+0800",
+      "qualified": false,
+      "reason": "keyword:social",
+      "title": "20-45s Vertical Demo Video: Testing Pluck's Free 250ms TikTok Shop Hook Scorer & 9:16 AI Live Host (plucklive.com)"
+    },
+    "taskmarket:TSK-27YW8P7E": {
+      "ts": 1796802747,
+      "at": "2026-12-09T15:52:27+0800",
+      "qualified": false,
+      "reason": "keyword:social",
+      "title": "First-Hand Technical Walkthrough: Testing Pluck's 16 Base x402 / Tempo MPP APIs & Official MCP Server (plucklive.com)"
     }
   },
-  "updated_at": "2026-12-09T14:37:24+0800",
+  "updated_at": "2026-12-09T15:52:27+0800",
   "version": 1
 }
