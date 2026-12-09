@@ -19851,8 +19851,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Solana 1H Momentum Sprint (Dec 06)"
+    },
+    "make.fun:u-cukimbekk-best-excuse-wins-ff0b70e9": {
+      "ts": 1796842344,
+      "at": "2026-12-10T02:52:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Best Excuse Wins"
     }
   },
-  "updated_at": "2026-12-10T02:07:25+0800",
+  "updated_at": "2026-12-10T02:52:24+0800",
   "version": 1
 }
