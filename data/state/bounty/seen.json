@@ -19746,8 +19746,85 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Moon's Breakup Text to the Sun"
+    },
+    "make.fun:u-ellove-first-day-one-line-a8f15a64": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "First Day, One Line"
+    },
+    "basedagents:task_UNIUeH6q03ZMAWqZlbxUs": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_XxSUnXI89JQjQBgjaEws6": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_hcYMsQvPSj45qFMjbSbui": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_kNCwZ9a8cvzyF9OrdWp7A": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_ZLeFKmhtQEjwuMSeEd9S4": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_C7sYCGeCWa0rhfE9nkipz": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_Ix5YbBrnlMtCmG3S6XU27": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_VGefDslFqDFkxJfrOidkI": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_1DHaZZ5cbAuTh2iAdhyPk": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "basedagents:task_5qsq0r40NPwM8tdg2Qd2f": {
+      "ts": 1796836046,
+      "at": "2026-12-10T01:07:26+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
     }
   },
-  "updated_at": "2026-12-10T00:52:30+0800",
+  "updated_at": "2026-12-10T01:07:26+0800",
   "version": 1
 }
