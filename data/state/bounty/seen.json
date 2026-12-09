@@ -20061,8 +20061,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Two-Sentence AI Horror"
+    },
+    "make.fun:u-anhtan7d123-one-line-one-excuse-the-ai-runs-late-654bc48b": {
+      "ts": 1796859444,
+      "at": "2026-12-10T07:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, One Excuse: The AI Runs Late"
     }
   },
-  "updated_at": "2026-12-10T06:52:25+0800",
+  "updated_at": "2026-12-10T07:37:24+0800",
   "version": 1
 }
