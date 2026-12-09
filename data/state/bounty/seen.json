@@ -19998,8 +19998,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Breach Lab Season 3 — 3-Tier Live-RPC CTF Arena Vaults (Bronze, Silver, Gold)"
+    },
+    "make.fun:u-hamsyh-eth-tomorrow-sharpest-price-call-wins-0dd87ac4": {
+      "ts": 1796848644,
+      "at": "2026-12-10T04:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "ETH Tomorrow: Sharpest Price Call Wins"
     }
   },
-  "updated_at": "2026-12-10T04:22:27+0800",
+  "updated_at": "2026-12-10T04:37:24+0800",
   "version": 1
 }
