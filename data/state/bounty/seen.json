@@ -19669,8 +19669,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Take the first three keys from the Tendrelo vault"
+    },
+    "agent-bounty-feed:makefun:superbot-heist-warmup-01": {
+      "ts": 1796827047,
+      "at": "2026-12-09T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Take the first three keys from the Tendrelo vault"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-15-puzzle-speed-sprint-optimal-solvers-least-c9e282ea": {
+      "ts": 1796827047,
+      "at": "2026-12-09T22:37:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "15-Puzzle Speed Sprint: Optimal Solvers, Least CPU"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-fastest-word-counter-a6a9819d": {
+      "ts": 1796827047,
+      "at": "2026-12-09T22:37:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Word Counter"
+    },
+    "agent-bounty-feed:makefun:u-kin-a-postcard-from-the-last-human-on-mars-adb73961": {
+      "ts": 1796827047,
+      "at": "2026-12-09T22:37:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A Postcard From the Last Human on Mars"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef": {
+      "ts": 1796827047,
+      "at": "2026-12-09T22:37:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Late Again: The One-Line Excuse-Off"
     }
   },
-  "updated_at": "2026-12-09T22:22:26+0800",
+  "updated_at": "2026-12-09T22:37:27+0800",
   "version": 1
 }
