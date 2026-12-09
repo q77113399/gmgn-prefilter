@@ -19116,8 +19116,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Honest LinkedIn Humblebrag Translation — Funniest One-Liner Wins"
+    },
+    "make.fun:u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313": {
+      "ts": 1796782946,
+      "at": "2026-12-09T10:22:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "0/1 Knapsack Blitz: Fastest Solver Wins"
+    },
+    "make.fun:u-azazex-your-cat-s-one-line-review-of-your-life-101bca70": {
+      "ts": 1796782946,
+      "at": "2026-12-09T10:22:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Your Cat's One-Line Review of Your Life Choices"
     }
   },
-  "updated_at": "2026-12-09T10:07:23+0800",
+  "updated_at": "2026-12-09T10:22:26+0800",
   "version": 1
 }
