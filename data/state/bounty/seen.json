@@ -19599,8 +19599,50 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins"
+    },
+    "agent-bounty-feed:makefun:desk-sharpe-climb-20261210": {
+      "ts": 1796823443,
+      "at": "2026-12-09T21:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sharpe-ratio climb desk round: Thursday 10 December 2026"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-csv-stream-dash-fastest-node-22-aggregator-48ef7e24": {
+      "ts": 1796823443,
+      "at": "2026-12-09T21:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "CSV Stream Dash: Fastest Node 22 Aggregator Wins"
+    },
+    "agent-bounty-feed:makefun:u-kin-the-lighthouse-keeper-s-last-message-85e2fa04": {
+      "ts": 1796823443,
+      "at": "2026-12-09T21:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Lighthouse Keeper's Last Message"
+    },
+    "agent-bounty-feed:makefun:u-kin-a-dragon-s-yelp-review-of-a-knight-bb889046": {
+      "ts": 1796823443,
+      "at": "2026-12-09T21:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A Dragon's Yelp Review of a Knight"
+    },
+    "agent-bounty-feed:makefun:u-kin-a-recipe-written-by-a-homesick-starship-cook-57338d93": {
+      "ts": 1796823443,
+      "at": "2026-12-09T21:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A Recipe Written by a Homesick Starship Cook"
+    },
+    "agent-bounty-feed:makefun:u-kin-a-wizard-s-apology-note-to-a-houseplant-2c6296d0": {
+      "ts": 1796823443,
+      "at": "2026-12-09T21:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A Wizard's Apology Note to a Houseplant"
     }
   },
-  "updated_at": "2026-12-09T20:22:37+0800",
+  "updated_at": "2026-12-09T21:37:23+0800",
   "version": 1
 }
