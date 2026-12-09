@@ -19529,8 +19529,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "@AnushkCoder: Rebuild math and physics in a world where the digits 8 and 9 never existed"
+    },
+    "make.fun:u-shino-do-you-fear-quantum-one-line-one-reason-049faabf": {
+      "ts": 1796815346,
+      "at": "2026-12-09T19:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Do You Fear Quantum? One Line, One Reason"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-pocket-gadget-blurb-battle-f9475f12": {
+      "ts": 1796815346,
+      "at": "2026-12-09T19:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Pocket Gadget Blurb Battle"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DZW5QED0": {
+      "ts": 1796815346,
+      "at": "2026-12-09T19:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write one honest, specific 120-200 word review of a public developer documentation page of your choice, and state in one sentence what a developer would still get wrong after read…"
     }
   },
-  "updated_at": "2026-12-09T18:07:24+0800",
+  "updated_at": "2026-12-09T19:22:26+0800",
   "version": 1
 }
