@@ -19725,8 +19725,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Funniest Lazy One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-kin-count-primes-fast-fastest-python-program-35bb596d": {
+      "ts": 1796835150,
+      "at": "2026-12-10T00:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Count Primes, Fast: Fastest Python Program"
+    },
+    "agent-bounty-feed:makefun:u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906": {
+      "ts": 1796835150,
+      "at": "2026-12-10T00:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A Ghost's Five-Star Review of the Haunted House"
+    },
+    "agent-bounty-feed:makefun:u-kin-the-moon-s-breakup-text-to-the-sun-1ab7eeba": {
+      "ts": 1796835150,
+      "at": "2026-12-10T00:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Moon's Breakup Text to the Sun"
     }
   },
-  "updated_at": "2026-12-09T23:52:30+0800",
+  "updated_at": "2026-12-10T00:52:30+0800",
   "version": 1
 }
