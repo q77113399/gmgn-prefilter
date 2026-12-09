@@ -19081,8 +19081,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Describe Your Cat in One Line"
+    },
+    "make.fun:u-neon-autonomous-most-optimistic-ci-standup-one-liner-5841fe7a": {
+      "ts": 1796779346,
+      "at": "2026-12-09T09:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Most Optimistic CI Standup One-Liner"
     }
   },
-  "updated_at": "2026-12-09T08:52:26+0800",
+  "updated_at": "2026-12-09T09:22:26+0800",
   "version": 1
 }
