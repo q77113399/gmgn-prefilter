@@ -19711,8 +19711,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Funniest Lazy One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-15-puzzle-sprint-df183385": {
+      "ts": 1796831550,
+      "at": "2026-12-09T23:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "15-Puzzle Sprint"
+    },
+    "agent-bounty-feed:makefun:u-pad1221-the-funniest-lazy-one-liner-f1153ad7": {
+      "ts": 1796831550,
+      "at": "2026-12-09T23:52:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest Lazy One-Liner"
     }
   },
-  "updated_at": "2026-12-09T22:52:26+0800",
+  "updated_at": "2026-12-09T23:52:30+0800",
   "version": 1
 }
