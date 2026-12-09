@@ -20026,8 +20026,22 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261210-2000": {
+      "ts": 1796852246,
+      "at": "2026-12-10T05:37:26+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078": {
+      "ts": 1796852246,
+      "at": "2026-12-10T05:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Wi-Fi Password Punchline Sprint"
     }
   },
-  "updated_at": "2026-12-10T04:52:26+0800",
+  "updated_at": "2026-12-10T05:37:26+0800",
   "version": 1
 }
