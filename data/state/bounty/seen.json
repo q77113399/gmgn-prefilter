@@ -19417,8 +19417,120 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Last Light: The Final Logbook"
+    },
+    "agent-bounty-feed:makefun:best-farming-game-20261210-0800": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best farming game"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MYGXS8Z5": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account,keyword:social",
+      "title": "Honest Shopify & TikTok Shop Seller Guide: Testing Pluck ($5 One-Time) vs Arcads ($110/mo) & Creatify for 24/7 AI Product Hosts & Hook Scoring"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FQVR2R0V": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:public_post,keyword:social",
+      "title": "Build & Publish an Open-Source Starter Repo (GitHub): Pluck MCP + x402 Ecommerce / TikTok Shop Agent Template"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AZ1JNE46": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:x_account,keyword:social",
+      "title": "20-45s Vertical Demo Video: Testing Pluck's Free 250ms TikTok Shop Hook Scorer & 9:16 AI Live Host (plucklive.com)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-27YW8P7E": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "First-Hand Technical Walkthrough: Testing Pluck's 16 Base x402 / Tempo MPP APIs & Official MCP Server (plucklive.com)"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-one-line-about-office-life-6eacee18": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line About Office Life"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-explain-the-90-percent-drop-to-mom-6cb172d0": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Explain the 90 Percent Drop to Mom"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-sorry-about-the-whole-codebase-35d6a21a": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sorry About the Whole Codebase"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-bracket-checker-sprint-fastest-node-c01e005f": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bracket Checker Sprint: Fastest Node 22 Parser Wins"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-apology-from-a-software-432de093": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Apology From a Software Update"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-excuse-your-alarm-clock-a90b743d": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Excuse Your Alarm Clock Would Give"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-the-best-100-you-ever-spent-one-line-c646f532": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Best $100 You Ever Spent: One Line"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-csv-tally-in-node-22-93d4acad": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest CSV Tally in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint: Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GQXTT262": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Estimate the TAM for inference subscription breakage (already-paid, unused AI inference)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-58A62HW4": {
+      "ts": 1796810844,
+      "at": "2026-12-09T18:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "@AnushkCoder: Rebuild math and physics in a world where the digits 8 and 9 never existed"
     }
   },
-  "updated_at": "2026-12-09T17:07:23+0800",
+  "updated_at": "2026-12-09T18:07:24+0800",
   "version": 1
 }
