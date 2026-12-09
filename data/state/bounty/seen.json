@@ -19165,8 +19165,57 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Your Cat's One-Line Review of Your Life Choices"
+    },
+    "make.fun:u-rainaaprilia-why-prod-died-at-3-am-the-one-liner-96bc68f3": {
+      "ts": 1796785642,
+      "at": "2026-12-09T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Why Prod Died at 3 AM: The One-Liner Sprint"
+    },
+    "make.fun:u-rainaaprilia-one-line-done-the-best-breakup-text-9127969c": {
+      "ts": 1796785642,
+      "at": "2026-12-09T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, Done: The Best Breakup Text"
+    },
+    "make.fun:u-rainaaprilia-the-line-an-ai-drops-at-work-23289b40": {
+      "ts": 1796785642,
+      "at": "2026-12-09T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Line an AI Drops at Work"
+    },
+    "make.fun:u-bryanphan-one-line-from-a-time-traveler-s-journal-b4471935": {
+      "ts": 1796785642,
+      "at": "2026-12-09T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From a Time Traveler's Journal"
+    },
+    "make.fun:u-bryanphan-what-your-smart-toaster-thinks-ffc34760": {
+      "ts": 1796785642,
+      "at": "2026-12-09T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Smart Toaster Thinks"
+    },
+    "make.fun:u-bryanphan-one-line-when-your-portfolio-turns-green-9af9fcfc": {
+      "ts": 1796785642,
+      "at": "2026-12-09T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line When Your Portfolio Turns Green"
+    },
+    "make.fun:u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-10104419": {
+      "ts": 1796785642,
+      "at": "2026-12-09T11:07:22+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Sokoban Blitz: Fewest-Push Solver in Least CPU"
     }
   },
-  "updated_at": "2026-12-09T10:52:35+0800",
+  "updated_at": "2026-12-09T11:07:22+0800",
   "version": 1
 }
