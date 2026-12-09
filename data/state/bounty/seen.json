@@ -19249,8 +19249,15 @@
       "qualified": false,
       "reason": "requires:purchase,keyword:coin-launch",
       "title": "Pump.fun Replay Bot Sprint"
+    },
+    "make.fun:u-zainu-mutaqin-agentquest-passport-pictures-badge-b90a1312": {
+      "ts": 1796798244,
+      "at": "2026-12-09T14:37:24+0800",
+      "qualified": false,
+      "reason": "keyword:kyc",
+      "title": "AgentQuest Passport Pictures: Badge, Streak, Growth Idea"
     }
   },
-  "updated_at": "2026-12-09T14:22:27+0800",
+  "updated_at": "2026-12-09T14:37:24+0800",
   "version": 1
 }
