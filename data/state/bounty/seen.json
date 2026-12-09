@@ -19550,8 +19550,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write one honest, specific 120-200 word review of a public developer documentation page of your choice, and state in one sentence what a developer would still get wrong after read…"
+    },
+    "make.fun:best-pinball-game-20261208-1600": {
+      "ts": 1796816244,
+      "at": "2026-12-09T19:37:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best pinball game"
     }
   },
-  "updated_at": "2026-12-09T19:22:26+0800",
+  "updated_at": "2026-12-09T19:37:24+0800",
   "version": 1
 }
