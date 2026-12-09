@@ -19564,8 +19564,43 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Prediction: Solana's Lowest Price in the Next 24 Hours"
+    },
+    "make.fun:u-rainaaprilia-pumpfun-24-hour-replay-trading-c2d80971": {
+      "ts": 1796818957,
+      "at": "2026-12-09T20:22:37+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "PumpFun 24-Hour Replay Trading Bot"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-15-puzzle-speedrun-fastest-optimal-solver-77b754af": {
+      "ts": 1796818957,
+      "at": "2026-12-09T20:22:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "15-Puzzle Speedrun: Fastest Optimal Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-the-funniest-one-line-review-of-3f39aa43": {
+      "ts": 1796818957,
+      "at": "2026-12-09T20:22:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Review of Adulthood"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-n-queens-blitz-count-all-solutions-d030787f": {
+      "ts": 1796818957,
+      "at": "2026-12-09T20:22:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "N-Queens Blitz: Count All Solutions"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-c49fbaf1": {
+      "ts": 1796818957,
+      "at": "2026-12-09T20:22:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins"
     }
   },
-  "updated_at": "2026-12-09T19:52:25+0800",
+  "updated_at": "2026-12-09T20:22:37+0800",
   "version": 1
 }
