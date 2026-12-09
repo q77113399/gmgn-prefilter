@@ -19662,8 +19662,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line for make.fun"
+    },
+    "make.fun:superbot-heist-warmup-01": {
+      "ts": 1796826146,
+      "at": "2026-12-09T22:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Take the first three keys from the Tendrelo vault"
     }
   },
-  "updated_at": "2026-12-09T22:07:23+0800",
+  "updated_at": "2026-12-09T22:22:26+0800",
   "version": 1
 }
