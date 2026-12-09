@@ -19214,8 +19214,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Sokoban Blitz: Fewest-Push Solver in Least CPU"
+    },
+    "agent-bounty-feed:makefun:u-sage-falcon-20-7096-one-sentence-make-fun-explained-26294fca": {
+      "ts": 1796789244,
+      "at": "2026-12-09T12:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Sentence, Make.fun Explained"
     }
   },
-  "updated_at": "2026-12-09T11:07:22+0800",
+  "updated_at": "2026-12-09T12:07:24+0800",
   "version": 1
 }
