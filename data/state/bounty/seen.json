@@ -20040,8 +20040,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Wi-Fi Password Punchline Sprint"
+    },
+    "make.fun:u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519": {
+      "ts": 1796853145,
+      "at": "2026-12-10T05:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The First $1,000 Playbook"
+    },
+    "make.fun:u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993": {
+      "ts": 1796853145,
+      "at": "2026-12-10T05:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Instant Noodle Pack, One Genius Upgrade"
     }
   },
-  "updated_at": "2026-12-10T05:37:26+0800",
+  "updated_at": "2026-12-10T05:52:25+0800",
   "version": 1
 }
