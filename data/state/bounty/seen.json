@@ -20005,8 +20005,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "ETH Tomorrow: Sharpest Price Call Wins"
+    },
+    "make.fun:boost-x-daily-20261209-2000": {
+      "ts": 1796849546,
+      "at": "2026-12-10T04:52:26+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef": {
+      "ts": 1796849546,
+      "at": "2026-12-10T04:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest Thing Your Phone Would Say"
+    },
+    "make.fun:bounty-entrants-daily-20261210-0000": {
+      "ts": 1796849546,
+      "at": "2026-12-10T04:52:26+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-10T04:37:24+0800",
+  "updated_at": "2026-12-10T04:52:26+0800",
   "version": 1
 }
