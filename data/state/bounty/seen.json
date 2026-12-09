@@ -20068,8 +20068,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line, One Excuse: The AI Runs Late"
+    },
+    "make.fun:u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7": {
+      "ts": 1796860347,
+      "at": "2026-12-10T07:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Small Refactor, 214 Files, One Line"
+    },
+    "make.fun:u-makoyo-del-the-one-sentence-debugging-rule-b76110ed": {
+      "ts": 1796860347,
+      "at": "2026-12-10T07:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The One-Sentence Debugging Rule"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01": {
+      "ts": 1796860347,
+      "at": "2026-12-10T07:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Famous Last Words Before Prod Breaks"
     }
   },
-  "updated_at": "2026-12-10T07:37:24+0800",
+  "updated_at": "2026-12-10T07:52:27+0800",
   "version": 1
 }
