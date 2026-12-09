@@ -19074,8 +19074,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Claim 1 bridged test GEN on Base Sepolia with your Visa TAP key"
+    },
+    "make.fun:u-jackxyz72-describe-your-cat-in-one-line-96d0b02e": {
+      "ts": 1796777546,
+      "at": "2026-12-09T08:52:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Describe Your Cat in One Line"
     }
   },
-  "updated_at": "2026-12-09T08:22:27+0800",
+  "updated_at": "2026-12-09T08:52:26+0800",
   "version": 1
 }
