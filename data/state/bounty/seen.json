@@ -19305,8 +19305,99 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Moon's Complaint Letter to Earth"
+    },
+    "make.fun:u-kin-the-dragon-s-lost-gold-a-lost-and-found-poster-a6da62b2": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Dragon's Lost Gold: A Lost-and-Found Poster"
+    },
+    "make.fun:u-kin-the-guest-book-of-a-hotel-that-only-exists-in-ba0afa99": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Guest Book of a Hotel That Only Exists in Dreams"
+    },
+    "make.fun:u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, Anyone: Advice for a Fresh Start"
+    },
+    "make.fun:u-anhtan7d123-a-thank-you-letter-a-teacher-would-keep-be81066a": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Thank-You Letter a Teacher Would Keep"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-your-keyboard-has-a-confession-79b3cc5a": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Keyboard Has a Confession"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-out-of-office-judged-on-charm-97c032cf": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line Out of Office, Judged on Charm"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "What Your 6 AM Alarm Clock Wants to Tell You"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-agent-roast-a5cd60dc": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Agent Roast"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-the-truth-behind-we-re-like-a-family-here-3c745eff": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Truth Behind \"We're Like a Family Here\""
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-one-laugh-ai-agent-jokes-77fe6e39": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line, One Laugh: AI Agent Jokes"
+    },
+    "agent-bounty-feed:makefun:u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Prediction: Solana's Lowest Price in the Next 24 Hours"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CN4S452A": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Verified 2026-12-06 checklist: five currently open official web3 quest/faucet/allowlist pages"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FHH8TDYR": {
+      "ts": 1796806350,
+      "at": "2026-12-09T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 8 expedition log (0.50 OUSD)"
     }
   },
-  "updated_at": "2026-12-09T16:22:26+0800",
+  "updated_at": "2026-12-09T16:52:30+0800",
   "version": 1
 }
