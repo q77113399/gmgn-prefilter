@@ -19130,8 +19130,43 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Your Cat's One-Line Review of Your Life Choices"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51": {
+      "ts": 1796784755,
+      "at": "2026-12-09T10:52:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Brutally Honest One-Line Startup Pitch"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453": {
+      "ts": 1796784755,
+      "at": "2026-12-09T10:52:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line From the Family Group Chat at 3 A.M."
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-describe-your-cat-in-one-line-96d0b02e": {
+      "ts": 1796784755,
+      "at": "2026-12-09T10:52:35+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Describe Your Cat in One Line"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313": {
+      "ts": 1796784755,
+      "at": "2026-12-09T10:52:35+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "0/1 Knapsack Blitz: Fastest Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-cat-s-one-line-review-of-your-life-101bca70": {
+      "ts": 1796784755,
+      "at": "2026-12-09T10:52:35+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Your Cat's One-Line Review of Your Life Choices"
     }
   },
-  "updated_at": "2026-12-09T10:22:26+0800",
+  "updated_at": "2026-12-09T10:52:35+0800",
   "version": 1
 }
