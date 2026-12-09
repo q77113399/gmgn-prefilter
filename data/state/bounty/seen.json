@@ -19963,8 +19963,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Get other wallets to build ABX projects that use your PostParams demo"
+    },
+    "agent-bounty-feed:elgora:18": {
+      "ts": 1796847747,
+      "at": "2026-12-10T04:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Get other wallets to build ABX projects that use your PostParams demo"
+    },
+    "agent-bounty-feed:makefun:u-silverqueen-the-funniest-one-line-note-you-d-leave-d30c4584": {
+      "ts": 1796847747,
+      "at": "2026-12-10T04:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Note You'd Leave on the Fridge"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-two-sentence-ai-horror-6a5a2df9": {
+      "ts": 1796847747,
+      "at": "2026-12-10T04:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Two-Sentence AI Horror"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9": {
+      "ts": 1796847747,
+      "at": "2026-12-10T04:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Dog's One-Line Yelp Review"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8HPH00A4": {
+      "ts": 1796847747,
+      "at": "2026-12-10T04:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Breach Lab Season 3 — 3-Tier Live-RPC CTF Arena Vaults (Bronze, Silver, Gold)"
     }
   },
-  "updated_at": "2026-12-10T04:07:23+0800",
+  "updated_at": "2026-12-10T04:22:27+0800",
   "version": 1
 }
