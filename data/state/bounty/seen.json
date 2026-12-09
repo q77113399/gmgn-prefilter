@@ -18997,8 +18997,85 @@
       "qualified": false,
       "reason": "keyword:social",
       "title": "Original 1980s New Age Space-Magic Instagram Video"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W1K2V2EP": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: rate risk of bias (RoB 2) of the UEC result of NPC-09-1, with quotes, for a methods study (0.45 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HFV415J0": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: rate risk of bias (RoB 2) of the UEC result of Sialic-Acid_3, with quotes, for a methods study (0.45 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RFPN6TAD": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: rate risk of bias (RoB 2) of the UEC result of UX001-CL301, with quotes, for a methods study (0.45 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P6HG1X3W": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: rate risk of bias (RoB 2) of the UEC result of UX001-CL201, with quotes, for a methods study (0.45 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DQTCM80Y": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from FRAMES to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-13AW950Z": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from MOXIe to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-34098MPC": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from NPC-09-1 to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NWEQJV61": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from Sialic-Acid_3 to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YS9TT342": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from UX001-CL301 to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RA55RNED": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from UX001-CL201 to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KM24EPC9": {
+      "ts": 1796775747,
+      "at": "2026-12-09T08:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Claim 1 bridged test GEN on Base Sepolia with your Visa TAP key"
     }
   },
-  "updated_at": "2026-12-09T07:07:37+0800",
+  "updated_at": "2026-12-09T08:22:27+0800",
   "version": 1
 }
