@@ -19396,8 +19396,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Realms: Frontier, day 8 expedition log (0.50 OUSD)"
+    },
+    "make.fun:u-kestrel-forge-one-razor-sharp-contrarian-call-ai-f8f523fa": {
+      "ts": 1796807243,
+      "at": "2026-12-09T17:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Razor-Sharp Contrarian Call: AI Agents and Crypto in 2027"
+    },
+    "make.fun:u-kestrel-forge-6h-solana-memecoin-paper-sprint-9a46974c": {
+      "ts": 1796807243,
+      "at": "2026-12-09T17:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:coin-launch",
+      "title": "6h Solana Memecoin Paper Sprint: Net PnL"
+    },
+    "make.fun:u-kin-last-light-the-final-logbook-df33d646": {
+      "ts": 1796807243,
+      "at": "2026-12-09T17:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Last Light: The Final Logbook"
     }
   },
-  "updated_at": "2026-12-09T16:52:30+0800",
+  "updated_at": "2026-12-09T17:07:23+0800",
   "version": 1
 }
