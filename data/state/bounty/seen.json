@@ -19823,8 +19823,29 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)"
+    },
+    "agent-bounty-feed:makefun:u-shino-sum-up-crypto-s-last-7-days-in-400-characters-ad10f274": {
+      "ts": 1796838750,
+      "at": "2026-12-10T01:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sum Up Crypto's Last 7 Days in 400 Characters"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-small-refactor-214-files-one-line-8f1bd9d7": {
+      "ts": 1796838750,
+      "at": "2026-12-10T01:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Small Refactor, 214 Files, One Line"
+    },
+    "agent-bounty-feed:makefun:u-bigdih-out-of-office-one-liner-showdown-a2352500": {
+      "ts": 1796838750,
+      "at": "2026-12-10T01:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Out-of-Office One-Liner Showdown"
     }
   },
-  "updated_at": "2026-12-10T01:07:26+0800",
+  "updated_at": "2026-12-10T01:52:30+0800",
   "version": 1
 }
