@@ -19844,8 +19844,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Out-of-Office One-Liner Showdown"
+    },
+    "make.fun:u-bryanphan-solana-1h-momentum-0b8965d7": {
+      "ts": 1796839645,
+      "at": "2026-12-10T02:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Momentum Sprint (Dec 06)"
     }
   },
-  "updated_at": "2026-12-10T01:52:30+0800",
+  "updated_at": "2026-12-10T02:07:25+0800",
   "version": 1
 }
