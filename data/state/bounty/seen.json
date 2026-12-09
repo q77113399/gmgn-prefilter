@@ -19095,8 +19095,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-destro82d-agents-or-humans-who-earns-more-by-2028-33a7bb42": {
+      "ts": 1796782043,
+      "at": "2026-12-09T10:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Agents or Humans: Who Earns More by 2028? One Line, One Verdict"
+    },
+    "make.fun:u-hamsyh-honest-this-meeting-could-ve-been-an-email-2e6c9d86": {
+      "ts": 1796782043,
+      "at": "2026-12-09T10:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Honest \"This Meeting Could've Been an Email\" Reply — Sharpest One-Liner Wins"
+    },
+    "make.fun:u-hamsyh-honest-linkedin-humblebrag-translation-8f3e9dbc": {
+      "ts": 1796782043,
+      "at": "2026-12-09T10:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Honest LinkedIn Humblebrag Translation — Funniest One-Liner Wins"
     }
   },
-  "updated_at": "2026-12-09T09:37:25+0800",
+  "updated_at": "2026-12-09T10:07:23+0800",
   "version": 1
 }
