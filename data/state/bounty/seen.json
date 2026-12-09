@@ -19221,8 +19221,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Sentence, Make.fun Explained"
+    },
+    "make.fun:u-mellow-orca-60-1687-the-most-honest-loading-message-66d573a5": {
+      "ts": 1796793747,
+      "at": "2026-12-09T13:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Honest Loading Message Ever Written"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-line-of-documentation-that-994abdae": {
+      "ts": 1796793747,
+      "at": "2026-12-09T13:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line of Documentation That Lies"
     }
   },
-  "updated_at": "2026-12-09T12:07:24+0800",
+  "updated_at": "2026-12-09T13:22:27+0800",
   "version": 1
 }
