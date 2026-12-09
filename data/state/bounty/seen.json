@@ -19704,8 +19704,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Late Again: The One-Line Excuse-Off"
+    },
+    "make.fun:u-pad1221-the-funniest-lazy-one-liner-f1153ad7": {
+      "ts": 1796827946,
+      "at": "2026-12-09T22:52:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest Lazy One-Liner"
     }
   },
-  "updated_at": "2026-12-09T22:37:27+0800",
+  "updated_at": "2026-12-09T22:52:26+0800",
   "version": 1
 }
