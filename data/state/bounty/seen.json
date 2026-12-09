@@ -19088,8 +19088,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Most Optimistic CI Standup One-Liner"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261210-0000": {
+      "ts": 1796780245,
+      "at": "2026-12-09T09:37:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-09T09:22:26+0800",
+  "updated_at": "2026-12-09T09:37:25+0800",
   "version": 1
 }
