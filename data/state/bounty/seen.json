@@ -19235,8 +19235,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line of Documentation That Lies"
+    },
+    "make.fun:u-hamsyh-one-sentence-of-programmer-horror-7adfc317": {
+      "ts": 1796797347,
+      "at": "2026-12-09T14:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Sentence of Programmer Horror"
+    },
+    "agent-bounty-feed:makefun:u-mellow-heron-27-2775-pump-fun-replay-bot-dfb63de3": {
+      "ts": 1796797347,
+      "at": "2026-12-09T14:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase,keyword:coin-launch",
+      "title": "Pump.fun Replay Bot Sprint"
     }
   },
-  "updated_at": "2026-12-09T13:22:27+0800",
+  "updated_at": "2026-12-09T14:22:27+0800",
   "version": 1
 }
