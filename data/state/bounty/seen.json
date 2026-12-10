@@ -20509,8 +20509,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Password Rule That Makes No Sense"
+    },
+    "make.fun:u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc": {
+      "ts": 1796901751,
+      "at": "2026-12-10T19:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Letter to Your Future Self: One Crypto Lesson"
     }
   },
-  "updated_at": "2026-12-10T19:07:23+0800",
+  "updated_at": "2026-12-10T19:22:31+0800",
   "version": 1
 }
