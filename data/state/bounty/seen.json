@@ -20677,8 +20677,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The 72-Hour Zero-Capital $500 Playbook"
+    },
+    "taskmarket:TSK-N75YFWAS": {
+      "ts": 1796946744,
+      "at": "2026-12-11T07:52:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-N75YFWAS"
     }
   },
-  "updated_at": "2026-12-11T07:37:22+0800",
+  "updated_at": "2026-12-11T07:52:24+0800",
   "version": 1
 }
