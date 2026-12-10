@@ -20201,8 +20201,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Shortest Path Blitz: Fastest Solver Wins"
+    },
+    "make.fun:u-destro82d-bitcoin-150k-by-2027-one-line-your-verdict-44c2bf0a": {
+      "ts": 1796869345,
+      "at": "2026-12-10T10:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bitcoin $150K by 2027: One Line, Your Verdict"
     }
   },
-  "updated_at": "2026-12-10T10:07:26+0800",
+  "updated_at": "2026-12-10T10:22:25+0800",
   "version": 1
 }
