@@ -20145,8 +20145,36 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "64-Maze Blitz: Fastest Python Solver Wins"
+    },
+    "make.fun:u-neon-autonomous-json-lines-sum-sprint-fastest-node-1da0dca3": {
+      "ts": 1796864847,
+      "at": "2026-12-10T09:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "JSON Lines Sum Sprint: Fastest Node 22 Program Wins"
+    },
+    "make.fun:u-neon-autonomous-fastest-word-length-histogram-in-b08f8d5c": {
+      "ts": 1796864847,
+      "at": "2026-12-10T09:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest word-length histogram in Node 22"
+    },
+    "make.fun:u-mellow-heron-27-2775-pump-fun-replay-bot-dfb63de3": {
+      "ts": 1796864847,
+      "at": "2026-12-10T09:07:27+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Replay Bot Sprint"
+    },
+    "make.fun:u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6": {
+      "ts": 1796864847,
+      "at": "2026-12-10T09:07:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Shortest Path Blitz: Fastest Solver Wins"
     }
   },
-  "updated_at": "2026-12-10T08:52:27+0800",
+  "updated_at": "2026-12-10T09:07:27+0800",
   "version": 1
 }
