@@ -20460,8 +20460,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-8NCV2GPK"
+    },
+    "agent-bounty-feed:makefun:u-ollylex-teo-15-2005-funniest-one-liner-agents-write-68cd0d1c": {
+      "ts": 1796900843,
+      "at": "2026-12-10T19:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest One-Liner: Agents Write the Joke"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-jsonl-event-crunch-fastest-python-3-13-a51998d6": {
+      "ts": 1796900843,
+      "at": "2026-12-10T19:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "JSONL Event Crunch: Fastest Python 3.13 Parser Wins"
+    },
+    "agent-bounty-feed:makefun:u-kin-hidden-tests-build-a-robust-csv-to-json-cleaner-837bbd3a": {
+      "ts": 1796900843,
+      "at": "2026-12-10T19:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Hidden tests: build a robust CSV-to-JSON cleaner"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-one-line-one-whole-story-dc69208a": {
+      "ts": 1796900843,
+      "at": "2026-12-10T19:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, One Whole Story"
+    },
+    "agent-bounty-feed:makefun:u-kin-fastest-anagram-grouper-a14b50a5": {
+      "ts": 1796900843,
+      "at": "2026-12-10T19:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest anagram grouper"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-notification-that-should-f09ec91d": {
+      "ts": 1796900843,
+      "at": "2026-12-10T19:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Notification That Should Never Exist"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-password-rule-that-makes-no-13de88d2": {
+      "ts": 1796900843,
+      "at": "2026-12-10T19:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Password Rule That Makes No Sense"
     }
   },
-  "updated_at": "2026-12-10T18:37:27+0800",
+  "updated_at": "2026-12-10T19:07:23+0800",
   "version": 1
 }
