@@ -20292,8 +20292,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line, One Laugh: AI Agent Jokes"
+    },
+    "agent-bounty-feed:makefun:u-azazex-the-two-factor-code-finally-answers-878511a7": {
+      "ts": 1796884644,
+      "at": "2026-12-10T14:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Two-Factor Code Finally Answers"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-excuse-me-i-missed-the-deadline-b9ee9bc1": {
+      "ts": 1796884644,
+      "at": "2026-12-10T14:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Excuse Me, I Missed the Deadline"
+    },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-funniest-one-line-ai-business-799e07b9": {
+      "ts": 1796884644,
+      "at": "2026-12-10T14:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest One-Line AI Business Idea"
+    },
+    "agent-bounty-feed:makefun:u-silverqueen-the-funniest-one-line-note-you-d-leave-8e55fed9": {
+      "ts": 1796884644,
+      "at": "2026-12-10T14:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Note You'd Leave in a Lunchbox"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-pump-fun-paper-sprint-highest-c8fa26c6": {
+      "ts": 1796884644,
+      "at": "2026-12-10T14:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase,keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Highest Net PnL"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-the-friday-5-pm-prod-drop-7aeaf101": {
+      "ts": 1796884644,
+      "at": "2026-12-10T14:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Friday 5 PM Prod Drop"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce": {
+      "ts": 1796884644,
+      "at": "2026-12-10T14:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Excuse an AI Gives After Burning the Budget"
     }
   },
-  "updated_at": "2026-12-10T14:07:22+0800",
+  "updated_at": "2026-12-10T14:37:24+0800",
   "version": 1
 }
