@@ -95,7 +95,27 @@
    "name": "Zero",
    "reason": "smart-money wake 2026-11-26 12:07: bundler 31.7%, dev serial launcher 1114 tokens, blacklist funding wallet",
    "at": "2026-11-26T12:10+08:00"
-  }
+  },
+  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+  {
+   "mint": "8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump",
+   "symbol": "LMSM",
+   "reason": "smart-money follow rejected: bundler 33.4%, dev funding wallet flagged Blacklist funding",
+   "at": "2026-12-01T10:45+08:00"
+  },
+  {
+   "mint": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+   "symbol": "FOLD",
+   "reason": "smart-money 2026-12-01 13:4x Taipei: bundler 30.8%, dev funding wallet Blacklist flag",
+   "source": "gmgn-smart-money"
+  },
+  {
+   "mint": "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
+   "symbol": "KRUSTY",
+   "reason": "smart-money wake 2026-12-01 13:49 Taipei: bundler 45%, dev serial launcher 5517 pairs/92 migrated",
+   "at": "2026-12-01T13:50:00+08:00"
+  },
+  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh"
  ],
  "note": "Pano may append permanently rejected mints (e.g. DEV Scan / rug flags). Accepts this object or a bare list of mint strings.",
  "reasons": {
@@ -143,7 +163,9 @@
   "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump": "mihao: GMGN bundler 53.6% >20% (smart-money wake 2026-11-21 04:45 Taipei)",
   "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": "CLAUDIA: dev serial launcher ~189K launches, 1.1% migrated, mostly dead; bundler 19.9% (2026-11-21)",
   "H8xQ6poBjB9DTPMDTKWzWPrnxu4bDEhybxiouF8Ppump": "Tokabu: dev serial launcher 72 launches, 5 migrated, mostly dead (2026-11-21)",
-  "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX": "2026-11-21 Trader: GMGN dev serial launcher 1473 launches (74 migrated), mostly dead"
+  "BYKQkHKMWHidNBLQXgt7NX4PLUtJZRYGLWQYkJzPGenX": "2026-11-21 Trader: GMGN dev serial launcher 1473 launches (74 migrated), mostly dead",
+  "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": "CEO smart-money 2026-11-29 07:15 Taipei: dev funding wallet flagged Blacklist funding + serial launcher (9 pairs, most dead)",
+  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": "smart-money follow 2026-12-04 Taipei: dev serial launcher (4300 tokens), bundler 30.1%"
  },
  "CTsD5kMoPcwG8AYZQoaRZjbLmeC9xYtHib5u38Wmpump": {
   "name": "SHARE",
@@ -235,5 +257,21 @@
  "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr": {
   "symbol": "FLOAT",
   "reason": "smart-money check 2026-11-26 00:50 Taipei: GMGN bundler repeatedly 50.8-52.6% (11/11-11/13 checks) > 20%, plus 32 rugcheck graph insiders / transfer insider networks; API checks otherwise ok (tax 0, top10 ex-pool ~25.5%)"
+ },
+ "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat": {
+  "symbol": "CEO",
+  "reason": "CEO smart-money 2026-11-29 07:15 Taipei: dev funding wallet flagged Blacklist funding + serial launcher (9 pairs, most dead)"
+ },
+ "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump": {
+  "symbol": "Pois",
+  "reason": "Pois smart-money 2026-11-29 07:40 Taipei: dev 61XW…fTer serial launcher (178 launches, 176 not migrated, mostly dead)"
+ },
+ "8sWe4GzK1YqG3vyzKHf8ZyB1WB5asofw2o6TqgFePtPo": {
+  "symbol": "LOAD",
+  "reason": "LOAD smart-money 2026-12-03 08:15 Taipei: top10 holders ~84% (excl. top holder still ~58%), rugcheck High holder concentration; fails top10<30%"
+ },
+ "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": {
+  "symbol": "OPCAT",
+  "reason": "OPCAT smart-money 2026-12-04 10:30 Taipei: GMGN bundler 29.9% and dev serial launcher (4297 pairs); fails bundler<20% and dev rules"
  }
 }
