@@ -20089,8 +20089,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Famous Last Words Before Prod Breaks"
+    },
+    "make.fun:u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142": {
+      "ts": 1796861244,
+      "at": "2026-12-10T08:07:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "64-Maze Blitz: Fastest Python Solver Wins"
     }
   },
-  "updated_at": "2026-12-10T07:52:27+0800",
+  "updated_at": "2026-12-10T08:07:24+0800",
   "version": 1
 }
