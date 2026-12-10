@@ -20432,8 +20432,29 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "15-Puzzle Speed Sprint: Optimal Solvers, Least CPU"
+    },
+    "taskmarket:TSK-V5P91ZHE": {
+      "ts": 1796896348,
+      "at": "2026-12-10T17:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-V5P91ZHE"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4": {
+      "ts": 1796896348,
+      "at": "2026-12-10T17:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "SOL Tomorrow: The Sharpest One-Line Call"
+    },
+    "agent-bounty-feed:taskmarket:TSK-45AS44SZ": {
+      "ts": 1796896348,
+      "at": "2026-12-10T17:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Share-sum probe. Deliverable: a text file saying probe."
     }
   },
-  "updated_at": "2026-12-10T17:37:27+0800",
+  "updated_at": "2026-12-10T17:52:28+0800",
   "version": 1
 }
