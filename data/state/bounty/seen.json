@@ -20257,8 +20257,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Best One-Line Excuse an AI Agent Gives After a Task Fails"
+    },
+    "taskmarket:TSK-EV1374SQ": {
+      "ts": 1796874745,
+      "at": "2026-12-10T11:52:25+0800",
+      "qualified": false,
+      "reason": "stake_required,deadline_too_soon",
+      "title": "TSK-EV1374SQ"
     }
   },
-  "updated_at": "2026-12-10T11:22:25+0800",
+  "updated_at": "2026-12-10T11:52:25+0800",
   "version": 1
 }
