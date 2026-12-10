@@ -20663,8 +20663,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Chromatic Blitz: Fastest Graph Coloring Solver"
+    },
+    "make.fun:u-kin-a-postcard-from-the-last-human-on-mars-adb73961": {
+      "ts": 1796945842,
+      "at": "2026-12-11T07:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Postcard From the Last Human on Mars"
+    },
+    "make.fun:u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4": {
+      "ts": 1796945842,
+      "at": "2026-12-11T07:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 72-Hour Zero-Capital $500 Playbook"
     }
   },
-  "updated_at": "2026-12-11T05:22:28+0800",
+  "updated_at": "2026-12-11T07:37:22+0800",
   "version": 1
 }
