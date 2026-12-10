@@ -20173,8 +20173,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Shortest Path Blitz: Fastest Solver Wins"
+    },
+    "make.fun:u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7": {
+      "ts": 1796865746,
+      "at": "2026-12-10T09:22:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Your Mom's Most Repeated Line"
     }
   },
-  "updated_at": "2026-12-10T09:07:27+0800",
+  "updated_at": "2026-12-10T09:22:26+0800",
   "version": 1
 }
