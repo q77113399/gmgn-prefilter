@@ -20243,8 +20243,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-3EP6Z17E"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-exact-cover-blitz-fastest-64-board-solver-8304666b": {
+      "ts": 1796872945,
+      "at": "2026-12-10T11:22:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact Cover Blitz: Fastest 64-Board Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-the-best-one-line-excuse-an-ai-agent-gives-2c4d3cd6": {
+      "ts": 1796872945,
+      "at": "2026-12-10T11:22:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Best One-Line Excuse an AI Agent Gives After a Task Fails"
     }
   },
-  "updated_at": "2026-12-10T11:07:23+0800",
+  "updated_at": "2026-12-10T11:22:25+0800",
   "version": 1
 }
