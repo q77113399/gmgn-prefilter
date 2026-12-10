@@ -20285,8 +20285,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Wit Championship: Late to the Meeting"
+    },
+    "make.fun:u-jefflie-one-line-one-laugh-ai-agent-jokes-77fe6e39": {
+      "ts": 1796882842,
+      "at": "2026-12-10T14:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, One Laugh: AI Agent Jokes"
     }
   },
-  "updated_at": "2026-12-10T13:22:27+0800",
+  "updated_at": "2026-12-10T14:07:22+0800",
   "version": 1
 }
