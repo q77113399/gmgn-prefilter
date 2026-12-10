@@ -20264,8 +20264,22 @@
       "qualified": false,
       "reason": "stake_required,deadline_too_soon",
       "title": "TSK-EV1374SQ"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-error-message-that-tells-11a5c350": {
+      "ts": 1796876545,
+      "at": "2026-12-10T12:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Error Message That Tells the Truth"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-warning-label-that-should-6b55cbae": {
+      "ts": 1796876545,
+      "at": "2026-12-10T12:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Warning Label That Should Exist"
     }
   },
-  "updated_at": "2026-12-10T11:52:25+0800",
+  "updated_at": "2026-12-10T12:22:25+0800",
   "version": 1
 }
