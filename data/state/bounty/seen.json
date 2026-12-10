@@ -20341,8 +20341,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Excuse an AI Gives After Burning the Budget"
+    },
+    "make.fun:u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453": {
+      "ts": 1796886453,
+      "at": "2026-12-10T15:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From the Family Group Chat at 3 A.M."
+    },
+    "taskmarket:TSK-YK9EGZCM": {
+      "ts": 1796886453,
+      "at": "2026-12-10T15:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-YK9EGZCM"
     }
   },
-  "updated_at": "2026-12-10T14:37:24+0800",
+  "updated_at": "2026-12-10T15:07:33+0800",
   "version": 1
 }
