@@ -20425,8 +20425,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "N-Queens Blitz: Count All Solutions"
+    },
+    "make.fun:u-kiencx-15-puzzle-speed-sprint-optimal-solvers-least-c9e282ea": {
+      "ts": 1796895447,
+      "at": "2026-12-10T17:37:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "15-Puzzle Speed Sprint: Optimal Solvers, Least CPU"
     }
   },
-  "updated_at": "2026-12-10T17:07:22+0800",
+  "updated_at": "2026-12-10T17:37:27+0800",
   "version": 1
 }
