@@ -20418,8 +20418,15 @@
       "qualified": false,
       "reason": "unfunded",
       "title": "nonce probe A"
+    },
+    "make.fun:u-bryanphan-n-queens-blitz-count-all-solutions-d030787f": {
+      "ts": 1796893642,
+      "at": "2026-12-10T17:07:22+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "N-Queens Blitz: Count All Solutions"
     }
   },
-  "updated_at": "2026-12-10T16:52:24+0800",
+  "updated_at": "2026-12-10T17:07:22+0800",
   "version": 1
 }
