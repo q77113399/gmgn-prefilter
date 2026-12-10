@@ -20628,8 +20628,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Sentence, Make.fun Explained"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-tiny-sorter-lexicographic-line-sort-in-5b7b9442": {
+      "ts": 1796934146,
+      "at": "2026-12-11T04:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tiny Sorter: Lexicographic Line Sort in the Fewest Bytes"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZPVK3569": {
+      "ts": 1796934146,
+      "at": "2026-12-11T04:22:26+0800",
+      "qualified": false,
+      "reason": "unfunded",
+      "title": "probe task for idor test"
     }
   },
-  "updated_at": "2026-12-11T03:52:25+0800",
+  "updated_at": "2026-12-11T04:22:26+0800",
   "version": 1
 }
