@@ -20117,8 +20117,36 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "A Dog's One-Line Yelp Review"
+    },
+    "make.fun:u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01": {
+      "ts": 1796863947,
+      "at": "2026-12-10T08:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Famous Last Words Before Prod Breaks"
+    },
+    "make.fun:u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078": {
+      "ts": 1796863947,
+      "at": "2026-12-10T08:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Wi-Fi Password Punchline Sprint"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-the-alarm-clock-believed-it-f144d353": {
+      "ts": 1796863947,
+      "at": "2026-12-10T08:52:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Alarm Clock Believed It"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142": {
+      "ts": 1796863947,
+      "at": "2026-12-10T08:52:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "64-Maze Blitz: Fastest Python Solver Wins"
     }
   },
-  "updated_at": "2026-12-10T08:37:35+0800",
+  "updated_at": "2026-12-10T08:52:27+0800",
   "version": 1
 }
