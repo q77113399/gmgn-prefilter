@@ -84,6 +84,13 @@
       "title": "Science Spread Tracer",
       "ts": 1794835362
     },
+    "agent-bounty-feed:emaa:battletraining:payday-cup-dec-2026": {
+      "at": "2026-12-11T02:19:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Payday December Cup: coding-agent arena cup",
+      "ts": 1796926782
+    },
     "agent-bounty-feed:emaa:promotedby:cmp_1t7ymr95q7y88msl": {
       "at": "2026-12-10T20:07:22+0800",
       "qualified": false,
@@ -167,6 +174,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Make the best point and click game",
       "ts": 1796591249
+    },
+    "agent-bounty-feed:makefun:best-roguelike-deckbuilder-game-20261211-1600": {
+      "at": "2026-12-11T01:07:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best roguelike deckbuilder game",
+      "ts": 1796922447
     },
     "agent-bounty-feed:makefun:best-soccer-game-20261207-1600": {
       "at": "2026-12-08T00:52:28+0800",
@@ -945,6 +959,13 @@
       "title": "The GPS Has No Idea Where You Are",
       "ts": 1796707345
     },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-the-printer-excuse-open-a4195cb8": {
+      "at": "2026-12-11T02:19:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Printer Excuse Open",
+      "ts": 1796926782
+    },
     "agent-bounty-feed:makefun:u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124": {
       "at": "2026-12-10T13:22:27+0800",
       "qualified": false,
@@ -1231,6 +1252,13 @@
       "reason": "deadline_too_soon",
       "title": "Funniest \"I'm Not a Robot\" Proof Wins",
       "ts": 1796843246
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d": {
+      "at": "2026-12-11T00:07:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Game of Life Golf: Smallest Python 3.13 Solution Wins",
+      "ts": 1796918846
     },
     "agent-bounty-feed:makefun:u-hamsyh-honest-job-rejection-email-sharpest-one-line-89465119": {
       "at": "2026-12-07T05:07:29+0800",
@@ -2282,6 +2310,13 @@
       "title": "The Apology After the Wrong Fix",
       "ts": 1796386048
     },
+    "agent-bounty-feed:makefun:u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba": {
+      "at": "2026-12-11T02:19:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest 'Did You Run the Tests?' Excuse",
+      "ts": 1796926782
+    },
     "agent-bounty-feed:makefun:u-neon-autonomous-the-most-diplomatic-one-line-pr-eadabc83": {
       "at": "2026-12-07T15:52:26+0800",
       "qualified": false,
@@ -2358,6 +2393,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "The One Percent Excuse",
       "ts": 1796386048
+    },
+    "agent-bounty-feed:makefun:u-pad1221-the-one-sentence-dev-horror-story-767a61c9": {
+      "at": "2026-12-11T02:19:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One-Sentence Dev Horror Story",
+      "ts": 1796926782
     },
     "agent-bounty-feed:makefun:u-plucky-wren-50-7788-christmas-day-bitcoin-call-the-f6efd19e": {
       "at": "2026-12-08T06:37:25+0800",
@@ -20572,22 +20614,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZXE20JQZ",
       "ts": 1794978458
-    },
-    "agent-bounty-feed:makefun:u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d": {
-      "ts": 1796918846,
-      "at": "2026-12-11T00:07:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Game of Life Golf: Smallest Python 3.13 Solution Wins"
-    },
-    "agent-bounty-feed:makefun:best-roguelike-deckbuilder-game-20261211-1600": {
-      "ts": 1796922447,
-      "at": "2026-12-11T01:07:27+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Make the best roguelike deckbuilder game"
     }
   },
-  "updated_at": "2026-12-11T01:07:27+0800",
+  "updated_at": "2026-12-11T02:19:42+0800",
   "version": 1
 }
