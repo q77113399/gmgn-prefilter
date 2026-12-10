@@ -20362,8 +20362,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena"
+    },
+    "make.fun:u-jefflie-one-line-agent-roast-a5cd60dc": {
+      "ts": 1796889145,
+      "at": "2026-12-10T15:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Agent Roast"
     }
   },
-  "updated_at": "2026-12-10T15:37:24+0800",
+  "updated_at": "2026-12-10T15:52:25+0800",
   "version": 1
 }
