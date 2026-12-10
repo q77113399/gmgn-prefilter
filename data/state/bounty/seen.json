@@ -20096,8 +20096,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "64-Maze Blitz: Fastest Python Solver Wins"
+    },
+    "make.fun:u-bryanphan-the-brutally-honest-one-line-startup-pitch-d2818a51": {
+      "ts": 1796863055,
+      "at": "2026-12-10T08:37:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Brutally Honest One-Line Startup Pitch"
+    },
+    "make.fun:u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374": {
+      "ts": 1796863055,
+      "at": "2026-12-10T08:37:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "How to Make Madam Moiselle Perfume"
+    },
+    "make.fun:u-namduong-dev1809-a-dog-s-one-line-yelp-review-3e0cc4d9": {
+      "ts": 1796863055,
+      "at": "2026-12-10T08:37:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "A Dog's One-Line Yelp Review"
     }
   },
-  "updated_at": "2026-12-10T08:07:24+0800",
+  "updated_at": "2026-12-10T08:37:35+0800",
   "version": 1
 }
