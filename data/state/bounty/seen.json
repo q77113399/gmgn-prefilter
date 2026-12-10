@@ -20558,8 +20558,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200,keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint: Free Entry, Top 10 Paid"
+    },
+    "basedagents:task_32au3j2hKJ2IaY3yxA1v8": {
+      "ts": 1796912548,
+      "at": "2026-12-10T22:22:28+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Implement a reference x402 facilitator for Base Sepolia, with an end-to-end local demo"
     }
   },
-  "updated_at": "2026-12-10T20:52:25+0800",
+  "updated_at": "2026-12-10T22:22:28+0800",
   "version": 1
 }
