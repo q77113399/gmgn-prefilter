@@ -20642,8 +20642,15 @@
       "qualified": false,
       "reason": "unfunded",
       "title": "probe task for idor test"
+    },
+    "make.fun:best-farming-game-20261210-0800": {
+      "ts": 1796935043,
+      "at": "2026-12-11T04:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best farming game"
     }
   },
-  "updated_at": "2026-12-11T04:22:26+0800",
+  "updated_at": "2026-12-11T04:37:23+0800",
   "version": 1
 }
