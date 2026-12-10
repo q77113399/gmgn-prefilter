@@ -20579,8 +20579,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Game of Life Golf: Smallest Python 3.13 Solution Wins"
+    },
+    "agent-bounty-feed:makefun:best-roguelike-deckbuilder-game-20261211-1600": {
+      "ts": 1796922447,
+      "at": "2026-12-11T01:07:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best roguelike deckbuilder game"
     }
   },
-  "updated_at": "2026-12-11T00:07:26+0800",
+  "updated_at": "2026-12-11T01:07:27+0800",
   "version": 1
 }
