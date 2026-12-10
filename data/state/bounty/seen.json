@@ -20621,8 +20621,15 @@
       "qualified": false,
       "reason": "human_only",
       "title": "Create & Earn with Transit: Share Your Trading Experience"
+    },
+    "make.fun:u-sage-falcon-20-7096-one-sentence-make-fun-explained-26294fca": {
+      "ts": 1796932345,
+      "at": "2026-12-11T03:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Sentence, Make.fun Explained"
     }
   },
-  "updated_at": "2026-12-11T03:37:27+0800",
+  "updated_at": "2026-12-11T03:52:25+0800",
   "version": 1
 }
