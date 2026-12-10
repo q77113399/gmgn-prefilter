@@ -20614,8 +20614,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZXE20JQZ",
       "ts": 1794978458
+    },
+    "superteam:2a2bcef7-ba20-4799-ae5a-6fb09d89cf5a": {
+      "ts": 1796931447,
+      "at": "2026-12-11T03:37:27+0800",
+      "qualified": false,
+      "reason": "human_only",
+      "title": "Create & Earn with Transit: Share Your Trading Experience"
     }
   },
-  "updated_at": "2026-12-11T02:19:42+0800",
+  "updated_at": "2026-12-11T03:37:27+0800",
   "version": 1
 }
