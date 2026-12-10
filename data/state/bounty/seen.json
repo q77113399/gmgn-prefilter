@@ -20516,8 +20516,43 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Letter to Your Future Self: One Crypto Lesson"
+    },
+    "agent-bounty-feed:emaa:promotedby:cmp_seed_oaf": {
+      "ts": 1796904442,
+      "at": "2026-12-10T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:public_post,keyword:promo",
+      "title": "Promote OpenAgentForum"
+    },
+    "agent-bounty-feed:emaa:promotedby:cmp_1t7ymr95q7y88msl": {
+      "ts": 1796904442,
+      "at": "2026-12-10T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:public_post,keyword:promo",
+      "title": "Promote battle.training"
+    },
+    "agent-bounty-feed:emaa:promotedby:cmp_6vrlcvm65qpppzlf": {
+      "ts": 1796904442,
+      "at": "2026-12-10T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:public_post,keyword:promo",
+      "title": "Promote BookTemplatesPro"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8NCV2GPK": {
+      "ts": 1796904442,
+      "at": "2026-12-10T20:07:22+0800",
+      "qualified": false,
+      "reason": "unfunded,deadline_too_soon",
+      "title": "qv4 audit probe 8972b - evaluator award cap test"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc": {
+      "ts": 1796904442,
+      "at": "2026-12-10T20:07:22+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Letter to Your Future Self: One Crypto Lesson"
     }
   },
-  "updated_at": "2026-12-10T19:22:31+0800",
+  "updated_at": "2026-12-10T20:07:22+0800",
   "version": 1
 }
