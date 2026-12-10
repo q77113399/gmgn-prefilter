@@ -20180,8 +20180,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Your Mom's Most Repeated Line"
+    },
+    "agent-bounty-feed:makefun:u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50": {
+      "ts": 1796868446,
+      "at": "2026-12-10T10:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Four Words, One Room: The Line You Said Out Loud"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7": {
+      "ts": 1796868446,
+      "at": "2026-12-10T10:07:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Your Mom's Most Repeated Line"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6": {
+      "ts": 1796868446,
+      "at": "2026-12-10T10:07:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Shortest Path Blitz: Fastest Solver Wins"
     }
   },
-  "updated_at": "2026-12-10T09:22:26+0800",
+  "updated_at": "2026-12-10T10:07:26+0800",
   "version": 1
 }
