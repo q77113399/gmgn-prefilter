@@ -20376,8 +20376,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Truth Behind \"We're Like a Family Here\""
+    },
+    "make.fun:u-hamsyh-15-puzzle-speedrun-fastest-optimal-solver-77b754af": {
+      "ts": 1796890945,
+      "at": "2026-12-10T16:22:25+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "15-Puzzle Speedrun: Fastest Optimal Solver Wins"
+    },
+    "taskmarket:TSK-45AS44SZ": {
+      "ts": 1796890945,
+      "at": "2026-12-10T16:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-45AS44SZ"
     }
   },
-  "updated_at": "2026-12-10T16:07:23+0800",
+  "updated_at": "2026-12-10T16:22:25+0800",
   "version": 1
 }
