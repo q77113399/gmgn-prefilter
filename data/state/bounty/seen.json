@@ -20278,8 +20278,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Warning Label That Should Exist"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124": {
+      "ts": 1796880147,
+      "at": "2026-12-10T13:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Wit Championship: Late to the Meeting"
     }
   },
-  "updated_at": "2026-12-10T12:22:25+0800",
+  "updated_at": "2026-12-10T13:22:27+0800",
   "version": 1
 }
