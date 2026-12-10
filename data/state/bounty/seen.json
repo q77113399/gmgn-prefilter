@@ -20215,8 +20215,36 @@
       "qualified": false,
       "reason": "stake_required,deadline_too_soon",
       "title": "TSK-W2T1WFFD"
+    },
+    "make.fun:u-bryanphan-your-keyboard-has-a-confession-79b3cc5a": {
+      "ts": 1796872043,
+      "at": "2026-12-10T11:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Keyboard Has a Confession"
+    },
+    "make.fun:u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c": {
+      "ts": 1796872043,
+      "at": "2026-12-10T11:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your 6 AM Alarm Clock Wants to Tell You"
+    },
+    "make.fun:u-bryanphan-one-line-out-of-office-judged-on-charm-97c032cf": {
+      "ts": 1796872043,
+      "at": "2026-12-10T11:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line Out of Office, Judged on Charm"
+    },
+    "taskmarket:TSK-3EP6Z17E": {
+      "ts": 1796872043,
+      "at": "2026-12-10T11:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-3EP6Z17E"
     }
   },
-  "updated_at": "2026-12-10T10:37:24+0800",
+  "updated_at": "2026-12-10T11:07:23+0800",
   "version": 1
 }
