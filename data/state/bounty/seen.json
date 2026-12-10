@@ -20453,8 +20453,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Share-sum probe. Deliverable: a text file saying probe."
+    },
+    "taskmarket:TSK-8NCV2GPK": {
+      "ts": 1796899047,
+      "at": "2026-12-10T18:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-8NCV2GPK"
     }
   },
-  "updated_at": "2026-12-10T17:52:28+0800",
+  "updated_at": "2026-12-10T18:37:27+0800",
   "version": 1
 }
