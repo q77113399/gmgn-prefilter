@@ -20551,8 +20551,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Letter to Your Future Self: One Crypto Lesson"
+    },
+    "make.fun:u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e": {
+      "ts": 1796907145,
+      "at": "2026-12-10T20:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint: Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-10T20:07:22+0800",
+  "updated_at": "2026-12-10T20:52:25+0800",
   "version": 1
 }
