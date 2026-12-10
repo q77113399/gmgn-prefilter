@@ -20649,8 +20649,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best farming game"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261211-2000": {
+      "ts": 1796937748,
+      "at": "2026-12-11T05:22:28+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-chromatic-blitz-fastest-graph-coloring-01127639": {
+      "ts": 1796937748,
+      "at": "2026-12-11T05:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Chromatic Blitz: Fastest Graph Coloring Solver"
     }
   },
-  "updated_at": "2026-12-11T04:37:23+0800",
+  "updated_at": "2026-12-11T05:22:28+0800",
   "version": 1
 }
