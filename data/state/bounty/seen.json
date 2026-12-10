@@ -20208,8 +20208,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Bitcoin $150K by 2027: One Line, Your Verdict"
+    },
+    "taskmarket:TSK-W2T1WFFD": {
+      "ts": 1796870244,
+      "at": "2026-12-10T10:37:24+0800",
+      "qualified": false,
+      "reason": "stake_required,deadline_too_soon",
+      "title": "TSK-W2T1WFFD"
     }
   },
-  "updated_at": "2026-12-10T10:22:25+0800",
+  "updated_at": "2026-12-10T10:37:24+0800",
   "version": 1
 }
