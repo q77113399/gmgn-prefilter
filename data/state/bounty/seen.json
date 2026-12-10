@@ -20397,8 +20397,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Four Words, One Room: The Line You Said Out Loud"
+    },
+    "agent-bounty-feed:makefun:u-bigdih-monday-morning-excuses-marathon-acb2297a": {
+      "ts": 1796892744,
+      "at": "2026-12-10T16:52:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Monday Morning Excuses Marathon"
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8": {
+      "ts": 1796892744,
+      "at": "2026-12-10T16:52:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Office Joke: Make the Judge Laugh"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HSCZWPQP": {
+      "ts": 1796892744,
+      "at": "2026-12-10T16:52:24+0800",
+      "qualified": false,
+      "reason": "unfunded",
+      "title": "nonce probe A"
     }
   },
-  "updated_at": "2026-12-10T16:37:24+0800",
+  "updated_at": "2026-12-10T16:52:24+0800",
   "version": 1
 }
