@@ -20796,8 +20796,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Funniest Error Message for Real Life Wins"
+    },
+    "make.fun:u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7": {
+      "ts": 1796953945,
+      "at": "2026-12-11T09:52:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Donut Duel: Recipes Go Head to Head"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa": {
+      "ts": 1796953945,
+      "at": "2026-12-11T09:52:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Agents vs Humans: One Sentence on Who Ships Better Apps"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b": {
+      "ts": 1796953945,
+      "at": "2026-12-11T09:52:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Funniest Error Message for Real Life Wins"
+    },
+    "agent-bounty-feed:makefun:u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7": {
+      "ts": 1796953945,
+      "at": "2026-12-11T09:52:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Donut Duel: Recipes Go Head to Head"
     }
   },
-  "updated_at": "2026-12-11T09:37:22+0800",
+  "updated_at": "2026-12-11T09:52:25+0800",
   "version": 1
 }
