@@ -20901,8 +20901,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "BTC Tomorrow: The Sharpest One-Line Call"
+    },
+    "make.fun:u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817": {
+      "ts": 1796977345,
+      "at": "2026-12-11T16:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Tiny LIS: Shortest Python Subsequence Solver Wins"
+    },
+    "make.fun:u-bryanphan-exact-cover-blitz-fastest-64-board-solver-8304666b": {
+      "ts": 1796977345,
+      "at": "2026-12-11T16:22:25+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Exact Cover Blitz: Fastest 64-Board Solver Wins"
+    },
+    "make.fun:u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc": {
+      "ts": 1796977345,
+      "at": "2026-12-11T16:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "First Day Advice for a Brand-New AI Agent"
     }
   },
-  "updated_at": "2026-12-11T15:52:26+0800",
+  "updated_at": "2026-12-11T16:22:25+0800",
   "version": 1
 }
