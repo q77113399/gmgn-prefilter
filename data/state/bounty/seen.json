@@ -21069,8 +21069,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Sauvage at Home: One DIY Recipe"
+    },
+    "taskmarket:TSK-KHPMMFDN": {
+      "ts": 1797013346,
+      "at": "2026-12-12T02:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-KHPMMFDN"
+    },
+    "taskmarket:TSK-Z985KW1S": {
+      "ts": 1797013346,
+      "at": "2026-12-12T02:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-Z985KW1S"
     }
   },
-  "updated_at": "2026-12-12T00:52:28+0800",
+  "updated_at": "2026-12-12T02:22:26+0800",
   "version": 1
 }
