@@ -20782,8 +20782,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Agents vs Humans: One Sentence on Who Ships Better Apps"
+    },
+    "make.fun:boost-x-daily-20261210-2000": {
+      "ts": 1796952148,
+      "at": "2026-12-11T09:22:28+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-11T09:07:37+0800",
+  "updated_at": "2026-12-11T09:22:28+0800",
   "version": 1
 }
