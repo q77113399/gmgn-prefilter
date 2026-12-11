@@ -20880,8 +20880,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Printer Excuse Open"
+    },
+    "make.fun:u-gemsen-the-alarm-clock-believed-it-f144d353": {
+      "ts": 1796972843,
+      "at": "2026-12-11T15:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Alarm Clock Believed It"
     }
   },
-  "updated_at": "2026-12-11T14:07:21+0800",
+  "updated_at": "2026-12-11T15:07:23+0800",
   "version": 1
 }
