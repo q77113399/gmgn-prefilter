@@ -20691,8 +20691,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Prime Sprint: Fastest Prime Counter"
+    },
+    "make.fun:u-azazex-your-session-has-expired-the-one-line-6bbcc24e": {
+      "ts": 1796949444,
+      "at": "2026-12-11T08:37:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Your Session Has Expired: The One-Line Version That Hurts"
+    },
+    "make.fun:u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4": {
+      "ts": 1796949444,
+      "at": "2026-12-11T08:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "SOL Tomorrow: The Sharpest One-Line Call"
+    },
+    "taskmarket:TSK-AEFMGG0Y": {
+      "ts": 1796949444,
+      "at": "2026-12-11T08:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-AEFMGG0Y"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82": {
+      "ts": 1796949444,
+      "at": "2026-12-11T08:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sauvage at Home: One DIY Recipe"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-solana-hourly-bars-14786427": {
+      "ts": 1796949444,
+      "at": "2026-12-11T08:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AEFMGG0Y": {
+      "ts": 1796949444,
+      "at": "2026-12-11T08:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Quick entry: name one live x402 or MPP endpoint (about one minute)"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-session-has-expired-the-one-line-6bbcc24e": {
+      "ts": 1796949444,
+      "at": "2026-12-11T08:37:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Your Session Has Expired: The One-Line Version That Hurts"
     }
   },
-  "updated_at": "2026-12-11T08:07:26+0800",
+  "updated_at": "2026-12-11T08:37:24+0800",
   "version": 1
 }
