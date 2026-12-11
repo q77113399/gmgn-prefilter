@@ -21041,8 +21041,29 @@
       "qualified": false,
       "reason": "unfunded",
       "title": "replay probe 1"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e": {
+      "ts": 1797007048,
+      "at": "2026-12-12T00:37:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line: The Moon's Review of Earth"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3": {
+      "ts": 1797007048,
+      "at": "2026-12-12T00:37:28+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-line-the-moon-s-review-of-f0bbf32e": {
+      "ts": 1797007048,
+      "at": "2026-12-12T00:37:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line: The Moon's Review of Earth"
     }
   },
-  "updated_at": "2026-12-11T21:22:27+0800",
+  "updated_at": "2026-12-12T00:37:28+0800",
   "version": 1
 }
