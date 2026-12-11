@@ -20789,8 +20789,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b": {
+      "ts": 1796953042,
+      "at": "2026-12-11T09:37:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Funniest Error Message for Real Life Wins"
     }
   },
-  "updated_at": "2026-12-11T09:22:28+0800",
+  "updated_at": "2026-12-11T09:37:22+0800",
   "version": 1
 }
