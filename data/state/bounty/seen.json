@@ -20922,8 +20922,64 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "First Day Advice for a Brand-New AI Agent"
+    },
+    "make.fun:u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The 3 A.M. Refactor Commit Message, in One Line"
+    },
+    "make.fun:u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line for 2027: Bitcoin and AI"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-monday-morning-roast-the-one-liner-c2a342d5": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Monday Morning Roast: The One-Liner Bounty"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-first-day-advice-for-a-brand-new-ai-agent-1b1d1cdc": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "First Day Advice for a Brand-New AI Agent"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "BTC Tomorrow: The Sharpest One-Line Call"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-tiny-lis-shortest-python-subsequence-d1ead817": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Tiny LIS: Shortest Python Subsequence Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The 3 A.M. Refactor Commit Message, in One Line"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0": {
+      "ts": 1796978245,
+      "at": "2026-12-11T16:37:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line for 2027: Bitcoin and AI"
     }
   },
-  "updated_at": "2026-12-11T16:22:25+0800",
+  "updated_at": "2026-12-11T16:37:25+0800",
   "version": 1
 }
