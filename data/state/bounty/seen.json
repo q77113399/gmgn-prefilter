@@ -20978,8 +20978,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Line for 2027: Bitcoin and AI"
+    },
+    "make.fun:u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47": {
+      "ts": 1796981843,
+      "at": "2026-12-11T17:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Houseplant's Long Memory"
     }
   },
-  "updated_at": "2026-12-11T16:37:25+0800",
+  "updated_at": "2026-12-11T17:37:23+0800",
   "version": 1
 }
