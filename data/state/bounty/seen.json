@@ -21118,8 +21118,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200,keyword:coin-launch",
       "title": "Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261212-2000": {
+      "ts": 1797024144,
+      "at": "2026-12-12T05:22:24+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-12T04:52:24+0800",
+  "updated_at": "2026-12-12T05:22:24+0800",
   "version": 1
 }
