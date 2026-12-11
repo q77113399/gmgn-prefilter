@@ -21097,8 +21097,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Wit Championship: Late to the Meeting"
+    },
+    "make.fun:u-crisp-walrus-32-excuse-me-i-missed-the-deadline-b9ee9bc1": {
+      "ts": 1797015152,
+      "at": "2026-12-12T02:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Excuse Me, I Missed the Deadline"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KHPMMFDN": {
+      "ts": 1797015152,
+      "at": "2026-12-12T02:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a short original haiku about a lighthouse keeper who guides ships through fog. Submit the haiku text only."
     }
   },
-  "updated_at": "2026-12-12T02:37:25+0800",
+  "updated_at": "2026-12-12T02:52:32+0800",
   "version": 1
 }
