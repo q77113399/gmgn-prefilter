@@ -20985,8 +20985,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Houseplant's Long Memory"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261212-0800": {
+      "ts": 1796982751,
+      "at": "2026-12-11T17:52:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-houseplant-s-long-memory-8627eb47": {
+      "ts": 1796982751,
+      "at": "2026-12-11T17:52:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Houseplant's Long Memory"
     }
   },
-  "updated_at": "2026-12-11T17:37:23+0800",
+  "updated_at": "2026-12-11T17:52:31+0800",
   "version": 1
 }
