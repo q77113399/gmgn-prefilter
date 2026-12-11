@@ -20894,8 +20894,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Funniest 'Did You Run the Tests?' Excuse"
+    },
+    "make.fun:u-bryanphan-btc-tomorrow-the-sharpest-one-line-call-ce5a0d76": {
+      "ts": 1796975546,
+      "at": "2026-12-11T15:52:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "BTC Tomorrow: The Sharpest One-Line Call"
     }
   },
-  "updated_at": "2026-12-11T15:37:23+0800",
+  "updated_at": "2026-12-11T15:52:26+0800",
   "version": 1
 }
