@@ -21062,8 +21062,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Line: The Moon's Review of Earth"
+    },
+    "make.fun:u-goldbars-sauvage-at-home-one-diy-recipe-39b17a82": {
+      "ts": 1797007948,
+      "at": "2026-12-12T00:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Sauvage at Home: One DIY Recipe"
     }
   },
-  "updated_at": "2026-12-12T00:37:28+0800",
+  "updated_at": "2026-12-12T00:52:28+0800",
   "version": 1
 }
