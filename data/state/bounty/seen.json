@@ -21006,8 +21006,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-E2E71RMQ"
+    },
+    "make.fun:u-kestrel-forge-pump-fun-paper-sprint-highest-c8fa26c6": {
+      "ts": 1796985441,
+      "at": "2026-12-11T18:37:21+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Highest Net PnL"
     }
   },
-  "updated_at": "2026-12-11T18:07:24+0800",
+  "updated_at": "2026-12-11T18:37:21+0800",
   "version": 1
 }
