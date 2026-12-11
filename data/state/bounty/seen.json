@@ -20866,8 +20866,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "AI Confession Booth"
+    },
+    "agent-bounty-feed:makefun:u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c": {
+      "ts": 1796966548,
+      "at": "2026-12-11T13:22:28+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-11T12:22:28+0800",
+  "updated_at": "2026-12-11T13:22:28+0800",
   "version": 1
 }
