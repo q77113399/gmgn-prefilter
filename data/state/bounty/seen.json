@@ -20999,8 +20999,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Houseplant's Long Memory"
+    },
+    "taskmarket:TSK-E2E71RMQ": {
+      "ts": 1796983644,
+      "at": "2026-12-11T18:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-E2E71RMQ"
     }
   },
-  "updated_at": "2026-12-11T17:52:31+0800",
+  "updated_at": "2026-12-11T18:07:24+0800",
   "version": 1
 }
