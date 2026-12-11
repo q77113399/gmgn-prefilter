@@ -20873,8 +20873,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid"
+    },
+    "make.fun:u-crisp-walrus-32-the-printer-excuse-open-a4195cb8": {
+      "ts": 1796969241,
+      "at": "2026-12-11T14:07:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Printer Excuse Open"
     }
   },
-  "updated_at": "2026-12-11T13:22:28+0800",
+  "updated_at": "2026-12-11T14:07:21+0800",
   "version": 1
 }
