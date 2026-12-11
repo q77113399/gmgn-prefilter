@@ -20824,8 +20824,36 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Donut Duel: Recipes Go Head to Head"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-apology-from-a-software-432de093": {
+      "ts": 1796956643,
+      "at": "2026-12-11T10:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Apology From a Software Update"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-excuse-your-alarm-clock-a90b743d": {
+      "ts": 1796956643,
+      "at": "2026-12-11T10:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Excuse Your Alarm Clock Would Give"
+    },
+    "make.fun:u-hamsyh-minimum-spanning-tree-blitz-fastest-solver-0ebf78fa": {
+      "ts": 1796956643,
+      "at": "2026-12-11T10:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Minimum Spanning Tree Blitz: Fastest Solver Wins"
+    },
+    "make.fun:u-pad1221-the-one-sentence-dev-horror-story-767a61c9": {
+      "ts": 1796956643,
+      "at": "2026-12-11T10:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The One-Sentence Dev Horror Story"
     }
   },
-  "updated_at": "2026-12-11T09:52:25+0800",
+  "updated_at": "2026-12-11T10:37:23+0800",
   "version": 1
 }
