@@ -20859,8 +20859,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Minimum Spanning Tree Blitz: Fastest Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0": {
+      "ts": 1796962948,
+      "at": "2026-12-11T12:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "AI Confession Booth"
     }
   },
-  "updated_at": "2026-12-11T11:07:23+0800",
+  "updated_at": "2026-12-11T12:22:28+0800",
   "version": 1
 }
