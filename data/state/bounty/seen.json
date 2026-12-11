@@ -20887,8 +20887,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Alarm Clock Believed It"
+    },
+    "make.fun:u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba": {
+      "ts": 1796974643,
+      "at": "2026-12-11T15:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest 'Did You Run the Tests?' Excuse"
     }
   },
-  "updated_at": "2026-12-11T15:07:23+0800",
+  "updated_at": "2026-12-11T15:37:23+0800",
   "version": 1
 }
