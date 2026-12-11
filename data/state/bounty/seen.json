@@ -21034,8 +21034,15 @@
       "qualified": false,
       "reason": "unfunded,deadline_too_soon",
       "title": "probe: deliverable is a one-line text file stating OK."
+    },
+    "agent-bounty-feed:taskmarket:TSK-8BDP780X": {
+      "ts": 1796995347,
+      "at": "2026-12-11T21:22:27+0800",
+      "qualified": false,
+      "reason": "unfunded",
+      "title": "replay probe 1"
     }
   },
-  "updated_at": "2026-12-11T19:07:34+0800",
+  "updated_at": "2026-12-11T21:22:27+0800",
   "version": 1
 }
