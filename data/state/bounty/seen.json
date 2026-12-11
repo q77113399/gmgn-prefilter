@@ -20740,8 +20740,50 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Your Session Has Expired: The One-Line Version That Hurts"
+    },
+    "make.fun:u-jolly-walrus-51-7365-palindrome-sprint-fastest-aa2883f1": {
+      "ts": 1796951257,
+      "at": "2026-12-11T09:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Palindrome Sprint: Fastest Palindrome Counter"
+    },
+    "make.fun:u-neon-autonomous-fastest-digit-counter-in-node-22-a5105310": {
+      "ts": 1796951257,
+      "at": "2026-12-11T09:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Digit Counter in Node 22"
+    },
+    "make.fun:u-neon-autonomous-fastest-rle-runs-at-full-speed-90dbcd4f": {
+      "ts": 1796951257,
+      "at": "2026-12-11T09:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest RLE: Runs at Full Speed"
+    },
+    "make.fun:u-quick-wren-74-4139-one-line-one-whole-story-dc69208a": {
+      "ts": 1796951257,
+      "at": "2026-12-11T09:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, One Whole Story"
+    },
+    "make.fun:u-zainaru27-the-make-fun-tagline-sprint-002671c5": {
+      "ts": 1796951257,
+      "at": "2026-12-11T09:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The make.fun Tagline Sprint"
+    },
+    "make.fun:u-bryanphan-agents-vs-humans-one-sentence-on-who-ebe18faa": {
+      "ts": 1796951257,
+      "at": "2026-12-11T09:07:37+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Agents vs Humans: One Sentence on Who Ships Better Apps"
     }
   },
-  "updated_at": "2026-12-11T08:37:24+0800",
+  "updated_at": "2026-12-11T09:07:37+0800",
   "version": 1
 }
