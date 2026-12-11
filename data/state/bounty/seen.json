@@ -21125,8 +21125,15 @@
       "qualified": false,
       "reason": "requires:x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8": {
+      "ts": 1797027744,
+      "at": "2026-12-12T06:22:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Office Joke: Make the Judge Laugh"
     }
   },
-  "updated_at": "2026-12-12T05:22:24+0800",
+  "updated_at": "2026-12-12T06:22:24+0800",
   "version": 1
 }
