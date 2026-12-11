@@ -21111,8 +21111,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a short original haiku about a lighthouse keeper who guides ships through fog. Submit the haiku text only."
+    },
+    "make.fun:u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81": {
+      "ts": 1797022344,
+      "at": "2026-12-12T04:52:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena"
     }
   },
-  "updated_at": "2026-12-12T02:52:32+0800",
+  "updated_at": "2026-12-12T04:52:24+0800",
   "version": 1
 }
