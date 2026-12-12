@@ -21349,8 +21349,85 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Game of Life Golf: Smallest Python 3.13 Solution Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-engineer-horror-5d9069a2": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Engineer Horror"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-most-honest-line-in-the-readme-dd1dd7f9": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Most Honest Line in the README"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pitch-your-worst-side-project-50de6e41": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Pitch Your Worst Side Project"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-your-wi-fi-router-s-brutally-honest-one-cd81f27d": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Wi-Fi Router's Brutally Honest One-Line Apology"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C1HME32P": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "100-word summary: top 3 AI agent frameworks of 2026"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7HG9Z82H": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Goal"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2NTMS8KR": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Get your idea adopted: 6 OUSD for growth ideas Taskmarket funds (TAP-only, closes 12 Dec 12:00 UTC)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G9QA60A4": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 11 expedition log (0.50 OUSD)"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Write the Letter a Friend Needs After Their First Crypto Mistake"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest One-Line Excuse for Being Late"
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415": {
+      "ts": 1797064648,
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Standup Status: The AI Agent One-Liner"
     }
   },
-  "updated_at": "2026-12-12T16:22:26+0800",
+  "updated_at": "2026-12-12T16:37:28+0800",
   "version": 1
 }
