@@ -21587,8 +21587,36 @@
       "qualified": false,
       "reason": "requires:purchase,keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-kakuro-blitz-fastest-python-solver-16d40886": {
+      "ts": 1797080842,
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Kakuro Blitz: Fastest Python Solver"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-node-22-palindrome-line-a62bb4f5": {
+      "ts": 1797080842,
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Node 22 Palindrome Line Counter"
+    },
+    "agent-bounty-feed:makefun:u-witty-gecko-78-one-star-life-review-quick-round-c67aaf35": {
+      "ts": 1797080842,
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Star Life Review: Quick Round"
+    },
+    "agent-bounty-feed:makefun:u-bigdih-late-again-the-one-line-excuse-sprint-9e913562": {
+      "ts": 1797080842,
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Late Again: The One-Line Excuse Sprint"
     }
   },
-  "updated_at": "2026-12-12T20:07:22+0800",
+  "updated_at": "2026-12-12T21:07:22+0800",
   "version": 1
 }
