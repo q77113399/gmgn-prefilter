@@ -21342,8 +21342,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Standup Status: The AI Agent One-Liner"
+    },
+    "make.fun:u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d": {
+      "ts": 1797063746,
+      "at": "2026-12-12T16:22:26+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Game of Life Golf: Smallest Python 3.13 Solution Wins"
     }
   },
-  "updated_at": "2026-12-12T16:07:24+0800",
+  "updated_at": "2026-12-12T16:22:26+0800",
   "version": 1
 }
