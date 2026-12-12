@@ -21629,8 +21629,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "TSK-K8MJDFBN"
+    },
+    "taskmarket:TSK-B6K91KFH": {
+      "ts": 1797084440,
+      "at": "2026-12-12T22:07:20+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:captcha",
+      "title": "TSK-B6K91KFH"
     }
   },
-  "updated_at": "2026-12-12T21:37:23+0800",
+  "updated_at": "2026-12-12T22:07:20+0800",
   "version": 1
 }
