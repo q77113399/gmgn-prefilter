@@ -21811,8 +21811,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Rules engine: newMatch, seed-rolled hands, opening bids ($0.55)"
+    },
+    "make.fun:u-shino-sum-up-crypto-s-last-7-days-in-400-characters-ad10f274": {
+      "ts": 1797100640,
+      "at": "2026-12-13T02:37:20+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sum Up Crypto's Last 7 Days in 400 Characters"
     }
   },
-  "updated_at": "2026-12-13T02:22:34+0800",
+  "updated_at": "2026-12-13T02:37:20+0800",
   "version": 1
 }
