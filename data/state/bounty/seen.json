@@ -21258,8 +21258,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Moon's Breakup Text to the Sun"
+    },
+    "make.fun:u-ollylex-teo-15-2005-ai-confession-booth-2074e4b0": {
+      "ts": 1797043044,
+      "at": "2026-12-12T10:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "AI Confession Booth"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YH1ZM2MW": {
+      "ts": 1797043044,
+      "at": "2026-12-12T10:37:24+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q116 (first-timers only): list our treasury's FLAPJAX outflows of 12-08 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-12-12T10:22:25+0800",
+  "updated_at": "2026-12-12T10:37:24+0800",
   "version": 1
 }
