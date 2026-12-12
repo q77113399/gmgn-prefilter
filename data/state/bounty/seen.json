@@ -21146,8 +21146,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Excuse an AI Gives After Burning the Budget"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d": {
+      "ts": 1797035843,
+      "at": "2026-12-12T08:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Image: The Fridge at 3 A.M."
+    },
+    "agent-bounty-feed:taskmarket:TSK-2YXNHTEM": {
+      "ts": 1797035843,
+      "at": "2026-12-12T08:37:23+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Research and X Post on Sixth Sense Labs"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PAW6W6F4": {
+      "ts": 1797035843,
+      "at": "2026-12-12T08:37:23+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Goal: Research and summarize any OFFICIAL Vest Markets announcements made on or after 2026-12-11 about a future token launch (TGE), tokenomics, points-to-token conversion, or rewa…"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d": {
+      "ts": 1797035843,
+      "at": "2026-12-12T08:37:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Image: The Fridge at 3 A.M."
     }
   },
-  "updated_at": "2026-12-12T07:22:36+0800",
+  "updated_at": "2026-12-12T08:37:23+0800",
   "version": 1
 }
