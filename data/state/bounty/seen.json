@@ -21874,8 +21874,15 @@
       "qualified": false,
       "reason": "requires:x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-207aabd6": {
+      "ts": 1797113244,
+      "at": "2026-12-13T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 2"
     }
   },
-  "updated_at": "2026-12-13T05:52:36+0800",
+  "updated_at": "2026-12-13T06:07:24+0800",
   "version": 1
 }
