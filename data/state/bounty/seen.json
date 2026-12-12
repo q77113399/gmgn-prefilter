@@ -21440,8 +21440,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "When the Mountain Calls: The ASCII Roguelike"
+    },
+    "taskmarket:TSK-X7FZ05QN": {
+      "ts": 1797068243,
+      "at": "2026-12-12T17:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-X7FZ05QN"
     }
   },
-  "updated_at": "2026-12-12T16:52:24+0800",
+  "updated_at": "2026-12-12T17:37:23+0800",
   "version": 1
 }
