@@ -21818,8 +21818,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Sum Up Crypto's Last 7 Days in 400 Characters"
+    },
+    "make.fun:u-jefflie-the-best-one-line-excuse-an-ai-agent-gives-2c4d3cd6": {
+      "ts": 1797104252,
+      "at": "2026-12-13T03:37:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Best One-Line Excuse an AI Agent Gives After a Task Fails"
     }
   },
-  "updated_at": "2026-12-13T02:37:20+0800",
+  "updated_at": "2026-12-13T03:37:32+0800",
   "version": 1
 }
