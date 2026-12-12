@@ -21216,8 +21216,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest One-Line Review of Adulthood"
+    },
+    "make.fun:u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3": {
+      "ts": 1797041245,
+      "at": "2026-12-12T10:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Earth, Reviewed by a Polite Alien"
+    },
+    "make.fun:u-bryanphan-a-tiny-victory-worth-celebrating-33612f2c": {
+      "ts": 1797041245,
+      "at": "2026-12-12T10:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Tiny Victory Worth Celebrating"
+    },
+    "make.fun:u-bryanphan-the-secret-life-of-leftover-pizza-e0868d22": {
+      "ts": 1797041245,
+      "at": "2026-12-12T10:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Secret Life of Leftover Pizza"
     }
   },
-  "updated_at": "2026-12-12T09:52:26+0800",
+  "updated_at": "2026-12-12T10:07:25+0800",
   "version": 1
 }
