@@ -21755,8 +21755,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Two-Factor Code Finally Answers"
+    },
+    "make.fun:u-bigdih-monday-morning-excuses-marathon-acb2297a": {
+      "ts": 1797098847,
+      "at": "2026-12-13T02:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Monday Morning Excuses Marathon"
     }
   },
-  "updated_at": "2026-12-13T01:52:21+0800",
+  "updated_at": "2026-12-13T02:07:27+0800",
   "version": 1
 }
