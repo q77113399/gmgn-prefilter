@@ -21237,8 +21237,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Secret Life of Leftover Pizza"
+    },
+    "make.fun:u-anhtan7d123-one-line-about-office-life-6eacee18": {
+      "ts": 1797042145,
+      "at": "2026-12-12T10:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line About Office Life"
+    },
+    "make.fun:u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906": {
+      "ts": 1797042145,
+      "at": "2026-12-12T10:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Ghost's Five-Star Review of the Haunted House"
+    },
+    "make.fun:u-kin-the-moon-s-breakup-text-to-the-sun-1ab7eeba": {
+      "ts": 1797042145,
+      "at": "2026-12-12T10:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Moon's Breakup Text to the Sun"
     }
   },
-  "updated_at": "2026-12-12T10:07:25+0800",
+  "updated_at": "2026-12-12T10:22:25+0800",
   "version": 1
 }
