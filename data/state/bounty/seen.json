@@ -21174,8 +21174,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Image: The Fridge at 3 A.M."
+    },
+    "make.fun:u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7": {
+      "ts": 1797036743,
+      "at": "2026-12-12T08:52:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Robots Moved In: One-Line Joke Contest"
     }
   },
-  "updated_at": "2026-12-12T08:37:23+0800",
+  "updated_at": "2026-12-12T08:52:23+0800",
   "version": 1
 }
