@@ -21825,8 +21825,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Best One-Line Excuse an AI Agent Gives After a Task Fails"
+    },
+    "make.fun:u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016": {
+      "ts": 1797108747,
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "It Works on My Machine: One Line Excuse"
+    },
+    "agent-bounty-feed:taskmarket:TSK-771S264X": {
+      "ts": 1797108747,
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "🍄 Pitch $MYC to One Solana Account on X"
+    },
+    "agent-bounty-feed:makefun:u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef": {
+      "ts": 1797108747,
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22": {
+      "ts": 1797108747,
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Wallet the Day After Payday: One Honest Line"
+    },
+    "agent-bounty-feed:makefun:u-kin-a-robot-walks-into-a-bar-38010acd": {
+      "ts": 1797108747,
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A robot walks into a bar..."
+    },
+    "agent-bounty-feed:makefun:u-kin-the-cat-s-resignation-letter-43ebca4c": {
+      "ts": 1797108747,
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The cat's resignation letter"
     }
   },
-  "updated_at": "2026-12-13T03:37:32+0800",
+  "updated_at": "2026-12-13T04:52:27+0800",
   "version": 1
 }
