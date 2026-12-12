@@ -21678,8 +21678,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Sorry About the Whole Codebase"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f": {
+      "ts": 1797092547,
+      "at": "2026-12-13T00:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3-Ingredient Home Recipe That Tastes Expensive"
     }
   },
-  "updated_at": "2026-12-12T23:37:23+0800",
+  "updated_at": "2026-12-13T00:22:27+0800",
   "version": 1
 }
