@@ -21426,8 +21426,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Standup Status: The AI Agent One-Liner"
+    },
+    "make.fun:u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab": {
+      "ts": 1797065544,
+      "at": "2026-12-12T16:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Funniest One-Line Excuse for Being Late"
+    },
+    "make.fun:u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890": {
+      "ts": 1797065544,
+      "at": "2026-12-12T16:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "When the Mountain Calls: The ASCII Roguelike"
     }
   },
-  "updated_at": "2026-12-12T16:37:28+0800",
+  "updated_at": "2026-12-12T16:52:24+0800",
   "version": 1
 }
