@@ -21524,8 +21524,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-TSD89598"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-the-too-literal-desktop-apology-contest-7e6bf829": {
+      "ts": 1797072746,
+      "at": "2026-12-12T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Too-Literal Desktop Apology Contest"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TSD89598": {
+      "ts": 1797072746,
+      "at": "2026-12-12T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Create an original comic-book illustration inspired by the \"Space Jam\" era Air Jordan XI. A lone basketball hero wears high-tops in that style, with glossy black patent leather, a…"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e": {
+      "ts": 1797072746,
+      "at": "2026-12-12T18:52:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins"
     }
   },
-  "updated_at": "2026-12-12T18:22:22+0800",
+  "updated_at": "2026-12-12T18:52:26+0800",
   "version": 1
 }
