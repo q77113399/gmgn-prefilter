@@ -21209,8 +21209,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Robots Moved In: One-Line Joke Contest"
+    },
+    "make.fun:u-adzinsyariif-the-funniest-one-line-review-of-3f39aa43": {
+      "ts": 1797040346,
+      "at": "2026-12-12T09:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Review of Adulthood"
     }
   },
-  "updated_at": "2026-12-12T09:37:23+0800",
+  "updated_at": "2026-12-12T09:52:26+0800",
   "version": 1
 }
