@@ -21895,8 +21895,15 @@
       "qualified": false,
       "reason": "submissions>=200,keyword:coin-launch",
       "title": "Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid"
+    },
+    "make.fun:u-bryanphan-restart-required-to-update-the-honest-one-38780de7": {
+      "ts": 1797119552,
+      "at": "2026-12-13T07:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Restart Required to Update: The Honest One-Line Popup"
     }
   },
-  "updated_at": "2026-12-13T07:07:27+0800",
+  "updated_at": "2026-12-13T07:52:32+0800",
   "version": 1
 }
