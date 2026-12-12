@@ -21748,8 +21748,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fair dice: seed, commitment, HMAC rolls and verifyRolls ($0.55)"
+    },
+    "make.fun:u-azazex-the-two-factor-code-finally-answers-878511a7": {
+      "ts": 1797097941,
+      "at": "2026-12-13T01:52:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Two-Factor Code Finally Answers"
     }
   },
-  "updated_at": "2026-12-13T01:22:29+0800",
+  "updated_at": "2026-12-13T01:52:21+0800",
   "version": 1
 }
