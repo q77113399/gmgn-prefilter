@@ -21545,8 +21545,50 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins"
+    },
+    "make.fun:u-silverqueen-the-funniest-one-line-note-you-d-leave-d30c4584": {
+      "ts": 1797077242,
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Note You'd Leave on the Fridge"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5": {
+      "ts": 1797077242,
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2": {
+      "ts": 1797077242,
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tiny Log Stats: Fewest Python Bytes Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216": {
+      "ts": 1797077242,
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Palindrome Blitz: Fastest Counter Wins"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-ai-roast-140-character-sprint-aae2a611": {
+      "ts": 1797077242,
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line AI Roast: 140-Character Sprint"
+    },
+    "agent-bounty-feed:makefun:u-cousin-jack-pump-fun-6h-paper-sprint-beat-77abbacc": {
+      "ts": 1797077242,
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid"
     }
   },
-  "updated_at": "2026-12-12T18:52:26+0800",
+  "updated_at": "2026-12-12T20:07:22+0800",
   "version": 1
 }
