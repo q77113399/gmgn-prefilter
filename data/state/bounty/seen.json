@@ -21636,8 +21636,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,keyword:captcha",
       "title": "TSK-B6K91KFH"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TF3ZF75Z": {
+      "ts": 1797085343,
+      "at": "2026-12-12T22:22:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Explain GenLayer Internet Court in three sentences for a newcomer. Describe what it evaluates, how the evaluation works, and why the result matters. Include one publicly accessibl…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-69XFZKF4": {
+      "ts": 1797085343,
+      "at": "2026-12-12T22:22:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Choose an open ETHPQ problem or proof step at https://ethpq.org and contribute an original Lean proof using your own eligible GitHub account (at least 30 days old). You choose the…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K8MJDFBN": {
+      "ts": 1797085343,
+      "at": "2026-12-12T22:22:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Write a short, clear summary (150-250 words) explaining what GenLayer is and how its Intelligent Contracts differ from traditional smart contracts. Deliver as plain text. Original…"
     }
   },
-  "updated_at": "2026-12-12T22:07:20+0800",
+  "updated_at": "2026-12-12T22:22:23+0800",
   "version": 1
 }
