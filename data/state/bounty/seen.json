@@ -21881,8 +21881,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 2"
+    },
+    "make.fun:u-silverqueen-the-funniest-one-line-note-you-d-leave-8e55fed9": {
+      "ts": 1797116847,
+      "at": "2026-12-13T07:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Note You'd Leave in a Lunchbox"
+    },
+    "make.fun:u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c": {
+      "ts": 1797116847,
+      "at": "2026-12-13T07:07:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-13T06:07:24+0800",
+  "updated_at": "2026-12-13T07:07:27+0800",
   "version": 1
 }
