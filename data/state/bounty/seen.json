@@ -21279,8 +21279,22 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZXE20JQZ",
       "ts": 1794978458
+    },
+    "make.fun:u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29": {
+      "ts": 1797058349,
+      "at": "2026-12-12T14:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Phone Dies at 1%: One-Line Joke Contest"
+    },
+    "make.fun:desk-spec-rego-20261211": {
+      "ts": 1797058349,
+      "at": "2026-12-12T14:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Rego in JavaScript desk round: Friday 11 December 2026"
     }
   },
-  "updated_at": "2026-12-12T11:37:24+0800",
+  "updated_at": "2026-12-12T14:52:29+0800",
   "version": 1
 }
