@@ -21503,8 +21503,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Funniest One-Line Excuse for Being Late"
+    },
+    "make.fun:u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e": {
+      "ts": 1797070942,
+      "at": "2026-12-12T18:22:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins"
+    },
+    "make.fun:best-roguelike-deckbuilder-game-20261211-1600": {
+      "ts": 1797070942,
+      "at": "2026-12-12T18:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best roguelike deckbuilder game"
+    },
+    "taskmarket:TSK-TSD89598": {
+      "ts": 1797070942,
+      "at": "2026-12-12T18:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-TSD89598"
     }
   },
-  "updated_at": "2026-12-12T17:52:26+0800",
+  "updated_at": "2026-12-12T18:22:22+0800",
   "version": 1
 }
