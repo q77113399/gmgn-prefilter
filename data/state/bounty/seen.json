@@ -21762,8 +21762,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Monday Morning Excuses Marathon"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-restart-required-to-update-the-honest-one-38780de7": {
+      "ts": 1797099754,
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Restart Required to Update: The Honest One-Line Popup"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658": {
+      "ts": 1797099754,
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Thing Your Laptop Said Before Dying"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde": {
+      "ts": 1797099754,
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Dog's One-Line Yelp Review of Living With You"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb": {
+      "ts": 1797099754,
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest Loading Screen Tip for Real Life Wins"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27": {
+      "ts": 1797099754,
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Instant Noodles' One-Line Yelp Review of Your Life Choices"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-meeting-that-should-have-0321b9a5": {
+      "ts": 1797099754,
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Meeting That Should Have Been an Email"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QXFVQGGP": {
+      "ts": 1797099754,
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Rules engine: newMatch, seed-rolled hands, opening bids ($0.55)"
     }
   },
-  "updated_at": "2026-12-13T02:07:27+0800",
+  "updated_at": "2026-12-13T02:22:34+0800",
   "version": 1
 }
