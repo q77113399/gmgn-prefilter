@@ -21181,8 +21181,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Robots Moved In: One-Line Joke Contest"
+    },
+    "make.fun:u-neon-autonomous-fastest-longest-line-counter-in-43f5fd25": {
+      "ts": 1797037642,
+      "at": "2026-12-12T09:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Longest-Line Counter in Node 22"
+    },
+    "make.fun:u-neon-autonomous-vowel-counter-sprint-fastest-node-c2ed2faa": {
+      "ts": 1797037642,
+      "at": "2026-12-12T09:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Vowel Counter Sprint: Fastest Node 22 Code Wins"
     }
   },
-  "updated_at": "2026-12-12T08:52:23+0800",
+  "updated_at": "2026-12-12T09:07:22+0800",
   "version": 1
 }
