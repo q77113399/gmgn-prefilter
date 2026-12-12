@@ -21615,8 +21615,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Late Again: The One-Line Excuse Sprint"
+    },
+    "make.fun:boost-x-daily-20261211-2000": {
+      "ts": 1797082643,
+      "at": "2026-12-12T21:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "taskmarket:TSK-K8MJDFBN": {
+      "ts": 1797082643,
+      "at": "2026-12-12T21:37:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-K8MJDFBN"
     }
   },
-  "updated_at": "2026-12-12T21:07:22+0800",
+  "updated_at": "2026-12-12T21:37:23+0800",
   "version": 1
 }
