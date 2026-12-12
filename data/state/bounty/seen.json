@@ -21685,8 +21685,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The 3-Ingredient Home Recipe That Tastes Expensive"
+    },
+    "make.fun:u-kestrel-forge-solana-hourly-bars-14786427": {
+      "ts": 1797094347,
+      "at": "2026-12-13T00:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
     }
   },
-  "updated_at": "2026-12-13T00:22:27+0800",
+  "updated_at": "2026-12-13T00:52:27+0800",
   "version": 1
 }
