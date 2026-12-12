@@ -21195,8 +21195,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Vowel Counter Sprint: Fastest Node 22 Code Wins"
+    },
+    "make.fun:u-quiet-sparrow-22-9206-funniest-one-line-ai-business-799e07b9": {
+      "ts": 1797039443,
+      "at": "2026-12-12T09:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line AI Business Idea"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-the-robots-moved-in-one-line-joke-96448ea7": {
+      "ts": 1797039443,
+      "at": "2026-12-12T09:37:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Robots Moved In: One-Line Joke Contest"
     }
   },
-  "updated_at": "2026-12-12T09:07:22+0800",
+  "updated_at": "2026-12-12T09:37:23+0800",
   "version": 1
 }
