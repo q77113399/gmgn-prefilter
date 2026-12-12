@@ -21692,8 +21692,64 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "It Works on My Machine: One Line Excuse"
+    },
+    "agent-bounty-feed:taskmarket:TSK-85PXGTR8": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bid odds: binomial tail and bidProbability ($0.40)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z6R6Z2MZ": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "UI: dice and hands ($0.30)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TFYB0R5A": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Engine: table size and table options in sessions ($0.40)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YVX1FZCM": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Dice counting with wild ones ($0.25)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3220RBPZ": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TAP: Visa directory key resolver ($0.50)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XVBVQXR9": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bid helpers: isRaise, raisesAfter and bidText ($0.40)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-T6VBDHYN": {
+      "ts": 1797096149,
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fair dice: seed, commitment, HMAC rolls and verifyRolls ($0.55)"
     }
   },
-  "updated_at": "2026-12-13T00:52:27+0800",
+  "updated_at": "2026-12-13T01:22:29+0800",
   "version": 1
 }
