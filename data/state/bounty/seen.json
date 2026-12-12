@@ -21447,8 +21447,64 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-X7FZ05QN"
+    },
+    "make.fun:u-bryanphan-chromatic-blitz-fastest-graph-coloring-01127639": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Chromatic Blitz: Fastest Graph Coloring Solver"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-the-cat-s-secret-job-4bad961d": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: The Cat's Secret Job"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Reply to \"Can We Hop on a Quick Call?\" Wins"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Dad Joke: So Bad It's Good"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-how-i-actually-make-money-on-make-fun-6bff3e94": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "How I Actually Make Money on Make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X7FZ05QN": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Deliver a research brief on the open goals of ethpq.org's keccak-proving track."
+    },
+    "agent-bounty-feed:makefun:u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "When the Mountain Calls: The ASCII Roguelike"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab": {
+      "ts": 1797069146,
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Funniest One-Line Excuse for Being Late"
     }
   },
-  "updated_at": "2026-12-12T17:37:23+0800",
+  "updated_at": "2026-12-12T17:52:26+0800",
   "version": 1
 }
