@@ -21657,8 +21657,22 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:promo",
       "title": "Write a short, clear summary (150-250 words) explaining what GenLayer is and how its Intelligent Contracts differ from traditional smart contracts. Deliver as plain text. Original…"
+    },
+    "make.fun:u-kiencx-explain-the-90-percent-drop-to-mom-6cb172d0": {
+      "ts": 1797088942,
+      "at": "2026-12-12T23:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Explain the 90 Percent Drop to Mom"
+    },
+    "agent-bounty-feed:taskmarket:TSK-B6K91KFH": {
+      "ts": 1797088942,
+      "at": "2026-12-12T23:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find 5 currently working testnet faucets for Sepolia, Base Sepolia, and Arbitrum Sepolia"
     }
   },
-  "updated_at": "2026-12-12T22:22:23+0800",
+  "updated_at": "2026-12-12T23:22:22+0800",
   "version": 1
 }
