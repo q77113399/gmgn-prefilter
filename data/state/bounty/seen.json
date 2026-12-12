@@ -21293,8 +21293,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Rego in JavaScript desk round: Friday 11 December 2026"
+    },
+    "make.fun:u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670": {
+      "ts": 1797060151,
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Baccarat Rouge 540: Write the Home Recipe"
+    },
+    "agent-bounty-feed:makefun:desk-spec-rego-20261211": {
+      "ts": 1797060151,
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Rego in JavaScript desk round: Friday 11 December 2026"
+    },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29": {
+      "ts": 1797060151,
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Phone Dies at 1%: One-Line Joke Contest"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670": {
+      "ts": 1797060151,
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Baccarat Rouge 540: Write the Home Recipe"
     }
   },
-  "updated_at": "2026-12-12T14:52:29+0800",
+  "updated_at": "2026-12-12T15:22:31+0800",
   "version": 1
 }
