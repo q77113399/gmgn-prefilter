@@ -22119,8 +22119,85 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping"
+    },
+    "make.fun:u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest Loading Screen Tip for Real Life Wins"
+    },
+    "make.fun:u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Instant Noodles' One-Line Yelp Review of Your Life Choices"
+    },
+    "make.fun:u-bryanphan-one-sentence-engineer-horror-5d9069a2": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Sentence Engineer Horror"
+    },
+    "make.fun:u-bryanphan-the-most-honest-line-in-the-readme-dd1dd7f9": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Honest Line in the README"
+    },
+    "make.fun:u-bryanphan-pitch-your-worst-side-project-50de6e41": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pitch Your Worst Side Project"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-one-line-pr-comment-everyone-remembers-ba3f2ed8": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One-Line PR Comment Everyone Remembers"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-one-line-for-the-best-perfume-in-b10f74fe": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line for the Best Perfume in the World"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P0BQJJQS": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q118 (first-timers only): list our treasury's FLAPJAX outflows of 12-09 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8C0DC60X": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 12 expedition log (0.50 OUSD)"
+    },
+    "agent-bounty-feed:makefun:best-roguelike-deckbuilder-game-20261212-1600": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best roguelike deckbuilder game"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261213-0000": {
+      "ts": 1797151041,
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-13T16:22:27+0800",
+  "updated_at": "2026-12-13T16:37:21+0800",
   "version": 1
 }
