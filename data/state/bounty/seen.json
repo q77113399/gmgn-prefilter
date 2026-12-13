@@ -21916,8 +21916,36 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658": {
+      "ts": 1797124948,
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Thing Your Laptop Said Before Dying"
+    },
+    "make.fun:u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f": {
+      "ts": 1797124948,
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 3-Ingredient Home Recipe That Tastes Expensive"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261214-0000": {
+      "ts": 1797124948,
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-most-convincing-fake-standup-update-one-3de4ff56": {
+      "ts": 1797124948,
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Most Convincing Fake Standup Update (One Line)"
     }
   },
-  "updated_at": "2026-12-13T09:07:23+0800",
+  "updated_at": "2026-12-13T09:22:28+0800",
   "version": 1
 }
