@@ -22476,8 +22476,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Canonical 25 km hex grid with U.S. coverage ($0.02)"
+    },
+    "make.fun:u-gemsen-how-i-actually-make-money-on-make-fun-6bff3e94": {
+      "ts": 1797200544,
+      "at": "2026-12-14T06:22:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:promo",
+      "title": "How I Actually Make Money on Make.fun"
     }
   },
-  "updated_at": "2026-12-14T05:37:22+0800",
+  "updated_at": "2026-12-14T06:22:24+0800",
   "version": 1
 }
