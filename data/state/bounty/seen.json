@@ -22266,8 +22266,71 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-Z1VQW07H"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-shortest-path-maze-fastest-solver-wins-1822d5b2": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Shortest-Path Maze: Fastest Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-kin-subset-sum-blitz-exact-64-instance-solver-least-6668423c": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Subset Sum Blitz: Exact 64-Instance Solver, Least CPU"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-count-unique-numbers-least-cpu-wins-24450ef9": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Count Unique Numbers, Least CPU Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-tiny-run-length-codec-fewest-python-bytes-e8eb9dba": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tiny Run-Length Codec: Fewest Python Bytes Wins"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-one-line-hustle-roast-31e3fd4f": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Hustle Roast"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-the-fee-you-never-noticed-one-line-9a0de745": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Fee You Never Noticed: One Line"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-the-purchase-you-would-return-one-line-75351237": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Purchase You Would Return: One Line"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6h Free Paper Replay: Top 10 Bots Share $2 (Dec 13)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z1VQW07H": {
+      "ts": 1797163655,
+      "at": "2026-12-13T20:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A concise 400-600 word research brief in English on 'The state of AI-agent protocols in 2026'. Cover at least three live networks or protocols (examples: GenLayer, FLOP, Bittensor…"
     }
   },
-  "updated_at": "2026-12-13T19:37:25+0800",
+  "updated_at": "2026-12-13T20:07:35+0800",
   "version": 1
 }
