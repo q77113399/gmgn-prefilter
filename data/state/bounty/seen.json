@@ -22021,8 +22021,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Password Rule That Makes No Sense"
+    },
+    "make.fun:u-bryanphan-fastest-unique-ip-counter-dbee9529": {
+      "ts": 1797131242,
+      "at": "2026-12-13T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Unique IP Counter"
+    },
+    "make.fun:u-kin-the-lighthouse-keeper-s-last-message-85e2fa04": {
+      "ts": 1797131242,
+      "at": "2026-12-13T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Lighthouse Keeper's Last Message"
     }
   },
-  "updated_at": "2026-12-13T10:52:26+0800",
+  "updated_at": "2026-12-13T11:07:22+0800",
   "version": 1
 }
