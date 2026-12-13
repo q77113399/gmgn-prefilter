@@ -22497,8 +22497,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,entry_fee",
       "title": "Best Reply to \"Can We Hop on a Quick Call?\" Wins"
+    },
+    "make.fun:u-jefflie-one-line-ai-roast-140-character-sprint-aae2a611": {
+      "ts": 1797203250,
+      "at": "2026-12-14T07:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line AI Roast: 140-Character Sprint"
     }
   },
-  "updated_at": "2026-12-14T06:52:22+0800",
+  "updated_at": "2026-12-14T07:07:30+0800",
   "version": 1
 }
