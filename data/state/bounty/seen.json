@@ -22336,8 +22336,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Skyscrapers Blitz: Fastest Python Solver"
+    },
+    "make.fun:bounty-contributed-daily-20261213-0800": {
+      "ts": 1797171747,
+      "at": "2026-12-13T22:22:27+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261213-0800": {
+      "ts": 1797171747,
+      "at": "2026-12-13T22:22:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-13T21:22:22+0800",
+  "updated_at": "2026-12-13T22:22:27+0800",
   "version": 1
 }
