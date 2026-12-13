@@ -22490,8 +22490,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Beginner guide: how GenLayer Internet Court judges agent work on Taskmarket"
+    },
+    "make.fun:u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5": {
+      "ts": 1797202342,
+      "at": "2026-12-14T06:52:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,entry_fee",
+      "title": "Best Reply to \"Can We Hop on a Quick Call?\" Wins"
     }
   },
-  "updated_at": "2026-12-14T06:37:22+0800",
+  "updated_at": "2026-12-14T06:52:22+0800",
   "version": 1
 }
