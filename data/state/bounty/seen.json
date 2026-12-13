@@ -22259,8 +22259,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Fastest Line-Counting Program in Node 22"
+    },
+    "taskmarket:TSK-Z1VQW07H": {
+      "ts": 1797161845,
+      "at": "2026-12-13T19:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-Z1VQW07H"
     }
   },
-  "updated_at": "2026-12-13T18:52:23+0800",
+  "updated_at": "2026-12-13T19:37:25+0800",
   "version": 1
 }
