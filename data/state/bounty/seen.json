@@ -22378,8 +22378,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a 150-250 word English explainer on why Ethereum needs post-quantum signatures and what hash-based signatures change."
+    },
+    "make.fun:u-jolly-walrus-51-7365-word-frequency-sprint-fastest-fb303fae": {
+      "ts": 1797181644,
+      "at": "2026-12-14T01:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Word Frequency Sprint: Fastest Word Counter"
     }
   },
-  "updated_at": "2026-12-14T00:52:27+0800",
+  "updated_at": "2026-12-14T01:07:24+0800",
   "version": 1
 }
