@@ -22350,8 +22350,15 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-one-line-ride-the-funniest-crypto-b4a59415": {
+      "ts": 1797176241,
+      "at": "2026-12-13T23:37:21+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Ride: The Funniest Crypto Rollercoaster Joke"
     }
   },
-  "updated_at": "2026-12-13T22:22:27+0800",
+  "updated_at": "2026-12-13T23:37:21+0800",
   "version": 1
 }
