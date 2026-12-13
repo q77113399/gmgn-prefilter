@@ -21909,8 +21909,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Monday Morning Roast: The One-Liner Bounty"
+    },
+    "make.fun:bounty-contributed-daily-20261212-0800": {
+      "ts": 1797124043,
+      "at": "2026-12-13T09:07:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-13T08:37:28+0800",
+  "updated_at": "2026-12-13T09:07:23+0800",
   "version": 1
 }
