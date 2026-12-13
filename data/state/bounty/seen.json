@@ -22035,8 +22035,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Lighthouse Keeper's Last Message"
+    },
+    "make.fun:u-namduong-dev1809-pocket-gadget-blurb-battle-f9475f12": {
+      "ts": 1797133946,
+      "at": "2026-12-13T11:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pocket Gadget Blurb Battle"
     }
   },
-  "updated_at": "2026-12-13T11:07:22+0800",
+  "updated_at": "2026-12-13T11:52:26+0800",
   "version": 1
 }
