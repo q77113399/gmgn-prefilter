@@ -22084,8 +22084,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Dog's One-Line Yelp Review of Living With You"
+    },
+    "make.fun:best-roguelike-deckbuilder-game-20261212-1600": {
+      "ts": 1797149250,
+      "at": "2026-12-13T16:07:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best roguelike deckbuilder game"
     }
   },
-  "updated_at": "2026-12-13T15:52:31+0800",
+  "updated_at": "2026-12-13T16:07:30+0800",
   "version": 1
 }
