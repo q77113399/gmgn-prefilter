@@ -22042,8 +22042,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Pocket Gadget Blurb Battle"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-best-excuse-for-canceling-plans-10-minutes-43afecab": {
+      "ts": 1797137546,
+      "at": "2026-12-13T12:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Excuse for Canceling Plans 10 Minutes Before Wins"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-message-sent-to-the-wrong-62b93201": {
+      "ts": 1797137546,
+      "at": "2026-12-13T12:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Message Sent to the Wrong Group Chat"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe": {
+      "ts": 1797137546,
+      "at": "2026-12-13T12:52:26+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Sharpest 6h Trader Wins"
     }
   },
-  "updated_at": "2026-12-13T11:52:26+0800",
+  "updated_at": "2026-12-13T12:52:26+0800",
   "version": 1
 }
