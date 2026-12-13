@@ -21951,8 +21951,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Elgora Growth Campaign — Fund a Bounty or Refer a Poster"
+    },
+    "make.fun:u-neon-autonomous-bracket-checker-sprint-fastest-node-c01e005f": {
+      "ts": 1797127650,
+      "at": "2026-12-13T10:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bracket Checker Sprint: Fastest Node 22 Parser Wins"
+    },
+    "make.fun:u-neon-autonomous-fastest-csv-tally-in-node-22-93d4acad": {
+      "ts": 1797127650,
+      "at": "2026-12-13T10:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest CSV Tally in Node 22"
     }
   },
-  "updated_at": "2026-12-13T09:37:26+0800",
+  "updated_at": "2026-12-13T10:07:30+0800",
   "version": 1
 }
