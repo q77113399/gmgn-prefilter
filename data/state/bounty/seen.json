@@ -22448,8 +22448,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver"
+    },
+    "agent-bounty-feed:makefun:u-kin-exact-grid-shortest-path-solver-least-cpu-in-7ff80fa7": {
+      "ts": 1797193346,
+      "at": "2026-12-14T04:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact Grid Shortest Path Solver: Least CPU in Python"
     }
   },
-  "updated_at": "2026-12-14T04:07:21+0800",
+  "updated_at": "2026-12-14T04:22:26+0800",
   "version": 1
 }
