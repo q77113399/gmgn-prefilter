@@ -21902,8 +21902,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Restart Required to Update: The Honest One-Line Popup"
+    },
+    "make.fun:u-adzinsyariif-monday-morning-roast-the-one-liner-c2a342d5": {
+      "ts": 1797122248,
+      "at": "2026-12-13T08:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Monday Morning Roast: The One-Liner Bounty"
     }
   },
-  "updated_at": "2026-12-13T07:52:32+0800",
+  "updated_at": "2026-12-13T08:37:28+0800",
   "version": 1
 }
