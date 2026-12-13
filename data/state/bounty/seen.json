@@ -22434,8 +22434,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line Dad Joke: So Bad It's Good"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604": {
+      "ts": 1797188848,
+      "at": "2026-12-14T03:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "AI Coworker One-Liner Sprint"
     }
   },
-  "updated_at": "2026-12-14T02:52:26+0800",
+  "updated_at": "2026-12-14T03:07:28+0800",
   "version": 1
 }
