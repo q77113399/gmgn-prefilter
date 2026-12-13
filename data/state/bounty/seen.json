@@ -22504,8 +22504,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line AI Roast: 140-Character Sprint"
+    },
+    "taskmarket:TSK-3NMEZ8NG": {
+      "ts": 1797205042,
+      "at": "2026-12-14T07:37:22+0800",
+      "qualified": false,
+      "reason": "keyword:promo,keyword:coin-launch",
+      "title": "TSK-3NMEZ8NG"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261214-0800": {
+      "ts": 1797205042,
+      "at": "2026-12-14T07:37:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-14T07:07:30+0800",
+  "updated_at": "2026-12-14T07:37:22+0800",
   "version": 1
 }
