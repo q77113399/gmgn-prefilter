@@ -22427,8 +22427,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World"
+    },
+    "make.fun:u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34": {
+      "ts": 1797187946,
+      "at": "2026-12-14T02:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Dad Joke: So Bad It's Good"
     }
   },
-  "updated_at": "2026-12-14T02:07:23+0800",
+  "updated_at": "2026-12-14T02:52:26+0800",
   "version": 1
 }
