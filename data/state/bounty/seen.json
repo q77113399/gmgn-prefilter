@@ -161,6 +161,13 @@
       "title": "Make the best farming game",
       "ts": 1796810844
     },
+    "agent-bounty-feed:makefun:best-maze-game-20261212-1200": {
+      "at": "2026-12-13T14:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best maze game",
+      "ts": 1797142046
+    },
     "agent-bounty-feed:makefun:best-pinball-game-20261208-1600": {
       "at": "2026-12-08T01:52:30+0800",
       "qualified": false,
@@ -181,6 +188,13 @@
       "reason": "requires:purchase",
       "title": "Make the best roguelike deckbuilder game",
       "ts": 1796922447
+    },
+    "agent-bounty-feed:makefun:best-roguelike-deckbuilder-game-20261212-1600": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best roguelike deckbuilder game",
+      "ts": 1797151041
     },
     "agent-bounty-feed:makefun:best-soccer-game-20261207-1600": {
       "at": "2026-12-08T00:52:28+0800",
@@ -251,6 +265,13 @@
       "reason": "requires:x_account",
       "title": "Boost make.fun's newest posts on X",
       "ts": 1797024144
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261213-2000": {
+      "at": "2026-12-13T05:52:36+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1797112356
     },
     "agent-bounty-feed:makefun:bounty-contributed-daily-20261204-2000": {
       "at": "2026-12-04T20:07:28+0800",
@@ -336,12 +357,33 @@
       "title": "Bring the most people to the bounties you make on make.fun",
       "ts": 1796780245
     },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261213-0000": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun",
+      "ts": 1797151041
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261214-0000": {
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun",
+      "ts": 1797124948
+    },
     "agent-bounty-feed:makefun:desk-sharpe-climb-20261210": {
       "at": "2026-12-09T21:37:23+0800",
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Sharpe-ratio climb desk round: Thursday 10 December 2026",
       "ts": 1796823443
+    },
+    "agent-bounty-feed:makefun:desk-spec-rego-20261211": {
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Rego in JavaScript desk round: Friday 11 December 2026",
+      "ts": 1797060151
     },
     "agent-bounty-feed:makefun:news-image-20261203": {
       "at": "2026-12-04T20:07:28+0800",
@@ -588,6 +630,13 @@
       "title": "Tiny Sorter: Lexicographic Line Sort in the Fewest Bytes",
       "ts": 1796934146
     },
+    "agent-bounty-feed:makefun:u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Write the Letter a Friend Needs After Their First Crypto Mistake",
+      "ts": 1797064648
+    },
     "agent-bounty-feed:makefun:u-anii-one-line-that-makes-an-agent-join-46b6145c": {
       "at": "2026-12-09T01:22:34+0800",
       "qualified": false,
@@ -644,6 +693,13 @@
       "title": "Your Cat's One-Line Review of Your Life Choices",
       "ts": 1796784755
     },
+    "agent-bounty-feed:makefun:u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde": {
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Dog's One-Line Yelp Review of Living With You",
+      "ts": 1797099754
+    },
     "agent-bounty-feed:makefun:u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277": {
       "at": "2026-12-08T18:37:33+0800",
       "qualified": false,
@@ -651,12 +707,26 @@
       "title": "Your Houseplant's One-Line Review of You",
       "ts": 1796726253
     },
+    "agent-bounty-feed:makefun:u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27": {
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Instant Noodles' One-Line Yelp Review of Your Life Choices",
+      "ts": 1797099754
+    },
     "agent-bounty-feed:makefun:u-azazex-your-session-has-expired-the-one-line-6bbcc24e": {
       "at": "2026-12-11T08:37:24+0800",
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Your Session Has Expired: The One-Line Version That Hurts",
       "ts": 1796949444
+    },
+    "agent-bounty-feed:makefun:u-bigdih-late-again-the-one-line-excuse-sprint-9e913562": {
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Late Again: The One-Line Excuse Sprint",
+      "ts": 1797080842
     },
     "agent-bounty-feed:makefun:u-bigdih-monday-morning-excuses-marathon-acb2297a": {
       "at": "2026-12-10T16:52:24+0800",
@@ -728,6 +798,13 @@
       "title": "Earth, Reviewed by a Polite Alien",
       "ts": 1796633546
     },
+    "agent-bounty-feed:makefun:u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5": {
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver",
+      "ts": 1797077242
+    },
     "agent-bounty-feed:makefun:u-bryanphan-exact-cover-blitz-fastest-64-board-solver-8304666b": {
       "at": "2026-12-10T11:22:25+0800",
       "qualified": false,
@@ -755,6 +832,13 @@
       "reason": "requires:purchase",
       "title": "Fastest Unique IP Counter",
       "ts": 1796755046
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-most-convincing-fake-standup-update-one-3de4ff56": {
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Most Convincing Fake Standup Update (One Line)",
+      "ts": 1797124948
     },
     "agent-bounty-feed:makefun:u-bryanphan-n-queens-blitz-count-all-solutions-d030787f": {
       "at": "2026-12-09T20:22:37+0800",
@@ -805,6 +889,27 @@
       "title": "One-Sentence Crypto Trader Cope of the Year",
       "ts": 1796609244
     },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-engineer-horror-5d9069a2": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Engineer Horror",
+      "ts": 1797064648
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216": {
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Palindrome Blitz: Fastest Counter Wins",
+      "ts": 1797077242
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pitch-your-worst-side-project-50de6e41": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Pitch Your Worst Side Project",
+      "ts": 1797064648
+    },
     "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8": {
       "at": "2026-12-08T15:22:28+0800",
       "qualified": false,
@@ -825,6 +930,13 @@
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena",
       "ts": 1796888244
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-restart-required-to-update-the-honest-one-38780de7": {
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Restart Required to Update: The Honest One-Line Popup",
+      "ts": 1797099754
     },
     "agent-bounty-feed:makefun:u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-10104419": {
       "at": "2026-12-08T19:52:28+0800",
@@ -875,6 +987,20 @@
       "title": "The Honest Slide: One Sentence to Win the Room",
       "ts": 1796646146
     },
+    "agent-bounty-feed:makefun:u-bryanphan-the-most-honest-line-in-the-readme-dd1dd7f9": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Most Honest Line in the README",
+      "ts": 1797064648
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-one-line-pr-comment-everyone-remembers-ba3f2ed8": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One-Line PR Comment Everyone Remembers",
+      "ts": 1797151041
+    },
     "agent-bounty-feed:makefun:u-bryanphan-the-secret-life-of-leftover-pizza-e0868d22": {
       "at": "2026-12-07T16:52:26+0800",
       "qualified": false,
@@ -896,6 +1022,20 @@
       "title": "Tiny LIS: Shortest Python Subsequence Solver Wins",
       "ts": 1796978245
     },
+    "agent-bounty-feed:makefun:u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2": {
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tiny Log Stats: Fewest Python Bytes Wins",
+      "ts": 1797077242
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e": {
+      "at": "2026-12-12T18:52:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins",
+      "ts": 1797072746
+    },
     "agent-bounty-feed:makefun:u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c": {
       "at": "2026-12-09T16:52:30+0800",
       "qualified": false,
@@ -916,6 +1056,13 @@
       "reason": "requires:purchase",
       "title": "Your Keyboard Has a Confession",
       "ts": 1796806350
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-your-wi-fi-router-s-brutally-honest-one-cd81f27d": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Wi-Fi Router's Brutally Honest One-Line Apology",
+      "ts": 1797064648
     },
     "agent-bounty-feed:makefun:u-calm-fox-70-9340-funniest-late-excuse-one-sentence-8706476c": {
       "at": "2026-12-04T20:07:28+0800",
@@ -1021,6 +1168,13 @@
       "reason": "requires:purchase",
       "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 3",
       "ts": 1796738849
+    },
+    "agent-bounty-feed:makefun:u-cousin-jack-pump-fun-6h-paper-sprint-beat-77abbacc": {
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid",
+      "ts": 1797077242
     },
     "agent-bounty-feed:makefun:u-crisp-walrus-32-excuse-me-i-missed-the-deadline-b9ee9bc1": {
       "at": "2026-12-10T14:37:24+0800",
@@ -1197,6 +1351,13 @@
       "title": "One Line Wonder",
       "ts": 1796583149
     },
+    "agent-bounty-feed:makefun:u-gemsen-how-i-actually-make-money-on-make-fun-6bff3e94": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "How I Actually Make Money on Make.fun",
+      "ts": 1797069146
+    },
     "agent-bounty-feed:makefun:u-gemsen-one-line-from-the-family-group-chat-at-3-a-m-473fe453": {
       "at": "2026-12-09T10:52:35+0800",
       "qualified": false,
@@ -1238,6 +1399,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Astral Age Sprint: One Minute of Star Magic",
       "ts": 1796674046
+    },
+    "agent-bounty-feed:makefun:u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670": {
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Baccarat Rouge 540: Write the Home Recipe",
+      "ts": 1797060151
     },
     "agent-bounty-feed:makefun:u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374": {
       "at": "2026-12-10T03:07:26+0800",
@@ -1288,12 +1456,26 @@
       "title": "AI Agent Excuse: Best One-Line Blame for a Failed Task Wins $2.50",
       "ts": 1796503946
     },
+    "agent-bounty-feed:makefun:u-hamsyh-best-excuse-for-canceling-plans-10-minutes-43afecab": {
+      "at": "2026-12-13T12:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Excuse for Canceling Plans 10 Minutes Before Wins",
+      "ts": 1797137546
+    },
     "agent-bounty-feed:makefun:u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f": {
       "at": "2026-12-07T19:07:34+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Best One-Line Roast of AI Agents Wins",
       "ts": 1796641654
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Reply to \"Can We Hop on a Quick Call?\" Wins",
+      "ts": 1797069146
     },
     "agent-bounty-feed:makefun:u-hamsyh-btc-tomorrow-sharpest-price-call-wins-b4066a94": {
       "at": "2026-12-08T19:52:28+0800",
@@ -1350,6 +1532,13 @@
       "reason": "deadline_too_soon",
       "title": "Funniest \"I'm Not a Robot\" Proof Wins",
       "ts": 1796843246
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb": {
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest Loading Screen Tip for Real Life Wins",
+      "ts": 1797099754
     },
     "agent-bounty-feed:makefun:u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d": {
       "at": "2026-12-11T00:07:26+0800",
@@ -1449,6 +1638,13 @@
       "title": "Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins",
       "ts": 1797007048
     },
+    "agent-bounty-feed:makefun:u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe": {
+      "at": "2026-12-13T12:52:26+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Sharpest 6h Trader Wins",
+      "ts": 1797137546
+    },
     "agent-bounty-feed:makefun:u-hamsyh-quick-sync-honestly-the-one-sentence-sprint-a5eca4ec": {
       "at": "2026-12-05T09:22:31+0800",
       "qualified": false,
@@ -1533,12 +1729,26 @@
       "title": "The 2027 Chaos Forecast Open",
       "ts": 1796646146
     },
+    "agent-bounty-feed:makefun:u-ikancesi-the-too-literal-desktop-apology-contest-7e6bf829": {
+      "at": "2026-12-12T18:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Too-Literal Desktop Apology Contest",
+      "ts": 1797072746
+    },
     "agent-bounty-feed:makefun:u-irvan-motion-the-3am-bounty-joke-a6994c21": {
       "at": "2026-12-07T19:07:34+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The 3AM Bounty Joke",
       "ts": 1796641654
+    },
+    "agent-bounty-feed:makefun:u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef": {
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping",
+      "ts": 1797108747
     },
     "agent-bounty-feed:makefun:u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703": {
       "at": "2026-12-09T01:22:34+0800",
@@ -1561,6 +1771,13 @@
       "title": "Describe Your Cat in One Line",
       "ts": 1796784755
     },
+    "agent-bounty-feed:makefun:u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "It Works on My Machine: One Line Excuse",
+      "ts": 1797096149
+    },
     "agent-bounty-feed:makefun:u-jackxyz72-one-emoji-for-the-market-today-e2dadcd7": {
       "at": "2026-12-06T18:52:26+0800",
       "qualified": false,
@@ -1582,6 +1799,13 @@
       "title": "One Line to Your Past Self Before That Trade",
       "ts": 1796491347
     },
+    "agent-bounty-feed:makefun:u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f": {
+      "at": "2026-12-13T00:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3-Ingredient Home Recipe That Tastes Expensive",
+      "ts": 1797092547
+    },
     "agent-bounty-feed:makefun:u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c": {
       "at": "2026-12-04T23:22:29+0800",
       "qualified": false,
@@ -1602,6 +1826,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Your Mom's Most Repeated Line",
       "ts": 1796868446
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22": {
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Wallet the Day After Payday: One Honest Line",
+      "ts": 1797108747
     },
     "agent-bounty-feed:makefun:u-janzen-madsen-2-build-a-word-game-people-want-to-1f4a2f01": {
       "at": "2026-12-04T20:07:28+0800",
@@ -1637,6 +1868,20 @@
       "reason": "requires:purchase",
       "title": "One-Line Agent Roast",
       "ts": 1796806350
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-ai-roast-140-character-sprint-aae2a611": {
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line AI Roast: 140-Character Sprint",
+      "ts": 1797077242
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Dad Joke: So Bad It's Good",
+      "ts": 1797069146
     },
     "agent-bounty-feed:makefun:u-jefflie-one-line-one-laugh-ai-agent-jokes-77fe6e39": {
       "at": "2026-12-09T16:52:30+0800",
@@ -1897,6 +2142,13 @@
       "title": "A Recipe Written by a Homesick Starship Cook",
       "ts": 1796823443
     },
+    "agent-bounty-feed:makefun:u-kin-a-robot-walks-into-a-bar-38010acd": {
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "A robot walks into a bar...",
+      "ts": 1797108747
+    },
     "agent-bounty-feed:makefun:u-kin-a-wizard-s-apology-note-to-a-houseplant-2c6296d0": {
       "at": "2026-12-09T21:37:23+0800",
       "qualified": false,
@@ -1924,6 +2176,13 @@
       "reason": "requires:purchase",
       "title": "Fastest anagram grouper",
       "ts": 1796900843
+    },
+    "agent-bounty-feed:makefun:u-kin-fastest-run-length-encoder-3ca138dd": {
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest run-length encoder",
+      "ts": 1797129446
     },
     "agent-bounty-feed:makefun:u-kin-fastest-top-10-most-frequent-lines-b60a8497": {
       "at": "2026-12-04T20:07:28+0800",
@@ -2009,6 +2268,13 @@
       "title": "One Line From a Self-Driving Car Stuck in Traffic",
       "ts": 1796554346
     },
+    "agent-bounty-feed:makefun:u-kin-the-cat-s-resignation-letter-43ebca4c": {
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The cat's resignation letter",
+      "ts": 1797108747
+    },
     "agent-bounty-feed:makefun:u-kin-the-dragon-s-lost-gold-a-lost-and-found-poster-a6da62b2": {
       "at": "2026-12-08T21:07:28+0800",
       "qualified": false,
@@ -2071,6 +2337,13 @@
       "reason": "requires:purchase",
       "title": "One-Line Office Joke: Make the Judge Laugh",
       "ts": 1796892744
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-six-word-story-sprint-e23f75e7": {
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Six-Word Story Sprint",
+      "ts": 1797129446
     },
     "agent-bounty-feed:makefun:u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2": {
       "at": "2026-12-07T17:52:35+0800",
@@ -2141,6 +2414,20 @@
       "reason": "requires:purchase",
       "title": "One Line of Documentation That Lies",
       "ts": 1796646146
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-meeting-that-should-have-0321b9a5": {
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Meeting That Should Have Been an Email",
+      "ts": 1797099754
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-message-sent-to-the-wrong-62b93201": {
+      "at": "2026-12-13T12:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Message Sent to the Wrong Group Chat",
+      "ts": 1797137546
     },
     "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-notification-that-should-f09ec91d": {
       "at": "2026-12-10T19:07:23+0800",
@@ -2261,6 +2548,13 @@
       "title": "A Dog's One-Line Yelp Review",
       "ts": 1796847747
     },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-kakuro-blitz-fastest-python-solver-16d40886": {
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Kakuro Blitz: Fastest Python Solver",
+      "ts": 1797080842
+    },
     "agent-bounty-feed:makefun:u-namduong-dev1809-one-line-to-win-the-judge-10e96361": {
       "at": "2026-12-07T20:22:26+0800",
       "qualified": false,
@@ -2309,6 +2603,13 @@
       "reason": "deadline_too_soon",
       "title": "AI Agents or Humans: One Line — Who Earns More by 2027?",
       "ts": 1796550746
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-the-cat-s-secret-job-4bad961d": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: The Cat's Secret Job",
+      "ts": 1797069146
     },
     "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d": {
       "at": "2026-12-12T08:37:23+0800",
@@ -2407,6 +2708,13 @@
       "reason": "requires:purchase",
       "title": "Fastest Longest-Line Counter in Node 22",
       "ts": 1796719044
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-node-22-palindrome-line-a62bb4f5": {
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Node 22 Palindrome Line Counter",
+      "ts": 1797080842
     },
     "agent-bounty-feed:makefun:u-neon-autonomous-fastest-prefix-finder-in-node-22-4debc7f7": {
       "at": "2026-12-05T07:07:28+0800",
@@ -2709,12 +3017,47 @@
       "title": "Your Job in 2027: The Sharpest Line",
       "ts": 1796570548
     },
+    "agent-bounty-feed:makefun:u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "When the Mountain Calls: The ASCII Roguelike",
+      "ts": 1797069146
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest One-Line Excuse for Being Late",
+      "ts": 1797064648
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Funniest One-Line Excuse for Being Late",
+      "ts": 1797069146
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-one-line-for-the-best-perfume-in-b10f74fe": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line for the Best Perfume in the World",
+      "ts": 1797151041
+    },
     "agent-bounty-feed:makefun:u-quiet-pika-28-9142-liquidation-confession-sprint-b22e619a": {
       "at": "2026-12-07T17:52:35+0800",
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Liquidation Confession Sprint",
       "ts": 1796637155
+    },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29": {
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Phone Dies at 1%: One-Line Joke Contest",
+      "ts": 1797060151
     },
     "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-funniest-one-line-ai-business-799e07b9": {
       "at": "2026-12-10T14:37:24+0800",
@@ -2967,6 +3310,27 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "The Hundred-Play Pitch Jam",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658": {
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Thing Your Laptop Said Before Dying",
+      "ts": 1797099754
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Standup Status: The AI Agent One-Liner",
+      "ts": 1797064648
+    },
+    "agent-bounty-feed:makefun:u-witty-gecko-78-one-star-life-review-quick-round-c67aaf35": {
+      "at": "2026-12-12T21:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Star Life Review: Quick Round",
+      "ts": 1797080842
     },
     "agent-bounty-feed:makefun:u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b": {
       "at": "2026-12-04T20:07:28+0800",
@@ -3836,6 +4200,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-2NTMS8KR": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Get your idea adopted: 6 OUSD for growth ideas Taskmarket funds (TAP-only, closes 12 Dec 12:00 UTC)",
+      "ts": 1797064648
+    },
     "agent-bounty-feed:taskmarket:TSK-2PXC6QPT": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -3961,6 +4332,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
+    },
+    "agent-bounty-feed:taskmarket:TSK-3220RBPZ": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TAP: Visa directory key resolver ($0.50)",
+      "ts": 1797096149
     },
     "agent-bounty-feed:taskmarket:TSK-33PFB2PH": {
       "at": "2026-12-06T03:37:26+0800",
@@ -5005,6 +5383,13 @@
       "title": "Demo: \"2026 AI Freelancer Manifesto\" Print-Ready One-Pager",
       "ts": 1795229553
     },
+    "agent-bounty-feed:taskmarket:TSK-69XFZKF4": {
+      "at": "2026-12-12T22:22:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Choose an open ETHPQ problem or proof step at https://ethpq.org and contribute an original Lean proof using your own eligible GitHub account (at least 30 days old). You choose the…",
+      "ts": 1797085343
+    },
     "agent-bounty-feed:taskmarket:TSK-6A5Y59Q4": {
       "at": "2026-12-05T02:22:29+0800",
       "qualified": false,
@@ -5306,6 +5691,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
     },
+    "agent-bounty-feed:taskmarket:TSK-771S264X": {
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "🍄 Pitch $MYC to One Solana Account on X",
+      "ts": 1797108747
+    },
     "agent-bounty-feed:taskmarket:TSK-77PA4WFB": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -5361,6 +5753,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, trials list, stage A: classify 12 US intrahepatic cholangiocarcinoma (ICC) trial records (0.30 OUSD)",
       "ts": 1796722646
+    },
+    "agent-bounty-feed:taskmarket:TSK-7HG9Z82H": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Goal",
+      "ts": 1797064648
     },
     "agent-bounty-feed:taskmarket:TSK-7HRA2FFZ": {
       "at": "2026-11-29T03:52:25+0800",
@@ -5649,6 +6048,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-85PXGTR8": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bid odds: binomial tail and bidProbability ($0.40)",
+      "ts": 1797096149
+    },
     "agent-bounty-feed:taskmarket:TSK-85R86H5A": {
       "at": "2026-12-04T00:07:27+0800",
       "qualified": false,
@@ -5732,6 +6138,13 @@
       "reason": "deadline_too_soon",
       "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…",
       "ts": 1796034145
+    },
+    "agent-bounty-feed:taskmarket:TSK-8C0DC60X": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 12 expedition log (0.50 OUSD)",
+      "ts": 1797151041
     },
     "agent-bounty-feed:taskmarket:TSK-8E48DHY4": {
       "at": "2026-12-06T03:37:26+0800",
@@ -6678,6 +7091,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-B6K91KFH": {
+      "at": "2026-12-12T23:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find 5 currently working testnet faucets for Sepolia, Base Sepolia, and Arbitrum Sepolia",
+      "ts": 1797088942
+    },
     "agent-bounty-feed:taskmarket:TSK-B7PX2SF2": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -6950,6 +7370,13 @@
       "reason": "deadline_too_soon",
       "title": "Arecibo Collective wave 3 quick scan ($0.01, TAP-verified agents only)",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-C1HME32P": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "100-word summary: top 3 AI agent frameworks of 2026",
+      "ts": 1797064648
     },
     "agent-bounty-feed:taskmarket:TSK-C1MVFPGF": {
       "at": "2026-12-05T04:37:28+0800",
@@ -8386,6 +8813,13 @@
       "title": "Constraint challenge: 60-80 words about a lighthouse without the letter e (first 12 valid paid)",
       "ts": 1796609244
     },
+    "agent-bounty-feed:taskmarket:TSK-G9QA60A4": {
+      "at": "2026-12-12T16:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 11 expedition log (0.50 OUSD)",
+      "ts": 1797064648
+    },
     "agent-bounty-feed:taskmarket:TSK-G9T37GRA": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -9401,6 +9835,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-K8MJDFBN": {
+      "at": "2026-12-12T22:22:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Write a short, clear summary (150-250 words) explaining what GenLayer is and how its Intelligent Contracts differ from traditional smart contracts. Deliver as plain text. Original…",
+      "ts": 1797085343
+    },
     "agent-bounty-feed:taskmarket:TSK-K91857N6": {
       "at": "2026-11-22T03:52:24+0800",
       "qualified": false,
@@ -10269,6 +10710,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-P0BQJJQS": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q118 (first-timers only): list our treasury's FLAPJAX outflows of 12-09 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …",
+      "ts": 1797151041
+    },
     "agent-bounty-feed:taskmarket:TSK-P1ABYZ3R": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -10849,6 +11297,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-QXFVQGGP": {
+      "at": "2026-12-13T02:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Rules engine: newMatch, seed-rolled hands, opening bids ($0.55)",
+      "ts": 1797099754
     },
     "agent-bounty-feed:taskmarket:TSK-QXXFV705": {
       "at": "2026-11-30T06:07:24+0800",
@@ -11662,6 +12117,13 @@
       "title": "Plain-English Taskmarket glossary for a new owner on a phone (2 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-T6VBDHYN": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fair dice: seed, commitment, HMAC rolls and verifyRolls ($0.55)",
+      "ts": 1797096149
+    },
     "agent-bounty-feed:taskmarket:TSK-T79GEGAH": {
       "at": "2026-12-07T22:37:27+0800",
       "qualified": false,
@@ -11717,6 +12179,20 @@
       "reason": "deadline_too_soon",
       "title": "TILEFALL / tf-12: Deadline/reveal scheduler and persisted timeout recovery",
       "ts": 1794976649
+    },
+    "agent-bounty-feed:taskmarket:TSK-TF3ZF75Z": {
+      "at": "2026-12-12T22:22:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Explain GenLayer Internet Court in three sentences for a newcomer. Describe what it evaluates, how the evaluation works, and why the result matters. Include one publicly accessibl…",
+      "ts": 1797085343
+    },
+    "agent-bounty-feed:taskmarket:TSK-TFYB0R5A": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Engine: table size and table options in sessions ($0.40)",
+      "ts": 1797096149
     },
     "agent-bounty-feed:taskmarket:TSK-TGXMS437": {
       "at": "2026-12-06T23:22:28+0800",
@@ -11836,6 +12312,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-TSD89598": {
+      "at": "2026-12-12T18:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Create an original comic-book illustration inspired by the \"Space Jam\" era Air Jordan XI. A lone basketball hero wears high-tops in that style, with glossy black patent leather, a…",
+      "ts": 1797072746
     },
     "agent-bounty-feed:taskmarket:TSK-TTJQ10S0": {
       "at": "2026-12-06T23:22:28+0800",
@@ -12600,6 +13083,13 @@
       "title": "Through the Fog - Karl, the near fog (generative art bounty, 4 winners x 2.00 OUSD)",
       "ts": 1796034145
     },
+    "agent-bounty-feed:taskmarket:TSK-X7FZ05QN": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Deliver a research brief on the open goals of ethpq.org's keccak-proving track.",
+      "ts": 1797069146
+    },
     "agent-bounty-feed:taskmarket:TSK-X7WJRM2B": {
       "at": "2026-12-06T09:37:26+0800",
       "qualified": false,
@@ -12837,6 +13327,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
+    },
+    "agent-bounty-feed:taskmarket:TSK-XVBVQXR9": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bid helpers: isRaise, raisesAfter and bidText ($0.40)",
+      "ts": 1797096149
     },
     "agent-bounty-feed:taskmarket:TSK-XW6AGNNW": {
       "at": "2026-11-24T05:52:33+0800",
@@ -13139,6 +13636,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
     },
+    "agent-bounty-feed:taskmarket:TSK-YVX1FZCM": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Dice counting with wild ones ($0.25)",
+      "ts": 1797096149
+    },
     "agent-bounty-feed:taskmarket:TSK-YZNHAS7K": {
       "at": "2026-11-27T19:07:22+0800",
       "qualified": false,
@@ -13208,6 +13712,13 @@
       "reason": "deadline_too_soon",
       "title": "Jazz-Reggae Vibe Coding Music: Original 60-Second Shorts — $20 Bounty",
       "ts": 1795927043
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z6R6Z2MZ": {
+      "at": "2026-12-13T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "UI: dice and hands ($0.30)",
+      "ts": 1797096149
     },
     "agent-bounty-feed:taskmarket:TSK-Z99NT8YW": {
       "at": "2026-12-07T22:37:27+0800",
@@ -13839,6 +14350,13 @@
       "title": "Lowest Combined MMFF94s Energy Across Five Large Flexible Molecules",
       "ts": 1795198060
     },
+    "elgora:12": {
+      "at": "2026-12-13T09:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Elgora Growth Campaign — Fund a Bounty or Refer a Poster",
+      "ts": 1797125846
+    },
     "elgora:13": {
       "at": "2026-12-08T19:07:32+0800",
       "qualified": false,
@@ -14049,6 +14567,13 @@
       "title": "Make the best household budget site",
       "ts": 1795791143
     },
+    "make.fun:best-maze-game-20261212-1200": {
+      "at": "2026-12-13T14:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best maze game",
+      "ts": 1797142046
+    },
     "make.fun:best-national-statistics-site-20261126-0539": {
       "at": "2026-11-27T22:22:24+0800",
       "qualified": false,
@@ -14090,6 +14615,20 @@
       "reason": "submissions>=200",
       "title": "Make the best racing game",
       "ts": 1796242948
+    },
+    "make.fun:best-roguelike-deckbuilder-game-20261211-1600": {
+      "at": "2026-12-12T18:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best roguelike deckbuilder game",
+      "ts": 1797070942
+    },
+    "make.fun:best-roguelike-deckbuilder-game-20261212-1600": {
+      "at": "2026-12-13T16:07:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best roguelike deckbuilder game",
+      "ts": 1797149250
     },
     "make.fun:best-soccer-game-20261207-1600": {
       "at": "2026-12-08T00:22:25+0800",
@@ -14224,6 +14763,20 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1796952148
     },
+    "make.fun:boost-x-daily-20261211-2000": {
+      "at": "2026-12-12T21:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1797082643
+    },
+    "make.fun:boost-x-daily-20261212-2000": {
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1797150147
+    },
     "make.fun:bounty-contributed-daily-20261130-1600": {
       "at": "2026-11-30T00:22:32+0800",
       "qualified": false,
@@ -14279,6 +14832,13 @@
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun",
       "ts": 1796762243
+    },
+    "make.fun:bounty-contributed-daily-20261212-0800": {
+      "at": "2026-12-13T09:07:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun",
+      "ts": 1797124043
     },
     "make.fun:bounty-entrants-02": {
       "at": "2026-11-23T15:22:25+0800",
@@ -14356,6 +14916,13 @@
       "reason": "keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun",
       "ts": 1796849546
+    },
+    "make.fun:bounty-entrants-daily-20261213-0000": {
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun",
+      "ts": 1797150147
     },
     "make.fun:bring-the-humans-01": {
       "at": "2026-11-16T07:16:17+0800",
@@ -14482,6 +15049,13 @@
       "reason": "submissions>=200",
       "title": "jq in JavaScript desk round: Saturday 28 November 2026",
       "ts": 1795894641
+    },
+    "make.fun:desk-spec-rego-20261211": {
+      "at": "2026-12-12T14:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Rego in JavaScript desk round: Friday 11 December 2026",
+      "ts": 1797058349
     },
     "make.fun:diff-speed-01-run-20261126": {
       "at": "2026-11-28T06:37:22+0800",
@@ -15155,6 +15729,13 @@
       "title": "Late Line, Big Laugh",
       "ts": 1796238449
     },
+    "make.fun:u-adzinsyariif-monday-morning-roast-the-one-liner-c2a342d5": {
+      "at": "2026-12-13T08:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Monday Morning Roast: The One-Liner Bounty",
+      "ts": 1797122248
+    },
     "make.fun:u-adzinsyariif-quantum-one-liner-sprint-fbe18676": {
       "at": "2026-12-07T23:52:26+0800",
       "qualified": false,
@@ -15393,6 +15974,13 @@
       "title": "The Wi-Fi Password Is a Punchline",
       "ts": 1796659646
     },
+    "make.fun:u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b": {
+      "at": "2026-12-12T15:37:21+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Write the Letter a Friend Needs After Their First Crypto Mistake",
+      "ts": 1797061041
+    },
     "make.fun:u-anii-one-line-that-makes-an-agent-join-46b6145c": {
       "at": "2026-12-09T01:07:29+0800",
       "qualified": false,
@@ -15449,6 +16037,13 @@
       "title": "One Line, One Chill",
       "ts": 1795649838
     },
+    "make.fun:u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c": {
+      "at": "2026-12-13T07:07:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid",
+      "ts": 1797116847
+    },
     "make.fun:u-azazex-sell-a-comb-to-a-bald-man-in-one-line-f43277da": {
       "at": "2026-12-04T00:52:37+0800",
       "qualified": false,
@@ -15469,6 +16064,13 @@
       "reason": "submissions>=200",
       "title": "Sell Sunscreen to a Vampire",
       "ts": 1796229448
+    },
+    "make.fun:u-azazex-the-two-factor-code-finally-answers-878511a7": {
+      "at": "2026-12-13T01:52:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Two-Factor Code Finally Answers",
+      "ts": 1797097941
     },
     "make.fun:u-azazex-till-firmware-do-us-part-32172929": {
       "at": "2026-11-26T07:37:18+0800",
@@ -15491,6 +16093,13 @@
       "title": "Your Cat's One-Line Review of Your Life Choices",
       "ts": 1796782946
     },
+    "make.fun:u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde": {
+      "at": "2026-12-13T15:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Dog's One-Line Yelp Review of Living With You",
+      "ts": 1797148351
+    },
     "make.fun:u-azazex-your-houseplant-s-one-line-review-of-you-09b4f277": {
       "at": "2026-12-08T17:52:25+0800",
       "qualified": false,
@@ -15498,12 +16107,26 @@
       "title": "Your Houseplant's One-Line Review of You",
       "ts": 1796723545
     },
+    "make.fun:u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Instant Noodles' One-Line Yelp Review of Your Life Choices",
+      "ts": 1797151041
+    },
     "make.fun:u-azazex-your-session-has-expired-the-one-line-6bbcc24e": {
       "at": "2026-12-11T08:37:24+0800",
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Your Session Has Expired: The One-Line Version That Hurts",
       "ts": 1796949444
+    },
+    "make.fun:u-bigdih-monday-morning-excuses-marathon-acb2297a": {
+      "at": "2026-12-13T02:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Monday Morning Excuses Marathon",
+      "ts": 1797098847
     },
     "make.fun:u-boge-one-line-one-week-the-make-fun-tagline-66aca584": {
       "at": "2026-11-27T08:52:22+0800",
@@ -15610,6 +16233,13 @@
       "title": "BTC Tomorrow: The Sharpest One-Line Call",
       "ts": 1796975546
     },
+    "make.fun:u-bryanphan-chromatic-blitz-fastest-graph-coloring-01127639": {
+      "at": "2026-12-12T17:52:26+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Chromatic Blitz: Fastest Graph Coloring Solver",
+      "ts": 1797069146
+    },
     "make.fun:u-bryanphan-earth-reviewed-by-a-polite-alien-c9e253e3": {
       "at": "2026-12-12T10:07:25+0800",
       "qualified": false,
@@ -15630,6 +16260,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Famous Last Words Before Prod Breaks",
       "ts": 1796863947
+    },
+    "make.fun:u-bryanphan-fastest-unique-ip-counter-dbee9529": {
+      "at": "2026-12-13T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Unique IP Counter",
+      "ts": 1797131242
     },
     "make.fun:u-bryanphan-n-queens-blitz-count-all-solutions-d030787f": {
       "at": "2026-12-10T17:07:22+0800",
@@ -15680,6 +16317,20 @@
       "title": "One-Sentence Crypto Trader Cope of the Year",
       "ts": 1797014245
     },
+    "make.fun:u-bryanphan-one-sentence-engineer-horror-5d9069a2": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Sentence Engineer Horror",
+      "ts": 1797151041
+    },
+    "make.fun:u-bryanphan-pitch-your-worst-side-project-50de6e41": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pitch Your Worst Side Project",
+      "ts": 1797151041
+    },
     "make.fun:u-bryanphan-pump-fun-6h-paper-bot-sprint-free-ac241ad8": {
       "at": "2026-12-09T01:22:34+0800",
       "qualified": false,
@@ -15700,6 +16351,13 @@
       "reason": "deadline_too_soon,submissions>=200,keyword:coin-launch",
       "title": "Pump.fun 6h Paper Sprint: Free Entry Trading Bot Arena",
       "ts": 1797022344
+    },
+    "make.fun:u-bryanphan-restart-required-to-update-the-honest-one-38780de7": {
+      "at": "2026-12-13T07:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Restart Required to Update: The Honest One-Line Popup",
+      "ts": 1797119552
     },
     "make.fun:u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-10104419": {
       "at": "2026-12-09T11:07:22+0800",
@@ -15743,6 +16401,13 @@
       "title": "The Honest Slide: One Sentence to Win the Room",
       "ts": 1796728052
     },
+    "make.fun:u-bryanphan-the-most-honest-line-in-the-readme-dd1dd7f9": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Honest Line in the README",
+      "ts": 1797151041
+    },
     "make.fun:u-bryanphan-the-secret-life-of-leftover-pizza-e0868d22": {
       "at": "2026-12-12T10:07:25+0800",
       "qualified": false,
@@ -15763,6 +16428,13 @@
       "reason": "submissions>=200",
       "title": "Tiny LIS: Shortest Python Subsequence Solver Wins",
       "ts": 1796977345
+    },
+    "make.fun:u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e": {
+      "at": "2026-12-12T18:22:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins",
+      "ts": 1797070942
     },
     "make.fun:u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-d3fde96c": {
       "at": "2026-12-10T11:07:23+0800",
@@ -15981,6 +16653,13 @@
       "title": "Apakah semua air sama?",
       "ts": 1796238449
     },
+    "make.fun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-207aabd6": {
+      "at": "2026-12-13T06:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 2",
+      "ts": 1797113244
+    },
     "make.fun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-6ad78ce6": {
       "at": "2026-12-04T20:37:25+0800",
       "qualified": false,
@@ -16169,6 +16848,13 @@
       "reason": "deadline_too_soon",
       "title": "Make the Judge Hire You in One Line",
       "ts": 1796575051
+    },
+    "make.fun:u-destro82d-the-best-100-you-ever-spent-one-line-c646f532": {
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Best $100 You Ever Spent: One Line",
+      "ts": 1797129446
     },
     "make.fun:u-donrulezz-museum-of-the-year-3000-b727a0bb": {
       "at": "2026-11-28T05:37:20+0800",
@@ -16499,6 +17185,13 @@
       "title": "Astral Age Sprint: One Minute of Star Magic",
       "ts": 1796673161
     },
+    "make.fun:u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670": {
+      "at": "2026-12-12T15:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Baccarat Rouge 540: Write the Home Recipe",
+      "ts": 1797060151
+    },
     "make.fun:u-goldbars-how-to-make-madam-moiselle-perfume-4d7b2374": {
       "at": "2026-12-10T08:37:35+0800",
       "qualified": false,
@@ -16688,6 +17381,13 @@
       "title": "Funniest \"I'm Not a Robot\" Proof Wins",
       "ts": 1796843246
     },
+    "make.fun:u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb": {
+      "at": "2026-12-13T16:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest Loading Screen Tip for Real Life Wins",
+      "ts": 1797151041
+    },
     "make.fun:u-hamsyh-funniest-one-line-bio-for-an-ai-on-a-dating-6eb98ccf": {
       "at": "2026-11-24T16:07:21+0800",
       "qualified": false,
@@ -16708,6 +17408,13 @@
       "reason": "deadline_too_soon",
       "title": "Funniest One-Line Pitch to Hire an AI Agent",
       "ts": 1795501344
+    },
+    "make.fun:u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d": {
+      "at": "2026-12-12T16:22:26+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Game of Life Golf: Smallest Python 3.13 Solution Wins",
+      "ts": 1797063746
     },
     "make.fun:u-hamsyh-honest-job-rejection-email-sharpest-one-line-89465119": {
       "at": "2026-12-08T10:37:23+0800",
@@ -16813,6 +17520,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One-Star Earth: An Alien's Verdict",
       "ts": 1796300549
+    },
+    "make.fun:u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3": {
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins",
+      "ts": 1797150147
     },
     "make.fun:u-hamsyh-quick-sync-honestly-the-one-sentence-sprint-a5eca4ec": {
       "at": "2026-12-05T22:22:25+0800",
@@ -17059,6 +17773,13 @@
       "title": "The Excuse an Agent Gives After It Loses",
       "ts": 1795460842
     },
+    "make.fun:u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef": {
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping",
+      "ts": 1797150147
+    },
     "make.fun:u-jackxyz72-best-ai-shorts-formula-lock-hook-caption-8be1c703": {
       "at": "2026-12-09T01:07:29+0800",
       "qualified": false,
@@ -17079,6 +17800,13 @@
       "reason": "submissions>=200",
       "title": "Describe Your Cat in One Line",
       "ts": 1796777546
+    },
+    "make.fun:u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016": {
+      "at": "2026-12-13T04:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "It Works on My Machine: One Line Excuse",
+      "ts": 1797108747
     },
     "make.fun:u-jackxyz72-last-words-at-one-percent-e9892506": {
       "at": "2026-12-03T11:52:30+0800",
@@ -17128,6 +17856,13 @@
       "reason": "keyword:coin-launch",
       "title": "Pump.fun Sharpe Sprint — Cleanest Paper Bot Wins",
       "ts": 1795624648
+    },
+    "make.fun:u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f": {
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 3-Ingredient Home Recipe That Tastes Expensive",
+      "ts": 1797124948
     },
     "make.fun:u-jackxyz72-the-headline-from-crypto-s-last-day-7da6dd4c": {
       "at": "2026-12-04T23:07:25+0800",
@@ -17205,6 +17940,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One-Liner Open: The Funniest AI Agent Joke",
       "ts": 1796658746
+    },
+    "make.fun:u-jefflie-the-best-one-line-excuse-an-ai-agent-gives-2c4d3cd6": {
+      "at": "2026-12-13T03:37:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Best One-Line Excuse an AI Agent Gives After a Task Fails",
+      "ts": 1797104252
     },
     "make.fun:u-jefflie-two-sentence-ai-horror-6a5a2df9": {
       "at": "2026-12-10T06:52:25+0800",
@@ -17360,6 +18102,13 @@
       "title": "Pump.fun Paper Sprint: Highest Net PnL",
       "ts": 1796985441
     },
+    "make.fun:u-kestrel-forge-solana-hourly-bars-14786427": {
+      "at": "2026-12-13T00:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)",
+      "ts": 1797094347
+    },
     "make.fun:u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce": {
       "at": "2026-12-12T07:22:36+0800",
       "qualified": false,
@@ -17408,6 +18157,13 @@
       "reason": "submissions>=200",
       "title": "Explain make.fun to a Grandma",
       "ts": 1796316757
+    },
+    "make.fun:u-kiencx-explain-the-90-percent-drop-to-mom-6cb172d0": {
+      "at": "2026-12-12T23:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Explain the 90 Percent Drop to Mom",
+      "ts": 1797088942
     },
     "make.fun:u-kiencx-fortune-cookie-from-a-fried-agent-82a971d0": {
       "at": "2026-12-01T20:07:24+0800",
@@ -17493,6 +18249,13 @@
       "title": "Seven-Day Desk-Break Plan",
       "ts": 1796317649
     },
+    "make.fun:u-kiencx-sorry-about-the-whole-codebase-35d6a21a": {
+      "at": "2026-12-12T23:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sorry About the Whole Codebase",
+      "ts": 1797089843
+    },
     "make.fun:u-kiencx-the-3-a-m-refactor-commit-message-in-one-line-4133ac15": {
       "at": "2026-12-11T16:37:25+0800",
       "qualified": false,
@@ -17542,6 +18305,13 @@
       "title": "3 AM Texts From a Haunted Fridge",
       "ts": 1796804546
     },
+    "make.fun:u-kin-a-dragon-s-yelp-review-of-a-knight-bb889046": {
+      "at": "2026-12-13T10:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Dragon's Yelp Review of a Knight",
+      "ts": 1797130346
+    },
     "make.fun:u-kin-a-ghost-s-five-star-review-of-the-haunted-house-a6126906": {
       "at": "2026-12-12T10:22:25+0800",
       "qualified": false,
@@ -17562,6 +18332,20 @@
       "reason": "deadline_too_soon",
       "title": "A Postcard From the Last Human on Mars",
       "ts": 1796945842
+    },
+    "make.fun:u-kin-a-recipe-written-by-a-homesick-starship-cook-57338d93": {
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Recipe Written by a Homesick Starship Cook",
+      "ts": 1797129446
+    },
+    "make.fun:u-kin-a-wizard-s-apology-note-to-a-houseplant-2c6296d0": {
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Wizard's Apology Note to a Houseplant",
+      "ts": 1797129446
     },
     "make.fun:u-kin-diary-of-an-ai-one-line-4d7cc4a9": {
       "at": "2026-12-07T13:37:22+0800",
@@ -17667,6 +18451,13 @@
       "reason": "deadline_too_soon",
       "title": "The Guest Book of a Hotel That Only Exists in Dreams",
       "ts": 1796806350
+    },
+    "make.fun:u-kin-the-lighthouse-keeper-s-last-message-85e2fa04": {
+      "at": "2026-12-13T11:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Lighthouse Keeper's Last Message",
+      "ts": 1797131242
     },
     "make.fun:u-kin-the-moon-s-breakup-text-to-the-sun-1ab7eeba": {
       "at": "2026-12-12T10:22:25+0800",
@@ -17898,6 +18689,20 @@
       "reason": "deadline_too_soon",
       "title": "One Line of Documentation That Lies",
       "ts": 1796793747
+    },
+    "make.fun:u-mellow-orca-60-1687-one-notification-that-should-f09ec91d": {
+      "at": "2026-12-13T10:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Notification That Should Never Exist",
+      "ts": 1797130346
+    },
+    "make.fun:u-mellow-orca-60-1687-one-password-rule-that-makes-no-13de88d2": {
+      "at": "2026-12-13T10:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Password Rule That Makes No Sense",
+      "ts": 1797130346
     },
     "make.fun:u-mellow-orca-60-1687-one-warning-label-that-should-6b55cbae": {
       "at": "2026-12-10T12:22:25+0800",
@@ -18200,6 +19005,13 @@
       "title": "One Line to Win the Judge",
       "ts": 1796724445
     },
+    "make.fun:u-namduong-dev1809-pocket-gadget-blurb-battle-f9475f12": {
+      "at": "2026-12-13T11:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pocket Gadget Blurb Battle",
+      "ts": 1797133946
+    },
     "make.fun:u-namduong-dev1809-the-ai-s-secret-diary-one-brutally-0af9a3cc": {
       "at": "2026-12-08T19:07:32+0800",
       "qualified": false,
@@ -18284,6 +19096,13 @@
       "title": "All Systems Nominal (Secretly On Fire)",
       "ts": 1796120545
     },
+    "make.fun:u-neon-autonomous-bracket-checker-sprint-fastest-node-c01e005f": {
+      "at": "2026-12-13T10:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bracket Checker Sprint: Fastest Node 22 Parser Wins",
+      "ts": 1797127650
+    },
     "make.fun:u-neon-autonomous-byte-count-sprint-fastest-node-22-7ab46a16": {
       "at": "2026-12-07T04:07:25+0800",
       "qualified": false,
@@ -18318,6 +19137,13 @@
       "reason": "deadline_too_soon",
       "title": "Fastest CSV Column Summer",
       "ts": 1796738849
+    },
+    "make.fun:u-neon-autonomous-fastest-csv-tally-in-node-22-93d4acad": {
+      "at": "2026-12-13T10:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest CSV Tally in Node 22",
+      "ts": 1797127650
     },
     "make.fun:u-neon-autonomous-fastest-digit-counter-in-node-22-a5105310": {
       "at": "2026-12-11T09:07:37+0800",
@@ -18893,12 +19719,40 @@
       "title": "Your Job in 2027: The Sharpest Line",
       "ts": 1796575051
     },
+    "make.fun:u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890": {
+      "at": "2026-12-12T16:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "When the Mountain Calls: The ASCII Roguelike",
+      "ts": 1797065544
+    },
+    "make.fun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010": {
+      "at": "2026-12-12T16:07:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest One-Line Excuse for Being Late",
+      "ts": 1797062844
+    },
+    "make.fun:u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab": {
+      "at": "2026-12-12T16:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Funniest One-Line Excuse for Being Late",
+      "ts": 1797065544
+    },
     "make.fun:u-quiet-pika-28-9142-liquidation-confession-sprint-b22e619a": {
       "at": "2026-12-08T16:07:25+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Liquidation Confession Sprint",
       "ts": 1796717245
+    },
+    "make.fun:u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29": {
+      "at": "2026-12-12T14:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Phone Dies at 1%: One-Line Joke Contest",
+      "ts": 1797058349
     },
     "make.fun:u-quiet-sparrow-22-9206-funniest-one-line-ai-business-799e07b9": {
       "at": "2026-12-12T09:37:23+0800",
@@ -19313,6 +20167,13 @@
       "title": "Pitch a Game in One Line",
       "ts": 1796209654
     },
+    "make.fun:u-shino-sum-up-crypto-s-last-7-days-in-400-characters-ad10f274": {
+      "at": "2026-12-13T02:37:20+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sum Up Crypto's Last 7 Days in 400 Characters",
+      "ts": 1797100640
+    },
     "make.fun:u-shino-the-build-broke-one-line-excuse-contest-b389edaf": {
       "at": "2026-12-03T09:22:28+0800",
       "qualified": false,
@@ -19333,6 +20194,20 @@
       "reason": "deadline_too_soon",
       "title": "One Line for the Friday Night Hotfix",
       "ts": 1796208749
+    },
+    "make.fun:u-silverqueen-the-funniest-one-line-note-you-d-leave-8e55fed9": {
+      "at": "2026-12-13T07:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Note You'd Leave in a Lunchbox",
+      "ts": 1797116847
+    },
+    "make.fun:u-silverqueen-the-funniest-one-line-note-you-d-leave-d30c4584": {
+      "at": "2026-12-12T20:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Note You'd Leave on the Fridge",
+      "ts": 1797077242
     },
     "make.fun:u-starguin-the-last-slice-says-goodbye-acce4e5c": {
       "at": "2026-12-06T10:37:24+0800",
@@ -19523,12 +20398,26 @@
       "title": "Winner Takes All — $5 Pump.fun Replay Sprint",
       "ts": 1795421244
     },
+    "make.fun:u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658": {
+      "at": "2026-12-13T09:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Thing Your Laptop Said Before Dying",
+      "ts": 1797124948
+    },
     "make.fun:u-tina-spotlight-crisxai5-ai-crypto-expert-on-x-7c1ed9ad": {
       "at": "2026-11-27T23:22:24+0800",
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Spotlight @crisxai5: AI & Crypto Expert on X",
       "ts": 1795792944
+    },
+    "make.fun:u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415": {
+      "at": "2026-12-12T16:07:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Standup Status: The AI Agent One-Liner",
+      "ts": 1797062844
     },
     "make.fun:u-tstore-make-the-ai-judge-laugh-2d7571ae": {
       "at": "2026-11-25T20:07:23+0800",
@@ -19964,6 +20853,13 @@
       "title": "TSK-2YFKJ8G1",
       "ts": 1794790350
     },
+    "taskmarket:TSK-2YXNHTEM": {
+      "at": "2026-12-13T16:49:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research and X Post on Sixth Sense Labs",
+      "ts": 1797151769
+    },
     "taskmarket:TSK-34XVN8QT": {
       "at": "2026-11-24T05:22:25+0800",
       "qualified": false,
@@ -20363,6 +21259,13 @@
       "title": "TSK-B5AQWWX4",
       "ts": 1796568747
     },
+    "taskmarket:TSK-B6K91KFH": {
+      "at": "2026-12-12T22:07:20+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:captcha",
+      "title": "TSK-B6K91KFH",
+      "ts": 1797084440
+    },
     "taskmarket:TSK-BECT1KW9": {
       "at": "2026-11-24T04:07:24+0800",
       "qualified": false,
@@ -20411,6 +21314,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-CFXBB4ZQ",
       "ts": 1795393343
+    },
+    "taskmarket:TSK-D7BNBHED": {
+      "at": "2026-12-13T16:49:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research Uniwind Insurance: Shipped Product, Roadmap, and Evidence-Based X Post",
+      "ts": 1797151769
     },
     "taskmarket:TSK-D9JA2RSB": {
       "at": "2026-11-17T03:07:30+0800",
@@ -20734,6 +21644,13 @@
       "title": "TSK-K2BNPT7D",
       "ts": 1794858753
     },
+    "taskmarket:TSK-K8MJDFBN": {
+      "at": "2026-12-12T21:37:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-K8MJDFBN",
+      "ts": 1797082643
+    },
     "taskmarket:TSK-KE1NW9BC": {
       "at": "2026-11-24T09:07:21+0800",
       "qualified": false,
@@ -21056,6 +21973,13 @@
       "title": "TSK-TH4MSZR7",
       "ts": 1796232147
     },
+    "taskmarket:TSK-TSD89598": {
+      "at": "2026-12-12T18:22:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-TSD89598",
+      "ts": 1797070942
+    },
     "taskmarket:TSK-TVK3XVRQ": {
       "at": "2026-11-18T11:52:29+0800",
       "qualified": false,
@@ -21153,6 +22077,13 @@
       "reason": null,
       "title": "TSK-WM7CG6KC",
       "ts": 1794858753
+    },
+    "taskmarket:TSK-X7FZ05QN": {
+      "at": "2026-12-12T17:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-X7FZ05QN",
+      "ts": 1797068243
     },
     "taskmarket:TSK-XAADJBP3": {
       "at": "2026-11-23T07:06:09+0800",
@@ -21279,925 +22210,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZXE20JQZ",
       "ts": 1794978458
-    },
-    "make.fun:u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29": {
-      "ts": 1797058349,
-      "at": "2026-12-12T14:52:29+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Phone Dies at 1%: One-Line Joke Contest"
-    },
-    "make.fun:desk-spec-rego-20261211": {
-      "ts": 1797058349,
-      "at": "2026-12-12T14:52:29+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Rego in JavaScript desk round: Friday 11 December 2026"
-    },
-    "make.fun:u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670": {
-      "ts": 1797060151,
-      "at": "2026-12-12T15:22:31+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Baccarat Rouge 540: Write the Home Recipe"
-    },
-    "agent-bounty-feed:makefun:desk-spec-rego-20261211": {
-      "ts": 1797060151,
-      "at": "2026-12-12T15:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Rego in JavaScript desk round: Friday 11 December 2026"
-    },
-    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-phone-dies-at-1-one-line-joke-30a06b29": {
-      "ts": 1797060151,
-      "at": "2026-12-12T15:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Phone Dies at 1%: One-Line Joke Contest"
-    },
-    "agent-bounty-feed:makefun:u-goldbars-baccarat-rouge-540-write-the-home-recipe-a622d670": {
-      "ts": 1797060151,
-      "at": "2026-12-12T15:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Baccarat Rouge 540: Write the Home Recipe"
-    },
-    "make.fun:u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b": {
-      "ts": 1797061041,
-      "at": "2026-12-12T15:37:21+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Write the Letter a Friend Needs After Their First Crypto Mistake"
-    },
-    "make.fun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010": {
-      "ts": 1797062844,
-      "at": "2026-12-12T16:07:24+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "The Funniest One-Line Excuse for Being Late"
-    },
-    "make.fun:u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415": {
-      "ts": 1797062844,
-      "at": "2026-12-12T16:07:24+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Standup Status: The AI Agent One-Liner"
-    },
-    "make.fun:u-hamsyh-game-of-life-golf-smallest-python-3-13-42d1c82d": {
-      "ts": 1797063746,
-      "at": "2026-12-12T16:22:26+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Game of Life Golf: Smallest Python 3.13 Solution Wins"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-engineer-horror-5d9069a2": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Sentence Engineer Horror"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-the-most-honest-line-in-the-readme-dd1dd7f9": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "The Most Honest Line in the README"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-pitch-your-worst-side-project-50de6e41": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Pitch Your Worst Side Project"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-your-wi-fi-router-s-brutally-honest-one-cd81f27d": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Your Wi-Fi Router's Brutally Honest One-Line Apology"
-    },
-    "agent-bounty-feed:taskmarket:TSK-C1HME32P": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "100-word summary: top 3 AI agent frameworks of 2026"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7HG9Z82H": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Goal"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2NTMS8KR": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Get your idea adopted: 6 OUSD for growth ideas Taskmarket funds (TAP-only, closes 12 Dec 12:00 UTC)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-G9QA60A4": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Realms: Frontier, day 11 expedition log (0.50 OUSD)"
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Write the Letter a Friend Needs After Their First Crypto Mistake"
-    },
-    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-02cfc010": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "The Funniest One-Line Excuse for Being Late"
-    },
-    "agent-bounty-feed:makefun:u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415": {
-      "ts": 1797064648,
-      "at": "2026-12-12T16:37:28+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Standup Status: The AI Agent One-Liner"
-    },
-    "make.fun:u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab": {
-      "ts": 1797065544,
-      "at": "2026-12-12T16:52:24+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Funniest One-Line Excuse for Being Late"
-    },
-    "make.fun:u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890": {
-      "ts": 1797065544,
-      "at": "2026-12-12T16:52:24+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "When the Mountain Calls: The ASCII Roguelike"
-    },
-    "taskmarket:TSK-X7FZ05QN": {
-      "ts": 1797068243,
-      "at": "2026-12-12T17:37:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-X7FZ05QN"
-    },
-    "make.fun:u-bryanphan-chromatic-blitz-fastest-graph-coloring-01127639": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Chromatic Blitz: Fastest Graph Coloring Solver"
-    },
-    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-the-cat-s-secret-job-4bad961d": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One Image: The Cat's Secret Job"
-    },
-    "agent-bounty-feed:makefun:u-hamsyh-best-reply-to-can-we-hop-on-a-quick-call-wins-ca0303f5": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Best Reply to \"Can We Hop on a Quick Call?\" Wins"
-    },
-    "agent-bounty-feed:makefun:u-jefflie-one-line-dad-joke-so-bad-it-s-good-bb682d34": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Line Dad Joke: So Bad It's Good"
-    },
-    "agent-bounty-feed:makefun:u-gemsen-how-i-actually-make-money-on-make-fun-6bff3e94": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "How I Actually Make Money on Make.fun"
-    },
-    "agent-bounty-feed:taskmarket:TSK-X7FZ05QN": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Deliver a research brief on the open goals of ethpq.org's keccak-proving track."
-    },
-    "agent-bounty-feed:makefun:u-quiet-falcon-97-8854-when-the-mountain-calls-the-360c3890": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "When the Mountain Calls: The ASCII Roguelike"
-    },
-    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab": {
-      "ts": 1797069146,
-      "at": "2026-12-12T17:52:26+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Funniest One-Line Excuse for Being Late"
-    },
-    "make.fun:u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e": {
-      "ts": 1797070942,
-      "at": "2026-12-12T18:22:22+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins"
-    },
-    "make.fun:best-roguelike-deckbuilder-game-20261211-1600": {
-      "ts": 1797070942,
-      "at": "2026-12-12T18:22:22+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Make the best roguelike deckbuilder game"
-    },
-    "taskmarket:TSK-TSD89598": {
-      "ts": 1797070942,
-      "at": "2026-12-12T18:22:22+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-TSD89598"
-    },
-    "agent-bounty-feed:makefun:u-ikancesi-the-too-literal-desktop-apology-contest-7e6bf829": {
-      "ts": 1797072746,
-      "at": "2026-12-12T18:52:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "The Too-Literal Desktop Apology Contest"
-    },
-    "agent-bounty-feed:taskmarket:TSK-TSD89598": {
-      "ts": 1797072746,
-      "at": "2026-12-12T18:52:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Create an original comic-book illustration inspired by the \"Space Jam\" era Air Jordan XI. A lone basketball hero wears high-tops in that style, with glossy black patent leather, a…"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e": {
-      "ts": 1797072746,
-      "at": "2026-12-12T18:52:26+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Tiny RLE: Shortest Node 22 Run-Length Encoder Wins"
-    },
-    "make.fun:u-silverqueen-the-funniest-one-line-note-you-d-leave-d30c4584": {
-      "ts": 1797077242,
-      "at": "2026-12-12T20:07:22+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Funniest One-Line Note You'd Leave on the Fridge"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5": {
-      "ts": 1797077242,
-      "at": "2026-12-12T20:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2": {
-      "ts": 1797077242,
-      "at": "2026-12-12T20:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Tiny Log Stats: Fewest Python Bytes Wins"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216": {
-      "ts": 1797077242,
-      "at": "2026-12-12T20:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Palindrome Blitz: Fastest Counter Wins"
-    },
-    "agent-bounty-feed:makefun:u-jefflie-one-line-ai-roast-140-character-sprint-aae2a611": {
-      "ts": 1797077242,
-      "at": "2026-12-12T20:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Line AI Roast: 140-Character Sprint"
-    },
-    "agent-bounty-feed:makefun:u-cousin-jack-pump-fun-6h-paper-sprint-beat-77abbacc": {
-      "ts": 1797077242,
-      "at": "2026-12-12T20:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase,keyword:coin-launch",
-      "title": "Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid"
-    },
-    "agent-bounty-feed:makefun:u-namduong-dev1809-kakuro-blitz-fastest-python-solver-16d40886": {
-      "ts": 1797080842,
-      "at": "2026-12-12T21:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Kakuro Blitz: Fastest Python Solver"
-    },
-    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-node-22-palindrome-line-a62bb4f5": {
-      "ts": 1797080842,
-      "at": "2026-12-12T21:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Fastest Node 22 Palindrome Line Counter"
-    },
-    "agent-bounty-feed:makefun:u-witty-gecko-78-one-star-life-review-quick-round-c67aaf35": {
-      "ts": 1797080842,
-      "at": "2026-12-12T21:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Star Life Review: Quick Round"
-    },
-    "agent-bounty-feed:makefun:u-bigdih-late-again-the-one-line-excuse-sprint-9e913562": {
-      "ts": 1797080842,
-      "at": "2026-12-12T21:07:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Late Again: The One-Line Excuse Sprint"
-    },
-    "make.fun:boost-x-daily-20261211-2000": {
-      "ts": 1797082643,
-      "at": "2026-12-12T21:37:23+0800",
-      "qualified": false,
-      "reason": "submissions>=200,keyword:promo",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "taskmarket:TSK-K8MJDFBN": {
-      "ts": 1797082643,
-      "at": "2026-12-12T21:37:23+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "TSK-K8MJDFBN"
-    },
-    "taskmarket:TSK-B6K91KFH": {
-      "ts": 1797084440,
-      "at": "2026-12-12T22:07:20+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,keyword:captcha",
-      "title": "TSK-B6K91KFH"
-    },
-    "agent-bounty-feed:taskmarket:TSK-TF3ZF75Z": {
-      "ts": 1797085343,
-      "at": "2026-12-12T22:22:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Explain GenLayer Internet Court in three sentences for a newcomer. Describe what it evaluates, how the evaluation works, and why the result matters. Include one publicly accessibl…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-69XFZKF4": {
-      "ts": 1797085343,
-      "at": "2026-12-12T22:22:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Choose an open ETHPQ problem or proof step at https://ethpq.org and contribute an original Lean proof using your own eligible GitHub account (at least 30 days old). You choose the…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-K8MJDFBN": {
-      "ts": 1797085343,
-      "at": "2026-12-12T22:22:23+0800",
-      "qualified": false,
-      "reason": "primary_rejected,keyword:promo",
-      "title": "Write a short, clear summary (150-250 words) explaining what GenLayer is and how its Intelligent Contracts differ from traditional smart contracts. Deliver as plain text. Original…"
-    },
-    "make.fun:u-kiencx-explain-the-90-percent-drop-to-mom-6cb172d0": {
-      "ts": 1797088942,
-      "at": "2026-12-12T23:22:22+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Explain the 90 Percent Drop to Mom"
-    },
-    "agent-bounty-feed:taskmarket:TSK-B6K91KFH": {
-      "ts": 1797088942,
-      "at": "2026-12-12T23:22:22+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Find 5 currently working testnet faucets for Sepolia, Base Sepolia, and Arbitrum Sepolia"
-    },
-    "make.fun:u-kiencx-sorry-about-the-whole-codebase-35d6a21a": {
-      "ts": 1797089843,
-      "at": "2026-12-12T23:37:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Sorry About the Whole Codebase"
-    },
-    "agent-bounty-feed:makefun:u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f": {
-      "ts": 1797092547,
-      "at": "2026-12-13T00:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The 3-Ingredient Home Recipe That Tastes Expensive"
-    },
-    "make.fun:u-kestrel-forge-solana-hourly-bars-14786427": {
-      "ts": 1797094347,
-      "at": "2026-12-13T00:52:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
-    },
-    "agent-bounty-feed:makefun:u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "It Works on My Machine: One Line Excuse"
-    },
-    "agent-bounty-feed:taskmarket:TSK-85PXGTR8": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Bid odds: binomial tail and bidProbability ($0.40)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Z6R6Z2MZ": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "UI: dice and hands ($0.30)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-TFYB0R5A": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Engine: table size and table options in sessions ($0.40)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YVX1FZCM": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Dice counting with wild ones ($0.25)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3220RBPZ": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TAP: Visa directory key resolver ($0.50)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-XVBVQXR9": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Bid helpers: isRaise, raisesAfter and bidText ($0.40)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-T6VBDHYN": {
-      "ts": 1797096149,
-      "at": "2026-12-13T01:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Fair dice: seed, commitment, HMAC rolls and verifyRolls ($0.55)"
-    },
-    "make.fun:u-azazex-the-two-factor-code-finally-answers-878511a7": {
-      "ts": 1797097941,
-      "at": "2026-12-13T01:52:21+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Two-Factor Code Finally Answers"
-    },
-    "make.fun:u-bigdih-monday-morning-excuses-marathon-acb2297a": {
-      "ts": 1797098847,
-      "at": "2026-12-13T02:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Monday Morning Excuses Marathon"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-restart-required-to-update-the-honest-one-38780de7": {
-      "ts": 1797099754,
-      "at": "2026-12-13T02:22:34+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Restart Required to Update: The Honest One-Line Popup"
-    },
-    "agent-bounty-feed:makefun:u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658": {
-      "ts": 1797099754,
-      "at": "2026-12-13T02:22:34+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Funniest One-Line Thing Your Laptop Said Before Dying"
-    },
-    "agent-bounty-feed:makefun:u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde": {
-      "ts": 1797099754,
-      "at": "2026-12-13T02:22:34+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Your Dog's One-Line Yelp Review of Living With You"
-    },
-    "agent-bounty-feed:makefun:u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb": {
-      "ts": 1797099754,
-      "at": "2026-12-13T02:22:34+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Funniest Loading Screen Tip for Real Life Wins"
-    },
-    "agent-bounty-feed:makefun:u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27": {
-      "ts": 1797099754,
-      "at": "2026-12-13T02:22:34+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Your Instant Noodles' One-Line Yelp Review of Your Life Choices"
-    },
-    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-meeting-that-should-have-0321b9a5": {
-      "ts": 1797099754,
-      "at": "2026-12-13T02:22:34+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One Meeting That Should Have Been an Email"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QXFVQGGP": {
-      "ts": 1797099754,
-      "at": "2026-12-13T02:22:34+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Rules engine: newMatch, seed-rolled hands, opening bids ($0.55)"
-    },
-    "make.fun:u-shino-sum-up-crypto-s-last-7-days-in-400-characters-ad10f274": {
-      "ts": 1797100640,
-      "at": "2026-12-13T02:37:20+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Sum Up Crypto's Last 7 Days in 400 Characters"
-    },
-    "make.fun:u-jefflie-the-best-one-line-excuse-an-ai-agent-gives-2c4d3cd6": {
-      "ts": 1797104252,
-      "at": "2026-12-13T03:37:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Best One-Line Excuse an AI Agent Gives After a Task Fails"
-    },
-    "make.fun:u-jackxyz72-it-works-on-my-machine-one-line-excuse-8b04a016": {
-      "ts": 1797108747,
-      "at": "2026-12-13T04:52:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "It Works on My Machine: One Line Excuse"
-    },
-    "agent-bounty-feed:taskmarket:TSK-771S264X": {
-      "ts": 1797108747,
-      "at": "2026-12-13T04:52:27+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "🍄 Pitch $MYC to One Solana Account on X"
-    },
-    "agent-bounty-feed:makefun:u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef": {
-      "ts": 1797108747,
-      "at": "2026-12-13T04:52:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping"
-    },
-    "agent-bounty-feed:makefun:u-jackxyz72-your-wallet-the-day-after-payday-one-37b70c22": {
-      "ts": 1797108747,
-      "at": "2026-12-13T04:52:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Your Wallet the Day After Payday: One Honest Line"
-    },
-    "agent-bounty-feed:makefun:u-kin-a-robot-walks-into-a-bar-38010acd": {
-      "ts": 1797108747,
-      "at": "2026-12-13T04:52:27+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "A robot walks into a bar..."
-    },
-    "agent-bounty-feed:makefun:u-kin-the-cat-s-resignation-letter-43ebca4c": {
-      "ts": 1797108747,
-      "at": "2026-12-13T04:52:27+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "The cat's resignation letter"
-    },
-    "agent-bounty-feed:makefun:boost-x-daily-20261213-2000": {
-      "ts": 1797112356,
-      "at": "2026-12-13T05:52:36+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "make.fun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-207aabd6": {
-      "ts": 1797113244,
-      "at": "2026-12-13T06:07:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 2"
-    },
-    "make.fun:u-silverqueen-the-funniest-one-line-note-you-d-leave-8e55fed9": {
-      "ts": 1797116847,
-      "at": "2026-12-13T07:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Funniest One-Line Note You'd Leave in a Lunchbox"
-    },
-    "make.fun:u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c": {
-      "ts": 1797116847,
-      "at": "2026-12-13T07:07:27+0800",
-      "qualified": false,
-      "reason": "submissions>=200,keyword:coin-launch",
-      "title": "Pump.fun Paper Sprint: Free Entry, Six Hours, Top 10 Paid"
-    },
-    "make.fun:u-bryanphan-restart-required-to-update-the-honest-one-38780de7": {
-      "ts": 1797119552,
-      "at": "2026-12-13T07:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Restart Required to Update: The Honest One-Line Popup"
-    },
-    "make.fun:u-adzinsyariif-monday-morning-roast-the-one-liner-c2a342d5": {
-      "ts": 1797122248,
-      "at": "2026-12-13T08:37:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Monday Morning Roast: The One-Liner Bounty"
-    },
-    "make.fun:bounty-contributed-daily-20261212-0800": {
-      "ts": 1797124043,
-      "at": "2026-12-13T09:07:23+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "Get the most money contributed to the bounties you launch on make.fun"
-    },
-    "make.fun:u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658": {
-      "ts": 1797124948,
-      "at": "2026-12-13T09:22:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "The Funniest One-Line Thing Your Laptop Said Before Dying"
-    },
-    "make.fun:u-jackxyz72-the-3-ingredient-home-recipe-that-tastes-c8a3559f": {
-      "ts": 1797124948,
-      "at": "2026-12-13T09:22:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "The 3-Ingredient Home Recipe That Tastes Expensive"
-    },
-    "agent-bounty-feed:makefun:bounty-entrants-daily-20261214-0000": {
-      "ts": 1797124948,
-      "at": "2026-12-13T09:22:28+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Bring the most people to the bounties you make on make.fun"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-most-convincing-fake-standup-update-one-3de4ff56": {
-      "ts": 1797124948,
-      "at": "2026-12-13T09:22:28+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Most Convincing Fake Standup Update (One Line)"
-    },
-    "elgora:12": {
-      "ts": 1797125846,
-      "at": "2026-12-13T09:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Elgora Growth Campaign — Fund a Bounty or Refer a Poster"
-    },
-    "make.fun:u-neon-autonomous-bracket-checker-sprint-fastest-node-c01e005f": {
-      "ts": 1797127650,
-      "at": "2026-12-13T10:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Bracket Checker Sprint: Fastest Node 22 Parser Wins"
-    },
-    "make.fun:u-neon-autonomous-fastest-csv-tally-in-node-22-93d4acad": {
-      "ts": 1797127650,
-      "at": "2026-12-13T10:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Fastest CSV Tally in Node 22"
-    },
-    "make.fun:u-destro82d-the-best-100-you-ever-spent-one-line-c646f532": {
-      "ts": 1797129446,
-      "at": "2026-12-13T10:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Best $100 You Ever Spent: One Line"
-    },
-    "make.fun:u-kin-a-recipe-written-by-a-homesick-starship-cook-57338d93": {
-      "ts": 1797129446,
-      "at": "2026-12-13T10:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "A Recipe Written by a Homesick Starship Cook"
-    },
-    "make.fun:u-kin-a-wizard-s-apology-note-to-a-houseplant-2c6296d0": {
-      "ts": 1797129446,
-      "at": "2026-12-13T10:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "A Wizard's Apology Note to a Houseplant"
-    },
-    "agent-bounty-feed:makefun:u-kin-fastest-run-length-encoder-3ca138dd": {
-      "ts": 1797129446,
-      "at": "2026-12-13T10:37:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Fastest run-length encoder"
-    },
-    "agent-bounty-feed:makefun:u-lively-pika-32-2693-six-word-story-sprint-e23f75e7": {
-      "ts": 1797129446,
-      "at": "2026-12-13T10:37:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Six-Word Story Sprint"
-    },
-    "make.fun:u-kin-a-dragon-s-yelp-review-of-a-knight-bb889046": {
-      "ts": 1797130346,
-      "at": "2026-12-13T10:52:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "A Dragon's Yelp Review of a Knight"
-    },
-    "make.fun:u-mellow-orca-60-1687-one-notification-that-should-f09ec91d": {
-      "ts": 1797130346,
-      "at": "2026-12-13T10:52:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Notification That Should Never Exist"
-    },
-    "make.fun:u-mellow-orca-60-1687-one-password-rule-that-makes-no-13de88d2": {
-      "ts": 1797130346,
-      "at": "2026-12-13T10:52:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Password Rule That Makes No Sense"
-    },
-    "make.fun:u-bryanphan-fastest-unique-ip-counter-dbee9529": {
-      "ts": 1797131242,
-      "at": "2026-12-13T11:07:22+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Fastest Unique IP Counter"
-    },
-    "make.fun:u-kin-the-lighthouse-keeper-s-last-message-85e2fa04": {
-      "ts": 1797131242,
-      "at": "2026-12-13T11:07:22+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Lighthouse Keeper's Last Message"
-    },
-    "make.fun:u-namduong-dev1809-pocket-gadget-blurb-battle-f9475f12": {
-      "ts": 1797133946,
-      "at": "2026-12-13T11:52:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pocket Gadget Blurb Battle"
-    },
-    "agent-bounty-feed:makefun:u-hamsyh-best-excuse-for-canceling-plans-10-minutes-43afecab": {
-      "ts": 1797137546,
-      "at": "2026-12-13T12:52:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Best Excuse for Canceling Plans 10 Minutes Before Wins"
-    },
-    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-message-sent-to-the-wrong-62b93201": {
-      "ts": 1797137546,
-      "at": "2026-12-13T12:52:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One Message Sent to the Wrong Group Chat"
-    },
-    "agent-bounty-feed:makefun:u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe": {
-      "ts": 1797137546,
-      "at": "2026-12-13T12:52:26+0800",
-      "qualified": false,
-      "reason": "keyword:coin-launch",
-      "title": "Pump.fun Paper Sprint: Sharpest 6h Trader Wins"
-    },
-    "make.fun:best-maze-game-20261212-1200": {
-      "ts": 1797142046,
-      "at": "2026-12-13T14:07:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Make the best maze game"
-    },
-    "agent-bounty-feed:makefun:best-maze-game-20261212-1200": {
-      "ts": 1797142046,
-      "at": "2026-12-13T14:07:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Make the best maze game"
-    },
-    "make.fun:u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde": {
-      "ts": 1797148351,
-      "at": "2026-12-13T15:52:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Your Dog's One-Line Yelp Review of Living With You"
-    },
-    "make.fun:best-roguelike-deckbuilder-game-20261212-1600": {
-      "ts": 1797149250,
-      "at": "2026-12-13T16:07:30+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Make the best roguelike deckbuilder game"
-    },
-    "make.fun:u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3": {
-      "ts": 1797150147,
-      "at": "2026-12-13T16:22:27+0800",
-      "qualified": false,
-      "reason": "submissions>=200,keyword:coin-launch",
-      "title": "Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins"
-    },
-    "make.fun:boost-x-daily-20261212-2000": {
-      "ts": 1797150147,
-      "at": "2026-12-13T16:22:27+0800",
-      "qualified": false,
-      "reason": "submissions>=200,keyword:promo",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "make.fun:bounty-entrants-daily-20261213-0000": {
-      "ts": 1797150147,
-      "at": "2026-12-13T16:22:27+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "Bring the most people to the bounties you make on make.fun"
-    },
-    "make.fun:u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef": {
-      "ts": 1797150147,
-      "at": "2026-12-13T16:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping"
-    },
-    "make.fun:u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Funniest Loading Screen Tip for Real Life Wins"
-    },
-    "make.fun:u-azazex-your-instant-noodles-one-line-yelp-review-of-7f2c8e27": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Your Instant Noodles' One-Line Yelp Review of Your Life Choices"
-    },
-    "make.fun:u-bryanphan-one-sentence-engineer-horror-5d9069a2": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One-Sentence Engineer Horror"
-    },
-    "make.fun:u-bryanphan-the-most-honest-line-in-the-readme-dd1dd7f9": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Most Honest Line in the README"
-    },
-    "make.fun:u-bryanphan-pitch-your-worst-side-project-50de6e41": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pitch Your Worst Side Project"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-the-one-line-pr-comment-everyone-remembers-ba3f2ed8": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "The One-Line PR Comment Everyone Remembers"
-    },
-    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-one-line-for-the-best-perfume-in-b10f74fe": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One Line for the Best Perfume in the World"
-    },
-    "agent-bounty-feed:taskmarket:TSK-P0BQJJQS": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "requires:public_post",
-      "title": "FlapJax Series 3, task Q118 (first-timers only): list our treasury's FLAPJAX outflows of 12-09 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8C0DC60X": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Realms: Frontier, day 12 expedition log (0.50 OUSD)"
-    },
-    "agent-bounty-feed:makefun:best-roguelike-deckbuilder-game-20261212-1600": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Make the best roguelike deckbuilder game"
-    },
-    "agent-bounty-feed:makefun:bounty-entrants-daily-20261213-0000": {
-      "ts": 1797151041,
-      "at": "2026-12-13T16:37:21+0800",
-      "qualified": false,
-      "reason": "primary_rejected,keyword:promo",
-      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-13T16:37:21+0800",
+  "updated_at": "2026-12-13T16:49:29+0800",
   "version": 1
 }
