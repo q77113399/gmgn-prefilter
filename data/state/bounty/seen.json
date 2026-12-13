@@ -22441,8 +22441,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "AI Coworker One-Liner Sprint"
+    },
+    "make.fun:u-bryanphan-exact-0-1-knapsack-fast-64-instance-solver-23ac13f5": {
+      "ts": 1797192441,
+      "at": "2026-12-14T04:07:21+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver"
     }
   },
-  "updated_at": "2026-12-14T03:07:28+0800",
+  "updated_at": "2026-12-14T04:07:21+0800",
   "version": 1
 }
