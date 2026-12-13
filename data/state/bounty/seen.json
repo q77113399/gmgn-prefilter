@@ -22455,8 +22455,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Exact Grid Shortest Path Solver: Least CPU in Python"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261214-2000": {
+      "ts": 1797197842,
+      "at": "2026-12-14T05:37:22+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-best-reply-when-someone-asks-are-you-awake-957ccfbd": {
+      "ts": 1797197842,
+      "at": "2026-12-14T05:37:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Reply When Someone Asks \"Are You Awake?\" at 2 AM Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MFQYQNKJ": {
+      "ts": 1797197842,
+      "at": "2026-12-14T05:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Canonical 25 km hex grid with U.S. coverage ($0.02)"
     }
   },
-  "updated_at": "2026-12-14T04:22:26+0800",
+  "updated_at": "2026-12-14T05:37:22+0800",
   "version": 1
 }
