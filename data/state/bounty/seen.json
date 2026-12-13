@@ -21944,8 +21944,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Most Convincing Fake Standup Update (One Line)"
+    },
+    "elgora:12": {
+      "ts": 1797125846,
+      "at": "2026-12-13T09:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Elgora Growth Campaign — Fund a Bounty or Refer a Poster"
     }
   },
-  "updated_at": "2026-12-13T09:22:28+0800",
+  "updated_at": "2026-12-13T09:37:26+0800",
   "version": 1
 }
