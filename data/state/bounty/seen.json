@@ -22063,8 +22063,22 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun Paper Sprint: Sharpest 6h Trader Wins"
+    },
+    "make.fun:best-maze-game-20261212-1200": {
+      "ts": 1797142046,
+      "at": "2026-12-13T14:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best maze game"
+    },
+    "agent-bounty-feed:makefun:best-maze-game-20261212-1200": {
+      "ts": 1797142046,
+      "at": "2026-12-13T14:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best maze game"
     }
   },
-  "updated_at": "2026-12-13T12:52:26+0800",
+  "updated_at": "2026-12-13T14:07:26+0800",
   "version": 1
 }
