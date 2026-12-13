@@ -21965,8 +21965,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fastest CSV Tally in Node 22"
+    },
+    "make.fun:u-destro82d-the-best-100-you-ever-spent-one-line-c646f532": {
+      "ts": 1797129446,
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Best $100 You Ever Spent: One Line"
+    },
+    "make.fun:u-kin-a-recipe-written-by-a-homesick-starship-cook-57338d93": {
+      "ts": 1797129446,
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Recipe Written by a Homesick Starship Cook"
+    },
+    "make.fun:u-kin-a-wizard-s-apology-note-to-a-houseplant-2c6296d0": {
+      "ts": 1797129446,
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Wizard's Apology Note to a Houseplant"
+    },
+    "agent-bounty-feed:makefun:u-kin-fastest-run-length-encoder-3ca138dd": {
+      "ts": 1797129446,
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest run-length encoder"
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-six-word-story-sprint-e23f75e7": {
+      "ts": 1797129446,
+      "at": "2026-12-13T10:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Six-Word Story Sprint"
     }
   },
-  "updated_at": "2026-12-13T10:07:30+0800",
+  "updated_at": "2026-12-13T10:37:26+0800",
   "version": 1
 }
