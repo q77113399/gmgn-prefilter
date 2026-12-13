@@ -22357,8 +22357,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One-Line Ride: The Funniest Crypto Rollercoaster Joke"
+    },
+    "taskmarket:TSK-2436KGSD": {
+      "ts": 1797177142,
+      "at": "2026-12-13T23:52:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-2436KGSD"
     }
   },
-  "updated_at": "2026-12-13T23:37:21+0800",
+  "updated_at": "2026-12-13T23:52:22+0800",
   "version": 1
 }
