@@ -22217,8 +22217,43 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Wallet the Day After Payday: One Honest Line"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-fortune-cookie-your-luck-in-140-64bebaa4": {
+      "ts": 1797154646,
+      "at": "2026-12-13T17:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Fortune Cookie: Your Luck in 140 Characters"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-autocorrect-that-ruined-the-c8e66fa8": {
+      "ts": 1797154646,
+      "at": "2026-12-13T17:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Autocorrect That Ruined the Text"
+    },
+    "agent-bounty-feed:makefun:u-witty-gecko-78-funniest-dead-phone-excuse-186a427d": {
+      "ts": 1797154646,
+      "at": "2026-12-13T17:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest Dead Phone Excuse"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-the-trade-you-wish-you-could-undo-one-line-fa3e7ba5": {
+      "ts": 1797154646,
+      "at": "2026-12-13T17:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Trade You Wish You Could Undo: One Line"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-the-elevator-button-everyone-pressed-twice-883cefd9": {
+      "ts": 1797154646,
+      "at": "2026-12-13T17:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Elevator Button Everyone Pressed Twice: One Line"
     }
   },
-  "updated_at": "2026-12-13T17:07:22+0800",
+  "updated_at": "2026-12-13T17:37:26+0800",
   "version": 1
 }
