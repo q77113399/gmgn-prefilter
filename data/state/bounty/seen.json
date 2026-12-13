@@ -22364,8 +22364,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-2436KGSD"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-one-image-the-cat-is-innocent-12088b7c": {
+      "ts": 1797180747,
+      "at": "2026-12-14T00:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: The Cat Is Innocent"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2436KGSD": {
+      "ts": 1797180747,
+      "at": "2026-12-14T00:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a 150-250 word English explainer on why Ethereum needs post-quantum signatures and what hash-based signatures change."
     }
   },
-  "updated_at": "2026-12-13T23:52:22+0800",
+  "updated_at": "2026-12-14T00:52:27+0800",
   "version": 1
 }
