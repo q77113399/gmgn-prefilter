@@ -22091,8 +22091,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best roguelike deckbuilder game"
+    },
+    "make.fun:u-hamsyh-pump-fun-6h-paper-sprint-sharpest-cfe357b3": {
+      "ts": 1797150147,
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6h Paper Sprint: Sharpest Trading Bot Wins"
+    },
+    "make.fun:boost-x-daily-20261212-2000": {
+      "ts": 1797150147,
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:bounty-entrants-daily-20261213-0000": {
+      "ts": 1797150147,
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-ishowspeed-the-funniest-one-line-excuse-your-wi-fi-b3f110ef": {
+      "ts": 1797150147,
+      "at": "2026-12-13T16:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Wi-Fi Gave for Dropping"
     }
   },
-  "updated_at": "2026-12-13T16:07:30+0800",
+  "updated_at": "2026-12-13T16:22:27+0800",
   "version": 1
 }
