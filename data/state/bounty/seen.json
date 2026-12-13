@@ -22329,8 +22329,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "A concise 400-600 word research brief in English on 'The state of AI-agent protocols in 2026'. Cover at least three live networks or protocols (examples: GenLayer, FLOP, Bittensor…"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-skyscrapers-blitz-fastest-python-d43d9ff3": {
+      "ts": 1797168142,
+      "at": "2026-12-13T21:22:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Skyscrapers Blitz: Fastest Python Solver"
     }
   },
-  "updated_at": "2026-12-13T20:07:35+0800",
+  "updated_at": "2026-12-13T21:22:22+0800",
   "version": 1
 }
