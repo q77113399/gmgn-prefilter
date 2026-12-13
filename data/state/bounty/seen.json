@@ -22000,8 +22000,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Six-Word Story Sprint"
+    },
+    "make.fun:u-kin-a-dragon-s-yelp-review-of-a-knight-bb889046": {
+      "ts": 1797130346,
+      "at": "2026-12-13T10:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Dragon's Yelp Review of a Knight"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-notification-that-should-f09ec91d": {
+      "ts": 1797130346,
+      "at": "2026-12-13T10:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Notification That Should Never Exist"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-password-rule-that-makes-no-13de88d2": {
+      "ts": 1797130346,
+      "at": "2026-12-13T10:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Password Rule That Makes No Sense"
     }
   },
-  "updated_at": "2026-12-13T10:37:26+0800",
+  "updated_at": "2026-12-13T10:52:26+0800",
   "version": 1
 }
