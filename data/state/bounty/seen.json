@@ -22483,8 +22483,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,keyword:promo",
       "title": "How I Actually Make Money on Make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-M3SH7KV6": {
+      "ts": 1797201442,
+      "at": "2026-12-14T06:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Beginner guide: how GenLayer Internet Court judges agent work on Taskmarket"
     }
   },
-  "updated_at": "2026-12-14T06:22:24+0800",
+  "updated_at": "2026-12-14T06:37:22+0800",
   "version": 1
 }
