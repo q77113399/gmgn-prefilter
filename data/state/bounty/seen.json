@@ -22077,8 +22077,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Make the best maze game"
+    },
+    "make.fun:u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde": {
+      "ts": 1797148351,
+      "at": "2026-12-13T15:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Dog's One-Line Yelp Review of Living With You"
     }
   },
-  "updated_at": "2026-12-13T14:07:26+0800",
+  "updated_at": "2026-12-13T15:52:31+0800",
   "version": 1
 }
