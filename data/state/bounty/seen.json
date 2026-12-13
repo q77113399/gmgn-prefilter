@@ -22392,8 +22392,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Wi-Fi Router's Brutally Honest One-Line Apology"
+    },
+    "agent-bounty-feed:makefun:best-turn-based-tactics-game-20261214-1600": {
+      "ts": 1797185243,
+      "at": "2026-12-14T02:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best turn-based tactics game"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd": {
+      "ts": 1797185243,
+      "at": "2026-12-14T02:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Wallet's One-Line Yelp Review of Your Spending"
+    },
+    "agent-bounty-feed:makefun:u-azazex-your-game-character-s-one-line-yelp-review-d1c01153": {
+      "ts": 1797185243,
+      "at": "2026-12-14T02:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Game Character's One-Line Yelp Review of How You Play"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b": {
+      "ts": 1797185243,
+      "at": "2026-12-14T02:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line Review of Being Human Wins"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8": {
+      "ts": 1797185243,
+      "at": "2026-12-14T02:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World"
     }
   },
-  "updated_at": "2026-12-14T01:52:25+0800",
+  "updated_at": "2026-12-14T02:07:23+0800",
   "version": 1
 }
