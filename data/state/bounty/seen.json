@@ -22777,8 +22777,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Coco Mademoiselle Copycat Perfume Recipe Contest"
+    },
+    "make.fun:u-ikancesi-one-image-the-cat-is-innocent-12088b7c": {
+      "ts": 1797225745,
+      "at": "2026-12-14T13:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Image: The Cat Is Innocent"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64": {
+      "ts": 1797225745,
+      "at": "2026-12-14T13:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line: The Funniest Excuse for Being Late"
     }
   },
-  "updated_at": "2026-12-14T12:07:24+0800",
+  "updated_at": "2026-12-14T13:22:25+0800",
   "version": 1
 }
