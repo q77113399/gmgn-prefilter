@@ -22651,8 +22651,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Bitcoin Next Friday: One Number, One Reason"
+    },
+    "make.fun:boost-x-daily-20261213-2000": {
+      "ts": 1797214044,
+      "at": "2026-12-14T10:07:24+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-14T09:52:25+0800",
+  "updated_at": "2026-12-14T10:07:24+0800",
   "version": 1
 }
