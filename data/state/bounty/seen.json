@@ -23281,8 +23281,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Best Reply When Someone Asks \"Are You Awake?\" at 2 AM Wins"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261215-2000": {
+      "ts": 1797284244,
+      "at": "2026-12-15T05:37:24+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1": {
+      "ts": 1797284244,
+      "at": "2026-12-15T05:37:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "What Your Phone Battery Really Thinks of You Wins"
     }
   },
-  "updated_at": "2026-12-15T05:07:24+0800",
+  "updated_at": "2026-12-15T05:37:24+0800",
   "version": 1
 }
