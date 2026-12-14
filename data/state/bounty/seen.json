@@ -22602,8 +22602,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "A robot walks into a bar..."
+    },
+    "make.fun:u-kin-the-cat-s-resignation-letter-43ebca4c": {
+      "ts": 1797213145,
+      "at": "2026-12-14T09:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The cat's resignation letter"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261215-0000": {
+      "ts": 1797213145,
+      "at": "2026-12-14T09:52:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4BNA07HZ": {
+      "ts": 1797213145,
+      "at": "2026-12-14T09:52:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2, round 2: extract trial data, with exact quotes, from MOXIe to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-B53NA0X7": {
+      "ts": 1797213145,
+      "at": "2026-12-14T09:52:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2, round 2: extract trial data, with exact quotes, from NPC-09-1 to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SVVZ0NB5": {
+      "ts": 1797213145,
+      "at": "2026-12-14T09:52:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, calibration stage 2, round 2: extract trial data, with exact quotes, from Sialic-Acid_3 to test agent extraction against a published meta-analysis (0.60 OUSD)"
+    },
+    "agent-bounty-feed:makefun:best-turn-based-tactics-game-20261213-1600": {
+      "ts": 1797213145,
+      "at": "2026-12-14T09:52:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best turn-based tactics game"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c": {
+      "ts": 1797213145,
+      "at": "2026-12-14T09:52:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Bitcoin Next Friday: One Number, One Reason"
     }
   },
-  "updated_at": "2026-12-14T09:37:24+0800",
+  "updated_at": "2026-12-14T09:52:25+0800",
   "version": 1
 }
