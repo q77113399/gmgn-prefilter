@@ -23316,8 +23316,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Funniest Excuse You Overslept With"
+    },
+    "make.fun:u-jefflie-name-a-tiny-holiday-for-today-78da6df6": {
+      "ts": 1797292349,
+      "at": "2026-12-15T07:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Name a Tiny Holiday for Today"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-prime-counter-in-intervals-in-python-3b1b80cb": {
+      "ts": 1797292349,
+      "at": "2026-12-15T07:52:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Prime Counter in Intervals in Python"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-name-a-tiny-holiday-for-today-78da6df6": {
+      "ts": 1797292349,
+      "at": "2026-12-15T07:52:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Name a Tiny Holiday for Today"
     }
   },
-  "updated_at": "2026-12-15T07:22:23+0800",
+  "updated_at": "2026-12-15T07:52:29+0800",
   "version": 1
 }
