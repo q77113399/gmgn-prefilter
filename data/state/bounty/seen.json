@@ -22518,8 +22518,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-cousin-jack-pump-fun-6h-paper-sprint-beat-77abbacc": {
+      "ts": 1797206842,
+      "at": "2026-12-14T08:07:22+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid"
     }
   },
-  "updated_at": "2026-12-14T07:37:22+0800",
+  "updated_at": "2026-12-14T08:07:22+0800",
   "version": 1
 }
