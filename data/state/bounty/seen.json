@@ -23302,8 +23302,15 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "🤖 Codec Flow: What’s Next for $CODEC? Analyse and Publish Your Findings"
+    },
+    "make.fun:bounty-entrants-daily-20261215-0000": {
+      "ts": 1797289643,
+      "at": "2026-12-15T07:07:23+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-15T06:52:30+0800",
+  "updated_at": "2026-12-15T07:07:23+0800",
   "version": 1
 }
