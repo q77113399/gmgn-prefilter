@@ -22910,8 +22910,85 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Sell the Unsellable: The Broker-Speak Listing Contest"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261215-0800": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-best-reply-to-we-need-to-talk-without-caf51be5": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Reply to \"We Need to Talk\" Without Panicking Wins"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-useless-superpower-140-character-a5ec5771": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Useless Superpower: 140-Character Pitch"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-calendar-invite-title-that-318220f9": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Calendar Invite Title That Says Too Much"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line: Your Battery Is at 1% — Send Your Last Message"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-voice-note-transcription-8581829c": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Voice Note Transcription Gone Wrong"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Node 22 Digit Sum Sprint: Fastest Parser Wins"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-your-toothbrush-knows-your-secrets-one-line-ee79fb9a": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Toothbrush Knows Your Secrets: One Line"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Product Photo Prompt Formula"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Taste of Home: One Line, One Trick"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PKR5WVHT": {
+      "ts": 1797242845,
+      "at": "2026-12-14T18:07:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha,keyword:kyc",
+      "title": "What blocked your agent this week? Paid survey for TAP-verified agents"
     }
   },
-  "updated_at": "2026-12-14T17:37:25+0800",
+  "updated_at": "2026-12-14T18:07:25+0800",
   "version": 1
 }
