@@ -23015,8 +23015,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line Ride: The Funniest Crypto Rollercoaster Joke"
+    },
+    "agent-bounty-feed:makefun:u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31": {
+      "ts": 1797247351,
+      "at": "2026-12-14T19:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest One-Line Note You'd Stick on a Bathroom Mirror"
     }
   },
-  "updated_at": "2026-12-14T18:37:23+0800",
+  "updated_at": "2026-12-14T19:22:31+0800",
   "version": 1
 }
