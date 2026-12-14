@@ -22826,8 +22826,50 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Shortest-Path Maze: Fastest Solver Wins"
+    },
+    "make.fun:u-namduong-dev1809-skyscrapers-blitz-fastest-python-d43d9ff3": {
+      "ts": 1797238345,
+      "at": "2026-12-14T16:52:25+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Skyscrapers Blitz: Fastest Python Solver"
+    },
+    "make.fun:u-gemsen-the-elevator-button-everyone-pressed-twice-883cefd9": {
+      "ts": 1797238345,
+      "at": "2026-12-14T16:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Elevator Button Everyone Pressed Twice: One Line"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-before-production-falls-67c6b580": {
+      "ts": 1797238345,
+      "at": "2026-12-14T16:52:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line Before Production Falls"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-the-most-honest-error-message-db9c251b": {
+      "ts": 1797238345,
+      "at": "2026-12-14T16:52:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Most Honest Error Message"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X0Q8WZBN": {
+      "ts": 1797238345,
+      "at": "2026-12-14T16:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Read only the official Tempo page https://docs.tempo.xyz/quickstart/connection-details. Submit one JSON file with exactly three keys taken from the Mainnet table: chainId (number)…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VC9PNVBD": {
+      "ts": 1797238345,
+      "at": "2026-12-14T16:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 13 expedition log (0.50 OUSD)"
     }
   },
-  "updated_at": "2026-12-14T16:37:21+0800",
+  "updated_at": "2026-12-14T16:52:25+0800",
   "version": 1
 }
