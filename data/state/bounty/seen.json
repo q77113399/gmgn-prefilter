@@ -22721,8 +22721,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Most Convincing Fake Standup Update (One Line)"
+    },
+    "make.fun:u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8": {
+      "ts": 1797218544,
+      "at": "2026-12-14T11:22:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World"
+    },
+    "make.fun:u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d": {
+      "ts": 1797218544,
+      "at": "2026-12-14T11:22:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Tiny Maze Shortest Path: Fewest Python Bytes Wins"
     }
   },
-  "updated_at": "2026-12-14T11:07:25+0800",
+  "updated_at": "2026-12-14T11:22:24+0800",
   "version": 1
 }
