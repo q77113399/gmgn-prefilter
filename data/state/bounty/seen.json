@@ -22595,8 +22595,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Bitcoin Next Friday: One Number, One Reason"
+    },
+    "make.fun:u-kin-a-robot-walks-into-a-bar-38010acd": {
+      "ts": 1797212244,
+      "at": "2026-12-14T09:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A robot walks into a bar..."
     }
   },
-  "updated_at": "2026-12-14T09:22:23+0800",
+  "updated_at": "2026-12-14T09:37:24+0800",
   "version": 1
 }
