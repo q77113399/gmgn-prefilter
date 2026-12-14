@@ -22742,8 +22742,43 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZXE20JQZ",
       "ts": 1794978458
+    },
+    "make.fun:u-hamsyh-pump-fun-paper-sprint-sharpest-6h-67e30dbe": {
+      "ts": 1797221244,
+      "at": "2026-12-14T12:07:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun Paper Sprint: Sharpest 6h Trader Wins"
+    },
+    "make.fun:u-hamsyh-best-excuse-for-canceling-plans-10-minutes-43afecab": {
+      "ts": 1797221244,
+      "at": "2026-12-14T12:07:24+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Best Excuse for Canceling Plans 10 Minutes Before Wins"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64": {
+      "ts": 1797221244,
+      "at": "2026-12-14T12:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: The Funniest Excuse for Being Late"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d": {
+      "ts": 1797221244,
+      "at": "2026-12-14T12:07:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Tiny Maze Shortest Path: Fewest Python Bytes Wins"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186": {
+      "ts": 1797221244,
+      "at": "2026-12-14T12:07:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Coco Mademoiselle Copycat Perfume Recipe Contest"
     }
   },
-  "updated_at": "2026-12-14T11:51:24+0800",
+  "updated_at": "2026-12-14T12:07:24+0800",
   "version": 1
 }
