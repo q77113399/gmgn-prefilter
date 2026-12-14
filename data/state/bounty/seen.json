@@ -22679,8 +22679,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Line to Your Boss You'd Never Send"
+    },
+    "make.fun:u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d": {
+      "ts": 1797216745,
+      "at": "2026-12-14T10:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Fridge Light Saw Everything at 3 A.M."
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-the-message-you-wish-you-could-d2a50492": {
+      "ts": 1797216745,
+      "at": "2026-12-14T10:52:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Message You Wish You Could Unsend"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2": {
+      "ts": 1797216745,
+      "at": "2026-12-14T10:52:25+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 14): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70": {
+      "ts": 1797216745,
+      "at": "2026-12-14T10:52:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line to Your Boss You'd Never Send"
     }
   },
-  "updated_at": "2026-12-14T10:37:41+0800",
+  "updated_at": "2026-12-14T10:52:25+0800",
   "version": 1
 }
