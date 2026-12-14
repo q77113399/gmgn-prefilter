@@ -22567,8 +22567,36 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Wallet's One-Line Yelp Review of Your Spending"
+    },
+    "make.fun:u-azazex-your-game-character-s-one-line-yelp-review-d1c01153": {
+      "ts": 1797211343,
+      "at": "2026-12-14T09:22:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Game Character's One-Line Yelp Review of How You Play"
+    },
+    "make.fun:best-turn-based-tactics-game-20261213-1600": {
+      "ts": 1797211343,
+      "at": "2026-12-14T09:22:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best turn-based tactics game"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-meeting-that-should-have-0321b9a5": {
+      "ts": 1797211343,
+      "at": "2026-12-14T09:22:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Meeting That Should Have Been an Email"
+    },
+    "make.fun:u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c": {
+      "ts": 1797211343,
+      "at": "2026-12-14T09:22:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Bitcoin Next Friday: One Number, One Reason"
     }
   },
-  "updated_at": "2026-12-14T09:07:26+0800",
+  "updated_at": "2026-12-14T09:22:23+0800",
   "version": 1
 }
