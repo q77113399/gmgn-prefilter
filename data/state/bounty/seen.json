@@ -22525,8 +22525,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid"
+    },
+    "make.fun:best-fishing-game-20261213-1200": {
+      "ts": 1797207745,
+      "at": "2026-12-14T08:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best fishing game"
     }
   },
-  "updated_at": "2026-12-14T08:07:22+0800",
+  "updated_at": "2026-12-14T08:22:25+0800",
   "version": 1
 }
