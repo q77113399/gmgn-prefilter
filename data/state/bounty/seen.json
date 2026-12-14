@@ -23295,8 +23295,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "What Your Phone Battery Really Thinks of You Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2M2B89EG": {
+      "ts": 1797288750,
+      "at": "2026-12-15T06:52:30+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "🤖 Codec Flow: What’s Next for $CODEC? Analyse and Publish Your Findings"
     }
   },
-  "updated_at": "2026-12-15T05:37:24+0800",
+  "updated_at": "2026-12-15T06:52:30+0800",
   "version": 1
 }
