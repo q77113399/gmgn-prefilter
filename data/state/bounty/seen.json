@@ -22903,8 +22903,15 @@
       "qualified": false,
       "reason": "submissions>=200,keyword:coin-launch",
       "title": "Pump.fun 6h Free Paper Replay: Top 10 Bots Share $2 (Dec 13)"
+    },
+    "make.fun:u-namduong-dev1809-sell-the-unsellable-the-broker-baabf8a0": {
+      "ts": 1797241045,
+      "at": "2026-12-14T17:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sell the Unsellable: The Broker-Speak Listing Contest"
     }
   },
-  "updated_at": "2026-12-14T17:22:25+0800",
+  "updated_at": "2026-12-14T17:37:25+0800",
   "version": 1
 }
