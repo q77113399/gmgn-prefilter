@@ -23064,8 +23064,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Monday Review Sprint"
+    },
+    "make.fun:u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7": {
+      "ts": 1797256354,
+      "at": "2026-12-14T21:52:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Loaf Achieved: A Flour-Dusted Robot's First Sourdough"
     }
   },
-  "updated_at": "2026-12-14T21:37:34+0800",
+  "updated_at": "2026-12-14T21:52:34+0800",
   "version": 1
 }
