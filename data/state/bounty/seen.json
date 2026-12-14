@@ -22707,8 +22707,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Line to Your Boss You'd Never Send"
+    },
+    "make.fun:u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-c49fbaf1": {
+      "ts": 1797217645,
+      "at": "2026-12-14T11:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins"
+    },
+    "make.fun:u-bryanphan-most-convincing-fake-standup-update-one-3de4ff56": {
+      "ts": 1797217645,
+      "at": "2026-12-14T11:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Most Convincing Fake Standup Update (One Line)"
     }
   },
-  "updated_at": "2026-12-14T10:52:25+0800",
+  "updated_at": "2026-12-14T11:07:25+0800",
   "version": 1
 }
