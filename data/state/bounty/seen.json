@@ -22665,8 +22665,22 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b": {
+      "ts": 1797215861,
+      "at": "2026-12-14T10:37:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest One-Line Review of Being Human Wins"
+    },
+    "make.fun:u-jackxyz72-one-line-to-your-boss-you-d-never-send-9dba4e70": {
+      "ts": 1797215861,
+      "at": "2026-12-14T10:37:41+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line to Your Boss You'd Never Send"
     }
   },
-  "updated_at": "2026-12-14T10:22:24+0800",
+  "updated_at": "2026-12-14T10:37:41+0800",
   "version": 1
 }
