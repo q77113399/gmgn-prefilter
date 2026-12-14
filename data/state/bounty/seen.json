@@ -22868,8 +22868,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Realms: Frontier, day 13 expedition log (0.50 OUSD)"
+    },
+    "make.fun:u-namduong-dev1809-the-product-photo-prompt-formula-2bd07c9b": {
+      "ts": 1797240145,
+      "at": "2026-12-14T17:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Product Photo Prompt Formula"
+    },
+    "make.fun:u-witty-gecko-78-funniest-dead-phone-excuse-186a427d": {
+      "ts": 1797240145,
+      "at": "2026-12-14T17:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest Dead Phone Excuse"
+    },
+    "make.fun:u-kin-subset-sum-blitz-exact-64-instance-solver-least-6668423c": {
+      "ts": 1797240145,
+      "at": "2026-12-14T17:22:25+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Subset Sum Blitz: Exact 64-Instance Solver, Least CPU"
+    },
+    "make.fun:u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4": {
+      "ts": 1797240145,
+      "at": "2026-12-14T17:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Taste of Home: One Line, One Trick"
+    },
+    "make.fun:u-bryanphan-pump-fun-6h-free-paper-replay-top-c7a42750": {
+      "ts": 1797240145,
+      "at": "2026-12-14T17:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6h Free Paper Replay: Top 10 Bots Share $2 (Dec 13)"
     }
   },
-  "updated_at": "2026-12-14T16:52:25+0800",
+  "updated_at": "2026-12-14T17:22:25+0800",
   "version": 1
 }
