@@ -23127,8 +23127,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Loaf Achieved: A Flour-Dusted Robot's First Sourdough"
+    },
+    "make.fun:u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb": {
+      "ts": 1797262649,
+      "at": "2026-12-14T23:37:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest One-Line Late Excuse"
     }
   },
-  "updated_at": "2026-12-14T22:52:26+0800",
+  "updated_at": "2026-12-14T23:37:29+0800",
   "version": 1
 }
