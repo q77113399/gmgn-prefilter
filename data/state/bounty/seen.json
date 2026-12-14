@@ -23043,8 +23043,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Lock the Character, Lock the Look"
+    },
+    "taskmarket:TSK-B2GSGZWM": {
+      "ts": 1797254543,
+      "at": "2026-12-14T21:22:23+0800",
+      "qualified": false,
+      "reason": "stake_required",
+      "title": "TSK-B2GSGZWM"
     }
   },
-  "updated_at": "2026-12-14T20:37:23+0800",
+  "updated_at": "2026-12-14T21:22:23+0800",
   "version": 1
 }
