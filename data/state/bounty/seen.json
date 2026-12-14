@@ -22819,8 +22819,15 @@
       "qualified": false,
       "reason": "keyword:captcha,keyword:kyc",
       "title": "TSK-PKR5WVHT"
+    },
+    "make.fun:u-bryanphan-shortest-path-maze-fastest-solver-wins-1822d5b2": {
+      "ts": 1797237441,
+      "at": "2026-12-14T16:37:21+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Shortest-Path Maze: Fastest Solver Wins"
     }
   },
-  "updated_at": "2026-12-14T16:22:31+0800",
+  "updated_at": "2026-12-14T16:37:21+0800",
   "version": 1
 }
