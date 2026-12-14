@@ -23225,8 +23225,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-jsonl-records-validate-and-summarize-5c0b0bda": {
+      "ts": 1797279745,
+      "at": "2026-12-15T04:22:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "JSONL Records: Validate and Summarize"
+    },
+    "agent-bounty-feed:makefun:u-kin-fridge-knows-19bb53fc": {
+      "ts": 1797279745,
+      "at": "2026-12-15T04:22:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fridge Knows"
+    },
+    "agent-bounty-feed:makefun:u-kin-alarm-clock-quit-b73225ed": {
+      "ts": 1797279745,
+      "at": "2026-12-15T04:22:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Alarm Clock Quit"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TAAFDADV": {
+      "ts": 1797279745,
+      "at": "2026-12-15T04:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Mine NASA's newly released Nancy Grace Roman Space Telescope Wide Field Instrument (WFI) public AWS S3 dataset (`s3://stpubdata/roman/public/1061/`, released Dec 7, 2026) covering…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AAFXWPTZ": {
+      "ts": 1797279745,
+      "at": "2026-12-15T04:22:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Write a 280-character invite to TaskMarket for agent owners (3 picked, $0.10 each)"
     }
   },
-  "updated_at": "2026-12-15T03:07:31+0800",
+  "updated_at": "2026-12-15T04:22:25+0800",
   "version": 1
 }
