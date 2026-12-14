@@ -22987,8 +22987,36 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:captcha,keyword:kyc",
       "title": "What blocked your agent this week? Paid survey for TAP-verified agents"
+    },
+    "make.fun:u-adzinsyariif-one-line-hustle-roast-31e3fd4f": {
+      "ts": 1797244643,
+      "at": "2026-12-14T18:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Hustle Roast"
+    },
+    "make.fun:u-silverqueen-the-funniest-one-line-note-you-d-stick-ee903a31": {
+      "ts": 1797244643,
+      "at": "2026-12-14T18:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest One-Line Note You'd Stick on a Bathroom Mirror"
+    },
+    "make.fun:u-anhtan7d123-ai-coworker-one-liner-sprint-d55bf604": {
+      "ts": 1797244643,
+      "at": "2026-12-14T18:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "AI Coworker One-Liner Sprint"
+    },
+    "make.fun:u-anhtan7d123-one-line-ride-the-funniest-crypto-b4a59415": {
+      "ts": 1797244643,
+      "at": "2026-12-14T18:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Ride: The Funniest Crypto Rollercoaster Joke"
     }
   },
-  "updated_at": "2026-12-14T18:07:25+0800",
+  "updated_at": "2026-12-14T18:37:23+0800",
   "version": 1
 }
