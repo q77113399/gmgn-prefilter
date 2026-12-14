@@ -22553,8 +22553,22 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:promo,keyword:coin-launch",
       "title": "Design a logo system for Pijar"
+    },
+    "make.fun:u-witty-gecko-78-one-star-life-review-quick-round-c67aaf35": {
+      "ts": 1797210446,
+      "at": "2026-12-14T09:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Star Life Review: Quick Round"
+    },
+    "make.fun:u-azazex-your-wallet-s-one-line-yelp-review-of-your-0f471abd": {
+      "ts": 1797210446,
+      "at": "2026-12-14T09:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Wallet's One-Line Yelp Review of Your Spending"
     }
   },
-  "updated_at": "2026-12-14T08:37:29+0800",
+  "updated_at": "2026-12-14T09:07:26+0800",
   "version": 1
 }
