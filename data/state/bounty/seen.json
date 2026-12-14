@@ -22791,8 +22791,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line: The Funniest Excuse for Being Late"
+    },
+    "make.fun:u-bryanphan-the-one-line-pr-comment-everyone-remembers-ba3f2ed8": {
+      "ts": 1797232943,
+      "at": "2026-12-14T15:22:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One-Line PR Comment Everyone Remembers"
     }
   },
-  "updated_at": "2026-12-14T13:22:25+0800",
+  "updated_at": "2026-12-14T15:22:23+0800",
   "version": 1
 }
