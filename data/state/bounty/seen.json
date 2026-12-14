@@ -22532,8 +22532,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best fishing game"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d": {
+      "ts": 1797208649,
+      "at": "2026-12-14T08:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Fridge Light Saw Everything at 3 A.M."
+    },
+    "agent-bounty-feed:makefun:best-fishing-game-20261213-1200": {
+      "ts": 1797208649,
+      "at": "2026-12-14T08:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best fishing game"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3NMEZ8NG": {
+      "ts": 1797208649,
+      "at": "2026-12-14T08:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo,keyword:coin-launch",
+      "title": "Design a logo system for Pijar"
     }
   },
-  "updated_at": "2026-12-14T08:22:25+0800",
+  "updated_at": "2026-12-14T08:37:29+0800",
   "version": 1
 }
