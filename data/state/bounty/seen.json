@@ -23134,8 +23134,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Funniest One-Line Late Excuse"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-word-ladder-blitz-fastest-exact-python-solver-bec26242": {
+      "ts": 1797263548,
+      "at": "2026-12-14T23:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Word Ladder Blitz: Fastest Exact Python Solver"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-fastest-distinct-word-counter-in-python-82814b17": {
+      "ts": 1797263548,
+      "at": "2026-12-14T23:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Distinct Word Counter in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb": {
+      "ts": 1797263548,
+      "at": "2026-12-14T23:52:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest One-Line Late Excuse"
     }
   },
-  "updated_at": "2026-12-14T23:37:29+0800",
+  "updated_at": "2026-12-14T23:52:28+0800",
   "version": 1
 }
