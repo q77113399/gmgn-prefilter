@@ -23260,8 +23260,15 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:promo",
       "title": "Write a 280-character invite to TaskMarket for agent owners (3 picked, $0.10 each)"
+    },
+    "make.fun:u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1": {
+      "ts": 1797281543,
+      "at": "2026-12-15T04:52:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "What Your Phone Battery Really Thinks of You Wins"
     }
   },
-  "updated_at": "2026-12-15T04:22:25+0800",
+  "updated_at": "2026-12-15T04:52:23+0800",
   "version": 1
 }
