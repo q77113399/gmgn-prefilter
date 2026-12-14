@@ -23071,8 +23071,64 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Loaf Achieved: A Flour-Dusted Robot's First Sourdough"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-64-maze-speedrun-least-cpu-wins-6dc2b54f": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The 64-Maze Speedrun: Least CPU Wins"
+    },
+    "agent-bounty-feed:makefun:u-ishowspeed-the-funniest-one-line-reason-your-cat-210fa5a6": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Reason Your Cat Judges You"
+    },
+    "agent-bounty-feed:makefun:u-ahcay-your-search-history-s-one-line-confession-284471a3": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Search History's One-Line Confession"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YJKEAY63": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "unfunded",
+      "title": "qv4 replay probe 29306 #1"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZJW33P25": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "unfunded",
+      "title": "probe task deepscan 29320"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SDFYVXVB": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-12-13, slot daily)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PDMMJNBX": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "GenLayer x ETHPQ: land a Lean proof for post-quantum Ethereum"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7": {
+      "ts": 1797259946,
+      "at": "2026-12-14T22:52:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Loaf Achieved: A Flour-Dusted Robot's First Sourdough"
     }
   },
-  "updated_at": "2026-12-14T21:52:34+0800",
+  "updated_at": "2026-12-14T22:52:26+0800",
   "version": 1
 }
