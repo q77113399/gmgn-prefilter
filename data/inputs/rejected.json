@@ -273,5 +273,13 @@
  "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh": {
   "symbol": "OPCAT",
   "reason": "OPCAT smart-money 2026-12-04 10:30 Taipei: GMGN bundler 29.9% and dev serial launcher (4297 pairs); fails bundler<20% and dev rules"
+ },
+ "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump": {
+  "symbol": "HAMX",
+  "reason": "HAMX smart-money 2026-12-15 06:40 Taipei: GMGN bundler 46.7% and dev funded by GMGN Blacklist funding wallet; fails bundler<20% and dev rules"
+ },
+ "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7": {
+  "symbol": "MASK",
+  "reason": "MASK smart-money 2026-12-15 06:40 Taipei: rugcheck top10 non-pool 54.4% with single-holder danger; fails top10<30%"
  }
 }
