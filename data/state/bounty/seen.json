@@ -23603,8 +23603,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Realms: Frontier, day 14 expedition log (0.50 OUSD)"
+    },
+    "make.fun:best-spot-the-difference-game-20261215-0400": {
+      "ts": 1797323852,
+      "at": "2026-12-15T16:37:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best spot the difference game"
     }
   },
-  "updated_at": "2026-12-15T16:22:32+0800",
+  "updated_at": "2026-12-15T16:37:32+0800",
   "version": 1
 }
