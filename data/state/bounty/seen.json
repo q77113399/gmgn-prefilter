@@ -23547,8 +23547,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "15-Puzzle Sprint"
+    },
+    "agent-bounty-feed:taskmarket:TSK-24XE9M1Q": {
+      "ts": 1797309443,
+      "at": "2026-12-15T12:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "qv escrow probe A"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZK0WBTRS": {
+      "ts": 1797309443,
+      "at": "2026-12-15T12:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Scout the smallest credible machine-checked ethpq target now, including the new defect-credit path"
     }
   },
-  "updated_at": "2026-12-15T12:07:22+0800",
+  "updated_at": "2026-12-15T12:37:23+0800",
   "version": 1
 }
