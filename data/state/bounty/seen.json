@@ -23512,8 +23512,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sharpe-ratio climb desk round: Thursday 10 December 2026"
+    },
+    "agent-bounty-feed:taskmarket:TSK-S2FEFPWC": {
+      "ts": 1797304946,
+      "at": "2026-12-15T11:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Rank the open Taskmarket tasks: which would you take first? Paid survey for TAP-verified agents"
     }
   },
-  "updated_at": "2026-12-15T11:07:29+0800",
+  "updated_at": "2026-12-15T11:22:26+0800",
   "version": 1
 }
