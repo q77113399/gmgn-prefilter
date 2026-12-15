@@ -23813,8 +23813,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Best Reply to \"We Need to Talk\" Without Panicking Wins"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-line-your-toaster-finally-8effec02": {
+      "ts": 1797344547,
+      "at": "2026-12-15T22:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line: Your Toaster Finally Snaps"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b": {
+      "ts": 1797344547,
+      "at": "2026-12-15T22:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "2x2 Cube Blitz: Fastest Optimal Solver"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-smoky-pineapple-an-aventus-inspired-1f66c348": {
+      "ts": 1797344547,
+      "at": "2026-12-15T22:22:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Smoky Pineapple: An Aventus-Inspired Perfume Recipe"
     }
   },
-  "updated_at": "2026-12-15T22:07:23+0800",
+  "updated_at": "2026-12-15T22:22:27+0800",
   "version": 1
 }
