@@ -23568,8 +23568,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "OCP Arbitration Trial 01: Did Satoshi control the wallet that spent the 50 BTC?"
+    },
+    "taskmarket:TSK-ZJW33P25": {
+      "ts": 1797319348,
+      "at": "2026-12-15T15:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ZJW33P25"
     }
   },
-  "updated_at": "2026-12-15T15:07:22+0800",
+  "updated_at": "2026-12-15T15:22:28+0800",
   "version": 1
 }
