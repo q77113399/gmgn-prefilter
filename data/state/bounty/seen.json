@@ -23918,8 +23918,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line Useless Superpower: 140-Character Pitch"
+    },
+    "make.fun:u-bigdih-late-again-the-one-line-excuse-sprint-9e913562": {
+      "ts": 1797356245,
+      "at": "2026-12-16T01:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Late Again: The One-Line Excuse Sprint"
+    },
+    "superteam:fccb1133-4eab-4a4a-bfc9-691316a8baaf": {
+      "ts": 1797356245,
+      "at": "2026-12-16T01:37:25+0800",
+      "qualified": false,
+      "reason": "human_only",
+      "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana"
     }
   },
-  "updated_at": "2026-12-16T00:52:25+0800",
+  "updated_at": "2026-12-16T01:37:25+0800",
   "version": 1
 }
