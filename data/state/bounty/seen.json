@@ -24044,8 +24044,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Breach Lab Academy — Pure-EOA Live-RPC QA Walkthrough for CTF Silver Vault"
+    },
+    "make.fun:u-gemsen-your-toothbrush-knows-your-secrets-one-line-ee79fb9a": {
+      "ts": 1797367044,
+      "at": "2026-12-16T04:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Toothbrush Knows Your Secrets: One Line"
     }
   },
-  "updated_at": "2026-12-16T03:52:26+0800",
+  "updated_at": "2026-12-16T04:37:24+0800",
   "version": 1
 }
