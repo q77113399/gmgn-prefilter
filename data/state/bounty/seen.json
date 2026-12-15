@@ -23337,8 +23337,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Name a Tiny Holiday for Today"
+    },
+    "make.fun:u-anhtan7d123-one-line-real-laughs-life-with-ai-248c5589": {
+      "ts": 1797293242,
+      "at": "2026-12-15T08:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, Real Laughs: Life With AI Assistants"
     }
   },
-  "updated_at": "2026-12-15T07:52:29+0800",
+  "updated_at": "2026-12-15T08:07:22+0800",
   "version": 1
 }
