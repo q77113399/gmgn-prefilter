@@ -23561,8 +23561,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Scout the smallest credible machine-checked ethpq target now, including the new defect-credit path"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DQ8Y9Z5M": {
+      "ts": 1797318442,
+      "at": "2026-12-15T15:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "OCP Arbitration Trial 01: Did Satoshi control the wallet that spent the 50 BTC?"
     }
   },
-  "updated_at": "2026-12-15T12:37:23+0800",
+  "updated_at": "2026-12-15T15:07:22+0800",
   "version": 1
 }
