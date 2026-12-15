@@ -23617,8 +23617,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Honest Excuse"
+    },
+    "make.fun:u-bryanphan-one-line-before-production-falls-67c6b580": {
+      "ts": 1797325642,
+      "at": "2026-12-15T17:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line Before Production Falls"
+    },
+    "make.fun:u-jackxyz72-the-fridge-texts-at-3am-9738c6be": {
+      "ts": 1797325642,
+      "at": "2026-12-15T17:07:22+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Fridge Texts at 3AM"
+    },
+    "taskmarket:TSK-R74TVG90": {
+      "ts": 1797325642,
+      "at": "2026-12-15T17:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-R74TVG90"
     }
   },
-  "updated_at": "2026-12-15T16:52:28+0800",
+  "updated_at": "2026-12-15T17:07:22+0800",
   "version": 1
 }
