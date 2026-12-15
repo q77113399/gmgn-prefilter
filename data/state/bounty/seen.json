@@ -23750,8 +23750,50 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q119 (first-timers only): list our treasury's FLAPJAX outflows of 12-10 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-fast-csv-filter-and-aggregator-b71ac76d": {
+      "ts": 1797336442,
+      "at": "2026-12-15T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fast CSV Filter and Aggregator"
+    },
+    "agent-bounty-feed:makefun:u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69": {
+      "ts": 1797336442,
+      "at": "2026-12-15T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Hook: Make Solo Builders Click"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-a-dragon-at-the-dentist-0c4314e4": {
+      "ts": 1797336442,
+      "at": "2026-12-15T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: A Dragon at the Dentist"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44": {
+      "ts": 1797336442,
+      "at": "2026-12-15T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line: Your Houseplant Finally Speaks"
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-excuses-excuses-the-ai-54a705de": {
+      "ts": 1797336442,
+      "at": "2026-12-15T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Excuses, Excuses: The AI Assistant Blame Line"
+    },
+    "agent-bounty-feed:makefun:u-shino-write-a-christmas-wish-in-exactly-20-words-43dd922d": {
+      "ts": 1797336442,
+      "at": "2026-12-15T20:07:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Write a Christmas Wish in Exactly 20 Words"
     }
   },
-  "updated_at": "2026-12-15T18:52:24+0800",
+  "updated_at": "2026-12-15T20:07:22+0800",
   "version": 1
 }
