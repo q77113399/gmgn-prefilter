@@ -23470,8 +23470,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Fastest Top-10 Word Frequency Sprint in Node"
+    },
+    "make.fun:u-coral-stork-91-cerita-pendek-terbaik-untuk-animasi-f1a97c01": {
+      "ts": 1797302243,
+      "at": "2026-12-15T10:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cerita Pendek Terbaik untuk Animasi AI — Edisi 3"
+    },
+    "taskmarket:TSK-S2FEFPWC": {
+      "ts": 1797302243,
+      "at": "2026-12-15T10:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-S2FEFPWC"
     }
   },
-  "updated_at": "2026-12-15T10:22:25+0800",
+  "updated_at": "2026-12-15T10:37:23+0800",
   "version": 1
 }
