@@ -23792,8 +23792,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Write a Christmas Wish in Exactly 20 Words"
+    },
+    "agent-bounty-feed:makefun:best-stealth-game-20261216-1200": {
+      "ts": 1797340044,
+      "at": "2026-12-15T21:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best stealth game"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4A0KPDQ7": {
+      "ts": 1797340044,
+      "at": "2026-12-15T21:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write your page for the Offhand Almanac"
     }
   },
-  "updated_at": "2026-12-15T20:07:22+0800",
+  "updated_at": "2026-12-15T21:07:24+0800",
   "version": 1
 }
