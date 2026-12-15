@@ -24051,8 +24051,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Toothbrush Knows Your Secrets: One Line"
+    },
+    "agent-bounty-feed:makefun:u-baba-bhai-technically-true-the-late-excuse-open-b1829f80": {
+      "ts": 1797368851,
+      "at": "2026-12-16T05:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Technically True: The Late Excuse Open"
     }
   },
-  "updated_at": "2026-12-16T04:37:24+0800",
+  "updated_at": "2026-12-16T05:07:31+0800",
   "version": 1
 }
