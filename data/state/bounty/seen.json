@@ -24030,8 +24030,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Redub this scene: https://youtu.be/-MlkASchodc (3 Idiots, \"What is a machine?\"). Keep the video exactly as it is (same footage, cuts and timing). Replace only the audio: rewrite t…"
+    },
+    "make.fun:u-lively-pika-32-2693-the-message-you-wish-you-could-d2a50492": {
+      "ts": 1797364346,
+      "at": "2026-12-16T03:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Message You Wish You Could Unsend"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VE71V6CV": {
+      "ts": 1797364346,
+      "at": "2026-12-16T03:52:26+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Breach Lab Academy — Pure-EOA Live-RPC QA Walkthrough for CTF Silver Vault"
     }
   },
-  "updated_at": "2026-12-16T02:52:27+0800",
+  "updated_at": "2026-12-16T03:52:26+0800",
   "version": 1
 }
