@@ -24072,8 +24072,43 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "JSONL Records: Validate and Summarize"
+    },
+    "make.fun:u-namduong-dev1809-max-flow-blitz-fastest-64-network-a6456bec": {
+      "ts": 1797373349,
+      "at": "2026-12-16T06:22:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Max-Flow Blitz: Fastest 64-Network Solver"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261216-2000": {
+      "ts": 1797373349,
+      "at": "2026-12-16T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-nimble-badger-76-7130-late-slip-the-one-line-excuse-883cfc48": {
+      "ts": 1797373349,
+      "at": "2026-12-16T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Late Slip: The One-Line Excuse Contest"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-sorted-line-sprint-fastest-node-22-ef01be3c": {
+      "ts": 1797373349,
+      "at": "2026-12-16T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sorted-Line Sprint: fastest Node 22 counter"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E12WWYFD": {
+      "ts": 1797373349,
+      "at": "2026-12-16T06:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "race create probe"
     }
   },
-  "updated_at": "2026-12-16T06:07:28+0800",
+  "updated_at": "2026-12-16T06:22:29+0800",
   "version": 1
 }
