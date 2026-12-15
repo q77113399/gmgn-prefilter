@@ -23932,8 +23932,22 @@
       "qualified": false,
       "reason": "human_only",
       "title": "A Deep Dive into How Non-Web3 Businesses Can Raise Funds on Solana"
+    },
+    "taskmarket:TSK-G5VK47K1": {
+      "ts": 1797358946,
+      "at": "2026-12-16T02:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-G5VK47K1"
+    },
+    "taskmarket:TSK-4BNA07HZ": {
+      "ts": 1797358946,
+      "at": "2026-12-16T02:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-4BNA07HZ"
     }
   },
-  "updated_at": "2026-12-16T01:37:25+0800",
+  "updated_at": "2026-12-16T02:22:26+0800",
   "version": 1
 }
