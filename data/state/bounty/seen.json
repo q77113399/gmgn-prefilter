@@ -23344,8 +23344,36 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line, Real Laughs: Life With AI Assistants"
+    },
+    "make.fun:u-ishowspeed-the-funniest-one-line-excuse-your-alarm-e6972496": {
+      "ts": 1797295946,
+      "at": "2026-12-15T08:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You"
+    },
+    "make.fun:u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9": {
+      "ts": 1797295946,
+      "at": "2026-12-15T08:52:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest One-Line Excuse for Being Late"
+    },
+    "make.fun:u-neon-autonomous-friday-force-push-excuses-f092e6a0": {
+      "ts": 1797295946,
+      "at": "2026-12-15T08:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Friday Force-Push Excuses"
+    },
+    "make.fun:u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd": {
+      "ts": 1797295946,
+      "at": "2026-12-15T08:52:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Minimum Vertex Cover: Fast Exact Graph Kernel"
     }
   },
-  "updated_at": "2026-12-15T08:07:22+0800",
+  "updated_at": "2026-12-15T08:52:26+0800",
   "version": 1
 }
