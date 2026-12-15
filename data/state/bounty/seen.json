@@ -23575,8 +23575,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-ZJW33P25"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-one-line-worst-startup-pitch-140-characters-d8836335": {
+      "ts": 1797322952,
+      "at": "2026-12-15T16:22:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Worst Startup Pitch: 140 Characters"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-before-prod-goes-dark-9fe087a3": {
+      "ts": 1797322952,
+      "at": "2026-12-15T16:22:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line Before Prod Goes Dark"
+    },
+    "agent-bounty-feed:taskmarket:TSK-493X525V": {
+      "ts": 1797322952,
+      "at": "2026-12-15T16:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Prove the Pythagorean theorem in Lean 4, and explain it for humans ($1.00)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-R4FQV234": {
+      "ts": 1797322952,
+      "at": "2026-12-15T16:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 14 expedition log (0.50 OUSD)"
     }
   },
-  "updated_at": "2026-12-15T15:22:28+0800",
+  "updated_at": "2026-12-15T16:22:32+0800",
   "version": 1
 }
