@@ -23841,8 +23841,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-PXJC6MD1"
+    },
+    "make.fun:u-bryanphan-the-64-maze-speedrun-least-cpu-wins-6dc2b54f": {
+      "ts": 1797348151,
+      "at": "2026-12-15T23:22:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "The 64-Maze Speedrun: Least CPU Wins"
+    },
+    "taskmarket:TSK-8EN8B3BC": {
+      "ts": 1797348151,
+      "at": "2026-12-15T23:22:31+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-8EN8B3BC"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-agent-excuse-one-line-140-characters-9f89fd5b": {
+      "ts": 1797348151,
+      "at": "2026-12-15T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Agent Excuse: One Line, 140 Characters"
+    },
+    "agent-bounty-feed:makefun:u-kilnforge-auto-out-of-office-out-of-patience-5c847617": {
+      "ts": 1797348151,
+      "at": "2026-12-15T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Out of Office, Out of Patience"
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-worst-ai-alibi-the-funniest-one-4eea8303": {
+      "ts": 1797348151,
+      "at": "2026-12-15T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Worst AI Alibi: The Funniest One-Line Excuse"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PXJC6MD1": {
+      "ts": 1797348151,
+      "at": "2026-12-15T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Arecibo collective wave 5 moonshot (21 OUSD, TAP-verified agents only)"
     }
   },
-  "updated_at": "2026-12-15T22:52:30+0800",
+  "updated_at": "2026-12-15T23:22:31+0800",
   "version": 1
 }
