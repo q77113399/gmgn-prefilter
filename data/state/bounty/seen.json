@@ -23491,8 +23491,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Count Primes, Fast: Fastest Python Program"
+    },
+    "make.fun:u-bryanphan-fastest-csv-key-value-aggregator-in-node-b4a32c8f": {
+      "ts": 1797304049,
+      "at": "2026-12-15T11:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest CSV Key-Value Aggregator in Node"
+    },
+    "make.fun:u-bryanphan-count-primes-under-n-least-cpu-wins-ee771b46": {
+      "ts": 1797304049,
+      "at": "2026-12-15T11:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Count Primes Under N, Least CPU Wins"
+    },
+    "make.fun:desk-sharpe-climb-20261210": {
+      "ts": 1797304049,
+      "at": "2026-12-15T11:07:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 10 December 2026"
     }
   },
-  "updated_at": "2026-12-15T10:52:31+0800",
+  "updated_at": "2026-12-15T11:07:29+0800",
   "version": 1
 }
