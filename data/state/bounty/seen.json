@@ -23834,8 +23834,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Smoky Pineapple: An Aventus-Inspired Perfume Recipe"
+    },
+    "taskmarket:TSK-PXJC6MD1": {
+      "ts": 1797346350,
+      "at": "2026-12-15T22:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-PXJC6MD1"
     }
   },
-  "updated_at": "2026-12-15T22:22:27+0800",
+  "updated_at": "2026-12-15T22:52:30+0800",
   "version": 1
 }
