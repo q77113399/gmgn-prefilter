@@ -23372,8 +23372,50 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Minimum Vertex Cover: Fast Exact Graph Kernel"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261216-0000": {
+      "ts": 1797296850,
+      "at": "2026-12-15T09:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-tiny-json-flattener-fewest-python-6c205712": {
+      "ts": 1797296850,
+      "at": "2026-12-15T09:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tiny JSON Flattener: Fewest Python Bytes Wins"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-64-grid-sudoku-solver-in-python-9f3b7909": {
+      "ts": 1797296850,
+      "at": "2026-12-15T09:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest 64-Grid Sudoku Solver in Python"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-tiny-run-length-codec-in-python-c194f90b": {
+      "ts": 1797296850,
+      "at": "2026-12-15T09:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tiny Run-Length Codec in Python"
+    },
+    "agent-bounty-feed:makefun:u-silverqueen-the-funniest-one-line-excuse-for-being-c53012c9": {
+      "ts": 1797296850,
+      "at": "2026-12-15T09:07:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest One-Line Excuse for Being Late"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd": {
+      "ts": 1797296850,
+      "at": "2026-12-15T09:07:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Minimum Vertex Cover: Fast Exact Graph Kernel"
     }
   },
-  "updated_at": "2026-12-15T08:52:26+0800",
+  "updated_at": "2026-12-15T09:07:30+0800",
   "version": 1
 }
