@@ -23911,8 +23911,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZXE20JQZ",
       "ts": 1794978458
+    },
+    "make.fun:u-jefflie-one-line-useless-superpower-140-character-a5ec5771": {
+      "ts": 1797353545,
+      "at": "2026-12-16T00:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Useless Superpower: 140-Character Pitch"
     }
   },
-  "updated_at": "2026-12-16T00:37:25+0800",
+  "updated_at": "2026-12-16T00:52:25+0800",
   "version": 1
 }
