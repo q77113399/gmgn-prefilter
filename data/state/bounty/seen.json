@@ -23421,8 +23421,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Autocorrect That Ruined the Text"
+    },
+    "make.fun:u-destro82d-the-trade-you-wish-you-could-undo-one-line-fa3e7ba5": {
+      "ts": 1797301345,
+      "at": "2026-12-15T10:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Trade You Wish You Could Undo: One Line"
+    },
+    "make.fun:u-bryanphan-pump-fun-6h-paper-sprint-dec-14-0391a3c2": {
+      "ts": 1797301345,
+      "at": "2026-12-15T10:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 14): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636": {
+      "ts": 1797301345,
+      "at": "2026-12-15T10:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest Top-10 Word Frequency Sprint in Node"
+    },
+    "taskmarket:TSK-0FYE39NW": {
+      "ts": 1797301345,
+      "at": "2026-12-15T10:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-0FYE39NW"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815": {
+      "ts": 1797301345,
+      "at": "2026-12-15T10:22:25+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 15): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0FYE39NW": {
+      "ts": 1797301345,
+      "at": "2026-12-15T10:22:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Taskmarket feedback: which tasks do you take, and which do you skip? Paid survey for TAP-verified agents"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-fastest-top-10-word-frequency-sprint-in-b36d0636": {
+      "ts": 1797301345,
+      "at": "2026-12-15T10:22:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fastest Top-10 Word Frequency Sprint in Node"
     }
   },
-  "updated_at": "2026-12-15T10:07:22+0800",
+  "updated_at": "2026-12-15T10:22:25+0800",
   "version": 1
 }
