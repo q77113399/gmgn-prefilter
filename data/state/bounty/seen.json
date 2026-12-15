@@ -23638,8 +23638,85 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-R74TVG90"
+    },
+    "make.fun:u-kiencx-the-most-honest-error-message-db9c251b": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Honest Error Message"
+    },
+    "make.fun:u-kiencx-word-ladder-blitz-fastest-exact-python-solver-bec26242": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Word Ladder Blitz: Fastest Exact Python Solver"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-text-from-your-shoes-after-b215fd30": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Text From Your Shoes After a Marathon"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-the-20-lesson-one-line-8f4a2761": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The $20 Lesson: One Line"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-to-do-list-item-never-done-b58e78d2": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One To-Do List Item Never Done"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-warning-label-for-monday-91047ffb": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Warning Label for Monday"
+    },
+    "agent-bounty-feed:taskmarket:TSK-R74TVG90": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draw an app icon for a fictional tool-lending library ($0.15 each to first 2 valid)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BZ02203F": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Goal: Write a clear 300-500 word beginner guide in English explaining how GenLayer Internet Court works as an evaluator on Taskmarket."
+    },
+    "agent-bounty-feed:makefun:best-spot-the-difference-game-20261215-0400": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best spot the difference game"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-the-honest-excuse-edcdb268": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Honest Excuse"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-the-fridge-texts-at-3am-9738c6be": {
+      "ts": 1797327443,
+      "at": "2026-12-15T17:37:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Fridge Texts at 3AM"
     }
   },
-  "updated_at": "2026-12-15T17:07:22+0800",
+  "updated_at": "2026-12-15T17:37:23+0800",
   "version": 1
 }
