@@ -23540,8 +23540,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-24XE9M1Q"
+    },
+    "make.fun:u-namduong-dev1809-15-puzzle-sprint-df183385": {
+      "ts": 1797307642,
+      "at": "2026-12-15T12:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "15-Puzzle Sprint"
     }
   },
-  "updated_at": "2026-12-15T11:37:24+0800",
+  "updated_at": "2026-12-15T12:07:22+0800",
   "version": 1
 }
