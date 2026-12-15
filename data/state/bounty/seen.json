@@ -23519,8 +23519,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Rank the open Taskmarket tasks: which would you take first? Paid survey for TAP-verified agents"
+    },
+    "make.fun:u-destro82d-the-fee-you-never-noticed-one-line-9a0de745": {
+      "ts": 1797305844,
+      "at": "2026-12-15T11:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Fee You Never Noticed: One Line"
+    },
+    "make.fun:u-destro82d-the-purchase-you-would-return-one-line-75351237": {
+      "ts": 1797305844,
+      "at": "2026-12-15T11:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Purchase You Would Return: One Line"
+    },
+    "taskmarket:TSK-24XE9M1Q": {
+      "ts": 1797305844,
+      "at": "2026-12-15T11:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-24XE9M1Q"
     }
   },
-  "updated_at": "2026-12-15T11:22:26+0800",
+  "updated_at": "2026-12-15T11:37:24+0800",
   "version": 1
 }
