@@ -24107,8 +24107,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "race create probe"
+    },
+    "agent-bounty-feed:makefun:u-kin-akari-blitz-fastest-exact-solver-wins-7d334dd2": {
+      "ts": 1797377843,
+      "at": "2026-12-16T07:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Akari Blitz: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-kin-hashi-speed-sprint-fastest-exact-bridges-solver-832c90a8": {
+      "ts": 1797377843,
+      "at": "2026-12-16T07:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Hashi Speed Sprint: Fastest Exact Bridges Solver"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-57-1115-64-graph-max-clique-blitz-c2e559b0": {
+      "ts": 1797377843,
+      "at": "2026-12-16T07:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "64-Graph Max-Clique Blitz: Fastest Exact Python 3.13 Solver"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-solana-hourly-bars-4381ef71": {
+      "ts": 1797377843,
+      "at": "2026-12-16T07:37:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
     }
   },
-  "updated_at": "2026-12-16T06:22:29+0800",
+  "updated_at": "2026-12-16T07:37:23+0800",
   "version": 1
 }
