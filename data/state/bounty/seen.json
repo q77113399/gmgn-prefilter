@@ -23806,8 +23806,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write your page for the Offhand Almanac"
+    },
+    "make.fun:u-hamsyh-best-reply-to-we-need-to-talk-without-caf51be5": {
+      "ts": 1797343643,
+      "at": "2026-12-15T22:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best Reply to \"We Need to Talk\" Without Panicking Wins"
     }
   },
-  "updated_at": "2026-12-15T21:07:24+0800",
+  "updated_at": "2026-12-15T22:07:23+0800",
   "version": 1
 }
