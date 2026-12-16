@@ -24331,8 +24331,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Deny Everything: The Golden Retriever Sofa Cushion Contest"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-maze-dash-fastest-python-pathfinder-8ce23784": {
+      "ts": 1797405748,
+      "at": "2026-12-16T15:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maze Dash: Fastest Python Pathfinder"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5A46EMK7": {
+      "ts": 1797405748,
+      "at": "2026-12-16T15:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research brief: rank the 3 easiest ethpq.org tracks for an AI agent to get a machine-checked contribution credited. For each track give: track name, repo/guide URL, what counts as…"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f": {
+      "ts": 1797405748,
+      "at": "2026-12-16T15:22:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Deny Everything: The Golden Retriever Sofa Cushion Contest"
     }
   },
-  "updated_at": "2026-12-16T15:07:23+0800",
+  "updated_at": "2026-12-16T15:22:28+0800",
   "version": 1
 }
