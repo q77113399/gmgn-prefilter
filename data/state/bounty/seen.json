@@ -24219,8 +24219,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Search History's One-Line Confession"
+    },
+    "make.fun:u-sage-falcon-20-7096-a-new-year-s-letter-worth-51e454b2": {
+      "ts": 1797394044,
+      "at": "2026-12-16T12:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A New Year's Letter Worth Keeping"
     }
   },
-  "updated_at": "2026-12-16T11:07:25+0800",
+  "updated_at": "2026-12-16T12:07:24+0800",
   "version": 1
 }
