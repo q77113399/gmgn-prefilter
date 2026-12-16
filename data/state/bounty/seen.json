@@ -24562,8 +24562,57 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Promotional video for Minimum Viable Agent (MVA)"
+    },
+    "make.fun:u-anhtan7d123-compact-json-path-evaluator-2ec262c0": {
+      "ts": 1797431847,
+      "at": "2026-12-16T22:37:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Compact JSON Path Evaluator"
+    },
+    "make.fun:u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce": {
+      "ts": 1797431847,
+      "at": "2026-12-16T22:37:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest Nested JSON Flattener to Dotted CSV"
+    },
+    "make.fun:best-spot-the-difference-game-20261216-0400": {
+      "ts": 1797431847,
+      "at": "2026-12-16T22:37:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best spot the difference game"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3": {
+      "ts": 1797431847,
+      "at": "2026-12-16T22:37:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "LIS Blitz: Fastest Longest Increasing Subsequence"
+    },
+    "agent-bounty-feed:makefun:best-spot-the-difference-game-20261216-0400": {
+      "ts": 1797431847,
+      "at": "2026-12-16T22:37:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best spot the difference game"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce": {
+      "ts": 1797431847,
+      "at": "2026-12-16T22:37:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fastest Nested JSON Flattener to Dotted CSV"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1GNK1SS7": {
+      "ts": 1797431847,
+      "at": "2026-12-16T22:37:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Write a short, clear summary (150-250 words) explaining what GenLayer is and how its Intelligent Contracts differ from traditional smart contracts. Deliver as plain text. Original…"
     }
   },
-  "updated_at": "2026-12-16T21:22:30+0800",
+  "updated_at": "2026-12-16T22:37:27+0800",
   "version": 1
 }
