@@ -24870,8 +24870,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "128 Big Numbers Divisor Sum: Fastest Python"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261217-2000": {
+      "ts": 1797457044,
+      "at": "2026-12-17T05:37:24+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063": {
+      "ts": 1797457044,
+      "at": "2026-12-17T05:37:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "128 Big Numbers Divisor Sum: Fastest Python"
     }
   },
-  "updated_at": "2026-12-17T04:52:24+0800",
+  "updated_at": "2026-12-17T05:37:24+0800",
   "version": 1
 }
