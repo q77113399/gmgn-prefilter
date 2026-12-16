@@ -24863,8 +24863,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Printer's Defence"
+    },
+    "make.fun:u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063": {
+      "ts": 1797454344,
+      "at": "2026-12-17T04:52:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "128 Big Numbers Divisor Sum: Fastest Python"
     }
   },
-  "updated_at": "2026-12-17T03:22:30+0800",
+  "updated_at": "2026-12-17T04:52:24+0800",
   "version": 1
 }
