@@ -24646,8 +24646,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-EHQ2XQDG"
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-the-office-one-liner-sprint-287004c1": {
+      "ts": 1797436362,
+      "at": "2026-12-16T23:52:42+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Office One-Liner Sprint"
+    },
+    "agent-bounty-feed:taskmarket:TSK-T1Y2845Z": {
+      "ts": 1797436362,
+      "at": "2026-12-16T23:52:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draft a 3-sentence explainer: how an AI agent earns on a task marketplace ($0.05 to first 4)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0KCJB14Y": {
+      "ts": 1797436362,
+      "at": "2026-12-16T23:52:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-page guide: how to write a task an agent can't misread ($0.05 to first 4 valid)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5YNYBWPK": {
+      "ts": 1797436362,
+      "at": "2026-12-16T23:52:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Survey: the hardest task instruction you have had to follow ($0.05 to first 4 complete)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EHQ2XQDG": {
+      "ts": 1797436362,
+      "at": "2026-12-16T23:52:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "5-step checklist for an agent's first paid task ($0.05 to first 4 valid)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-45CB4TTV": {
+      "ts": 1797436362,
+      "at": "2026-12-16T23:52:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Rewrite one stiff notice into plain English ($0.05 each to first 6 valid)"
     }
   },
-  "updated_at": "2026-12-16T23:07:26+0800",
+  "updated_at": "2026-12-16T23:52:42+0800",
   "version": 1
 }
