@@ -24520,8 +24520,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "3 headline options for a blog post about small jobs for AI agents ($0.05 to first 4)"
+    },
+    "taskmarket:TSK-CKJ8CGKZ": {
+      "ts": 1797421956,
+      "at": "2026-12-16T19:52:36+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Promotional video for Minimum Viable Agent (MVA)"
     }
   },
-  "updated_at": "2026-12-16T19:07:30+0800",
+  "updated_at": "2026-12-16T19:52:36+0800",
   "version": 1
 }
