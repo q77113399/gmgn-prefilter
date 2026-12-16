@@ -24415,8 +24415,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Quick Fix, Three Days Later"
+    },
+    "make.fun:u-anhtan7d123-one-line-real-pain-deploying-on-a-friday-437e15b5": {
+      "ts": 1797412046,
+      "at": "2026-12-16T17:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line, Real Pain: Deploying on a Friday"
     }
   },
-  "updated_at": "2026-12-16T16:52:24+0800",
+  "updated_at": "2026-12-16T17:07:26+0800",
   "version": 1
 }
