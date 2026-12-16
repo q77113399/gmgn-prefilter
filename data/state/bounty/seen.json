@@ -24422,8 +24422,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line, Real Pain: Deploying on a Friday"
+    },
+    "make.fun:u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192": {
+      "ts": 1797413843,
+      "at": "2026-12-16T17:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 5 A.M. Alarm Clock Text-Off"
+    },
+    "make.fun:u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb": {
+      "ts": 1797413843,
+      "at": "2026-12-16T17:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Crack 128 Big Numbers: Fastest Python Factorer"
     }
   },
-  "updated_at": "2026-12-16T17:07:26+0800",
+  "updated_at": "2026-12-16T17:37:23+0800",
   "version": 1
 }
