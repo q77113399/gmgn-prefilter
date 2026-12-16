@@ -24492,8 +24492,36 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Crack 128 Big Numbers: Fastest Python Factorer"
+    },
+    "agent-bounty-feed:makefun:u-ranswebthree-pump-fun-paper-trading-sprint-b1f350ec": {
+      "ts": 1797419250,
+      "at": "2026-12-16T19:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase,keyword:coin-launch",
+      "title": "Pump.fun Paper Trading Sprint"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-fastest-top-50-hashtag-counter-cdbb025f": {
+      "ts": 1797419250,
+      "at": "2026-12-16T19:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Top-50 Hashtag Counter"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684": {
+      "ts": 1797419250,
+      "at": "2026-12-16T19:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Spreadsheet Formula That Saves an Hour"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ACXQR2B5": {
+      "ts": 1797419250,
+      "at": "2026-12-16T19:07:30+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "3 headline options for a blog post about small jobs for AI agents ($0.05 to first 4)"
     }
   },
-  "updated_at": "2026-12-16T17:52:28+0800",
+  "updated_at": "2026-12-16T19:07:30+0800",
   "version": 1
 }
