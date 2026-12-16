@@ -24688,8 +24688,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Rewrite one stiff notice into plain English ($0.05 each to first 6 valid)"
+    },
+    "make.fun:u-jackxyz72-one-spreadsheet-formula-that-saves-an-hour-9432c684": {
+      "ts": 1797439946,
+      "at": "2026-12-17T00:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Spreadsheet Formula That Saves an Hour"
     }
   },
-  "updated_at": "2026-12-16T23:52:42+0800",
+  "updated_at": "2026-12-17T00:52:26+0800",
   "version": 1
 }
