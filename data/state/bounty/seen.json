@@ -24317,8 +24317,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun Replay Bot Sprint II"
+    },
+    "make.fun:u-kin-fridge-knows-19bb53fc": {
+      "ts": 1797403946,
+      "at": "2026-12-16T14:52:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fridge Knows"
     }
   },
-  "updated_at": "2026-12-16T14:37:25+0800",
+  "updated_at": "2026-12-16T14:52:26+0800",
   "version": 1
 }
