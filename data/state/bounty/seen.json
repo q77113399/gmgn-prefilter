@@ -24310,8 +24310,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Research summary: GenLayer Internet Court"
+    },
+    "make.fun:u-mellow-heron-27-2775-pump-fun-replay-bot-fc28bb18": {
+      "ts": 1797403045,
+      "at": "2026-12-16T14:37:25+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Replay Bot Sprint II"
     }
   },
-  "updated_at": "2026-12-16T14:22:26+0800",
+  "updated_at": "2026-12-16T14:37:25+0800",
   "version": 1
 }
