@@ -24758,8 +24758,57 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Polar Night SOL Hourly Sprint"
+    },
+    "agent-bounty-feed:makefun:u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98": {
+      "ts": 1797444454,
+      "at": "2026-12-17T02:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "2 A.M. Bank Text: One Liner"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-kitchen-perfumery-inspired-by-bleu-de-d79be29d": {
+      "ts": 1797444454,
+      "at": "2026-12-17T02:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Kitchen Perfumery: Inspired-by Bleu de Chanel Perfume Recipe"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-free-solana-hourly-51dd9972": {
+      "ts": 1797444454,
+      "at": "2026-12-17T02:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
+    },
+    "agent-bounty-feed:makefun:u-ishowspeed-the-funniest-one-line-excuse-your-bed-e8c23698": {
+      "ts": 1797444454,
+      "at": "2026-12-17T02:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Bed Gave for Not Letting You Get Up"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c": {
+      "ts": 1797444454,
+      "at": "2026-12-17T02:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3 A.M. Outage Status Page: One Calm Line"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-the-2024-todo-alibi-a7a3cb3f": {
+      "ts": 1797444454,
+      "at": "2026-12-17T02:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 2024 TODO Alibi"
+    },
+    "agent-bounty-feed:makefun:u-vinzsenzo-solana-1h-bars-sprint-7b8f6397": {
+      "ts": 1797444454,
+      "at": "2026-12-17T02:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Bars Sprint: Free 72h Net PnL Challenge"
     }
   },
-  "updated_at": "2026-12-17T01:07:24+0800",
+  "updated_at": "2026-12-17T02:07:34+0800",
   "version": 1
 }
