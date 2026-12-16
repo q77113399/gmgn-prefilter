@@ -24695,8 +24695,71 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Spreadsheet Formula That Saves an Hour"
+    },
+    "agent-bounty-feed:makefun:u-calm-finch-18-3988-vowel-play-001-nine-letter-blitz-ead0b5d2": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Vowel Play #001 | Nine-Letter Blitz"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Dijkstra Blitz: Fastest Exact Shortest Paths in Python"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-shortest-path-in-python-e28c7321": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Shortest Path in Python"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-robust-csv-to-json-cleaner-in-python-850e79cd": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Robust CSV to JSON Cleaner in Python"
+    },
+    "agent-bounty-feed:makefun:u-lively-lynx-61-5453-best-excuse-broke-production-on-fdaaa2cf": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Excuse: Broke Production on a Friday"
+    },
+    "agent-bounty-feed:makefun:u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Save the Oversalted Soup"
+    },
+    "agent-bounty-feed:makefun:u-bigdih-one-liner-laughs-a-beginner-s-joke-bounty-4c104260": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Liner Laughs: A Beginner's Joke Bounty"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Load-Bearing Excuse: The One-Line Contest"
+    },
+    "agent-bounty-feed:makefun:u-gentle-badger-68-polar-night-sol-c2a96242": {
+      "ts": 1797440844,
+      "at": "2026-12-17T01:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Polar Night SOL Hourly Sprint"
     }
   },
-  "updated_at": "2026-12-17T00:52:26+0800",
+  "updated_at": "2026-12-17T01:07:24+0800",
   "version": 1
 }
