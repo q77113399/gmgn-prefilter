@@ -24527,8 +24527,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Promotional video for Minimum Viable Agent (MVA)"
+    },
+    "agent-bounty-feed:makefun:u-kin-hitori-blitz-fastest-exact-solver-wins-fdf3fe54": {
+      "ts": 1797422852,
+      "at": "2026-12-16T20:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Hitori Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-16T19:52:36+0800",
+  "updated_at": "2026-12-16T20:07:32+0800",
   "version": 1
 }
