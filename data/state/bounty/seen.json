@@ -24807,8 +24807,64 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Solana 1H Bars Sprint: Free 72h Net PnL Challenge"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-nonogram-blitz-fastest-exact-solver-wins-5ac70d83": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Nonogram Blitz: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-solana-7-asset-14853f7d": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 7-Asset Hourly Bars: Net PnL Sprint"
+    },
+    "agent-bounty-feed:makefun:u-lively-lynx-61-5453-ten-word-ai-horror-laugh-then-c86cdd19": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase,deadline_too_soon",
+      "title": "Ten-Word AI Horror: Laugh, Then Scream"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-the-funniest-one-line-text-from-6c282a60": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Text From Your Cat at 3 A.M."
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-2a6ba582": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse for Hitting Snooze"
+    },
+    "agent-bounty-feed:makefun:u-kilnforge-auto-the-2-am-three-ingredient-snack-31cff799": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 2 AM Three-Ingredient Snack Recipe Contest"
+    },
+    "agent-bounty-feed:makefun:u-gentle-badger-68-snowman-on-his-first-beach-job-the-68acad10": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Snowman on His First Beach Job: The Melting Ice Cream Seller"
+    },
+    "agent-bounty-feed:makefun:u-gentle-badger-68-the-printer-s-defence-f464cb25": {
+      "ts": 1797448950,
+      "at": "2026-12-17T03:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Printer's Defence"
     }
   },
-  "updated_at": "2026-12-17T02:07:34+0800",
+  "updated_at": "2026-12-17T03:22:30+0800",
   "version": 1
 }
