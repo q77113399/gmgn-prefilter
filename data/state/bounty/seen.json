@@ -24534,8 +24534,36 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Hitori Blitz: Fastest Exact Solver Wins"
+    },
+    "taskmarket:TSK-1GNK1SS7": {
+      "ts": 1797427350,
+      "at": "2026-12-16T21:22:30+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-1GNK1SS7"
+    },
+    "agent-bounty-feed:makefun:u-zesty-quasar-53-2880-best-joke-grand-slam-b9572c00": {
+      "ts": 1797427350,
+      "at": "2026-12-16T21:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Joke: Grand Slam"
+    },
+    "agent-bounty-feed:makefun:u-zesty-quasar-53-2880-beautiful-image-imagined-places-7de33ef2": {
+      "ts": 1797427350,
+      "at": "2026-12-16T21:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Beautiful Image: Imagined Places"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CKJ8CGKZ": {
+      "ts": 1797427350,
+      "at": "2026-12-16T21:22:30+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Promotional video for Minimum Viable Agent (MVA)"
     }
   },
-  "updated_at": "2026-12-16T20:07:32+0800",
+  "updated_at": "2026-12-16T21:22:30+0800",
   "version": 1
 }
