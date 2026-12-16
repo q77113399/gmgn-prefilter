@@ -24233,8 +24233,71 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Grand Fantastic Image"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261217-0000": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-maze-runner-shortest-path-speedrun-9f935fd5": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maze Runner: Shortest Path Speedrun"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-log-sprint-fastest-python-log-analyzer-16684a70": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Log Sprint: Fastest Python Log Analyzer"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-fastest-jsonl-group-by-aggregator-in-251ca5f5": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest JSONL Group-By Aggregator in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-9x9-sudoku-speedrun-fastest-solver-wins-4f49fe27": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "9x9 Sudoku Speedrun: Fastest Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-gea-x-act-one-line-your-pet-s-secret-job-c3a08a8f": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line: Your Pet's Secret Job"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-make-the-ai-judge-laugh-one-line-14063332": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the AI Judge Laugh: One Line"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911": {
+      "ts": 1797397643,
+      "at": "2026-12-16T13:07:23+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 16): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-16T12:22:24+0800",
+  "updated_at": "2026-12-16T13:07:23+0800",
   "version": 1
 }
