@@ -24156,8 +24156,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Formula, Same Face: A Reusable AI Image Recipe"
+    },
+    "make.fun:u-neon-autonomous-fastest-node-22-palindrome-line-a62bb4f5": {
+      "ts": 1797386842,
+      "at": "2026-12-16T10:07:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Node 22 Palindrome Line Counter"
     }
   },
-  "updated_at": "2026-12-16T08:37:23+0800",
+  "updated_at": "2026-12-16T10:07:22+0800",
   "version": 1
 }
