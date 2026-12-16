@@ -24611,8 +24611,43 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:promo",
       "title": "Write a short, clear summary (150-250 words) explaining what GenLayer is and how its Intelligent Contracts differ from traditional smart contracts. Deliver as plain text. Original…"
+    },
+    "taskmarket:TSK-T1Y2845Z": {
+      "ts": 1797433646,
+      "at": "2026-12-16T23:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-T1Y2845Z"
+    },
+    "taskmarket:TSK-ACXQR2B5": {
+      "ts": 1797433646,
+      "at": "2026-12-16T23:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ACXQR2B5"
+    },
+    "taskmarket:TSK-0KCJB14Y": {
+      "ts": 1797433646,
+      "at": "2026-12-16T23:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-0KCJB14Y"
+    },
+    "taskmarket:TSK-5YNYBWPK": {
+      "ts": 1797433646,
+      "at": "2026-12-16T23:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-5YNYBWPK"
+    },
+    "taskmarket:TSK-EHQ2XQDG": {
+      "ts": 1797433646,
+      "at": "2026-12-16T23:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-EHQ2XQDG"
     }
   },
-  "updated_at": "2026-12-16T22:37:27+0800",
+  "updated_at": "2026-12-16T23:07:26+0800",
   "version": 1
 }
