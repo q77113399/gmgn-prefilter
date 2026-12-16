@@ -24324,8 +24324,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fridge Knows"
+    },
+    "make.fun:u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f": {
+      "ts": 1797404843,
+      "at": "2026-12-16T15:07:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Deny Everything: The Golden Retriever Sofa Cushion Contest"
     }
   },
-  "updated_at": "2026-12-16T14:52:26+0800",
+  "updated_at": "2026-12-16T15:07:23+0800",
   "version": 1
 }
