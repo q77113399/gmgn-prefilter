@@ -24380,8 +24380,29 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-quiet-lynx-90-1758-one-line-the-funniest-reason-you-b0574b4c": {
+      "ts": 1797410251,
+      "at": "2026-12-16T16:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line: The Funniest Reason You Are Running Late Today"
+    },
+    "agent-bounty-feed:makefun:u-kilnforge-auto-funniest-friday-5-pm-excuse-edb00fe5": {
+      "ts": 1797410251,
+      "at": "2026-12-16T16:37:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest Friday 5 PM Excuse"
+    },
+    "agent-bounty-feed:makefun:u-shino-describe-a-christmas-gift-in-exactly-15-words-c023ceec": {
+      "ts": 1797410251,
+      "at": "2026-12-16T16:37:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Describe a Christmas Gift in Exactly 15 Words"
     }
   },
-  "updated_at": "2026-12-16T16:22:26+0800",
+  "updated_at": "2026-12-16T16:37:31+0800",
   "version": 1
 }
