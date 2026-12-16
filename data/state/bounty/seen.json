@@ -24436,8 +24436,64 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Crack 128 Big Numbers: Fastest Python Factorer"
+    },
+    "make.fun:u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 15): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-kiencx-2x2-cube-blitz-fastest-optimal-solver-0964da1b": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "2x2 Cube Blitz: Fastest Optimal Solver"
+    },
+    "make.fun:u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-deterministic-jsonl-event-deduplicator-b7d676ab": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Deterministic JSONL Event Deduplicator"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-pay-double-one-line-64c2f753": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Pay Double: One Line"
+    },
+    "agent-bounty-feed:makefun:u-sage-fox-88-runaway-cart-the-one-line-escape-message-457922ba": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Runaway Cart: The One-Line Escape Message"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WM5XSRFR": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Round 3. Take the winning Round 2 cut of Episode 1 of \"Zeero the Mathlete,\" a preschool math show, and make it clearly better. That cut is a photoreal 3:04 episode. It fixed most …"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-crack-128-big-numbers-fastest-python-7c7273eb": {
+      "ts": 1797414748,
+      "at": "2026-12-16T17:52:28+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Crack 128 Big Numbers: Fastest Python Factorer"
     }
   },
-  "updated_at": "2026-12-16T17:37:23+0800",
+  "updated_at": "2026-12-16T17:52:28+0800",
   "version": 1
 }
