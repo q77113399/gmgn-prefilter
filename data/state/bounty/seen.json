@@ -24142,8 +24142,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Formula, Same Face: A Reusable AI Image Recipe"
+    },
+    "agent-bounty-feed:makefun:u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09": {
+      "ts": 1797381443,
+      "at": "2026-12-16T08:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Missed the 9 AM Call? Best One-Line Excuse Wins"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-one-formula-same-face-a-reusable-ai-image-78448631": {
+      "ts": 1797381443,
+      "at": "2026-12-16T08:37:23+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Formula, Same Face: A Reusable AI Image Recipe"
     }
   },
-  "updated_at": "2026-12-16T07:52:36+0800",
+  "updated_at": "2026-12-16T08:37:23+0800",
   "version": 1
 }
