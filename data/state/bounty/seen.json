@@ -24296,8 +24296,22 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint (Dec 16): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-the-text-you-never-sent-d35455a7": {
+      "ts": 1797402146,
+      "at": "2026-12-16T14:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Text You Never Sent"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GY0YBDNB": {
+      "ts": 1797402146,
+      "at": "2026-12-16T14:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research summary: GenLayer Internet Court"
     }
   },
-  "updated_at": "2026-12-16T13:07:23+0800",
+  "updated_at": "2026-12-16T14:22:26+0800",
   "version": 1
 }
