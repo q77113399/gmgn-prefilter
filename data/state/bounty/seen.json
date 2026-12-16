@@ -24184,8 +24184,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Calendar Invite Title That Says Too Much"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-line-your-battery-is-at-1-82524f61": {
+      "ts": 1797389543,
+      "at": "2026-12-16T10:52:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: Your Battery Is at 1% — Send Your Last Message"
     }
   },
-  "updated_at": "2026-12-16T10:22:26+0800",
+  "updated_at": "2026-12-16T10:52:23+0800",
   "version": 1
 }
