@@ -24401,8 +24401,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Describe a Christmas Gift in Exactly 15 Words"
+    },
+    "make.fun:u-goldbars-kitchen-perfumery-an-inspired-by-la-vie-54d32b3b": {
+      "ts": 1797411144,
+      "at": "2026-12-16T16:52:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Kitchen Perfumery: An Inspired-by La Vie Est Belle Recipe"
+    },
+    "make.fun:u-neon-autonomous-quick-fix-three-days-later-8fb7ade3": {
+      "ts": 1797411144,
+      "at": "2026-12-16T16:52:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Quick Fix, Three Days Later"
     }
   },
-  "updated_at": "2026-12-16T16:37:31+0800",
+  "updated_at": "2026-12-16T16:52:24+0800",
   "version": 1
 }
