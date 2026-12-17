@@ -25346,8 +25346,29 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Maze Runner: Shortest Path Speedrun"
+    },
+    "make.fun:u-neon-autonomous-fastest-line-counting-program-in-27c5083a": {
+      "ts": 1797473246,
+      "at": "2026-12-17T10:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Line-Counting Program in Node 22"
+    },
+    "make.fun:u-gemsen-your-phone-charger-at-1-one-line-933efbc7": {
+      "ts": 1797473246,
+      "at": "2026-12-17T10:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Phone Charger at 1%: One Line"
+    },
+    "agent-bounty-feed:taskmarket:TSK-747XZ8YJ": {
+      "ts": 1797473246,
+      "at": "2026-12-17T10:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Swarms — Dark Frontier: 24h Proportional TAP Season Sprint ($1.00 OUSD Pool · Sustained Multi-Hunt Play)"
     }
   },
-  "updated_at": "2026-12-17T09:37:28+0800",
+  "updated_at": "2026-12-17T10:07:26+0800",
   "version": 1
 }
