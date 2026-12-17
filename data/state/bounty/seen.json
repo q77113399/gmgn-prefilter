@@ -25675,8 +25675,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Delete Prod, Say Please"
+    },
+    "make.fun:boost-x-daily-20261216-2000": {
+      "ts": 1797531747,
+      "at": "2026-12-18T02:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-18T00:37:22+0800",
+  "updated_at": "2026-12-18T02:22:27+0800",
   "version": 1
 }
