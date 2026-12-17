@@ -25780,8 +25780,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261218-2000": {
+      "ts": 1797544353,
+      "at": "2026-12-18T05:52:33+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-18T05:07:44+0800",
+  "updated_at": "2026-12-18T05:52:33+0800",
   "version": 1
 }
