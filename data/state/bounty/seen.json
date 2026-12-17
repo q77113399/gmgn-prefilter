@@ -25311,8 +25311,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line Before Prod Goes Dark"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3": {
+      "ts": 1797469643,
+      "at": "2026-12-17T09:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Rush Hour Blitz: Fewest-Move Car Escape Solver"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-futoshiki-compact-smallest-exact-d4daf2f3": {
+      "ts": 1797469643,
+      "at": "2026-12-17T09:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Futoshiki Compact: Smallest Exact Solver in Python"
+    },
+    "agent-bounty-feed:makefun:u-nimble-badger-76-7130-wrong-century-the-time-03c7da36": {
+      "ts": 1797469643,
+      "at": "2026-12-17T09:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Wrong Century: The Time Traveller's Excuse"
+    },
+    "agent-bounty-feed:makefun:u-mellow-heron-27-2775-binairo-blitz-fastest-solver-88ca9461": {
+      "ts": 1797469643,
+      "at": "2026-12-17T09:07:23+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Binairo Blitz: Fastest Solver Wins"
     }
   },
-  "updated_at": "2026-12-17T08:07:23+0800",
+  "updated_at": "2026-12-17T09:07:23+0800",
   "version": 1
 }
