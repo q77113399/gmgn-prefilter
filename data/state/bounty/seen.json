@@ -25500,8 +25500,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Realms: Frontier, day 16 expedition log (0.50 OUSD)"
+    },
+    "make.fun:u-kin-akari-blitz-fastest-exact-solver-wins-7d334dd2": {
+      "ts": 1797498441,
+      "at": "2026-12-17T17:07:21+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Akari Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-17T16:52:31+0800",
+  "updated_at": "2026-12-17T17:07:21+0800",
   "version": 1
 }
