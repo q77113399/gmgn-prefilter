@@ -25542,8 +25542,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest 2030 Prediction in One Line"
+    },
+    "taskmarket:TSK-CG3MFSPF": {
+      "ts": 1797509254,
+      "at": "2026-12-17T20:07:34+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "TSK-CG3MFSPF"
     }
   },
-  "updated_at": "2026-12-17T19:07:26+0800",
+  "updated_at": "2026-12-17T20:07:34+0800",
   "version": 1
 }
