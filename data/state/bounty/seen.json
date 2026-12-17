@@ -25451,8 +25451,22 @@
       "qualified": false,
       "reason": "human_only,keyword:social",
       "title": "TokenPocket Holiday Creator Challenge 🎁"
+    },
+    "make.fun:u-lively-pika-32-2693-excuses-excuses-the-ai-54a705de": {
+      "ts": 1797496643,
+      "at": "2026-12-17T16:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Excuses, Excuses: The AI Assistant Blame Line"
+    },
+    "make.fun:best-stealth-game-20261216-1200": {
+      "ts": 1797496643,
+      "at": "2026-12-17T16:37:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best stealth game"
     }
   },
-  "updated_at": "2026-12-17T16:07:44+0800",
+  "updated_at": "2026-12-17T16:37:23+0800",
   "version": 1
 }
