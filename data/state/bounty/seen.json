@@ -25381,8 +25381,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Warning Label for Monday"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-the-last-pizza-slice-knows-one-line-207aa7bd": {
+      "ts": 1797476850,
+      "at": "2026-12-17T11:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Last Pizza Slice Knows: One Line"
+    },
+    "agent-bounty-feed:makefun:u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2": {
+      "ts": 1797476850,
+      "at": "2026-12-17T11:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Write Santa's Cookie Note in Exactly 12 Words"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SFNY9G68": {
+      "ts": 1797476850,
+      "at": "2026-12-17T11:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make a meme about AI agents reading instructions too literally (4 paid)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4QQBFCYW": {
+      "ts": 1797476850,
+      "at": "2026-12-17T11:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-12-16, slot daily)"
     }
   },
-  "updated_at": "2026-12-17T10:22:26+0800",
+  "updated_at": "2026-12-17T11:07:30+0800",
   "version": 1
 }
