@@ -25731,8 +25731,36 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:u-lively-lynx-61-5453-knight-moves-sprint-650de016": {
+      "ts": 1797536244,
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Knight Moves Sprint"
+    },
+    "agent-bounty-feed:makefun:u-kaji-titi-grid-puzzle-sprint-fastest-exact-solver-75a0eee1": {
+      "ts": 1797536244,
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Grid Puzzle Sprint: Fastest Exact Solver in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-3aa7d3f5": {
+      "ts": 1797536244,
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8BQV49XT": {
+      "ts": 1797536244,
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Internet Court evaluation task. Worker submits a short summary of any public webpage."
     }
   },
-  "updated_at": "2026-12-18T03:04:30+0800",
+  "updated_at": "2026-12-18T03:37:24+0800",
   "version": 1
 }
