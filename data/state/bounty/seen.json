@@ -25304,8 +25304,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "make.fun:u-bryanphan-one-line-before-prod-goes-dark-9fe087a3": {
+      "ts": 1797466043,
+      "at": "2026-12-17T08:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line Before Prod Goes Dark"
     }
   },
-  "updated_at": "2026-12-17T07:52:25+0800",
+  "updated_at": "2026-12-17T08:07:23+0800",
   "version": 1
 }
