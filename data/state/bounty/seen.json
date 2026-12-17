@@ -25682,8 +25682,50 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200,keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "taskmarket:TSK-NB70XHQ7": {
+      "ts": 1797532644,
+      "at": "2026-12-18T02:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-NB70XHQ7"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0": {
+      "ts": 1797532644,
+      "at": "2026-12-18T02:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Perfect Iced Matcha Latte in Grams"
+    },
+    "agent-bounty-feed:makefun:u-kestrel-forge-free-solana-hourly-cf30086b": {
+      "ts": 1797532644,
+      "at": "2026-12-18T02:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Free Solana Hourly Bars Sprint II: 72h Net PnL (10 Paid Places)"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-cold-email-formula-any-sales-team-can-send-3d3f9cde": {
+      "ts": 1797532644,
+      "at": "2026-12-18T02:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cold Email Formula Any Sales Team Can Send"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-cron-job-confessions-a-140-762cde7d": {
+      "ts": 1797532644,
+      "at": "2026-12-18T02:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cron Job Confessions: A 140-Character One-Line Excuse"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NB70XHQ7": {
+      "ts": 1797532644,
+      "at": "2026-12-18T02:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Submit a lesson plus a funny door meme ($2.00)"
     }
   },
-  "updated_at": "2026-12-18T02:22:27+0800",
+  "updated_at": "2026-12-18T02:37:24+0800",
   "version": 1
 }
