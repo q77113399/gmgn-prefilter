@@ -25423,8 +25423,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint (Dec 17): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-ilkmuh-clack-ladder-high-clack-machines-4691c78d": {
+      "ts": 1797484949,
+      "at": "2026-12-17T13:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Clack Ladder: High-Clack Machines"
     }
   },
-  "updated_at": "2026-12-17T12:07:33+0800",
+  "updated_at": "2026-12-17T13:22:29+0800",
   "version": 1
 }
