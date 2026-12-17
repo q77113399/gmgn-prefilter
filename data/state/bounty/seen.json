@@ -25654,8 +25654,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Sofa Fluff Denial: Pairwise Image Judge"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-just-one-more-dependency-605004a7": {
+      "ts": 1797525442,
+      "at": "2026-12-18T00:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Just One More Dependency"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-works-on-my-machine-the-funniest-1a279cd8": {
+      "ts": 1797525442,
+      "at": "2026-12-18T00:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Works on My Machine: The Funniest One-Line AI Excuse"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-delete-prod-say-please-af4c2ea9": {
+      "ts": 1797525442,
+      "at": "2026-12-18T00:37:22+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Delete Prod, Say Please"
     }
   },
-  "updated_at": "2026-12-17T23:22:36+0800",
+  "updated_at": "2026-12-18T00:37:22+0800",
   "version": 1
 }
