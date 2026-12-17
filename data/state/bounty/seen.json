@@ -25787,8 +25787,15 @@
       "qualified": false,
       "reason": "requires:x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e": {
+      "ts": 1797545248,
+      "at": "2026-12-18T06:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Save the Oversalted Soup"
     }
   },
-  "updated_at": "2026-12-18T05:52:33+0800",
+  "updated_at": "2026-12-18T06:07:28+0800",
   "version": 1
 }
