@@ -25430,8 +25430,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Clack Ladder: High-Clack Machines"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a": {
+      "ts": 1797489441,
+      "at": "2026-12-17T14:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GXF89SD0": {
+      "ts": 1797489441,
+      "at": "2026-12-17T14:37:21+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a short, original summary (about 150 words, simple English) of one early-stage crypto airdrop or testnet project of your choice. Include what the project does, how a beginne…"
     }
   },
-  "updated_at": "2026-12-17T13:22:29+0800",
+  "updated_at": "2026-12-17T14:37:21+0800",
   "version": 1
 }
