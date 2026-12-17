@@ -25367,8 +25367,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Swarms — Dark Frontier: 24h Proportional TAP Season Sprint ($1.00 OUSD Pool · Sustained Multi-Hunt Play)"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-to-do-list-item-never-done-b58e78d2": {
+      "ts": 1797474146,
+      "at": "2026-12-17T10:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One To-Do List Item Never Done"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-warning-label-for-monday-91047ffb": {
+      "ts": 1797474146,
+      "at": "2026-12-17T10:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Warning Label for Monday"
     }
   },
-  "updated_at": "2026-12-17T10:07:26+0800",
+  "updated_at": "2026-12-17T10:22:26+0800",
   "version": 1
 }
