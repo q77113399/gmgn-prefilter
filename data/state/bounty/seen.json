@@ -25465,8 +25465,43 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best stealth game"
+    },
+    "make.fun:u-jackxyz72-kitchen-candle-an-inspired-by-mahogany-acf1684a": {
+      "ts": 1797497551,
+      "at": "2026-12-17T16:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-line-your-toaster-finally-8effec02": {
+      "ts": 1797497551,
+      "at": "2026-12-17T16:52:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "One Line: Your Toaster Finally Snaps"
+    },
+    "agent-bounty-feed:makefun:u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765": {
+      "ts": 1797497551,
+      "at": "2026-12-17T16:52:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Lights Out Puzzle Blitz: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Y9SNXBRK": {
+      "ts": 1797497551,
+      "at": "2026-12-17T16:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Independent review: GenLayer Refutation Court intelligent contract"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X443KPBT": {
+      "ts": 1797497551,
+      "at": "2026-12-17T16:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Realms: Frontier, day 16 expedition log (0.50 OUSD)"
     }
   },
-  "updated_at": "2026-12-17T16:37:23+0800",
+  "updated_at": "2026-12-17T16:52:31+0800",
   "version": 1
 }
