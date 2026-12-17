@@ -25563,8 +25563,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Divisor Sum Sprint: Fastest Python"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af": {
+      "ts": 1797513746,
+      "at": "2026-12-17T21:22:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CG3MFSPF": {
+      "ts": 1797513746,
+      "at": "2026-12-17T21:22:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:promo",
+      "title": "Build the Most Complete Modern Online Store Website"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3": {
+      "ts": 1797513746,
+      "at": "2026-12-17T21:22:26+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Divisor Sum Sprint: Fastest Python"
     }
   },
-  "updated_at": "2026-12-17T21:07:24+0800",
+  "updated_at": "2026-12-17T21:22:26+0800",
   "version": 1
 }
