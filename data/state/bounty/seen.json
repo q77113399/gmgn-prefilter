@@ -25507,8 +25507,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Akari Blitz: Fastest Exact Solver Wins"
+    },
+    "make.fun:u-kin-hashi-speed-sprint-fastest-exact-bridges-solver-832c90a8": {
+      "ts": 1797500244,
+      "at": "2026-12-17T17:37:24+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Hashi Speed Sprint: Fastest Exact Bridges Solver"
     }
   },
-  "updated_at": "2026-12-17T17:07:21+0800",
+  "updated_at": "2026-12-17T17:37:24+0800",
   "version": 1
 }
