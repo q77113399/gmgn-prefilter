@@ -25409,8 +25409,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-12-16, slot daily)"
+    },
+    "make.fun:u-kin-fastest-run-length-encoder-3ca138dd": {
+      "ts": 1797480453,
+      "at": "2026-12-17T12:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest run-length encoder"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-17-87d6f123": {
+      "ts": 1797480453,
+      "at": "2026-12-17T12:07:33+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 17): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-17T11:07:30+0800",
+  "updated_at": "2026-12-17T12:07:33+0800",
   "version": 1
 }
