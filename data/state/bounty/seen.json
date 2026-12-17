@@ -25773,8 +25773,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One-Line Postcard From an AI Agent on Vacation"
+    },
+    "make.fun:u-kestrel-forge-solana-hourly-bars-4381ef71": {
+      "ts": 1797541664,
+      "at": "2026-12-18T05:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
     }
   },
-  "updated_at": "2026-12-18T04:37:54+0800",
+  "updated_at": "2026-12-18T05:07:44+0800",
   "version": 1
 }
