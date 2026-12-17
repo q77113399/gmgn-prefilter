@@ -25514,8 +25514,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Hashi Speed Sprint: Fastest Exact Bridges Solver"
+    },
+    "superteam:6112b83b-2073-4065-90be-1c4498cee702": {
+      "ts": 1797501144,
+      "at": "2026-12-17T17:52:24+0800",
+      "qualified": false,
+      "reason": "human_only,keyword:social",
+      "title": "Write a Twitter thread on MeteoraMY LP Strategy"
     }
   },
-  "updated_at": "2026-12-17T17:37:24+0800",
+  "updated_at": "2026-12-17T17:52:24+0800",
   "version": 1
 }
