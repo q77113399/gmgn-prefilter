@@ -25339,8 +25339,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Binairo Blitz: Fastest Solver Wins"
+    },
+    "make.fun:u-bryanphan-maze-runner-shortest-path-speedrun-9f935fd5": {
+      "ts": 1797471448,
+      "at": "2026-12-17T09:37:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maze Runner: Shortest Path Speedrun"
     }
   },
-  "updated_at": "2026-12-17T09:07:23+0800",
+  "updated_at": "2026-12-17T09:37:28+0800",
   "version": 1
 }
