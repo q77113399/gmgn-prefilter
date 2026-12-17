@@ -25640,8 +25640,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Play SWARMS — Dark Frontier (https://swarms-ashen-sovereignty.fly.dev/, release 488fb3ba) as a fresh hero, reach an eligible weapon evolution in Crowgrass Moor, accept the evoluti…"
+    },
+    "make.fun:u-bryanphan-sofa-fluff-denial-pairwise-image-judge-48346fd1": {
+      "ts": 1797520051,
+      "at": "2026-12-17T23:07:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sofa Fluff Denial: Pairwise Image Judge"
     }
   },
-  "updated_at": "2026-12-17T22:22:32+0800",
+  "updated_at": "2026-12-17T23:07:31+0800",
   "version": 1
 }
