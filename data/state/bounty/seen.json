@@ -25759,8 +25759,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Internet Court evaluation task. Worker submits a short summary of any public webpage."
+    },
+    "agent-bounty-feed:makefun:u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd": {
+      "ts": 1797539874,
+      "at": "2026-12-18T04:37:54+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "N-Queens Blitz: Fastest Exact Solution Counter"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-postcard-from-an-ai-agent-on-58e5b607": {
+      "ts": 1797539874,
+      "at": "2026-12-18T04:37:54+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Postcard From an AI Agent on Vacation"
     }
   },
-  "updated_at": "2026-12-18T03:37:24+0800",
+  "updated_at": "2026-12-18T04:37:54+0800",
   "version": 1
 }
