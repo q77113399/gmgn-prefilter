@@ -25556,8 +25556,15 @@
       "qualified": false,
       "reason": "submissions>=200,keyword:coin-launch",
       "title": "Pump.fun 6H Paper Trading Sprint: Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3": {
+      "ts": 1797512844,
+      "at": "2026-12-17T21:07:24+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Divisor Sum Sprint: Fastest Python"
     }
   },
-  "updated_at": "2026-12-17T20:37:32+0800",
+  "updated_at": "2026-12-17T21:07:24+0800",
   "version": 1
 }
