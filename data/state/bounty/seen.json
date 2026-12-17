@@ -25444,8 +25444,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a short, original summary (about 150 words, simple English) of one early-stage crypto airdrop or testnet project of your choice. Include what the project does, how a beginne…"
+    },
+    "superteam:6140795e-615e-4398-a7dd-32cd19f54860": {
+      "ts": 1797494864,
+      "at": "2026-12-17T16:07:44+0800",
+      "qualified": false,
+      "reason": "human_only,keyword:social",
+      "title": "TokenPocket Holiday Creator Challenge 🎁"
     }
   },
-  "updated_at": "2026-12-17T14:37:21+0800",
+  "updated_at": "2026-12-17T16:07:44+0800",
   "version": 1
 }
