@@ -25535,8 +25535,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q120 (first-timers only): list our treasury's FLAPJAX outflows of 12-11 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1": {
+      "ts": 1797505646,
+      "at": "2026-12-17T19:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest 2030 Prediction in One Line"
     }
   },
-  "updated_at": "2026-12-17T18:07:24+0800",
+  "updated_at": "2026-12-17T19:07:26+0800",
   "version": 1
 }
