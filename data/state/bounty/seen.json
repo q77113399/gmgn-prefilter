@@ -25584,8 +25584,64 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Divisor Sum Sprint: Fastest Python"
+    },
+    "taskmarket:TSK-NJ8RW2V8": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-NJ8RW2V8"
+    },
+    "taskmarket:TSK-ZYBQBBV5": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ZYBQBBV5"
+    },
+    "taskmarket:TSK-0B3392PQ": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-0B3392PQ"
+    },
+    "taskmarket:TSK-5WZ0XSVV": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-5WZ0XSVV"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NJ8RW2V8": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Play SWARMS — Dark Frontier (https://swarms-ashen-sovereignty.fly.dev/, release 488fb3ba), descend to Catacombs Floor 4, shatter Vael's barrier at the Sanctum Resonance Obelisk, d…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZYBQBBV5": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Play SWARMS — Dark Frontier (https://swarms-ashen-sovereignty.fly.dev/, release 488fb3ba), descend to Catacombs Floor 3, trigger the Crucible Forge Anvil, defeat Crucible Warden K…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0B3392PQ": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Play SWARMS — Dark Frontier (https://swarms-ashen-sovereignty.fly.dev/, release 488fb3ba), descend to Catacombs Floor 2, defeat the Ossuary Warden boss (dropping the Rime Rune!), …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5WZ0XSVV": {
+      "ts": 1797517352,
+      "at": "2026-12-17T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Play SWARMS — Dark Frontier (https://swarms-ashen-sovereignty.fly.dev/, release 488fb3ba) as a fresh hero, reach an eligible weapon evolution in Crowgrass Moor, accept the evoluti…"
     }
   },
-  "updated_at": "2026-12-17T21:22:26+0800",
+  "updated_at": "2026-12-17T22:22:32+0800",
   "version": 1
 }
