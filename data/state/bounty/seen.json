@@ -25549,8 +25549,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "TSK-CG3MFSPF"
+    },
+    "make.fun:u-tidy-panda-57-1115-pump-fun-6h-paper-trading-608f15d5": {
+      "ts": 1797511052,
+      "at": "2026-12-17T20:37:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Trading Sprint: Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-17T20:07:34+0800",
+  "updated_at": "2026-12-17T20:37:32+0800",
   "version": 1
 }
