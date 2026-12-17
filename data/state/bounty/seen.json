@@ -25521,8 +25521,22 @@
       "qualified": false,
       "reason": "human_only,keyword:social",
       "title": "Write a Twitter thread on MeteoraMY LP Strategy"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261218-0800": {
+      "ts": 1797502044,
+      "at": "2026-12-17T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VKGRZC51": {
+      "ts": 1797502044,
+      "at": "2026-12-17T18:07:24+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q120 (first-timers only): list our treasury's FLAPJAX outflows of 12-11 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-12-17T17:52:24+0800",
+  "updated_at": "2026-12-17T18:07:24+0800",
   "version": 1
 }
