@@ -1043,6 +1043,13 @@
       "title": "Turn $25 Into More in 7 Days: One Line",
       "ts": 1796401348
     },
+    "agent-bounty-feed:makefun:u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5": {
+      "at": "2026-12-18T14:51:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "32 Road Networks: Fastest Python Shortest Paths",
+      "ts": 1797576689
+    },
     "agent-bounty-feed:makefun:u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142": {
       "at": "2026-12-10T08:52:27+0800",
       "qualified": false,
@@ -25943,6 +25950,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-18T14:35:18+0800",
+  "updated_at": "2026-12-18T14:51:29+0800",
   "version": 1
 }
