@@ -25969,8 +25969,85 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line, Full Refund"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261219-0800": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-espresso-machine-s-honest-review-of-c3c27713": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Espresso Machine's Honest Review of Monday"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-stuck-snack-whispers-one-line-best-d63f1e23": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Stuck Snack Whispers: One Line, Best Laugh"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-gold-by-2028-one-sharp-thesis-line-406c7218": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Gold by 2028: One Sharp Thesis Line"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-postcard-from-the-last-human-678c9935": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Postcard from the Last Human"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-the-funniest-excuse-for-sleeping-through-5ed28354": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest Excuse for Sleeping Through Your Alarm"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Weather Forecast That Sounded Like A Threat"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-fortune-cookie-message-that-a5b8ec1a": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Fortune Cookie Message That Feels Too Personal"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-first-paycheck-one-line-18610f92": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "First Paycheck: One Line"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-name-this-creature-cba84dc2": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Name This Creature"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f": {
+      "ts": 1797584845,
+      "at": "2026-12-18T17:07:25+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fastest Log Secret Redactor: Mask PII & Keys"
     }
   },
-  "updated_at": "2026-12-18T16:52:28+0800",
+  "updated_at": "2026-12-18T17:07:25+0800",
   "version": 1
 }
