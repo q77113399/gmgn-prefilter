@@ -25864,8 +25864,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
+    },
+    "make.fun:u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216": {
+      "ts": 1797563247,
+      "at": "2026-12-18T11:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Palindrome Blitz: Fastest Counter Wins"
+    },
+    "make.fun:u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2": {
+      "ts": 1797563247,
+      "at": "2026-12-18T11:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny Log Stats: Fewest Python Bytes Wins"
     }
   },
-  "updated_at": "2026-12-18T10:52:28+0800",
+  "updated_at": "2026-12-18T11:07:27+0800",
   "version": 1
 }
