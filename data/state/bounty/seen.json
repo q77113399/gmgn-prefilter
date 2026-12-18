@@ -25857,8 +25857,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Text From Your Shoes After a Marathon"
+    },
+    "make.fun:u-kestrel-forge-free-solana-hourly-51dd9972": {
+      "ts": 1797562348,
+      "at": "2026-12-18T10:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
     }
   },
-  "updated_at": "2026-12-18T10:37:42+0800",
+  "updated_at": "2026-12-18T10:52:28+0800",
   "version": 1
 }
