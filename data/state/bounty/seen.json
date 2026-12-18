@@ -27929,8 +27929,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b": {
+      "ts": 1797609156,
+      "at": "2026-12-18T23:52:36+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13"
     }
   },
-  "updated_at": "2026-12-18T22:52:33+0800",
+  "updated_at": "2026-12-18T23:52:36+0800",
   "version": 1
 }
