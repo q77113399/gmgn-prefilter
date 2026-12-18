@@ -25948,8 +25948,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-bryanphan-nonogram-blitz-fastest-exact-solver-wins-5ac70d83": {
+      "ts": 1797582155,
+      "at": "2026-12-18T16:22:35+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Nonogram Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-18T14:51:29+0800",
+  "updated_at": "2026-12-18T16:22:35+0800",
   "version": 1
 }
