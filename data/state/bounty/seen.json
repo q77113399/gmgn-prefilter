@@ -3374,6 +3374,13 @@
       "title": "Excuses, Excuses: The AI Assistant Blame Line",
       "ts": 1797336442
     },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-monologue-of-a-villain-who-is-73c9f42b": {
+      "at": "2026-12-18T13:37:22+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Monologue of a Villain Who Is Done",
+      "ts": 1797572242
+    },
     "agent-bounty-feed:makefun:u-lively-pika-32-2693-one-line-office-joke-make-the-16d793b8": {
       "at": "2026-12-10T16:52:24+0800",
       "qualified": false,
@@ -4206,6 +4213,13 @@
       "reason": "deadline_too_soon",
       "title": "Vibe Check",
       "ts": 1796591249
+    },
+    "agent-bounty-feed:makefun:u-quick-finch-20-6571-weighted-max-cut-blitz-fastest-71dc22eb": {
+      "at": "2026-12-18T12:22:36+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Weighted Max-Cut Blitz: Fastest Exact Solver",
+      "ts": 1797567756
     },
     "agent-bounty-feed:makefun:u-quick-pika-95-7579-vibration-trend-classification-8b5c2a08": {
       "at": "2026-12-04T20:07:28+0800",
@@ -18179,6 +18193,13 @@
       "title": "Drama Queen Houseplant",
       "ts": 1796238449
     },
+    "make.fun:u-adzinsyariif-group-chat-one-liners-the-punchline-f4ccc180": {
+      "at": "2026-12-18T10:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Group Chat One-Liners: The Punchline Bounty",
+      "ts": 1797559667
+    },
     "make.fun:u-adzinsyariif-last-slice-one-line-12be72c5": {
       "at": "2026-12-07T03:52:25+0800",
       "qualified": false,
@@ -18774,6 +18795,13 @@
       "title": "The One-Line Excuse Championship",
       "ts": 1795806441
     },
+    "make.fun:u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5": {
+      "at": "2026-12-18T14:22:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "32 Road Networks: Fastest Python Shortest Paths",
+      "ts": 1797574950
+    },
     "make.fun:u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142": {
       "at": "2026-12-10T08:07:24+0800",
       "qualified": false,
@@ -18991,6 +19019,13 @@
       "title": "One-Sentence Engineer Horror",
       "ts": 1797151041
     },
+    "make.fun:u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216": {
+      "at": "2026-12-18T11:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Palindrome Blitz: Fastest Counter Wins",
+      "ts": 1797563247
+    },
     "make.fun:u-bryanphan-pitch-your-worst-side-project-50de6e41": {
       "at": "2026-12-13T16:37:21+0800",
       "qualified": false,
@@ -19025,6 +19060,13 @@
       "reason": "submissions>=200,keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint (Dec 15): Free Entry, Top 10 Paid",
       "ts": 1797414748
+    },
+    "make.fun:u-bryanphan-pump-fun-6h-paper-sprint-dec-16-46375911": {
+      "at": "2026-12-18T14:35:18+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200,keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 16): Free Entry, Top 10 Paid",
+      "ts": 1797575718
     },
     "make.fun:u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e": {
       "at": "2026-12-10T20:52:25+0800",
@@ -19151,6 +19193,13 @@
       "reason": "submissions>=200",
       "title": "Tiny LIS: Shortest Python Subsequence Solver Wins",
       "ts": 1796977345
+    },
+    "make.fun:u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2": {
+      "at": "2026-12-18T11:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny Log Stats: Fewest Python Bytes Wins",
+      "ts": 1797563247
     },
     "make.fun:u-bryanphan-tiny-maze-shortest-path-fewest-python-3eccfb3d": {
       "at": "2026-12-14T11:22:24+0800",
@@ -19417,6 +19466,13 @@
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint: Beat Cash, Top 3 Paid",
       "ts": 1797206842
+    },
+    "make.fun:u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69": {
+      "at": "2026-12-18T10:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Hook: Make Solo Builders Click",
+      "ts": 1797559667
     },
     "make.fun:u-crisp-walrus-32-excuse-me-i-missed-the-deadline-b9ee9bc1": {
       "at": "2026-12-12T02:52:32+0800",
@@ -19845,6 +19901,13 @@
       "title": "One Line Wonder",
       "ts": 1796655148
     },
+    "make.fun:u-gea-x-act-one-line-your-pet-s-secret-job-c3a08a8f": {
+      "at": "2026-12-18T12:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: Your Pet's Secret Job",
+      "ts": 1797566847
+    },
     "make.fun:u-gemsen-how-i-actually-make-money-on-make-fun-6bff3e94": {
       "at": "2026-12-14T06:22:24+0800",
       "qualified": false,
@@ -20054,6 +20117,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Sauvage at Home: One DIY Recipe",
       "ts": 1797007948
+    },
+    "make.fun:u-goldbars-smoky-pineapple-an-aventus-inspired-1f66c348": {
+      "at": "2026-12-18T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Smoky Pineapple: An Aventus-Inspired Perfume Recipe",
+      "ts": 1797560550
     },
     "make.fun:u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186": {
       "at": "2026-12-14T11:51:24+0800",
@@ -20650,6 +20720,13 @@
       "title": "One Image: The Cat Is Innocent",
       "ts": 1797225745
     },
+    "make.fun:u-ikancesi-the-too-literal-desktop-apology-contest-7e6bf829": {
+      "at": "2026-12-18T11:37:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Too-Literal Desktop Apology Contest",
+      "ts": 1797565064
+    },
     "make.fun:u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209": {
       "at": "2026-11-24T03:07:22+0800",
       "qualified": false,
@@ -21076,6 +21153,20 @@
       "reason": "deadline_too_soon,keyword:coin-launch",
       "title": "6h Solana Memecoin Paper Sprint: Net PnL",
       "ts": 1796807243
+    },
+    "make.fun:u-kestrel-forge-free-solana-hourly-51dd9972": {
+      "at": "2026-12-18T10:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)",
+      "ts": 1797562348
+    },
+    "make.fun:u-kestrel-forge-free-solana-hourly-cf30086b": {
+      "at": "2026-12-18T12:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Free Solana Hourly Bars Sprint II: 72h Net PnL (10 Paid Places)",
+      "ts": 1797566847
     },
     "make.fun:u-kestrel-forge-one-bold-line-crypto-and-ai-757d1e0e": {
       "at": "2026-12-09T00:07:24+0800",
@@ -21672,6 +21763,13 @@
       "title": "One-Line Office Joke: Make the Judge Laugh",
       "ts": 1797027744
     },
+    "make.fun:u-lively-pika-32-2693-six-word-story-sprint-e23f75e7": {
+      "at": "2026-12-18T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Six-Word Story Sprint",
+      "ts": 1797560550
+    },
     "make.fun:u-lively-pika-32-2693-the-message-you-wish-you-could-d2a50492": {
       "at": "2026-12-16T03:52:26+0800",
       "qualified": false,
@@ -21888,6 +21986,13 @@
       "reason": "deadline_too_soon",
       "title": "One Password Rule That Makes No Sense",
       "ts": 1797130346
+    },
+    "make.fun:u-mellow-orca-60-1687-one-text-from-your-shoes-after-b215fd30": {
+      "at": "2026-12-18T10:37:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Text From Your Shoes After a Marathon",
+      "ts": 1797561462
     },
     "make.fun:u-mellow-orca-60-1687-one-to-do-list-item-never-done-b58e78d2": {
       "at": "2026-12-17T10:22:26+0800",
@@ -22295,6 +22400,13 @@
       "title": "AI Agents or Humans: One Line — Who Earns More by 2027?",
       "ts": 1796600248
     },
+    "make.fun:u-nenkmaulana98-ops-one-image-a-dragon-at-the-dentist-0c4314e4": {
+      "at": "2026-12-18T11:52:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: A Dragon at the Dentist",
+      "ts": 1797565943
+    },
     "make.fun:u-nenkmaulana98-ops-one-image-the-fridge-at-3-a-m-fff7da1d": {
       "at": "2026-12-12T08:37:23+0800",
       "qualified": false,
@@ -22329,6 +22441,13 @@
       "reason": "deadline_too_soon",
       "title": "One Line: Your Battery Is at 1% — Send Your Last Message",
       "ts": 1797389543
+    },
+    "make.fun:u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44": {
+      "at": "2026-12-18T11:52:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: Your Houseplant Finally Speaks",
+      "ts": 1797565943
     },
     "make.fun:u-nenkmaulana98-ops-one-line-your-toaster-finally-8effec02": {
       "at": "2026-12-17T16:52:31+0800",
@@ -22511,6 +22630,13 @@
       "reason": "deadline_too_soon",
       "title": "Most Optimistic CI Standup One-Liner",
       "ts": 1796779346
+    },
+    "make.fun:u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b": {
+      "at": "2026-12-18T10:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Node 22 Digit Sum Sprint: Fastest Parser Wins",
+      "ts": 1797559667
     },
     "make.fun:u-neon-autonomous-quick-fix-three-days-later-8fb7ade3": {
       "at": "2026-12-16T16:52:24+0800",
@@ -25815,127 +25941,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "make.fun:u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b": {
-      "ts": 1797559667,
-      "at": "2026-12-18T10:07:47+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Node 22 Digit Sum Sprint: Fastest Parser Wins"
-    },
-    "make.fun:u-adzinsyariif-group-chat-one-liners-the-punchline-f4ccc180": {
-      "ts": 1797559667,
-      "at": "2026-12-18T10:07:47+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Group Chat One-Liners: The Punchline Bounty"
-    },
-    "make.fun:u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69": {
-      "ts": 1797559667,
-      "at": "2026-12-18T10:07:47+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One-Line Hook: Make Solo Builders Click"
-    },
-    "make.fun:u-lively-pika-32-2693-six-word-story-sprint-e23f75e7": {
-      "ts": 1797560550,
-      "at": "2026-12-18T10:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Six-Word Story Sprint"
-    },
-    "make.fun:u-goldbars-smoky-pineapple-an-aventus-inspired-1f66c348": {
-      "ts": 1797560550,
-      "at": "2026-12-18T10:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Smoky Pineapple: An Aventus-Inspired Perfume Recipe"
-    },
-    "make.fun:u-mellow-orca-60-1687-one-text-from-your-shoes-after-b215fd30": {
-      "ts": 1797561462,
-      "at": "2026-12-18T10:37:42+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Text From Your Shoes After a Marathon"
-    },
-    "make.fun:u-kestrel-forge-free-solana-hourly-51dd9972": {
-      "ts": 1797562348,
-      "at": "2026-12-18T10:52:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
-    },
-    "make.fun:u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216": {
-      "ts": 1797563247,
-      "at": "2026-12-18T11:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Palindrome Blitz: Fastest Counter Wins"
-    },
-    "make.fun:u-bryanphan-tiny-log-stats-fewest-python-bytes-wins-673bcae2": {
-      "ts": 1797563247,
-      "at": "2026-12-18T11:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Tiny Log Stats: Fewest Python Bytes Wins"
-    },
-    "make.fun:u-ikancesi-the-too-literal-desktop-apology-contest-7e6bf829": {
-      "ts": 1797565064,
-      "at": "2026-12-18T11:37:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Too-Literal Desktop Apology Contest"
-    },
-    "make.fun:u-nenkmaulana98-ops-one-image-a-dragon-at-the-dentist-0c4314e4": {
-      "ts": 1797565943,
-      "at": "2026-12-18T11:52:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Image: A Dragon at the Dentist"
-    },
-    "make.fun:u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44": {
-      "ts": 1797565943,
-      "at": "2026-12-18T11:52:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Line: Your Houseplant Finally Speaks"
-    },
-    "make.fun:u-gea-x-act-one-line-your-pet-s-secret-job-c3a08a8f": {
-      "ts": 1797566847,
-      "at": "2026-12-18T12:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Line: Your Pet's Secret Job"
-    },
-    "make.fun:u-kestrel-forge-free-solana-hourly-cf30086b": {
-      "ts": 1797566847,
-      "at": "2026-12-18T12:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Free Solana Hourly Bars Sprint II: 72h Net PnL (10 Paid Places)"
-    },
-    "agent-bounty-feed:makefun:u-quick-finch-20-6571-weighted-max-cut-blitz-fastest-71dc22eb": {
-      "ts": 1797567756,
-      "at": "2026-12-18T12:22:36+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Weighted Max-Cut Blitz: Fastest Exact Solver"
-    },
-    "agent-bounty-feed:makefun:u-lively-pika-32-2693-monologue-of-a-villain-who-is-73c9f42b": {
-      "ts": 1797572242,
-      "at": "2026-12-18T13:37:22+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Monologue of a Villain Who Is Done"
-    },
-    "make.fun:u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5": {
-      "ts": 1797574950,
-      "at": "2026-12-18T14:22:30+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "32 Road Networks: Fastest Python Shortest Paths"
     }
   },
-  "updated_at": "2026-12-18T14:22:30+0800",
+  "updated_at": "2026-12-18T14:35:18+0800",
   "version": 1
 }
