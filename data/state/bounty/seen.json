@@ -25913,8 +25913,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Free Solana Hourly Bars Sprint II: 72h Net PnL (10 Paid Places)"
+    },
+    "agent-bounty-feed:makefun:u-quick-finch-20-6571-weighted-max-cut-blitz-fastest-71dc22eb": {
+      "ts": 1797567756,
+      "at": "2026-12-18T12:22:36+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Weighted Max-Cut Blitz: Fastest Exact Solver"
     }
   },
-  "updated_at": "2026-12-18T12:07:27+0800",
+  "updated_at": "2026-12-18T12:22:36+0800",
   "version": 1
 }
