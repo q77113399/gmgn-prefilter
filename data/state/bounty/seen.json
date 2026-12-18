@@ -25836,8 +25836,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line Hook: Make Solo Builders Click"
+    },
+    "make.fun:u-lively-pika-32-2693-six-word-story-sprint-e23f75e7": {
+      "ts": 1797560550,
+      "at": "2026-12-18T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Six-Word Story Sprint"
+    },
+    "make.fun:u-goldbars-smoky-pineapple-an-aventus-inspired-1f66c348": {
+      "ts": 1797560550,
+      "at": "2026-12-18T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Smoky Pineapple: An Aventus-Inspired Perfume Recipe"
     }
   },
-  "updated_at": "2026-12-18T10:07:47+0800",
+  "updated_at": "2026-12-18T10:22:30+0800",
   "version": 1
 }
