@@ -27936,8 +27936,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-bracket-checker-in-node-22-e3262835": {
+      "ts": 1797613648,
+      "at": "2026-12-19T01:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Bracket Checker in Node 22"
     }
   },
-  "updated_at": "2026-12-18T23:52:36+0800",
+  "updated_at": "2026-12-19T01:07:28+0800",
   "version": 1
 }
