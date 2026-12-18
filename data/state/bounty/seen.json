@@ -28006,8 +28006,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Cold-Email Subject Line Formula"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WZQGQHYY": {
+      "ts": 1797625353,
+      "at": "2026-12-19T04:22:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make a meme, write a limerick, tell a knock-knock joke, or otherwise make us laugh. The rules are:"
     }
   },
-  "updated_at": "2026-12-19T03:22:31+0800",
+  "updated_at": "2026-12-19T04:22:33+0800",
   "version": 1
 }
