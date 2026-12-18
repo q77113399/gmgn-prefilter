@@ -25955,8 +25955,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Nonogram Blitz: Fastest Exact Solver Wins"
+    },
+    "make.fun:u-bryanphan-fastest-log-secret-redactor-mask-pii-keys-6f4a7b4f": {
+      "ts": 1797583059,
+      "at": "2026-12-18T16:37:39+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest Log Secret Redactor: Mask PII & Keys"
     }
   },
-  "updated_at": "2026-12-18T16:22:35+0800",
+  "updated_at": "2026-12-18T16:37:39+0800",
   "version": 1
 }
