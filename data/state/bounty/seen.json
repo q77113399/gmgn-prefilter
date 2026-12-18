@@ -28013,8 +28013,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Make a meme, write a limerick, tell a knock-knock joke, or otherwise make us laugh. The rules are:"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261219-2000": {
+      "ts": 1797629852,
+      "at": "2026-12-19T05:37:32+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-garap-jel-the-funniest-excuse-for-being-late-2f98bd97": {
+      "ts": 1797629852,
+      "at": "2026-12-19T05:37:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase,deadline_too_soon",
+      "title": "The Funniest Excuse for Being Late"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QRDKPR3D": {
+      "ts": 1797629852,
+      "at": "2026-12-19T05:37:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research the family and local history of the Pokharna family (Shwetambar Deravasi Jains) from the village of Baghsuri, near Ajmer, Rajasthan, India, including any historical recor…"
     }
   },
-  "updated_at": "2026-12-19T04:22:33+0800",
+  "updated_at": "2026-12-19T05:37:32+0800",
   "version": 1
 }
