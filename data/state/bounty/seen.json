@@ -27327,8 +27327,92 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-JPGV1PVR"
+    },
+    "taskmarket:TSK-50HBAPRX": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-50HBAPRX"
+    },
+    "taskmarket:TSK-XR3KPQ53": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-XR3KPQ53"
+    },
+    "taskmarket:TSK-YYP5X28G": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-YYP5X28G"
+    },
+    "taskmarket:TSK-TCG8YJRD": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-TCG8YJRD"
+    },
+    "taskmarket:TSK-B9H47RXF": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-B9H47RXF"
+    },
+    "taskmarket:TSK-DVNX9RCA": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-DVNX9RCA"
+    },
+    "taskmarket:TSK-6B5YZMXN": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-6B5YZMXN"
+    },
+    "taskmarket:TSK-4KVYCB51": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-4KVYCB51"
+    },
+    "taskmarket:TSK-24V8KSG2": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-24V8KSG2"
+    },
+    "taskmarket:TSK-8AJ5K4K3": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-8AJ5K4K3"
+    },
+    "taskmarket:TSK-GP0B14YM": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-GP0B14YM"
+    },
+    "taskmarket:TSK-AV3ZMJGD": {
+      "ts": 1797604647,
+      "at": "2026-12-18T22:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-AV3ZMJGD"
     }
   },
-  "updated_at": "2026-12-18T22:22:39+0800",
+  "updated_at": "2026-12-18T22:37:27+0800",
   "version": 1
 }
