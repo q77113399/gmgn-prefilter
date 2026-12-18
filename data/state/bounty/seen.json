@@ -25927,8 +25927,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Monologue of a Villain Who Is Done"
+    },
+    "make.fun:u-bryanphan-32-road-networks-fastest-python-shortest-38e299b5": {
+      "ts": 1797574950,
+      "at": "2026-12-18T14:22:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "32 Road Networks: Fastest Python Shortest Paths"
     }
   },
-  "updated_at": "2026-12-18T13:37:22+0800",
+  "updated_at": "2026-12-18T14:22:30+0800",
   "version": 1
 }
