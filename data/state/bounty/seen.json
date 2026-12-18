@@ -25850,8 +25850,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Smoky Pineapple: An Aventus-Inspired Perfume Recipe"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-text-from-your-shoes-after-b215fd30": {
+      "ts": 1797561462,
+      "at": "2026-12-18T10:37:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Text From Your Shoes After a Marathon"
     }
   },
-  "updated_at": "2026-12-18T10:22:30+0800",
+  "updated_at": "2026-12-18T10:37:42+0800",
   "version": 1
 }
