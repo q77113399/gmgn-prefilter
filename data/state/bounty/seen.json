@@ -25899,8 +25899,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line: Your Houseplant Finally Speaks"
+    },
+    "make.fun:u-gea-x-act-one-line-your-pet-s-secret-job-c3a08a8f": {
+      "ts": 1797566847,
+      "at": "2026-12-18T12:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: Your Pet's Secret Job"
+    },
+    "make.fun:u-kestrel-forge-free-solana-hourly-cf30086b": {
+      "ts": 1797566847,
+      "at": "2026-12-18T12:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Free Solana Hourly Bars Sprint II: 72h Net PnL (10 Paid Places)"
     }
   },
-  "updated_at": "2026-12-18T11:52:23+0800",
+  "updated_at": "2026-12-18T12:07:27+0800",
   "version": 1
 }
