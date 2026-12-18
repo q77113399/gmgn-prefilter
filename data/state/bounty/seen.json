@@ -27299,8 +27299,36 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Two Hours Late, One Perfect Excuse"
+    },
+    "taskmarket:TSK-4BWJQ1XC": {
+      "ts": 1797603759,
+      "at": "2026-12-18T22:22:39+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-4BWJQ1XC"
+    },
+    "taskmarket:TSK-C1PSWR02": {
+      "ts": 1797603759,
+      "at": "2026-12-18T22:22:39+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-C1PSWR02"
+    },
+    "taskmarket:TSK-4AP705GH": {
+      "ts": 1797603759,
+      "at": "2026-12-18T22:22:39+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-4AP705GH"
+    },
+    "taskmarket:TSK-JPGV1PVR": {
+      "ts": 1797603759,
+      "at": "2026-12-18T22:22:39+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-JPGV1PVR"
     }
   },
-  "updated_at": "2026-12-18T21:37:50+0800",
+  "updated_at": "2026-12-18T22:22:39+0800",
   "version": 1
 }
