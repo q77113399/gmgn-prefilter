@@ -1,11 +1,11 @@
 {
   "box_blob_decrypted": true,
   "early_exit_check": "positions_only_no_event",
-  "epoch": 1797566074,
+  "epoch": 1797566368,
   "holdings_files": "3/3",
-  "iso": "2026-12-18T11:54:34+0800",
+  "iso": "2026-12-18T11:59:28+0800",
   "key_set": true,
-  "run_id": "50220616966",
+  "run_id": "50221199158",
   "smart_money_errors": "0",
   "smart_money_polled": true,
   "smart_money_rc": "0"
