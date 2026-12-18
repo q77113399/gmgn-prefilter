@@ -25815,8 +25815,29 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-neon-autonomous-node-22-digit-sum-sprint-fastest-4b6b8a2b": {
+      "ts": 1797559667,
+      "at": "2026-12-18T10:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Node 22 Digit Sum Sprint: Fastest Parser Wins"
+    },
+    "make.fun:u-adzinsyariif-group-chat-one-liners-the-punchline-f4ccc180": {
+      "ts": 1797559667,
+      "at": "2026-12-18T10:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Group Chat One-Liners: The Punchline Bounty"
+    },
+    "make.fun:u-crisp-koala-75-5645-one-line-hook-make-solo-fe4fcc69": {
+      "ts": 1797559667,
+      "at": "2026-12-18T10:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Hook: Make Solo Builders Click"
     }
   },
-  "updated_at": "2026-12-18T08:21:23+0800",
+  "updated_at": "2026-12-18T10:07:47+0800",
   "version": 1
 }
