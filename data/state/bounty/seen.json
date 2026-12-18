@@ -25885,8 +25885,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Too-Literal Desktop Apology Contest"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-image-a-dragon-at-the-dentist-0c4314e4": {
+      "ts": 1797565943,
+      "at": "2026-12-18T11:52:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: A Dragon at the Dentist"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44": {
+      "ts": 1797565943,
+      "at": "2026-12-18T11:52:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: Your Houseplant Finally Speaks"
     }
   },
-  "updated_at": "2026-12-18T11:37:44+0800",
+  "updated_at": "2026-12-18T11:52:23+0800",
   "version": 1
 }
