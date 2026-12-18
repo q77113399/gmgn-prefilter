@@ -27950,8 +27950,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Explain Your Job to Grandma in One Line"
+    },
+    "agent-bounty-feed:makefun:best-card-game-20261218-0000": {
+      "ts": 1797617251,
+      "at": "2026-12-19T02:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best card game"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-57-1115-free-solana-e325f39e": {
+      "ts": 1797617251,
+      "at": "2026-12-19T02:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (Top 10 Paid)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-JEFNPQ2E": {
+      "ts": 1797617251,
+      "at": "2026-12-19T02:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a concise research brief (300-500 words) explaining how GenLayer's Internet Court evaluates subjective task deliverables: how validators reach consensus, what evidence a wor…"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9": {
+      "ts": 1797617251,
+      "at": "2026-12-19T02:07:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Explain Your Job to Grandma in One Line"
     }
   },
-  "updated_at": "2026-12-19T01:52:32+0800",
+  "updated_at": "2026-12-19T02:07:31+0800",
   "version": 1
 }
