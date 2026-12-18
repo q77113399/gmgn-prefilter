@@ -25962,8 +25962,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Fastest Log Secret Redactor: Mask PII & Keys"
+    },
+    "make.fun:u-tidy-panda-57-1115-one-line-full-refund-55df6c94": {
+      "ts": 1797583948,
+      "at": "2026-12-18T16:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, Full Refund"
     }
   },
-  "updated_at": "2026-12-18T16:37:39+0800",
+  "updated_at": "2026-12-18T16:52:28+0800",
   "version": 1
 }
