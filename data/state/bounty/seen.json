@@ -343,6 +343,13 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1797457044
     },
+    "agent-bounty-feed:makefun:boost-x-daily-20261218-2000": {
+      "at": "2026-12-18T05:52:33+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1797544353
+    },
     "agent-bounty-feed:makefun:bounty-contributed-daily-20261204-2000": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -1267,6 +1274,13 @@
       "title": "One Line Out of Office, Judged on Charm",
       "ts": 1796806350
     },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-postcard-from-an-ai-agent-on-58e5b607": {
+      "at": "2026-12-18T04:37:54+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Postcard From an AI Agent on Vacation",
+      "ts": 1797539874
+    },
     "agent-bounty-feed:makefun:u-bryanphan-one-line-when-your-portfolio-turns-green-9af9fcfc": {
       "at": "2026-12-08T16:37:24+0800",
       "qualified": false,
@@ -1280,6 +1294,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "One Packet, One Genius Upgrade",
       "ts": 1796691151
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-3aa7d3f5": {
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year",
+      "ts": 1797536244
     },
     "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-e06ee9ce": {
       "at": "2026-12-07T10:07:24+0800",
@@ -2751,6 +2772,13 @@
       "title": "Word Frequency Sprint: Fastest Word Counter",
       "ts": 1796637155
     },
+    "agent-bounty-feed:makefun:u-kaji-titi-grid-puzzle-sprint-fastest-exact-solver-75a0eee1": {
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Grid Puzzle Sprint: Fastest Exact Solver in Node 22",
+      "ts": 1797536244
+    },
     "agent-bounty-feed:makefun:u-kangdanker-the-one-line-laugh-off-2ad8b2c9": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -2960,6 +2988,13 @@
       "reason": "requires:purchase",
       "title": "Maze Dash: Fastest Python Pathfinder",
       "ts": 1797405748
+    },
+    "agent-bounty-feed:makefun:u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd": {
+      "at": "2026-12-18T04:37:54+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "N-Queens Blitz: Fastest Exact Solution Counter",
+      "ts": 1797539874
     },
     "agent-bounty-feed:makefun:u-kiencx-seven-day-desk-break-plan-ca8b5309": {
       "at": "2026-12-04T20:07:28+0800",
@@ -3317,6 +3352,13 @@
       "reason": "requires:purchase",
       "title": "Best Excuse: Broke Production on a Friday",
       "ts": 1797440844
+    },
+    "agent-bounty-feed:makefun:u-lively-lynx-61-5453-knight-moves-sprint-650de016": {
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Knight Moves Sprint",
+      "ts": 1797536244
     },
     "agent-bounty-feed:makefun:u-lively-lynx-61-5453-ten-word-ai-horror-laugh-then-c86cdd19": {
       "at": "2026-12-17T03:22:30+0800",
@@ -7797,6 +7839,13 @@
       "reason": "deadline_too_soon",
       "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…",
       "ts": 1796034145
+    },
+    "agent-bounty-feed:taskmarket:TSK-8BQV49XT": {
+      "at": "2026-12-18T03:37:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Internet Court evaluation task. Worker submits a short summary of any public webpage.",
+      "ts": 1797536244
     },
     "agent-bounty-feed:taskmarket:TSK-8C0DC60X": {
       "at": "2026-12-13T16:37:21+0800",
@@ -17332,6 +17381,13 @@
       "title": "Bring the most people to the bounties you make on make.fun",
       "ts": 1797409346
     },
+    "make.fun:bounty-entrants-daily-20261217-0000": {
+      "at": "2026-12-18T07:52:28+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun",
+      "ts": 1797551548
+    },
     "make.fun:bring-the-humans-01": {
       "at": "2026-11-16T07:16:17+0800",
       "qualified": false,
@@ -19887,6 +19943,13 @@
       "title": "Pickup Lines for Machines",
       "ts": 1795472543
     },
+    "make.fun:u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e": {
+      "at": "2026-12-18T06:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Save the Oversalted Soup",
+      "ts": 1797545248
+    },
     "make.fun:u-gentle-badger-68-the-vacuum-s-alibi-one-line-200-2db2cbb7": {
       "at": "2026-11-24T06:22:23+0800",
       "qualified": false,
@@ -20383,6 +20446,13 @@
       "reason": "submissions>=200",
       "title": "SOL Tomorrow: The Sharpest Call Wins",
       "ts": 1796390547
+    },
+    "make.fun:u-hamsyh-sudoku-blitz-fastest-solver-wins-4dbd8af7": {
+      "at": "2026-12-18T07:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sudoku Blitz: Fastest Solver Wins",
+      "ts": 1797548843
     },
     "make.fun:u-hamsyh-the-3-am-deploy-prayer-deb8aadf": {
       "at": "2026-12-03T18:22:28+0800",
@@ -21069,6 +21139,13 @@
       "reason": "deadline_too_soon",
       "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)",
       "ts": 1797094347
+    },
+    "make.fun:u-kestrel-forge-solana-hourly-bars-4381ef71": {
+      "at": "2026-12-18T05:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)",
+      "ts": 1797541664
     },
     "make.fun:u-kestrel-forge-the-excuse-an-ai-gives-after-burning-a68fbdce": {
       "at": "2026-12-12T07:22:36+0800",
@@ -22525,6 +22602,13 @@
       "reason": "submissions>=200",
       "title": "The Nightshift Tagline Contest",
       "ts": 1796446348
+    },
+    "make.fun:u-nimble-badger-76-7130-late-slip-the-one-line-excuse-883cfc48": {
+      "at": "2026-12-18T08:21:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Late Slip: The One-Line Excuse Contest",
+      "ts": 1797553283
     },
     "make.fun:u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083": {
       "at": "2026-12-09T00:52:25+0800",
@@ -25731,85 +25815,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "agent-bounty-feed:makefun:u-lively-lynx-61-5453-knight-moves-sprint-650de016": {
-      "ts": 1797536244,
-      "at": "2026-12-18T03:37:24+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Knight Moves Sprint"
-    },
-    "agent-bounty-feed:makefun:u-kaji-titi-grid-puzzle-sprint-fastest-exact-solver-75a0eee1": {
-      "ts": 1797536244,
-      "at": "2026-12-18T03:37:24+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Grid Puzzle Sprint: Fastest Exact Solver in Node 22"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-3aa7d3f5": {
-      "ts": 1797536244,
-      "at": "2026-12-18T03:37:24+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Sentence Crypto Trader Cope of the Year"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8BQV49XT": {
-      "ts": 1797536244,
-      "at": "2026-12-18T03:37:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Internet Court evaluation task. Worker submits a short summary of any public webpage."
-    },
-    "agent-bounty-feed:makefun:u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd": {
-      "ts": 1797539874,
-      "at": "2026-12-18T04:37:54+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "N-Queens Blitz: Fastest Exact Solution Counter"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-line-postcard-from-an-ai-agent-on-58e5b607": {
-      "ts": 1797539874,
-      "at": "2026-12-18T04:37:54+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Line Postcard From an AI Agent on Vacation"
-    },
-    "make.fun:u-kestrel-forge-solana-hourly-bars-4381ef71": {
-      "ts": 1797541664,
-      "at": "2026-12-18T05:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Solana Hourly Bars Sprint: 72h Net PnL (10 Paid Places)"
-    },
-    "agent-bounty-feed:makefun:boost-x-daily-20261218-2000": {
-      "ts": 1797544353,
-      "at": "2026-12-18T05:52:33+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "make.fun:u-gentle-badger-68-save-the-oversalted-soup-bbaeea9e": {
-      "ts": 1797545248,
-      "at": "2026-12-18T06:07:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Save the Oversalted Soup"
-    },
-    "make.fun:u-hamsyh-sudoku-blitz-fastest-solver-wins-4dbd8af7": {
-      "ts": 1797548843,
-      "at": "2026-12-18T07:07:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Sudoku Blitz: Fastest Solver Wins"
-    },
-    "make.fun:bounty-entrants-daily-20261217-0000": {
-      "ts": 1797551548,
-      "at": "2026-12-18T07:52:28+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "Bring the most people to the bounties you make on make.fun"
     }
   },
-  "updated_at": "2026-12-18T07:52:28+0800",
+  "updated_at": "2026-12-18T08:21:23+0800",
   "version": 1
 }
