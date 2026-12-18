@@ -26046,8 +26046,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Fastest Log Secret Redactor: Mask PII & Keys"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-the-last-minute-cancel-one-line-8e5b9be5": {
+      "ts": 1797588464,
+      "at": "2026-12-18T18:07:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Last-Minute Cancel, One Line"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-1f722aec": {
+      "ts": 1797588464,
+      "at": "2026-12-18T18:07:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Excuse for Your Phone Dying"
     }
   },
-  "updated_at": "2026-12-18T17:07:25+0800",
+  "updated_at": "2026-12-18T18:07:44+0800",
   "version": 1
 }
