@@ -27943,8 +27943,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Fastest Bracket Checker in Node 22"
+    },
+    "make.fun:u-namduong-dev1809-explain-your-job-to-grandma-in-one-0f0c5fa9": {
+      "ts": 1797616352,
+      "at": "2026-12-19T01:52:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Explain Your Job to Grandma in One Line"
     }
   },
-  "updated_at": "2026-12-19T01:07:28+0800",
+  "updated_at": "2026-12-19T01:52:32+0800",
   "version": 1
 }
