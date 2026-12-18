@@ -26060,8 +26060,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Funniest One-Line Excuse for Your Phone Dying"
+    },
+    "make.fun:u-kilnforge-auto-out-of-office-out-of-patience-5c847617": {
+      "ts": 1797589357,
+      "at": "2026-12-18T18:22:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Out of Office, Out of Patience"
     }
   },
-  "updated_at": "2026-12-18T18:07:44+0800",
+  "updated_at": "2026-12-18T18:22:37+0800",
   "version": 1
 }
