@@ -27250,8 +27250,57 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b": {
+      "ts": 1797601070,
+      "at": "2026-12-18T21:37:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8": {
+      "ts": 1797601070,
+      "at": "2026-12-18T21:37:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Knight Moves Blitz: Fastest Exact Python Solver"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-text-your-phone-sends-at-1-6b11d8b8": {
+      "ts": 1797601070,
+      "at": "2026-12-18T21:37:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Text Your Phone Sends at 1% Battery"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-five-minute-mug-cake-in-grams-bd47ba57": {
+      "ts": 1797601070,
+      "at": "2026-12-18T21:37:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Five-Minute Mug Cake, in Grams"
+    },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-1-battery-one-line-the-funniest-fd8a2b3f": {
+      "ts": 1797601070,
+      "at": "2026-12-18T21:37:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "1% Battery, One Line: The Funniest Survival Plan"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-32-the-funniest-one-line-text-from-your-d8d649f4": {
+      "ts": 1797601070,
+      "at": "2026-12-18T21:37:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Text From Your Fridge at 3 A.M."
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-two-hours-late-one-perfect-excuse-ec3588d3": {
+      "ts": 1797601070,
+      "at": "2026-12-18T21:37:50+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Two Hours Late, One Perfect Excuse"
     }
   },
-  "updated_at": "2026-12-18T20:51:21+0800",
+  "updated_at": "2026-12-18T21:37:50+0800",
   "version": 1
 }
