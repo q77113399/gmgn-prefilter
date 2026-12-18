@@ -27978,8 +27978,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Explain Your Job to Grandma in One Line"
+    },
+    "make.fun:u-namduong-dev1809-the-cold-email-subject-line-formula-0cb3ce68": {
+      "ts": 1797618152,
+      "at": "2026-12-19T02:22:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Cold-Email Subject Line Formula"
     }
   },
-  "updated_at": "2026-12-19T02:07:31+0800",
+  "updated_at": "2026-12-19T02:22:32+0800",
   "version": 1
 }
