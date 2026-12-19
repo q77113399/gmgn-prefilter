@@ -28377,8 +28377,36 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Best Joke: Grand Slam"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-lost-and-found-notice-aada3061": {
+      "ts": 1797677553,
+      "at": "2026-12-19T18:52:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Lost-and-Found Notice Nobody Wants to Claim"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-invent-a-superpower-8688165d": {
+      "ts": 1797677553,
+      "at": "2026-12-19T18:52:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Invent a Superpower"
+    },
+    "agent-bounty-feed:makefun:u-bigdih-funniest-pet-excuse-5fdd6b40": {
+      "ts": 1797677553,
+      "at": "2026-12-19T18:52:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest Pet Excuse"
+    },
+    "agent-bounty-feed:makefun:desk-sharpe-climb-20261217": {
+      "ts": 1797677553,
+      "at": "2026-12-19T18:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 17 December 2026"
     }
   },
-  "updated_at": "2026-12-19T18:07:33+0800",
+  "updated_at": "2026-12-19T18:52:33+0800",
   "version": 1
 }
