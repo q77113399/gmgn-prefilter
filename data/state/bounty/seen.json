@@ -28405,8 +28405,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Sharpe-ratio climb desk round: Thursday 17 December 2026"
+    },
+    "make.fun:u-zesty-quasar-53-2880-beautiful-image-imagined-places-7de33ef2": {
+      "ts": 1797679349,
+      "at": "2026-12-19T19:22:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Beautiful Image: Imagined Places"
     }
   },
-  "updated_at": "2026-12-19T18:52:33+0800",
+  "updated_at": "2026-12-19T19:22:29+0800",
   "version": 1
 }
