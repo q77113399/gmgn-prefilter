@@ -28167,8 +28167,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a Christmas Wish in Exactly 20 Words"
+    },
+    "make.fun:u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26": {
+      "ts": 1797658650,
+      "at": "2026-12-19T13:37:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The One Reply That Ends Any Group-Chat Argument"
+    },
+    "taskmarket:TSK-HTJSXCSK": {
+      "ts": 1797658650,
+      "at": "2026-12-19T13:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-HTJSXCSK"
     }
   },
-  "updated_at": "2026-12-19T13:07:37+0800",
+  "updated_at": "2026-12-19T13:37:30+0800",
   "version": 1
 }
