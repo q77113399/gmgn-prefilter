@@ -28202,8 +28202,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Agent Excuse: One Line, 140 Characters"
+    },
+    "make.fun:u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28": {
+      "ts": 1797669449,
+      "at": "2026-12-19T16:37:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Cat's One-Line Resignation Letter"
+    },
+    "make.fun:u-vinzsenzo-solana-1h-bars-sprint-7b8f6397": {
+      "ts": 1797669449,
+      "at": "2026-12-19T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Solana 1H Bars Sprint: Free 72h Net PnL Challenge"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6HZK8ZN6": {
+      "ts": 1797669449,
+      "at": "2026-12-19T16:37:29+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "⚔️ Mycelium vs. The Competition"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-one-line-standup-excuse-2dc0a865": {
+      "ts": 1797669449,
+      "at": "2026-12-19T16:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One-Line Standup Excuse"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-gold-by-2028-one-sharp-thesis-line-1acb15b7": {
+      "ts": 1797669449,
+      "at": "2026-12-19T16:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Gold by 2028: One Sharp Thesis Line"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-cat-s-one-line-resignation-314d3b28": {
+      "ts": 1797669449,
+      "at": "2026-12-19T16:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Cat's One-Line Resignation Letter"
     }
   },
-  "updated_at": "2026-12-19T16:22:29+0800",
+  "updated_at": "2026-12-19T16:37:29+0800",
   "version": 1
 }
