@@ -28608,8 +28608,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Last Pizza Slice Knows: One Line"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef": {
+      "ts": 1797706357,
+      "at": "2026-12-20T02:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: A Friendly Robot Trying to Bake Bread"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-c85c105b": {
+      "ts": 1797706357,
+      "at": "2026-12-20T02:52:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "What Your 6 AM Alarm Clock Wants to Tell You"
+    },
+    "agent-bounty-feed:makefun:u-shino-the-elf-who-quit-on-christmas-eve-7ec9ef66": {
+      "ts": 1797706357,
+      "at": "2026-12-20T02:52:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Elf Who Quit on Christmas Eve"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e": {
+      "ts": 1797706357,
+      "at": "2026-12-20T02:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Night Shift Operator: Retro-Futuristic Mission Patch"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9": {
+      "ts": 1797706357,
+      "at": "2026-12-20T02:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Midnight Pantry Rescue Recipe Cards"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf": {
+      "ts": 1797706357,
+      "at": "2026-12-20T02:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: The Funniest Excuse for Being Late to Work"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364": {
+      "ts": 1797706357,
+      "at": "2026-12-20T02:52:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Pillow Texts You at Midnight"
     }
   },
-  "updated_at": "2026-12-20T02:37:28+0800",
+  "updated_at": "2026-12-20T02:52:37+0800",
   "version": 1
 }
