@@ -28538,8 +28538,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Best Excuse: Broke Production on a Friday"
+    },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e": {
+      "ts": 1797697369,
+      "at": "2026-12-20T00:22:49+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grandma's Funniest One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3": {
+      "ts": 1797697369,
+      "at": "2026-12-20T00:22:49+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "World's Worst Alarm Clock: Wake the Cat"
     }
   },
-  "updated_at": "2026-12-19T23:22:29+0800",
+  "updated_at": "2026-12-20T00:22:49+0800",
   "version": 1
 }
