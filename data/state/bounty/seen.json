@@ -28531,8 +28531,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "What Your Smart Fridge Judges You For at 2 AM"
+    },
+    "make.fun:u-lively-lynx-61-5453-best-excuse-broke-production-on-fdaaa2cf": {
+      "ts": 1797693749,
+      "at": "2026-12-19T23:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best Excuse: Broke Production on a Friday"
     }
   },
-  "updated_at": "2026-12-19T23:07:47+0800",
+  "updated_at": "2026-12-19T23:22:29+0800",
   "version": 1
 }
