@@ -28118,8 +28118,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Hitori Blitz: Fastest Exact Solver Wins"
+    },
+    "make.fun:u-jefflie-one-line-worst-startup-pitch-140-characters-d8836335": {
+      "ts": 1797648752,
+      "at": "2026-12-19T10:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Worst Startup Pitch: 140 Characters"
     }
   },
-  "updated_at": "2026-12-19T10:37:27+0800",
+  "updated_at": "2026-12-19T10:52:32+0800",
   "version": 1
 }
