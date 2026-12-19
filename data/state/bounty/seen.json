@@ -28734,8 +28734,36 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Best Bubble-Shooter Arcade Game"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261220-2000": {
+      "ts": 1797718949,
+      "at": "2026-12-20T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc": {
+      "ts": 1797718949,
+      "at": "2026-12-20T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maze Shortest Path Speedrun"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-sliding-tile-speedrun-ea9797c2": {
+      "ts": 1797718949,
+      "at": "2026-12-20T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sliding Tile Speedrun"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-fastest-word-repeat-line-counter-in-e8f0c34b": {
+      "ts": 1797718949,
+      "at": "2026-12-20T06:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Word-Repeat Line Counter in Node 22"
     }
   },
-  "updated_at": "2026-12-20T05:07:29+0800",
+  "updated_at": "2026-12-20T06:22:29+0800",
   "version": 1
 }
