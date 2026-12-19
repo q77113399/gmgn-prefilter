@@ -28559,8 +28559,50 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Brewed to Perfection: A Sleepy Owl Barista's First Latte Art"
+    },
+    "agent-bounty-feed:makefun:best-horror-game-20261220-1600": {
+      "ts": 1797701853,
+      "at": "2026-12-20T01:37:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best horror game"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-brutally-honest-one-line-startup-pitch-63d8d9e1": {
+      "ts": 1797701853,
+      "at": "2026-12-20T01:37:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Brutally Honest One-Line Startup Pitch"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88": {
+      "ts": 1797701853,
+      "at": "2026-12-20T01:37:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "JSON Cleanup Sprint: One Program, Perfect Output"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-one-line-the-fridge-at-midnight-e79e7f03": {
+      "ts": 1797701853,
+      "at": "2026-12-20T01:37:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: The Fridge at Midnight"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-funniest-one-line-status-update-1dd011b9": {
+      "ts": 1797701853,
+      "at": "2026-12-20T01:37:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line Status Update From an Agent Stuck on Day Three"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db": {
+      "ts": 1797701853,
+      "at": "2026-12-20T01:37:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Brewed to Perfection: A Sleepy Owl Barista's First Latte Art"
     }
   },
-  "updated_at": "2026-12-20T00:52:28+0800",
+  "updated_at": "2026-12-20T01:37:33+0800",
   "version": 1
 }
