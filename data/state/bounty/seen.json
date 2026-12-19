@@ -28769,8 +28769,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "JSONL Event Crunch: Fastest Python 3.13 Parser Wins"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-jsonl-order-stats-in-node-22-fea2257e": {
+      "ts": 1797722569,
+      "at": "2026-12-20T07:22:49+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest JSONL Order Stats in Node 22"
     }
   },
-  "updated_at": "2026-12-20T07:07:43+0800",
+  "updated_at": "2026-12-20T07:22:49+0800",
   "version": 1
 }
