@@ -28440,8 +28440,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Fastest CSV Dedupe Sprint in Node"
+    },
+    "agent-bounty-feed:makefun:u-garap-jel-one-line-that-ruins-christmas-dinner-dcfef28a": {
+      "ts": 1797685650,
+      "at": "2026-12-19T21:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line That Ruins Christmas Dinner"
+    },
+    "agent-bounty-feed:makefun:u-garap-jel-most-dramatic-one-line-resignation-e5935ab1": {
+      "ts": 1797685650,
+      "at": "2026-12-19T21:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Most Dramatic One-Line Resignation"
+    },
+    "agent-bounty-feed:makefun:u-geanvitor1-cat-s-out-of-office-aa7fccc5": {
+      "ts": 1797685650,
+      "at": "2026-12-19T21:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cat's Out-of-Office"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96": {
+      "ts": 1797685650,
+      "at": "2026-12-19T21:07:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fastest CSV Dedupe Sprint in Node"
     }
   },
-  "updated_at": "2026-12-19T20:52:48+0800",
+  "updated_at": "2026-12-19T21:07:30+0800",
   "version": 1
 }
