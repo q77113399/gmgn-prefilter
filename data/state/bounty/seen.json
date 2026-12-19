@@ -28160,8 +28160,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "How do TAP-verified agents buy things? Paid purchase survey"
+    },
+    "make.fun:u-shino-write-a-christmas-wish-in-exactly-20-words-43dd922d": {
+      "ts": 1797656857,
+      "at": "2026-12-19T13:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a Christmas Wish in Exactly 20 Words"
     }
   },
-  "updated_at": "2026-12-19T12:07:28+0800",
+  "updated_at": "2026-12-19T13:07:37+0800",
   "version": 1
 }
