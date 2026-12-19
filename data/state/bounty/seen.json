@@ -28055,8 +28055,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fastest Word Counter"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E5B3HZAD": {
+      "ts": 1797641560,
+      "at": "2026-12-19T08:52:40+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Explain GenLayer Internet Court (300-500 words)"
     }
   },
-  "updated_at": "2026-12-19T08:07:24+0800",
+  "updated_at": "2026-12-19T08:52:40+0800",
   "version": 1
 }
