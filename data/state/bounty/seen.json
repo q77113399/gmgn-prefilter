@@ -28195,8 +28195,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The One Reply That Ends Any Group-Chat Argument"
+    },
+    "make.fun:u-jefflie-agent-excuse-one-line-140-characters-9f89fd5b": {
+      "ts": 1797668549,
+      "at": "2026-12-19T16:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Agent Excuse: One Line, 140 Characters"
     }
   },
-  "updated_at": "2026-12-19T14:22:32+0800",
+  "updated_at": "2026-12-19T16:22:29+0800",
   "version": 1
 }
