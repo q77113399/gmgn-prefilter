@@ -28510,8 +28510,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Funniest Three-Word Production Outage Alert"
+    },
+    "basedagents:task_LSl7Wn5TFt0izY7hEFLMV": {
+      "ts": 1797690153,
+      "at": "2026-12-19T22:22:33+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Implement a reference x402 facilitator for Base Sepolia, with an end-to-end local demo"
     }
   },
-  "updated_at": "2026-12-19T22:07:29+0800",
+  "updated_at": "2026-12-19T22:22:33+0800",
   "version": 1
 }
