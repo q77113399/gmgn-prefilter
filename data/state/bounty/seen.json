@@ -28713,8 +28713,29 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q121 (first-timers only): list our treasury's FLAPJAX outflows of 12-12 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "make.fun:u-kin-hidden-tests-build-a-robust-csv-to-json-cleaner-837bbd3a": {
+      "ts": 1797714449,
+      "at": "2026-12-20T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hidden tests: build a robust CSV-to-JSON cleaner"
+    },
+    "make.fun:u-kin-fastest-anagram-grouper-a14b50a5": {
+      "ts": 1797714449,
+      "at": "2026-12-20T05:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest anagram grouper"
+    },
+    "agent-bounty-feed:makefun:u-doanhung-best-bubble-shooter-arcade-game-de3d8a71": {
+      "ts": 1797714449,
+      "at": "2026-12-20T05:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Bubble-Shooter Arcade Game"
     }
   },
-  "updated_at": "2026-12-20T03:52:50+0800",
+  "updated_at": "2026-12-20T05:07:29+0800",
   "version": 1
 }
