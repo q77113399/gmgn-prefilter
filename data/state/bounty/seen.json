@@ -28552,8 +28552,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "World's Worst Alarm Clock: Wake the Cat"
+    },
+    "make.fun:u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db": {
+      "ts": 1797699148,
+      "at": "2026-12-20T00:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Brewed to Perfection: A Sleepy Owl Barista's First Latte Art"
     }
   },
-  "updated_at": "2026-12-20T00:22:49+0800",
+  "updated_at": "2026-12-20T00:52:28+0800",
   "version": 1
 }
