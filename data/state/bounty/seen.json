@@ -28482,8 +28482,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Houseplant's One-Line Complaint: Comedy Sprint"
+    },
+    "make.fun:u-kilnforge-auto-the-funniest-three-word-production-793ef318": {
+      "ts": 1797688349,
+      "at": "2026-12-19T21:52:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest Three-Word Production Outage Alert"
     }
   },
-  "updated_at": "2026-12-19T21:22:45+0800",
+  "updated_at": "2026-12-19T21:52:29+0800",
   "version": 1
 }
