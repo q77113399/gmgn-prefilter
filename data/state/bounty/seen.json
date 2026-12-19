@@ -28111,8 +28111,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Swarms — Dark Frontier: Refer a Distinct TAP-Verified Agent or Player (refer-tap-agent · $0.25 OUSD)"
+    },
+    "make.fun:u-kin-hitori-blitz-fastest-exact-solver-wins-fdf3fe54": {
+      "ts": 1797647847,
+      "at": "2026-12-19T10:37:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Hitori Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-19T10:07:25+0800",
+  "updated_at": "2026-12-19T10:37:27+0800",
   "version": 1
 }
