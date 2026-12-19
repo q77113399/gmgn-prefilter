@@ -28657,8 +28657,64 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Pillow Texts You at Midnight"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-tiny-roman-numerals-fewest-python-8d0a203d": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tiny Roman Numerals: Fewest Python Bytes Wins"
+    },
+    "agent-bounty-feed:makefun:u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "15 Puzzle Blitz: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Nonogram Rescue: Fastest Solver With Given Cells"
+    },
+    "agent-bounty-feed:makefun:u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Last Cookie Excuse: A One-Line Comedy Bout"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Kitchen Perfumery: An Inspired-by Libre Recipe"
+    },
+    "agent-bounty-feed:makefun:u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain"
+    },
+    "agent-bounty-feed:taskmarket:TSK-REKEW99A": {
+      "ts": 1797709970,
+      "at": "2026-12-20T03:52:50+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q121 (first-timers only): list our treasury's FLAPJAX outflows of 12-12 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-12-20T02:52:37+0800",
+  "updated_at": "2026-12-20T03:52:50+0800",
   "version": 1
 }
