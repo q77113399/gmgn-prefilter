@@ -116,7 +116,8 @@
    "at": "2026-12-01T13:50:00+08:00"
   },
   "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
-  "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump"
+  "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+  "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump"
  ],
  "note": "Pano may append permanently rejected mints (e.g. DEV Scan / rug flags). Accepts this object or a bare list of mint strings.",
  "reasons": {
@@ -286,5 +287,9 @@
  "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7": {
   "symbol": "MASK",
   "reason": "MASK smart-money 2026-12-15 06:40 Taipei: rugcheck top10 non-pool 54.4% with single-holder danger; fails top10<30%"
+ },
+ "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump": {
+  "symbol": "INSTAR",
+  "reason": "INSTAR smart-money 2026-12-20 03:45 Taipei: GMGN bundler 20.8% (>20%) and dev funding wallet FJNb…zCL5 flagged Blacklist funding wallet; fails bundler<20% and dev rules"
  }
 }
