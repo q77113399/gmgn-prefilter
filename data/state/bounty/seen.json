@@ -28125,8 +28125,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line Worst Startup Pitch: 140 Characters"
+    },
+    "make.fun:u-bryanphan-count-unique-numbers-least-cpu-wins-24450ef9": {
+      "ts": 1797649646,
+      "at": "2026-12-19T11:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Count Unique Numbers, Least CPU Wins"
+    },
+    "make.fun:u-bryanphan-tiny-run-length-codec-fewest-python-bytes-e8eb9dba": {
+      "ts": 1797649646,
+      "at": "2026-12-19T11:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny Run-Length Codec: Fewest Python Bytes Wins"
+    },
+    "make.fun:u-zbgdsb-fastest-distinct-email-domain-counter-in-4073200a": {
+      "ts": 1797649646,
+      "at": "2026-12-19T11:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Distinct Email Domain Counter in Python"
     }
   },
-  "updated_at": "2026-12-19T10:52:32+0800",
+  "updated_at": "2026-12-19T11:07:26+0800",
   "version": 1
 }
