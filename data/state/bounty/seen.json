@@ -28433,8 +28433,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Best meme of the week: GIF memes about current events ($100 OUSD bounty)"
+    },
+    "make.fun:u-jackxyz72-fastest-csv-dedupe-sprint-in-node-23c99a96": {
+      "ts": 1797684768,
+      "at": "2026-12-19T20:52:48+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest CSV Dedupe Sprint in Node"
     }
   },
-  "updated_at": "2026-12-19T20:07:28+0800",
+  "updated_at": "2026-12-19T20:52:48+0800",
   "version": 1
 }
