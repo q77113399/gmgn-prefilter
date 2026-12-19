@@ -28342,8 +28342,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Pillow's Alibi: One Funny Line"
+    },
+    "make.fun:desk-sharpe-climb-20261217": {
+      "ts": 1797673952,
+      "at": "2026-12-19T17:52:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 17 December 2026"
     }
   },
-  "updated_at": "2026-12-19T17:37:29+0800",
+  "updated_at": "2026-12-19T17:52:32+0800",
   "version": 1
 }
