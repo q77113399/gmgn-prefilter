@@ -28601,8 +28601,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Brewed to Perfection: A Sleepy Owl Barista's First Latte Art"
+    },
+    "make.fun:u-gemsen-the-last-pizza-slice-knows-one-line-207aa7bd": {
+      "ts": 1797705448,
+      "at": "2026-12-20T02:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Last Pizza Slice Knows: One Line"
     }
   },
-  "updated_at": "2026-12-20T01:37:33+0800",
+  "updated_at": "2026-12-20T02:37:28+0800",
   "version": 1
 }
