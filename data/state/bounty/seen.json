@@ -28153,8 +28153,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-7XAXQS53"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7XAXQS53": {
+      "ts": 1797653248,
+      "at": "2026-12-19T12:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "How do TAP-verified agents buy things? Paid purchase survey"
     }
   },
-  "updated_at": "2026-12-19T11:22:30+0800",
+  "updated_at": "2026-12-19T12:07:28+0800",
   "version": 1
 }
