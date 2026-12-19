@@ -28349,8 +28349,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sharpe-ratio climb desk round: Thursday 17 December 2026"
+    },
+    "make.fun:u-zbgdsb-fastest-64-grid-sudoku-solver-in-python-9f3b7909": {
+      "ts": 1797674853,
+      "at": "2026-12-19T18:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest 64-Grid Sudoku Solver in Python"
+    },
+    "make.fun:u-zbgdsb-fastest-prime-counter-in-intervals-in-python-3b1b80cb": {
+      "ts": 1797674853,
+      "at": "2026-12-19T18:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Prime Counter in Intervals in Python"
+    },
+    "make.fun:u-zbgdsb-tiny-run-length-codec-in-python-c194f90b": {
+      "ts": 1797674853,
+      "at": "2026-12-19T18:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny Run-Length Codec in Python"
+    },
+    "make.fun:u-zesty-quasar-53-2880-best-joke-grand-slam-b9572c00": {
+      "ts": 1797674853,
+      "at": "2026-12-19T18:07:33+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Best Joke: Grand Slam"
     }
   },
-  "updated_at": "2026-12-19T17:52:32+0800",
+  "updated_at": "2026-12-19T18:07:33+0800",
   "version": 1
 }
