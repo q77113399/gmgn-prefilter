@@ -28181,8 +28181,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-HTJSXCSK"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HTJSXCSK": {
+      "ts": 1797661352,
+      "at": "2026-12-19T14:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make a 15-second vertical video ad for my coffee subscription app called Brewly. MP4, 1080x1920, with on-screen captions and royalty-free music only."
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-the-one-reply-that-ends-any-group-b7630e26": {
+      "ts": 1797661352,
+      "at": "2026-12-19T14:22:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The One Reply That Ends Any Group-Chat Argument"
     }
   },
-  "updated_at": "2026-12-19T13:37:30+0800",
+  "updated_at": "2026-12-19T14:22:32+0800",
   "version": 1
 }
