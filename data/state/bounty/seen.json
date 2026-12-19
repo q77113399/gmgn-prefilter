@@ -28517,8 +28517,22 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Implement a reference x402 facilitator for Base Sepolia, with an end-to-end local demo"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f": {
+      "ts": 1797692867,
+      "at": "2026-12-19T23:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 3-Minute Barista Cold Brew Concentrate Formula"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054": {
+      "ts": 1797692867,
+      "at": "2026-12-19T23:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Smart Fridge Judges You For at 2 AM"
     }
   },
-  "updated_at": "2026-12-19T22:22:33+0800",
+  "updated_at": "2026-12-19T23:07:47+0800",
   "version": 1
 }
