@@ -28265,8 +28265,85 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Luxury Vanilla Coffee Room Scent Recipe"
+    },
+    "make.fun:u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Pillow's Alibi: One Funny Line"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261220-0800": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-invent-a-holiday-9cc74cd0": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Invent a Holiday"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-secret-life-of-your-coffee-mug-7a1132d8": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Secret Life of Your Coffee Mug"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-from-a-time-traveler-e6485c74": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line From a Time Traveler"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-if-your-code-could-talk-back-a3273e31": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "If Your Code Could Talk Back"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-one-line-your-gps-finally-loses-its-40f5916e": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line: Your GPS Finally Loses Its Patience"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-money-you-found-one-line-4460c55d": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Money You Found: One Line"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Save the Burnt Rice: A Three-Step Kitchen Rescue"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Luxury Vanilla Coffee Room Scent Recipe"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-the-pillow-s-alibi-one-funny-line-ec3b3078": {
+      "ts": 1797673049,
+      "at": "2026-12-19T17:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Pillow's Alibi: One Funny Line"
     }
   },
-  "updated_at": "2026-12-19T16:52:28+0800",
+  "updated_at": "2026-12-19T17:37:29+0800",
   "version": 1
 }
