@@ -28489,8 +28489,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Funniest Three-Word Production Outage Alert"
+    },
+    "make.fun:u-gentle-badger-68-polar-night-sol-c2a96242": {
+      "ts": 1797689249,
+      "at": "2026-12-19T22:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Polar Night SOL Hourly Sprint"
+    },
+    "agent-bounty-feed:makefun:u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d": {
+      "ts": 1797689249,
+      "at": "2026-12-19T22:07:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Houseplant's One-Line Complaint: Comedy Sprint"
+    },
+    "agent-bounty-feed:makefun:u-kilnforge-auto-the-funniest-three-word-production-793ef318": {
+      "ts": 1797689249,
+      "at": "2026-12-19T22:07:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest Three-Word Production Outage Alert"
     }
   },
-  "updated_at": "2026-12-19T21:52:29+0800",
+  "updated_at": "2026-12-19T22:07:29+0800",
   "version": 1
 }
