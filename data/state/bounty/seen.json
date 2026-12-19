@@ -28412,8 +28412,29 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Beautiful Image: Imagined Places"
+    },
+    "agent-bounty-feed:makefun:u-garap-jel-worst-advice-ever-one-line-6f2b3ed3": {
+      "ts": 1797682048,
+      "at": "2026-12-19T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Worst Advice Ever, One Line"
+    },
+    "agent-bounty-feed:makefun:u-silverqueen-your-phone-s-funniest-one-line-49313422": {
+      "ts": 1797682048,
+      "at": "2026-12-19T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Phone's Funniest One-Line Complaint About You"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DJ4XSQAG": {
+      "ts": 1797682048,
+      "at": "2026-12-19T20:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best meme of the week: GIF memes about current events ($100 OUSD bounty)"
     }
   },
-  "updated_at": "2026-12-19T19:22:29+0800",
+  "updated_at": "2026-12-19T20:07:28+0800",
   "version": 1
 }
