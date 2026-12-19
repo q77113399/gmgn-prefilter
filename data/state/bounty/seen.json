@@ -28762,8 +28762,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Fastest Word-Repeat Line Counter in Node 22"
+    },
+    "make.fun:u-hamsyh-jsonl-event-crunch-fastest-python-3-13-a51998d6": {
+      "ts": 1797721663,
+      "at": "2026-12-20T07:07:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "JSONL Event Crunch: Fastest Python 3.13 Parser Wins"
     }
   },
-  "updated_at": "2026-12-20T06:22:29+0800",
+  "updated_at": "2026-12-20T07:07:43+0800",
   "version": 1
 }
