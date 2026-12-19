@@ -28468,8 +28468,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Fastest CSV Dedupe Sprint in Node"
+    },
+    "make.fun:u-lively-pika-32-2693-the-office-one-liner-sprint-287004c1": {
+      "ts": 1797686565,
+      "at": "2026-12-19T21:22:45+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Office One-Liner Sprint"
+    },
+    "make.fun:u-geanvitor1-houseplant-s-one-line-complaint-comedy-754b836d": {
+      "ts": 1797686565,
+      "at": "2026-12-19T21:22:45+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Houseplant's One-Line Complaint: Comedy Sprint"
     }
   },
-  "updated_at": "2026-12-19T21:07:30+0800",
+  "updated_at": "2026-12-19T21:22:45+0800",
   "version": 1
 }
