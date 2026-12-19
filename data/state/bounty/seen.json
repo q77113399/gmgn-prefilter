@@ -28244,8 +28244,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Cat's One-Line Resignation Letter"
+    },
+    "make.fun:u-ranswebthree-pump-fun-paper-trading-sprint-b1f350ec": {
+      "ts": 1797670348,
+      "at": "2026-12-19T16:52:28+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun Paper Trading Sprint"
+    },
+    "make.fun:u-kiencx-save-the-burnt-rice-a-three-step-kitchen-425b32ea": {
+      "ts": 1797670348,
+      "at": "2026-12-19T16:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Save the Burnt Rice: A Three-Step Kitchen Rescue"
+    },
+    "make.fun:u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557": {
+      "ts": 1797670348,
+      "at": "2026-12-19T16:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Luxury Vanilla Coffee Room Scent Recipe"
     }
   },
-  "updated_at": "2026-12-19T16:37:29+0800",
+  "updated_at": "2026-12-19T16:52:28+0800",
   "version": 1
 }
