@@ -29280,8 +29280,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Beta test the OneLyfe health app and give one thoughtful feature improvement."
+    },
+    "make.fun:u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af": {
+      "ts": 1797778359,
+      "at": "2026-12-20T22:52:39+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver"
     }
   },
-  "updated_at": "2026-12-20T22:37:26+0800",
+  "updated_at": "2026-12-20T22:52:39+0800",
   "version": 1
 }
