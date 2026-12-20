@@ -29021,8 +29021,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Futoshiki Blitz: Fastest Inequality Grid Solver"
+    },
+    "make.fun:u-ishowspeed-the-funniest-one-line-excuse-your-07f2cf68": {
+      "ts": 1797756752,
+      "at": "2026-12-20T16:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Umbrella Gave for Vanishing in the Rain"
+    },
+    "make.fun:u-kin-lights-out-puzzle-blitz-fastest-exact-solver-b29c3765": {
+      "ts": 1797756752,
+      "at": "2026-12-20T16:52:32+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Lights Out Puzzle Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-20T16:37:36+0800",
+  "updated_at": "2026-12-20T16:52:32+0800",
   "version": 1
 }
