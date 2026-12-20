@@ -28993,8 +28993,36 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Kitchen Perfumery: An Inspired-by Libre Recipe"
+    },
+    "make.fun:u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364": {
+      "ts": 1797755856,
+      "at": "2026-12-20T16:37:36+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Pillow Texts You at Midnight"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-last-words-at-1-percent-c867de30": {
+      "ts": 1797755856,
+      "at": "2026-12-20T16:37:36+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Last Words at 1 Percent"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-funniest-one-line-sleep-schedule-review-ff3c9beb": {
+      "ts": 1797755856,
+      "at": "2026-12-20T16:37:36+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest One-Line Sleep Schedule Review"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989": {
+      "ts": 1797755856,
+      "at": "2026-12-20T16:37:36+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Futoshiki Blitz: Fastest Inequality Grid Solver"
     }
   },
-  "updated_at": "2026-12-20T16:22:28+0800",
+  "updated_at": "2026-12-20T16:37:36+0800",
   "version": 1
 }
