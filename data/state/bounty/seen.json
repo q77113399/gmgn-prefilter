@@ -5600,6 +5600,13 @@
       "title": "The Hundred-Play Pitch Jam",
       "ts": 1796570548
     },
+    "agent-bounty-feed:makefun:u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31": {
+      "at": "2026-12-21T03:18:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze",
+      "ts": 1797794323
+    },
     "agent-bounty-feed:makefun:u-tidy-panda-32-the-funniest-one-line-text-from-your-d8d649f4": {
       "at": "2026-12-18T21:37:50+0800",
       "qualified": false,
@@ -26915,6 +26922,13 @@
       "title": "Write a Christmas Wish in Exactly 20 Words",
       "ts": 1797656857
     },
+    "make.fun:u-shino-write-santa-s-cookie-note-in-exactly-12-words-78d508f2": {
+      "at": "2026-12-21T03:18:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write Santa's Cookie Note in Exactly 12 Words",
+      "ts": 1797794323
+    },
     "make.fun:u-shino-your-dream-weekend-in-one-line-66b4888e": {
       "at": "2026-12-04T06:22:30+0800",
       "qualified": false,
@@ -29422,6 +29436,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-21T03:01:33+0800",
+  "updated_at": "2026-12-21T03:18:43+0800",
   "version": 1
 }
