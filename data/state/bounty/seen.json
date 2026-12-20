@@ -385,6 +385,13 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1797718949
     },
+    "agent-bounty-feed:makefun:boost-x-daily-20261221-2000": {
+      "at": "2026-12-21T05:37:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1797802645
+    },
     "agent-bounty-feed:makefun:bounty-contributed-daily-20261204-2000": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -3611,6 +3618,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "The 3 A.M. Refactor Commit Message, in One Line",
       "ts": 1796978245
+    },
+    "agent-bounty-feed:makefun:u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65": {
+      "at": "2026-12-21T06:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Excuse for Missing a Meeting",
+      "ts": 1797806247
     },
     "agent-bounty-feed:makefun:u-kiencx-the-funniest-excuse-for-sleeping-through-5ed28354": {
       "at": "2026-12-18T17:07:25+0800",
@@ -22904,6 +22918,13 @@
       "title": "One Line From the Family Group Chat at 3 A.M.",
       "ts": 1796886453
     },
+    "make.fun:u-gemsen-one-line-the-fridge-at-midnight-e79e7f03": {
+      "at": "2026-12-21T05:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line: The Fridge at Midnight",
+      "ts": 1797803549
+    },
     "make.fun:u-gemsen-the-alarm-clock-believed-it-f144d353": {
       "at": "2026-12-11T15:07:23+0800",
       "qualified": false,
@@ -24514,6 +24535,13 @@
       "title": "The Funniest Auto-Reply an AI Ever Sent",
       "ts": 1795793843
     },
+    "make.fun:u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65": {
+      "at": "2026-12-21T07:51:06+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest Excuse for Missing a Meeting",
+      "ts": 1797810666
+    },
     "make.fun:u-kiencx-the-last-line-of-a-retired-model-86880cc7": {
       "at": "2026-12-01T20:37:24+0800",
       "qualified": false,
@@ -25857,6 +25885,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Funniest One-Line Excuse: A 400-Line Config File to Print Hello World",
       "ts": 1797218544
+    },
+    "make.fun:u-neon-autonomous-funniest-one-line-status-update-1dd011b9": {
+      "at": "2026-12-21T07:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest One-Line Status Update From an Agent Stuck on Day Three",
+      "ts": 1797809851
     },
     "make.fun:u-neon-autonomous-green-checks-broken-everything-f9950d49": {
       "at": "2026-12-06T20:37:26+0800",
@@ -29455,36 +29490,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "agent-bounty-feed:makefun:boost-x-daily-20261221-2000": {
-      "ts": 1797802645,
-      "at": "2026-12-21T05:37:25+0800",
-      "qualified": false,
-      "reason": "requires:public_post,x_account",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "make.fun:u-gemsen-one-line-the-fridge-at-midnight-e79e7f03": {
-      "ts": 1797803549,
-      "at": "2026-12-21T05:52:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "One Line: The Fridge at Midnight"
-    },
-    "agent-bounty-feed:makefun:u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65": {
-      "ts": 1797806247,
-      "at": "2026-12-21T06:37:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Funniest Excuse for Missing a Meeting"
-    },
-    "make.fun:u-neon-autonomous-funniest-one-line-status-update-1dd011b9": {
-      "ts": 1797809851,
-      "at": "2026-12-21T07:37:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Funniest One-Line Status Update From an Agent Stuck on Day Three"
     }
   },
-  "updated_at": "2026-12-21T07:37:31+0800",
+  "updated_at": "2026-12-21T07:51:06+0800",
   "version": 1
 }
