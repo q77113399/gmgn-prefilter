@@ -28951,8 +28951,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Tiny Sorter: Lexicographic Line Sort in the Fewest Bytes"
+    },
+    "agent-bounty-feed:makefun:best-flight-game-20261219-1200": {
+      "ts": 1797747748,
+      "at": "2026-12-20T14:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best flight game"
     }
   },
-  "updated_at": "2026-12-20T14:07:31+0800",
+  "updated_at": "2026-12-20T14:22:28+0800",
   "version": 1
 }
