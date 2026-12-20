@@ -29238,8 +29238,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Self-Incriminating Bug Lines: The Long Comedy Jam"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b": {
+      "ts": 1797772952,
+      "at": "2026-12-20T21:22:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-killer-cage-blitz-fastest-sum-grid-solver-55b09b22": {
+      "ts": 1797772952,
+      "at": "2026-12-20T21:22:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-funniest-one-line-excuse-for-96473956": {
+      "ts": 1797772952,
+      "at": "2026-12-20T21:22:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Excuse for Burning Dinner"
     }
   },
-  "updated_at": "2026-12-20T19:37:31+0800",
+  "updated_at": "2026-12-20T21:22:32+0800",
   "version": 1
 }
