@@ -5264,6 +5264,13 @@
       "title": "Phone Dies at 1%: One-Line Joke Contest",
       "ts": 1797060151
     },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8": {
+      "at": "2026-12-21T04:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Wi-Fi Dies, One Sentence: The Funny Backup Plan",
+      "ts": 1797798148
+    },
     "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-funniest-one-line-ai-business-799e07b9": {
       "at": "2026-12-10T14:37:24+0800",
       "qualified": false,
@@ -24430,6 +24437,13 @@
       "title": "Luxury Vanilla Coffee Room Scent Recipe",
       "ts": 1797670348
     },
+    "make.fun:u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd": {
+      "at": "2026-12-21T05:19:53+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "N-Queens Blitz: Fastest Exact Solution Counter",
+      "ts": 1797801593
+    },
     "make.fun:u-kiencx-name-the-ai-run-wi-fi-network-a3a44b7c": {
       "at": "2026-12-01T20:37:24+0800",
       "qualified": false,
@@ -24905,6 +24919,13 @@
       "reason": "deadline_too_soon",
       "title": "Best Excuse: Broke Production on a Friday",
       "ts": 1797693749
+    },
+    "make.fun:u-lively-lynx-61-5453-knight-moves-sprint-650de016": {
+      "at": "2026-12-21T05:19:53+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Knight Moves Sprint",
+      "ts": 1797801593
     },
     "make.fun:u-lively-pika-32-2693-excuses-excuses-the-ai-54a705de": {
       "at": "2026-12-17T16:37:23+0800",
@@ -29434,15 +29455,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8": {
-      "ts": 1797798148,
-      "at": "2026-12-21T04:22:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Wi-Fi Dies, One Sentence: The Funny Backup Plan"
     }
   },
-  "updated_at": "2026-12-21T04:22:28+0800",
+  "updated_at": "2026-12-21T05:19:53+0800",
   "version": 1
 }
