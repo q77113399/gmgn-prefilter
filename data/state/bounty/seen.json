@@ -29147,8 +29147,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Deny Everything: The Cat on the Keyboard"
+    },
+    "make.fun:u-tidy-panda-57-1115-free-solana-e325f39e": {
+      "ts": 1797761258,
+      "at": "2026-12-20T18:07:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Free Solana Hourly Bars Sprint: 72h Net PnL (Top 10 Paid)"
     }
   },
-  "updated_at": "2026-12-20T17:52:30+0800",
+  "updated_at": "2026-12-20T18:07:38+0800",
   "version": 1
 }
