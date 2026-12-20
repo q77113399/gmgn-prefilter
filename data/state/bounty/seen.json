@@ -29294,8 +29294,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Nonogram Blitz: Fastest Exact Solver Wins"
+    },
+    "make.fun:u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f": {
+      "ts": 1797784646,
+      "at": "2026-12-21T00:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 3-Minute Barista Cold Brew Concentrate Formula"
     }
   },
-  "updated_at": "2026-12-20T23:37:28+0800",
+  "updated_at": "2026-12-21T00:37:26+0800",
   "version": 1
 }
