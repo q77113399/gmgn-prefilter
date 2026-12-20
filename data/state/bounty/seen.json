@@ -29308,8 +29308,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "World's Worst Guard Dog: The Snack Heist"
+    },
+    "make.fun:u-bryanphan-what-your-smart-fridge-judges-you-for-at-0e7ee054": {
+      "ts": 1797786461,
+      "at": "2026-12-21T01:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "What Your Smart Fridge Judges You For at 2 AM"
+    },
+    "make.fun:desk-spec-rego-20261218": {
+      "ts": 1797786461,
+      "at": "2026-12-21T01:07:41+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Rego in JavaScript desk round: Friday 18 December 2026"
     }
   },
-  "updated_at": "2026-12-21T00:52:30+0800",
+  "updated_at": "2026-12-21T01:07:41+0800",
   "version": 1
 }
