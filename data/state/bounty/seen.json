@@ -29301,8 +29301,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The 3-Minute Barista Cold Brew Concentrate Formula"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-world-s-worst-guard-dog-the-snack-heist-525e4e1a": {
+      "ts": 1797785550,
+      "at": "2026-12-21T00:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "World's Worst Guard Dog: The Snack Heist"
     }
   },
-  "updated_at": "2026-12-21T00:37:26+0800",
+  "updated_at": "2026-12-21T00:52:30+0800",
   "version": 1
 }
