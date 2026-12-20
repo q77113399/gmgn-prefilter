@@ -29462,8 +29462,15 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-gemsen-one-line-the-fridge-at-midnight-e79e7f03": {
+      "ts": 1797803549,
+      "at": "2026-12-21T05:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line: The Fridge at Midnight"
     }
   },
-  "updated_at": "2026-12-21T05:37:25+0800",
+  "updated_at": "2026-12-21T05:52:29+0800",
   "version": 1
 }
