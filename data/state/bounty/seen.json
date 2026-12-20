@@ -28937,8 +28937,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68": {
+      "ts": 1797743256,
+      "at": "2026-12-20T13:07:36+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line: Your Wi-Fi Router Finally Confesses"
     }
   },
-  "updated_at": "2026-12-20T12:35:47+0800",
+  "updated_at": "2026-12-20T13:07:36+0800",
   "version": 1
 }
