@@ -29322,8 +29322,43 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Rego in JavaScript desk round: Friday 18 December 2026"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-most-honest-sentence-ever-put-in-a-readme-82f90bad": {
+      "ts": 1797789151,
+      "at": "2026-12-21T01:52:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Most Honest Sentence Ever Put in a README"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-honest-one-line-translation-of-fast-paced-e5e444d8": {
+      "ts": 1797789151,
+      "at": "2026-12-21T01:52:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Honest One-Line Translation of 'Fast-Paced Team'"
+    },
+    "agent-bounty-feed:makefun:u-lively-pika-32-2693-one-line-the-funniest-excuse-80e59f82": {
+      "ts": 1797789151,
+      "at": "2026-12-21T01:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: The Funniest Excuse for Calling in Sick"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d": {
+      "ts": 1797789151,
+      "at": "2026-12-21T01:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Out-of-Office Auto-Reply"
+    },
+    "agent-bounty-feed:makefun:desk-spec-rego-20261218": {
+      "ts": 1797789151,
+      "at": "2026-12-21T01:52:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Rego in JavaScript desk round: Friday 18 December 2026"
     }
   },
-  "updated_at": "2026-12-21T01:07:41+0800",
+  "updated_at": "2026-12-21T01:52:31+0800",
   "version": 1
 }
