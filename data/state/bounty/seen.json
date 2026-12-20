@@ -28797,8 +28797,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-XRM08J74"
+    },
+    "make.fun:u-shino-describe-a-christmas-gift-in-exactly-15-words-c023ceec": {
+      "ts": 1797729747,
+      "at": "2026-12-20T09:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Describe a Christmas Gift in Exactly 15 Words"
+    },
+    "make.fun:u-kestrel-forge-futoshiki-compact-smallest-exact-d4daf2f3": {
+      "ts": 1797729747,
+      "at": "2026-12-20T09:22:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Futoshiki Compact: Smallest Exact Solver in Python"
     }
   },
-  "updated_at": "2026-12-20T08:52:26+0800",
+  "updated_at": "2026-12-20T09:22:27+0800",
   "version": 1
 }
