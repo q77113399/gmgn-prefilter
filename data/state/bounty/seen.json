@@ -28958,8 +28958,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Make the best flight game"
+    },
+    "make.fun:u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460": {
+      "ts": 1797749558,
+      "at": "2026-12-20T14:52:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line: The Worst Advice You Ever Actually Followed"
     }
   },
-  "updated_at": "2026-12-20T14:22:28+0800",
+  "updated_at": "2026-12-20T14:52:38+0800",
   "version": 1
 }
