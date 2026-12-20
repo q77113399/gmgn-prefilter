@@ -25207,6 +25207,13 @@
       "title": "One Line: Your Toaster Finally Snaps",
       "ts": 1797497551
     },
+    "make.fun:u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68": {
+      "at": "2026-12-20T12:35:47+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line: Your Wi-Fi Router Finally Confesses",
+      "ts": 1797741347
+    },
     "make.fun:u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1": {
       "at": "2026-12-06T22:22:27+0800",
       "qualified": false,
@@ -28932,6 +28939,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-20T12:05:40+0800",
+  "updated_at": "2026-12-20T12:35:47+0800",
   "version": 1
 }
