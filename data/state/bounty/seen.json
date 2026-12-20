@@ -29287,8 +29287,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Minesweeper Logic Blitz: Fastest Safe-Cell Solver"
+    },
+    "agent-bounty-feed:makefun:u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c": {
+      "ts": 1797781048,
+      "at": "2026-12-20T23:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Nonogram Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-20T22:52:39+0800",
+  "updated_at": "2026-12-20T23:37:28+0800",
   "version": 1
 }
