@@ -28811,8 +28811,29 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Futoshiki Compact: Smallest Exact Solver in Python"
+    },
+    "make.fun:u-bryanphan-rush-hour-blitz-fewest-move-car-escape-742671b3": {
+      "ts": 1797730651,
+      "at": "2026-12-20T09:37:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Rush Hour Blitz: Fewest-Move Car Escape Solver"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261221-0000": {
+      "ts": 1797730651,
+      "at": "2026-12-20T09:37:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XRM08J74": {
+      "ts": 1797730651,
+      "at": "2026-12-20T09:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Backsight002"
     }
   },
-  "updated_at": "2026-12-20T09:22:27+0800",
+  "updated_at": "2026-12-20T09:37:31+0800",
   "version": 1
 }
