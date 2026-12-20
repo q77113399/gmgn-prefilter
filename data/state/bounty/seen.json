@@ -28965,8 +28965,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line: The Worst Advice You Ever Actually Followed"
+    },
+    "make.fun:u-gentle-badger-68-last-cookie-excuse-a-one-line-6a444f47": {
+      "ts": 1797750458,
+      "at": "2026-12-20T15:07:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Last Cookie Excuse: A One-Line Comedy Bout"
+    },
+    "make.fun:u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e": {
+      "ts": 1797750458,
+      "at": "2026-12-20T15:07:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Grandma's Funniest One-Liner"
     }
   },
-  "updated_at": "2026-12-20T14:52:38+0800",
+  "updated_at": "2026-12-20T15:07:38+0800",
   "version": 1
 }
