@@ -28776,8 +28776,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Fastest JSONL Order Stats in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-top-50-word-frequency-in-python-f143ebb1": {
+      "ts": 1797727049,
+      "at": "2026-12-20T08:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Top-50 Word Frequency in Python"
+    },
+    "agent-bounty-feed:makefun:u-gea-x-act-one-line-the-worst-advice-you-ever-e7336460": {
+      "ts": 1797727049,
+      "at": "2026-12-20T08:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: The Worst Advice You Ever Actually Followed"
     }
   },
-  "updated_at": "2026-12-20T07:22:49+0800",
+  "updated_at": "2026-12-20T08:37:29+0800",
   "version": 1
 }
