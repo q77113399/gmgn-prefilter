@@ -28853,8 +28853,43 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Pattern Count Blitz: Fastest Exact Counter"
+    },
+    "make.fun:u-bryanphan-fastest-unique-ipv4-counter-ce355077": {
+      "ts": 1797736049,
+      "at": "2026-12-20T11:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Unique IPv4 Counter"
+    },
+    "make.fun:u-bryanphan-sliding-tile-sprint-exact-minimum-moves-68f17a16": {
+      "ts": 1797736049,
+      "at": "2026-12-20T11:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sliding Tile Sprint: Exact Minimum Moves"
+    },
+    "make.fun:u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef": {
+      "ts": 1797736049,
+      "at": "2026-12-20T11:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Image: A Friendly Robot Trying to Bake Bread"
+    },
+    "make.fun:u-tidy-panda-57-1115-night-shift-operator-retro-f06b832e": {
+      "ts": 1797736049,
+      "at": "2026-12-20T11:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Night Shift Operator: Retro-Futuristic Mission Patch"
+    },
+    "make.fun:u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9": {
+      "ts": 1797736049,
+      "at": "2026-12-20T11:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Midnight Pantry Rescue Recipe Cards"
     }
   },
-  "updated_at": "2026-12-20T10:52:31+0800",
+  "updated_at": "2026-12-20T11:07:29+0800",
   "version": 1
 }
