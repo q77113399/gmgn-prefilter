@@ -29035,8 +29035,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Lights Out Puzzle Blitz: Fastest Exact Solver Wins"
+    },
+    "make.fun:u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9": {
+      "ts": 1797758550,
+      "at": "2026-12-20T17:22:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest Bulk IBAN Checksum Validator in Node"
     }
   },
-  "updated_at": "2026-12-20T16:52:32+0800",
+  "updated_at": "2026-12-20T17:22:30+0800",
   "version": 1
 }
