@@ -28986,8 +28986,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Futoshiki Blitz: Fastest Inequality Grid Solver"
+    },
+    "make.fun:u-goldbars-kitchen-perfumery-an-inspired-by-libre-d56d791e": {
+      "ts": 1797754948,
+      "at": "2026-12-20T16:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Kitchen Perfumery: An Inspired-by Libre Recipe"
     }
   },
-  "updated_at": "2026-12-20T16:07:30+0800",
+  "updated_at": "2026-12-20T16:22:28+0800",
   "version": 1
 }
