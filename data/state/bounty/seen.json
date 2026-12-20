@@ -29224,8 +29224,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-kiencx-json-cleanup-sprint-one-program-perfect-7c6c2a88": {
+      "ts": 1797765764,
+      "at": "2026-12-20T19:22:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "JSON Cleanup Sprint: One Program, Perfect Output"
     }
   },
-  "updated_at": "2026-12-20T19:06:54+0800",
+  "updated_at": "2026-12-20T19:22:44+0800",
   "version": 1
 }
