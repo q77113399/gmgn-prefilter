@@ -29042,8 +29042,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Fastest Bulk IBAN Checksum Validator in Node"
+    },
+    "make.fun:u-kiencx-world-s-worst-alarm-clock-wake-the-cat-9ad66ac3": {
+      "ts": 1797759447,
+      "at": "2026-12-20T17:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "World's Worst Alarm Clock: Wake the Cat"
     }
   },
-  "updated_at": "2026-12-20T17:22:30+0800",
+  "updated_at": "2026-12-20T17:37:27+0800",
   "version": 1
 }
