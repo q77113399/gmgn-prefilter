@@ -29469,8 +29469,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line: The Fridge at Midnight"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65": {
+      "ts": 1797806247,
+      "at": "2026-12-21T06:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Excuse for Missing a Meeting"
     }
   },
-  "updated_at": "2026-12-21T05:52:29+0800",
+  "updated_at": "2026-12-21T06:37:27+0800",
   "version": 1
 }
