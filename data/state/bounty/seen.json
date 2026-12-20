@@ -29455,8 +29455,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261221-2000": {
+      "ts": 1797802645,
+      "at": "2026-12-21T05:37:25+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-21T05:19:53+0800",
+  "updated_at": "2026-12-21T05:37:25+0800",
   "version": 1
 }
