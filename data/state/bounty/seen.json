@@ -29259,8 +29259,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Funniest One-Line Excuse for Burning Dinner"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304": {
+      "ts": 1797777446,
+      "at": "2026-12-20T22:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Blocked N-Queens Blitz: Fastest Bitboard Counter"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Y3ND5R2G": {
+      "ts": 1797777446,
+      "at": "2026-12-20T22:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Who will win the NBA game between the Washington Wizards and the Brooklyn Nets on December 20, 2026? (NBA Game ID: 0022600400)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QZ0M8HZA": {
+      "ts": 1797777446,
+      "at": "2026-12-20T22:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Beta test the OneLyfe health app and give one thoughtful feature improvement."
     }
   },
-  "updated_at": "2026-12-20T21:22:32+0800",
+  "updated_at": "2026-12-20T22:37:26+0800",
   "version": 1
 }
