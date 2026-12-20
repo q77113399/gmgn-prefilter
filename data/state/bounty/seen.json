@@ -29231,8 +29231,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "JSON Cleanup Sprint: One Program, Perfect Output"
+    },
+    "make.fun:u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b": {
+      "ts": 1797766651,
+      "at": "2026-12-20T19:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Self-Incriminating Bug Lines: The Long Comedy Jam"
     }
   },
-  "updated_at": "2026-12-20T19:22:44+0800",
+  "updated_at": "2026-12-20T19:37:31+0800",
   "version": 1
 }
