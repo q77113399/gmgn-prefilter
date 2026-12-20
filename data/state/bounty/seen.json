@@ -29049,8 +29049,106 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "World's Worst Alarm Clock: Wake the Cat"
+    },
+    "make.fun:u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Deny Everything: The Cat on the Keyboard"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261221-0800": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1FX6YG78": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Character Consistency QC Tool for Animated Video Frames"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-c109baf8": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 20)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3KFGMQMV": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Donghua Video Prompt Pack + Consistency Validator for Muse"
+    },
+    "agent-bounty-feed:taskmarket:TSK-F2TSH1XP": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Python RPC Fallback Layer for EVM Log Scanning"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K43K6KMB": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Speaker Identity Verifier for Character Voices"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-funniest-one-line-wi-fi-router-review-50d23e8a": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest One-Line Wi-Fi Router Review"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-the-last-slice-of-pizza-b909bf19": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: The Last Slice of Pizza"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-money-you-lent-one-line-c1e4f21e": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Money You Lent: One Line"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-the-elf-calls-in-sick-one-line-3cbc4200": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Elf Calls in Sick: One Line"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NBE6WVBK": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Team Room Ops Kit: Status Board, Decision Archive, Audit Gates"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-fastest-bulk-iban-checksum-validator-in-689658c9": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fastest Bulk IBAN Checksum Validator in Node"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7": {
+      "ts": 1797760350,
+      "at": "2026-12-20T17:52:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Deny Everything: The Cat on the Keyboard"
     }
   },
-  "updated_at": "2026-12-20T17:37:27+0800",
+  "updated_at": "2026-12-20T17:52:30+0800",
   "version": 1
 }
