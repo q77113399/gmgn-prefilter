@@ -28839,8 +28839,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Kakuro Blitz: Fastest Python Solver"
+    },
+    "make.fun:u-kestrel-forge-solana-7-asset-14853f7d": {
+      "ts": 1797735151,
+      "at": "2026-12-20T10:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 7-Asset Hourly Bars: Net PnL Sprint"
+    },
+    "agent-bounty-feed:makefun:u-namduong-dev1809-pattern-count-blitz-fastest-exact-c31300da": {
+      "ts": 1797735151,
+      "at": "2026-12-20T10:52:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Pattern Count Blitz: Fastest Exact Counter"
     }
   },
-  "updated_at": "2026-12-20T10:07:28+0800",
+  "updated_at": "2026-12-20T10:52:31+0800",
   "version": 1
 }
