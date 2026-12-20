@@ -28979,8 +28979,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Grandma's Funniest One-Liner"
+    },
+    "make.fun:u-bryanphan-futoshiki-blitz-fastest-inequality-grid-e089a989": {
+      "ts": 1797754050,
+      "at": "2026-12-20T16:07:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Futoshiki Blitz: Fastest Inequality Grid Solver"
     }
   },
-  "updated_at": "2026-12-20T15:07:38+0800",
+  "updated_at": "2026-12-20T16:07:30+0800",
   "version": 1
 }
