@@ -29490,8 +29490,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b": {
+      "ts": 1797814350,
+      "at": "2026-12-21T08:52:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13"
     }
   },
-  "updated_at": "2026-12-21T07:51:06+0800",
+  "updated_at": "2026-12-21T08:52:30+0800",
   "version": 1
 }
