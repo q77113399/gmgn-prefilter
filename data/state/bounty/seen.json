@@ -29889,8 +29889,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Slitherlink Blitz: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-the-screenshot-you-almost-sent-6c43cf27": {
+      "ts": 1797859350,
+      "at": "2026-12-21T21:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Screenshot You Almost Sent"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-best-honest-out-of-office-auto-reply-one-53d91793": {
+      "ts": 1797859350,
+      "at": "2026-12-21T21:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Best Honest Out-of-Office Auto-Reply (One Line)"
     }
   },
-  "updated_at": "2026-12-21T21:07:51+0800",
+  "updated_at": "2026-12-21T21:22:30+0800",
   "version": 1
 }
