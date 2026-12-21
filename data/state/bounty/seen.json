@@ -30204,8 +30204,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Game of Life Sprint: Fastest Sparse-and-Dense Simulator"
+    },
+    "taskmarket:TSK-VAS6E23J": {
+      "ts": 1797897149,
+      "at": "2026-12-22T07:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-VAS6E23J"
     }
   },
-  "updated_at": "2026-12-22T07:22:50+0800",
+  "updated_at": "2026-12-22T07:52:29+0800",
   "version": 1
 }
