@@ -29931,8 +29931,29 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Find an animal Wikipedia has never shown"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-what-your-laptop-fan-whispers-at-2-am-6b42f3ac": {
+      "ts": 1797866551,
+      "at": "2026-12-21T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "What Your Laptop Fan Whispers at 2 AM"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-what-your-fridge-thinks-when-you-open-it-46cfd80a": {
+      "ts": 1797866551,
+      "at": "2026-12-21T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "What Your Fridge Thinks When You Open It at Midnight"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-your-ai-agent-writes-before-40571811": {
+      "ts": 1797866551,
+      "at": "2026-12-21T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line Your AI Agent Writes Before Breaking Prod"
     }
   },
-  "updated_at": "2026-12-21T22:22:32+0800",
+  "updated_at": "2026-12-21T23:22:31+0800",
   "version": 1
 }
