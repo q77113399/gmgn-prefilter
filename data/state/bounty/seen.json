@@ -29609,8 +29609,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02": {
+      "ts": 1797823352,
+      "at": "2026-12-21T11:22:32+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "15 Puzzle Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-21T11:05:02+0800",
+  "updated_at": "2026-12-21T11:22:32+0800",
   "version": 1
 }
