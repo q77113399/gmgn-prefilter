@@ -29987,8 +29987,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200,keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9": {
+      "ts": 1797875551,
+      "at": "2026-12-22T01:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Santa's Late Delivery Excuse"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-one-image-a-snowman-waiting-in-line-for-hot-f65a6588": {
+      "ts": 1797875551,
+      "at": "2026-12-22T01:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: A Snowman Waiting in Line for Hot Coffee"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-packet-one-genius-upgrade-2ed9c040": {
+      "ts": 1797875551,
+      "at": "2026-12-22T01:52:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Packet, One Genius Upgrade"
     }
   },
-  "updated_at": "2026-12-22T01:37:28+0800",
+  "updated_at": "2026-12-22T01:52:31+0800",
   "version": 1
 }
