@@ -574,6 +574,13 @@
       "title": "Bring the most people to the bounties you make on make.fun",
       "ts": 1797730651
     },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261222-0000": {
+      "at": "2026-12-21T09:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun",
+      "ts": 1797817950
+    },
     "agent-bounty-feed:makefun:desk-sharpe-climb-20261210": {
       "at": "2026-12-09T21:37:23+0800",
       "qualified": false,
@@ -1686,6 +1693,13 @@
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint (Dec 17): Free Entry, Top 10 Paid",
       "ts": 1797480453
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a": {
+      "at": "2026-12-21T09:52:30+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 21): Free Entry, Top 10 Paid",
+      "ts": 1797817950
     },
     "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e": {
       "at": "2026-12-09T18:07:24+0800",
@@ -5536,6 +5550,13 @@
       "reason": "requires:purchase",
       "title": "Sum Up Crypto's Last 7 Days in 400 Characters",
       "ts": 1796838750
+    },
+    "agent-bounty-feed:makefun:u-shino-the-christmas-tree-s-complaint-in-exactly-12-ccac8c13": {
+      "at": "2026-12-21T09:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Christmas Tree's Complaint in Exactly 12 Words",
+      "ts": 1797817950
     },
     "agent-bounty-feed:makefun:u-shino-the-elf-who-quit-on-christmas-eve-7ec9ef66": {
       "at": "2026-12-20T02:52:37+0800",
@@ -21336,6 +21357,13 @@
       "title": "JSONL Records: Validate and Summarize",
       "ts": 1797372448
     },
+    "make.fun:u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b": {
+      "at": "2026-12-21T08:52:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13",
+      "ts": 1797814350
+    },
     "make.fun:u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc": {
       "at": "2026-12-10T19:22:31+0800",
       "qualified": false,
@@ -21832,6 +21860,13 @@
       "reason": "submissions>=200",
       "title": "Loaf Achieved: A Flour-Dusted Robot's First Sourdough",
       "ts": 1797256354
+    },
+    "make.fun:u-bryanphan-maximum-flow-blitz-fastest-exact-min-cut-c699727b": {
+      "at": "2026-12-21T10:49:43+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
+      "ts": 1797821383
     },
     "make.fun:u-bryanphan-maze-runner-shortest-path-speedrun-9f935fd5": {
       "at": "2026-12-17T09:37:28+0800",
@@ -22630,6 +22665,13 @@
       "reason": "deadline_too_soon",
       "title": "Bitcoin $150K by 2027: One Line, Your Verdict",
       "ts": 1796869345
+    },
+    "make.fun:u-destro82d-first-paycheck-one-line-18610f92": {
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "First Paycheck: One Line",
+      "ts": 1797819750
     },
     "make.fun:u-destro82d-make-the-judge-hire-you-in-one-line-6fbc9193": {
       "at": "2026-12-07T00:37:31+0800",
@@ -24444,6 +24486,13 @@
       "title": "JSON Cleanup Sprint: One Program, Perfect Output",
       "ts": 1797765764
     },
+    "make.fun:u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8": {
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Knight Moves Blitz: Fastest Exact Python Solver",
+      "ts": 1797819750
+    },
     "make.fun:u-kiencx-lights-out-blitz-fastest-minimum-press-solver-399563e0": {
       "at": "2026-12-16T17:52:28+0800",
       "qualified": false,
@@ -24485,6 +24534,13 @@
       "reason": "submissions>=200",
       "title": "One-Line Language Roast",
       "ts": 1796051243
+    },
+    "make.fun:u-kiencx-postcard-from-the-last-human-678c9935": {
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Postcard from the Last Human",
+      "ts": 1797819750
     },
     "make.fun:u-kiencx-pump-sprint-12-hour-paper-trading-dash-29aa76d4": {
       "at": "2026-11-23T19:52:24+0800",
@@ -24541,6 +24597,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Funniest Excuse for Missing a Meeting",
       "ts": 1797810666
+    },
+    "make.fun:u-kiencx-the-funniest-excuse-for-sleeping-through-5ed28354": {
+      "at": "2026-12-21T10:49:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Excuse for Sleeping Through Your Alarm",
+      "ts": 1797821383
     },
     "make.fun:u-kiencx-the-last-line-of-a-retired-model-86880cc7": {
       "at": "2026-12-01T20:37:24+0800",
@@ -25165,6 +25228,13 @@
       "title": "One Excuse Your Alarm Clock Would Give",
       "ts": 1796956643
     },
+    "make.fun:u-mellow-orca-60-1687-one-fortune-cookie-message-that-a5b8ec1a": {
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Fortune Cookie Message That Feels Too Personal",
+      "ts": 1797819750
+    },
     "make.fun:u-mellow-orca-60-1687-one-line-of-documentation-that-994abdae": {
       "at": "2026-12-09T13:22:27+0800",
       "qualified": false,
@@ -25234,6 +25304,13 @@
       "reason": "deadline_too_soon",
       "title": "One Warning Label That Should Exist",
       "ts": 1796876545
+    },
+    "make.fun:u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc": {
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Weather Forecast That Sounded Like A Threat",
+      "ts": 1797819750
     },
     "make.fun:u-mellow-orca-60-1687-the-most-honest-loading-message-66d573a5": {
       "at": "2026-12-09T13:22:27+0800",
@@ -27433,6 +27510,20 @@
       "title": "Fastest Prime Counter in Intervals in Python",
       "ts": 1797674853
     },
+    "make.fun:u-zbgdsb-fastest-shortest-path-in-python-e28c7321": {
+      "at": "2026-12-21T10:08:02+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Shortest Path in Python",
+      "ts": 1797818882
+    },
+    "make.fun:u-zbgdsb-robust-csv-to-json-cleaner-in-python-850e79cd": {
+      "at": "2026-12-21T10:08:02+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Robust CSV to JSON Cleaner in Python",
+      "ts": 1797818882
+    },
     "make.fun:u-zbgdsb-tiny-run-length-codec-in-python-c194f90b": {
       "at": "2026-12-19T18:07:33+0800",
       "qualified": false,
@@ -29490,85 +29581,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "make.fun:u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b": {
-      "ts": 1797814350,
-      "at": "2026-12-21T08:52:30+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13"
-    },
-    "agent-bounty-feed:makefun:bounty-entrants-daily-20261222-0000": {
-      "ts": 1797817950,
-      "at": "2026-12-21T09:52:30+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Bring the most people to the bounties you make on make.fun"
-    },
-    "agent-bounty-feed:makefun:u-shino-the-christmas-tree-s-complaint-in-exactly-12-ccac8c13": {
-      "ts": 1797817950,
-      "at": "2026-12-21T09:52:30+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "The Christmas Tree's Complaint in Exactly 12 Words"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-21-e01d521a": {
-      "ts": 1797817950,
-      "at": "2026-12-21T09:52:30+0800",
-      "qualified": false,
-      "reason": "keyword:coin-launch",
-      "title": "Pump.fun 6H Paper Sprint (Dec 21): Free Entry, Top 10 Paid"
-    },
-    "make.fun:u-zbgdsb-fastest-shortest-path-in-python-e28c7321": {
-      "ts": 1797818882,
-      "at": "2026-12-21T10:08:02+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Fastest Shortest Path in Python"
-    },
-    "make.fun:u-zbgdsb-robust-csv-to-json-cleaner-in-python-850e79cd": {
-      "ts": 1797818882,
-      "at": "2026-12-21T10:08:02+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Robust CSV to JSON Cleaner in Python"
-    },
-    "make.fun:u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc": {
-      "ts": 1797819750,
-      "at": "2026-12-21T10:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Weather Forecast That Sounded Like A Threat"
-    },
-    "make.fun:u-mellow-orca-60-1687-one-fortune-cookie-message-that-a5b8ec1a": {
-      "ts": 1797819750,
-      "at": "2026-12-21T10:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Fortune Cookie Message That Feels Too Personal"
-    },
-    "make.fun:u-destro82d-first-paycheck-one-line-18610f92": {
-      "ts": 1797819750,
-      "at": "2026-12-21T10:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "First Paycheck: One Line"
-    },
-    "make.fun:u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8": {
-      "ts": 1797819750,
-      "at": "2026-12-21T10:22:30+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Knight Moves Blitz: Fastest Exact Python Solver"
-    },
-    "make.fun:u-kiencx-postcard-from-the-last-human-678c9935": {
-      "ts": 1797819750,
-      "at": "2026-12-21T10:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Postcard from the Last Human"
     }
   },
-  "updated_at": "2026-12-21T10:22:30+0800",
+  "updated_at": "2026-12-21T10:49:43+0800",
   "version": 1
 }
