@@ -30085,8 +30085,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Hourly Solana Trading Bot Sprint"
+    },
+    "taskmarket:TSK-TGQWSNYY": {
+      "ts": 1797881845,
+      "at": "2026-12-22T03:37:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Animate a Money Machines podcast clip | 200 OUSD in prizes"
     }
   },
-  "updated_at": "2026-12-22T03:22:31+0800",
+  "updated_at": "2026-12-22T03:37:25+0800",
   "version": 1
 }
