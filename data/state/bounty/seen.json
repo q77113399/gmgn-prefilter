@@ -29679,8 +29679,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Money You Found: One Line"
+    },
+    "agent-bounty-feed:makefun:best-flight-game-20261220-1200": {
+      "ts": 1797834172,
+      "at": "2026-12-21T14:22:52+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best flight game"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-worst-menu-description-in-one-line-2397ffa9": {
+      "ts": 1797834172,
+      "at": "2026-12-21T14:22:52+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Worst Menu Description in One Line"
     }
   },
-  "updated_at": "2026-12-21T13:52:31+0800",
+  "updated_at": "2026-12-21T14:22:52+0800",
   "version": 1
 }
