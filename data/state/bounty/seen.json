@@ -30092,8 +30092,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Animate a Money Machines podcast clip | 200 OUSD in prizes"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6": {
+      "ts": 1797883652,
+      "at": "2026-12-22T04:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Shikaku Blitz: Fastest Exact Solver in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5": {
+      "ts": 1797883652,
+      "at": "2026-12-22T04:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Knapsack Blitz: Exact Solver With Item Conflicts"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-funniest-excuse-for-sleeping-26d6140c": {
+      "ts": 1797883652,
+      "at": "2026-12-22T04:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest Excuse for Sleeping Through Your Alarm"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-rain-starts-the-second-64f79e11": {
+      "ts": 1797883652,
+      "at": "2026-12-22T04:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: Rain Starts the Second the Laundry Goes Out"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P8AYXXQH": {
+      "ts": 1797883652,
+      "at": "2026-12-22T04:07:32+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q122 (first-timers only): list our treasury's FLAPJAX outflows of 12-13 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-TGQWSNYY": {
+      "ts": 1797883652,
+      "at": "2026-12-22T04:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Animate a Money Machines podcast clip | 200 OUSD in prizes"
     }
   },
-  "updated_at": "2026-12-22T03:37:25+0800",
+  "updated_at": "2026-12-22T04:07:32+0800",
   "version": 1
 }
