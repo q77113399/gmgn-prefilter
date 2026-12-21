@@ -118,7 +118,8 @@
     "9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh",
     "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
     "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
-    "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun"
+    "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC"
   ],
   "note": "Pano may append permanently rejected mints (e.g. DEV Scan / rug flags). Accepts this object or a bare list of mint strings.",
   "reasons": {
@@ -172,7 +173,8 @@
     "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump": {
       "symbol": "bun",
       "reason": "bun smart-money 2026-12-16 19:00 Taipei: GMGN bundler 23% and dev funded by GMGN Blacklist funding wallet; phishing 26.8%; fails bundler<20% and dev rules"
-    }
+    },
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "SOLC smart-money 2026-12-22 01:09 Taipei: GMGN DEV Scan funding wallet is6M...r8KV flagged Blacklist funding wallet; dev 2w3z...igTs launched 18 tokens (4 migrated, 14 not, last launch 1h ago; serial deployer); fails dev blacklist funding & serial deployer rules"
   },
   "CTsD5kMoPcwG8AYZQoaRZjbLmeC9xYtHib5u38Wmpump": {
     "name": "SHARE",
@@ -304,5 +306,9 @@
   "CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko": {
     "symbol": "SHARKI",
     "reason": "SHARKI smart-money 2026-12-21 16:26 Taipei: GMGN DEV Scan funding wallet 2UPz…Mt4s flagged Blacklist funding wallet (plus Phishing 18.8%, Bundler 18.6%); fails dev blacklist funding rule"
+  },
+  "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
+    "symbol": "SOLC",
+    "reason": "SOLC smart-money 2026-12-22 01:09 Taipei: GMGN DEV Scan funding wallet is6M...r8KV flagged Blacklist funding wallet; dev 2w3z...igTs launched 18 tokens (4 migrated, 14 not, last launch 1h ago; serial deployer); fails dev blacklist funding & serial deployer rules"
   }
 }
