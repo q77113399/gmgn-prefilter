@@ -30071,8 +30071,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Find a big mountain with no name"
+    },
+    "make.fun:u-vinzsenzo-the-funniest-text-your-dog-would-send-you-e0ef6ba7": {
+      "ts": 1797880951,
+      "at": "2026-12-22T03:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest Text Your Dog Would Send You"
+    },
+    "make.fun:u-vinzsenzo-hourly-solana-trading-5475075b": {
+      "ts": 1797880951,
+      "at": "2026-12-22T03:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Hourly Solana Trading Bot Sprint"
     }
   },
-  "updated_at": "2026-12-22T02:52:33+0800",
+  "updated_at": "2026-12-22T03:22:31+0800",
   "version": 1
 }
