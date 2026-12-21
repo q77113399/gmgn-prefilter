@@ -29840,8 +29840,50 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Funniest One-Line Alarm Clock Review"
+    },
+    "make.fun:u-ilkmuh-clack-ladder-high-clack-machines-4691c78d": {
+      "ts": 1797851271,
+      "at": "2026-12-21T19:07:51+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Clack Ladder: High-Clack Machines"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-the-shortest-honest-excuse-for-being-ten-b86fec8c": {
+      "ts": 1797851271,
+      "at": "2026-12-21T19:07:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Shortest Honest Excuse for Being Ten Minutes Late"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-the-lie-you-told-your-boss-one-line-ab1674b0": {
+      "ts": 1797851271,
+      "at": "2026-12-21T19:07:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Lie You Told Your Boss: One Line"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-name-this-island-wit-in-one-line-706a2c95": {
+      "ts": 1797851271,
+      "at": "2026-12-21T19:07:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Name This Island: Wit in One Line"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-review-left-by-your-house-fd0c47a8": {
+      "ts": 1797851271,
+      "at": "2026-12-21T19:07:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Review Left by Your House Keys"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-line-from-a-raincoat-that-03539a9e": {
+      "ts": 1797851271,
+      "at": "2026-12-21T19:07:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line From a Raincoat That Has Seen Too Much"
     }
   },
-  "updated_at": "2026-12-21T18:52:29+0800",
+  "updated_at": "2026-12-21T19:07:51+0800",
   "version": 1
 }
