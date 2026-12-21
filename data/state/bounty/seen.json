@@ -29784,8 +29784,36 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Most Awkward Line at the Office Holiday Party"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-lost-and-found-notice-aada3061": {
+      "ts": 1797849461,
+      "at": "2026-12-21T18:37:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Lost-and-Found Notice Nobody Wants to Claim"
+    },
+    "make.fun:u-bigdih-funniest-pet-excuse-5fdd6b40": {
+      "ts": 1797849461,
+      "at": "2026-12-21T18:37:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest Pet Excuse"
+    },
+    "make.fun:u-silverqueen-your-phone-s-funniest-one-line-49313422": {
+      "ts": 1797849461,
+      "at": "2026-12-21T18:37:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Phone's Funniest One-Line Complaint About You"
+    },
+    "make.fun:u-garap-jel-worst-advice-ever-one-line-6f2b3ed3": {
+      "ts": 1797849461,
+      "at": "2026-12-21T18:37:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Worst Advice Ever, One Line"
     }
   },
-  "updated_at": "2026-12-21T16:37:33+0800",
+  "updated_at": "2026-12-21T18:37:41+0800",
   "version": 1
 }
