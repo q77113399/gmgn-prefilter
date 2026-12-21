@@ -30176,8 +30176,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Text From Dad"
+    },
+    "make.fun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b": {
+      "ts": 1797895370,
+      "at": "2026-12-22T07:22:50+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse for Forgetting a Birthday"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b": {
+      "ts": 1797895370,
+      "at": "2026-12-22T07:22:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Weighted Sliding Tile Blitz: Least-Cost Exact Solver"
+    },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db": {
+      "ts": 1797895370,
+      "at": "2026-12-22T07:22:50+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grandpa's Funniest One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356": {
+      "ts": 1797895370,
+      "at": "2026-12-22T07:22:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Game of Life Sprint: Fastest Sparse-and-Dense Simulator"
     }
   },
-  "updated_at": "2026-12-22T06:22:34+0800",
+  "updated_at": "2026-12-22T07:22:50+0800",
   "version": 1
 }
