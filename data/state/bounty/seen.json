@@ -29882,8 +29882,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Line From a Raincoat That Has Seen Too Much"
+    },
+    "make.fun:u-kin-slitherlink-blitz-fastest-exact-solver-wins-8e79ad86": {
+      "ts": 1797858471,
+      "at": "2026-12-21T21:07:51+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Slitherlink Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-21T19:07:51+0800",
+  "updated_at": "2026-12-21T21:07:51+0800",
   "version": 1
 }
