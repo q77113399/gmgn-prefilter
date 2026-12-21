@@ -29693,8 +29693,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Worst Menu Description in One Line"
+    },
+    "make.fun:u-namduong-dev1809-the-text-your-phone-sends-at-1-6b11d8b8": {
+      "ts": 1797835055,
+      "at": "2026-12-21T14:37:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Text Your Phone Sends at 1% Battery"
+    },
+    "make.fun:u-namduong-dev1809-the-five-minute-mug-cake-in-grams-bd47ba57": {
+      "ts": 1797835055,
+      "at": "2026-12-21T14:37:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Five-Minute Mug Cake, in Grams"
     }
   },
-  "updated_at": "2026-12-21T14:22:52+0800",
+  "updated_at": "2026-12-21T14:37:35+0800",
   "version": 1
 }
