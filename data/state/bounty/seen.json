@@ -29812,8 +29812,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Worst Advice Ever, One Line"
+    },
+    "make.fun:u-garap-jel-one-line-that-ruins-christmas-dinner-dcfef28a": {
+      "ts": 1797850349,
+      "at": "2026-12-21T18:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line That Ruins Christmas Dinner"
+    },
+    "make.fun:u-garap-jel-most-dramatic-one-line-resignation-e5935ab1": {
+      "ts": 1797850349,
+      "at": "2026-12-21T18:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Most Dramatic One-Line Resignation"
+    },
+    "make.fun:best-flight-game-20261220-1200": {
+      "ts": 1797850349,
+      "at": "2026-12-21T18:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best flight game"
+    },
+    "make.fun:u-anhtan7d123-funniest-one-line-alarm-clock-review-fae747c5": {
+      "ts": 1797850349,
+      "at": "2026-12-21T18:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest One-Line Alarm Clock Review"
     }
   },
-  "updated_at": "2026-12-21T18:37:41+0800",
+  "updated_at": "2026-12-21T18:52:29+0800",
   "version": 1
 }
