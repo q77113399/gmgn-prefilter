@@ -29952,8 +29952,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Line Your AI Agent Writes Before Breaking Prod"
+    },
+    "agent-bounty-feed:makefun:u-kin-explain-compound-interest-to-a-ten-year-old-34068dd1": {
+      "ts": 1797871065,
+      "at": "2026-12-22T00:37:45+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Explain compound interest to a ten-year-old"
     }
   },
-  "updated_at": "2026-12-21T23:22:31+0800",
+  "updated_at": "2026-12-22T00:37:45+0800",
   "version": 1
 }
