@@ -30148,8 +30148,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "What the Fridge Grumbles at 2 AM"
+    },
+    "make.fun:u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65": {
+      "ts": 1797888154,
+      "at": "2026-12-22T05:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Toddler's One-Line Negotiation"
     }
   },
-  "updated_at": "2026-12-22T05:07:51+0800",
+  "updated_at": "2026-12-22T05:22:34+0800",
   "version": 1
 }
