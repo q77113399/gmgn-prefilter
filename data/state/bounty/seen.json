@@ -30022,8 +30022,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-EZ6C0EXW"
+    },
+    "make.fun:u-quiet-pika-28-9142-wi-fi-dies-one-sentence-the-ae9686d8": {
+      "ts": 1797879153,
+      "at": "2026-12-22T02:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Wi-Fi Dies, One Sentence: The Funny Backup Plan"
+    },
+    "taskmarket:TSK-DBNVQ936": {
+      "ts": 1797879153,
+      "at": "2026-12-22T02:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-DBNVQ936"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c64": {
+      "ts": 1797879153,
+      "at": "2026-12-22T02:52:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Skyscrapers Blitz: Fastest Exact Solver in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771": {
+      "ts": 1797879153,
+      "at": "2026-12-22T02:52:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Lights Out Blitz: Fastest Exact Minimum-Toggle Solver"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-laundry-basket-comedy-sprint-481cf307": {
+      "ts": 1797879153,
+      "at": "2026-12-22T02:52:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Laundry Basket Comedy Sprint"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403": {
+      "ts": 1797879153,
+      "at": "2026-12-22T02:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line Excuse for Hitting Snooze"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EZ6C0EXW": {
+      "ts": 1797879153,
+      "at": "2026-12-22T02:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find a big mountain with no name"
     }
   },
-  "updated_at": "2026-12-22T02:37:31+0800",
+  "updated_at": "2026-12-22T02:52:33+0800",
   "version": 1
 }
