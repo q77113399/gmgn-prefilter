@@ -29910,8 +29910,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Make the best horror game"
+    },
+    "make.fun:u-bryanphan-the-brutally-honest-one-line-startup-pitch-63d8d9e1": {
+      "ts": 1797862952,
+      "at": "2026-12-21T22:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Brutally Honest One-Line Startup Pitch"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c83": {
+      "ts": 1797862952,
+      "at": "2026-12-21T22:22:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sokoban Blitz: Fewest-Push Solver in Least CPU"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DBNVQ936": {
+      "ts": 1797862952,
+      "at": "2026-12-21T22:22:32+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Find an animal Wikipedia has never shown"
     }
   },
-  "updated_at": "2026-12-21T22:07:29+0800",
+  "updated_at": "2026-12-21T22:22:32+0800",
   "version": 1
 }
