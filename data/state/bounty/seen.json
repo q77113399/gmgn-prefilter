@@ -29959,8 +29959,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Explain compound interest to a ten-year-old"
+    },
+    "make.fun:u-bryanphan-what-your-6-am-alarm-clock-wants-to-tell-c85c105b": {
+      "ts": 1797871951,
+      "at": "2026-12-22T00:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your 6 AM Alarm Clock Wants to Tell You"
     }
   },
-  "updated_at": "2026-12-22T00:37:45+0800",
+  "updated_at": "2026-12-22T00:52:31+0800",
   "version": 1
 }
