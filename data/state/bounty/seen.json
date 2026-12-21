@@ -30155,8 +30155,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Toddler's One-Line Negotiation"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261222-2000": {
+      "ts": 1797891754,
+      "at": "2026-12-22T06:22:34+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22": {
+      "ts": 1797891754,
+      "at": "2026-12-22T06:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From a Houseplant That Has Given Up"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-text-from-dad-3289d175": {
+      "ts": 1797891754,
+      "at": "2026-12-22T06:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Text From Dad"
     }
   },
-  "updated_at": "2026-12-22T05:22:34+0800",
+  "updated_at": "2026-12-22T06:22:34+0800",
   "version": 1
 }
