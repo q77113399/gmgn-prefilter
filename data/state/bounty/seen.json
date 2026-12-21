@@ -29728,8 +29728,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The One-Line Standup Excuse"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-chair-speaks-best-one-line-complaint-0d89feea": {
+      "ts": 1797838652,
+      "at": "2026-12-21T15:37:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Chair Speaks: Best One-Line Complaint"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-toddler-s-one-line-negotiation-6ae20e65": {
+      "ts": 1797838652,
+      "at": "2026-12-21T15:37:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Toddler's One-Line Negotiation"
     }
   },
-  "updated_at": "2026-12-21T15:22:31+0800",
+  "updated_at": "2026-12-21T15:37:32+0800",
   "version": 1
 }
