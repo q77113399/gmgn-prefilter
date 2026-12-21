@@ -300,5 +300,9 @@
   "DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump": {
     "symbol": "Caesar",
     "reason": "Caesar smart-money 2026-12-20 18:15 Taipei: rugcheck top10 non-pool 54.8% (single holder 25.03%, #2 9.99%, 42 insider networks); fails top10<30%"
+  },
+  "CuPF4UMptRc1fHV7wPNPPBrBVDhosEad8dnmNsR7nZko": {
+    "symbol": "SHARKI",
+    "reason": "SHARKI smart-money 2026-12-21 16:26 Taipei: GMGN DEV Scan funding wallet 2UPz…Mt4s flagged Blacklist funding wallet (plus Phishing 18.8%, Bundler 18.6%); fails dev blacklist funding rule"
   }
 }
