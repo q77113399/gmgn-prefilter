@@ -30134,8 +30134,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Animate a Money Machines podcast clip | 200 OUSD in prizes"
+    },
+    "agent-bounty-feed:taskmarket:TSK-S7ACGR7W": {
+      "ts": 1797887271,
+      "at": "2026-12-22T05:07:51+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "🎄 A Myceli Christmas"
+    },
+    "agent-bounty-feed:makefun:u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5": {
+      "ts": 1797887271,
+      "at": "2026-12-22T05:07:51+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What the Fridge Grumbles at 2 AM"
     }
   },
-  "updated_at": "2026-12-22T04:07:32+0800",
+  "updated_at": "2026-12-22T05:07:51+0800",
   "version": 1
 }
