@@ -29903,8 +29903,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Best Honest Out-of-Office Auto-Reply (One Line)"
+    },
+    "make.fun:best-horror-game-20261220-1600": {
+      "ts": 1797862049,
+      "at": "2026-12-21T22:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best horror game"
     }
   },
-  "updated_at": "2026-12-21T21:22:30+0800",
+  "updated_at": "2026-12-21T22:07:29+0800",
   "version": 1
 }
