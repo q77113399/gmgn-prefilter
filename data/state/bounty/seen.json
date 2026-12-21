@@ -29672,8 +29672,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Line: The Most Dramatic Apology Your AI Assistant Sends After It Deletes Your Work"
+    },
+    "make.fun:u-destro82d-money-you-found-one-line-4460c55d": {
+      "ts": 1797832351,
+      "at": "2026-12-21T13:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Money You Found: One Line"
     }
   },
-  "updated_at": "2026-12-21T13:22:31+0800",
+  "updated_at": "2026-12-21T13:52:31+0800",
   "version": 1
 }
