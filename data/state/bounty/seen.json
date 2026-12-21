@@ -29707,8 +29707,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Five-Minute Mug Cake, in Grams"
+    },
+    "make.fun:u-calm-finch-18-3988-vowel-play-001-nine-letter-blitz-ead0b5d2": {
+      "ts": 1797836850,
+      "at": "2026-12-21T15:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Vowel Play #001 | Nine-Letter Blitz"
+    },
+    "make.fun:bounty-contributed-daily-20261220-0800": {
+      "ts": 1797836850,
+      "at": "2026-12-21T15:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-21T14:37:35+0800",
+  "updated_at": "2026-12-21T15:07:30+0800",
   "version": 1
 }
