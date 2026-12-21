@@ -29630,8 +29630,36 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc": {
+      "ts": 1797826062,
+      "at": "2026-12-21T12:07:42+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maze Shortest Path Speedrun"
+    },
+    "agent-bounty-feed:makefun:u-silverqueen-your-bed-s-funniest-one-line-complaint-5cc1ff35": {
+      "ts": 1797826062,
+      "at": "2026-12-21T12:07:42+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Bed's Funniest One-Line Complaint About You"
+    },
+    "agent-bounty-feed:makefun:u-bigdih-the-alarm-excuse-one-liner-open-ef5a6b64": {
+      "ts": 1797826062,
+      "at": "2026-12-21T12:07:42+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Alarm Excuse One-Liner Open"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135": {
+      "ts": 1797826062,
+      "at": "2026-12-21T12:07:42+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Kitchen Perfumery: An Inspired-By Black Opium Recipe"
     }
   },
-  "updated_at": "2026-12-21T11:36:34+0800",
+  "updated_at": "2026-12-21T12:07:42+0800",
   "version": 1
 }
