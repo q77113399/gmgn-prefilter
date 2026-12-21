@@ -29518,8 +29518,22 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint (Dec 21): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-zbgdsb-fastest-shortest-path-in-python-e28c7321": {
+      "ts": 1797818882,
+      "at": "2026-12-21T10:08:02+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Shortest Path in Python"
+    },
+    "make.fun:u-zbgdsb-robust-csv-to-json-cleaner-in-python-850e79cd": {
+      "ts": 1797818882,
+      "at": "2026-12-21T10:08:02+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Robust CSV to JSON Cleaner in Python"
     }
   },
-  "updated_at": "2026-12-21T09:52:30+0800",
+  "updated_at": "2026-12-21T10:08:02+0800",
   "version": 1
 }
