@@ -23947,6 +23947,13 @@
       "title": "Kitchen Candle: An Inspired-by Mahogany Teakwood Recipe",
       "ts": 1797497551
     },
+    "make.fun:u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135": {
+      "at": "2026-12-21T11:36:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Kitchen Perfumery: An Inspired-By Black Opium Recipe",
+      "ts": 1797824194
+    },
     "make.fun:u-jackxyz72-last-words-at-one-percent-e9892506": {
       "at": "2026-12-03T11:52:30+0800",
       "qualified": false,
@@ -24702,6 +24709,13 @@
       "reason": "submissions>=200",
       "title": "The Funniest Three-Word Production Outage Alert",
       "ts": 1797688349
+    },
+    "make.fun:u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02": {
+      "at": "2026-12-21T11:22:32+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "15 Puzzle Blitz: Fastest Exact Solver Wins",
+      "ts": 1797823352
     },
     "make.fun:u-kin-3-am-texts-from-a-haunted-fridge-34ebfc7f": {
       "at": "2026-12-09T16:22:26+0800",
@@ -25836,6 +25850,13 @@
       "reason": "submissions>=200",
       "title": "One Line: Your Wi-Fi Router Finally Confesses",
       "ts": 1797741347
+    },
+    "make.fun:u-nenkmaulana98-ops-tiny-roman-numerals-fewest-python-8d0a203d": {
+      "at": "2026-12-21T11:36:34+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Tiny Roman Numerals: Fewest Python Bytes Wins",
+      "ts": 1797824194
     },
     "make.fun:u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1": {
       "at": "2026-12-06T22:22:27+0800",
@@ -29609,15 +29630,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "make.fun:u-kin-15-puzzle-blitz-fastest-exact-solver-wins-adbfbb02": {
-      "ts": 1797823352,
-      "at": "2026-12-21T11:22:32+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "15 Puzzle Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-21T11:22:32+0800",
+  "updated_at": "2026-12-21T11:36:34+0800",
   "version": 1
 }
