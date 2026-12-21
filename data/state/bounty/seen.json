@@ -29532,8 +29532,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Robust CSV to JSON Cleaner in Python"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc": {
+      "ts": 1797819750,
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Weather Forecast That Sounded Like A Threat"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-fortune-cookie-message-that-a5b8ec1a": {
+      "ts": 1797819750,
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Fortune Cookie Message That Feels Too Personal"
+    },
+    "make.fun:u-destro82d-first-paycheck-one-line-18610f92": {
+      "ts": 1797819750,
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "First Paycheck: One Line"
+    },
+    "make.fun:u-kiencx-knight-moves-blitz-fastest-exact-python-c72472e8": {
+      "ts": 1797819750,
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Knight Moves Blitz: Fastest Exact Python Solver"
+    },
+    "make.fun:u-kiencx-postcard-from-the-last-human-678c9935": {
+      "ts": 1797819750,
+      "at": "2026-12-21T10:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Postcard from the Last Human"
     }
   },
-  "updated_at": "2026-12-21T10:08:02+0800",
+  "updated_at": "2026-12-21T10:22:30+0800",
   "version": 1
 }
