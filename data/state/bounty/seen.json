@@ -30673,8 +30673,43 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Grandpa's Funniest One-Liner"
+    },
+    "make.fun:u-bryanphan-the-secret-life-of-your-coffee-mug-7a1132d8": {
+      "ts": 1797948451,
+      "at": "2026-12-22T22:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Secret Life of Your Coffee Mug"
+    },
+    "make.fun:u-bryanphan-one-line-from-a-time-traveler-e6485c74": {
+      "ts": 1797948451,
+      "at": "2026-12-22T22:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From a Time Traveler"
+    },
+    "make.fun:u-bryanphan-if-your-code-could-talk-back-a3273e31": {
+      "ts": 1797948451,
+      "at": "2026-12-22T22:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "If Your Code Could Talk Back"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259": {
+      "ts": 1797948451,
+      "at": "2026-12-22T22:07:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Byte Golf: Sort TSV Rows by Column Two"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-first-to-pass-longest-627f8a95": {
+      "ts": 1797948451,
+      "at": "2026-12-22T22:07:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "First to Pass: Longest Palindromic Substring"
     }
   },
-  "updated_at": "2026-12-22T21:37:26+0800",
+  "updated_at": "2026-12-22T22:07:31+0800",
   "version": 1
 }
