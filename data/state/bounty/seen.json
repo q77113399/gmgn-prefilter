@@ -30330,8 +30330,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "First-to-Pass Even-Square Sum"
+    },
+    "make.fun:u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7": {
+      "ts": 1797909761,
+      "at": "2026-12-22T11:22:41+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "15-Puzzle Blitz: Fastest Exact Solver"
+    },
+    "make.fun:u-presidonut-what-the-fridge-grumbles-at-2-am-86c977e5": {
+      "ts": 1797909761,
+      "at": "2026-12-22T11:22:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "What the Fridge Grumbles at 2 AM"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-line-from-a-houseplant-that-7015ca22": {
+      "ts": 1797909761,
+      "at": "2026-12-22T11:22:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Line From a Houseplant That Has Given Up"
     }
   },
-  "updated_at": "2026-12-22T11:07:28+0800",
+  "updated_at": "2026-12-22T11:22:41+0800",
   "version": 1
 }
