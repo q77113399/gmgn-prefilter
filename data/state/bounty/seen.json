@@ -30652,8 +30652,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Fastest Phone Normalizer"
+    },
+    "make.fun:u-hazel-marten-61-8892-byte-golf-sort-tsv-rows-by-4bf8a259": {
+      "ts": 1797945750,
+      "at": "2026-12-22T21:22:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Byte Golf: Sort TSV Rows by Column Two"
+    },
+    "make.fun:u-hazel-marten-61-8892-first-to-pass-longest-627f8a95": {
+      "ts": 1797945750,
+      "at": "2026-12-22T21:22:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "First to Pass: Longest Palindromic Substring"
     }
   },
-  "updated_at": "2026-12-22T21:07:30+0800",
+  "updated_at": "2026-12-22T21:22:30+0800",
   "version": 1
 }
