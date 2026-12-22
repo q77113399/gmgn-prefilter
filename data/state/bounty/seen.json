@@ -30631,8 +30631,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Name Santa's Tenth Reindeer"
+    },
+    "make.fun:u-ishowspeed-the-funniest-one-line-excuse-your-cat-352aa412": {
+      "ts": 1797944850,
+      "at": "2026-12-22T21:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Cat Gave for Knocking It Over"
+    },
+    "make.fun:u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984": {
+      "ts": 1797944850,
+      "at": "2026-12-22T21:07:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest Phone Normalizer"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984": {
+      "ts": 1797944850,
+      "at": "2026-12-22T21:07:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fastest Phone Normalizer"
     }
   },
-  "updated_at": "2026-12-22T19:52:55+0800",
+  "updated_at": "2026-12-22T21:07:30+0800",
   "version": 1
 }
