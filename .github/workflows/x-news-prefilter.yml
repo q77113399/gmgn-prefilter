@@ -1,0 +1,65 @@
+name: x-news-prefilter
+
+# Zero-quota breaking-news prefilter for the X routine (humanoid robots, Musk/SpaceX,
+# X platform changes, major AI launches). Fetches free public RSS/Bing News feeds,
+# scores them, enriches with FxEmbed, and sends at most 2 signed webhook wakes per
+# Asia/Taipei day (>= 3h apart) only for fresh high-signal items.
+# State (public news URLs/titles/timestamps only): data/state/x-news-prefilter.json, committed back.
+# Public repo: webhook URL + signing secret live ONLY in secrets X_NEWS_WEBHOOK_URL / X_NEWS_WEBHOOK_SECRET.
+on:
+  schedule:
+    - cron: '15 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Fetch, filter and check FxEmbed, but never POST the webhook and do not commit state'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: x-news-prefilter
+  cancel-in-progress: false
+
+jobs:
+  prefilter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      TZ: Asia/Taipei
+      DRY_RUN_INPUT: ${{ inputs.dry_run && '1' || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run x-news prefilter
+        env:
+          X_NEWS_WEBHOOK_URL: ${{ secrets.X_NEWS_WEBHOOK_URL }}
+          X_NEWS_WEBHOOK_SECRET: ${{ secrets.X_NEWS_WEBHOOK_SECRET }}
+        run: |
+          echo "trigger=${{ github.event_name }} started=$(date '+%F %T %Z')"
+          if [ ! -s data/state/x-news-prefilter.json ]; then
+            echo "state file missing; refusing to run without baseline"; exit 1
+          fi
+          if [ "$DRY_RUN_INPUT" = "1" ]; then
+            python3 scripts/x_news_prefilter.py --dry-run
+          else
+            python3 scripts/x_news_prefilter.py
+          fi
+
+      - name: Commit state back
+        if: env.DRY_RUN_INPUT != '1'
+        env:
+          X_NEWS_WEBHOOK_URL: ${{ secrets.X_NEWS_WEBHOOK_URL }}
+          X_NEWS_WEBHOOK_SECRET: ${{ secrets.X_NEWS_WEBHOOK_SECRET }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          bash scripts/git-push-state.sh "x-news: state after run ${GITHUB_RUN_ID}"
