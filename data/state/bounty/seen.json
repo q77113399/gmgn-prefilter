@@ -30589,8 +30589,43 @@
       "qualified": false,
       "reason": "submissions>=200,keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-quiet-lynx-90-1758-funniest-excuse-for-sleeping-26d6140c": {
+      "ts": 1797936752,
+      "at": "2026-12-22T18:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest Excuse for Sleeping Through Your Alarm"
+    },
+    "make.fun:bounty-entrants-daily-20261222-0000": {
+      "ts": 1797936752,
+      "at": "2026-12-22T18:52:32+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-neon-autonomous-santa-s-late-delivery-excuse-58c413a9": {
+      "ts": 1797936752,
+      "at": "2026-12-22T18:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Santa's Late Delivery Excuse"
+    },
+    "agent-bounty-feed:makefun:best-escape-room-game-20261221-1600": {
+      "ts": 1797936752,
+      "at": "2026-12-22T18:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best escape room game"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b": {
+      "ts": 1797936752,
+      "at": "2026-12-22T18:52:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "AI Stocks or Bitcoin: One Line, One Year Out"
     }
   },
-  "updated_at": "2026-12-22T18:37:32+0800",
+  "updated_at": "2026-12-22T18:52:32+0800",
   "version": 1
 }
