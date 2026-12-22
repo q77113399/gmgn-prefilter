@@ -30246,8 +30246,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-882cbc5d": {
+      "ts": 1797904351,
+      "at": "2026-12-22T09:52:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 21)"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-c9960d31": {
+      "ts": 1797904351,
+      "at": "2026-12-22T09:52:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 21 00Z)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-M4APQPG8": {
+      "ts": 1797904351,
+      "at": "2026-12-22T09:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Original 130 BPM guaracha-fusion songs with Venezuelan roots: $50 OUSD bounty"
     }
   },
-  "updated_at": "2026-12-22T08:37:28+0800",
+  "updated_at": "2026-12-22T09:52:31+0800",
   "version": 1
 }
