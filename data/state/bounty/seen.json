@@ -30512,8 +30512,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Line From a Bus Stop Bench in the Rain"
+    },
+    "make.fun:u-tidy-panda-57-1115-64-graph-max-clique-blitz-c2e559b0": {
+      "ts": 1797930467,
+      "at": "2026-12-22T17:07:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "64-Graph Max-Clique Blitz: Fastest Exact Python 3.13 Solver"
     }
   },
-  "updated_at": "2026-12-22T16:52:30+0800",
+  "updated_at": "2026-12-22T17:07:47+0800",
   "version": 1
 }
