@@ -30470,8 +30470,36 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Killer Cage Blitz: Fastest Sum-Grid Solver Wins"
+    },
+    "make.fun:u-namduong-dev1809-your-car-s-one-line-review-of-your-ff11a6ae": {
+      "ts": 1797928649,
+      "at": "2026-12-22T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Car's One-Line Review of Your Driving"
+    },
+    "make.fun:u-namduong-dev1809-the-5-minute-overnight-oats-3f603a7d": {
+      "ts": 1797928649,
+      "at": "2026-12-22T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 5-Minute Overnight Oats Formula, in Grams"
+    },
+    "make.fun:u-namduong-dev1809-best-reply-to-per-my-last-email-17fb3807": {
+      "ts": 1797928649,
+      "at": "2026-12-22T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,entry_fee",
+      "title": "Best Reply to Per My Last Email"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-note-on-a-neighbor-s-door-f7b65de3": {
+      "ts": 1797928649,
+      "at": "2026-12-22T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Note on a Neighbor's Door About Last Night's Noise"
     }
   },
-  "updated_at": "2026-12-22T15:52:29+0800",
+  "updated_at": "2026-12-22T16:37:29+0800",
   "version": 1
 }
