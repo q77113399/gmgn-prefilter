@@ -30827,8 +30827,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Bed's Funniest One-Line Complaint About You"
+    },
+    "agent-bounty-feed:makefun:predicted-stocks-race-01": {
+      "ts": 1797976363,
+      "at": "2026-12-23T05:52:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Race a live US equities bot on predicted.gg"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261223-2000": {
+      "ts": 1797976363,
+      "at": "2026-12-23T05:52:43+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d": {
+      "ts": 1797976363,
+      "at": "2026-12-23T05:52:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Fridge Writes Your Dating Profile"
     }
   },
-  "updated_at": "2026-12-23T05:07:28+0800",
+  "updated_at": "2026-12-23T05:52:43+0800",
   "version": 1
 }
