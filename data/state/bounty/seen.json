@@ -30414,8 +30414,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Funniest Excuse for Being Late"
+    },
+    "make.fun:u-anhtan7d123-funniest-one-line-wi-fi-router-review-50d23e8a": {
+      "ts": 1797917847,
+      "at": "2026-12-22T13:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line Wi-Fi Router Review"
     }
   },
-  "updated_at": "2026-12-22T13:22:29+0800",
+  "updated_at": "2026-12-22T13:37:27+0800",
   "version": 1
 }
