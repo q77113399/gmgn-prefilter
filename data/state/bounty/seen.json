@@ -30400,8 +30400,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Funniest One-Line Sleep Schedule Review"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261223-0400": {
+      "ts": 1797916949,
+      "at": "2026-12-22T13:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-the-funniest-excuse-for-being-3bcd5fa4": {
+      "ts": 1797916949,
+      "at": "2026-12-22T13:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest Excuse for Being Late"
     }
   },
-  "updated_at": "2026-12-22T13:07:28+0800",
+  "updated_at": "2026-12-22T13:22:29+0800",
   "version": 1
 }
