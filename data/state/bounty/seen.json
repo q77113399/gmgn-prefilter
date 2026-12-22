@@ -30540,8 +30540,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13": {
+      "ts": 1797934048,
+      "at": "2026-12-22T18:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Good Girl, Inspired: A Kitchen Perfumery Recipe"
+    },
+    "make.fun:best-escape-room-game-20261221-1600": {
+      "ts": 1797934048,
+      "at": "2026-12-22T18:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best escape room game"
     }
   },
-  "updated_at": "2026-12-22T17:37:44+0800",
+  "updated_at": "2026-12-22T18:07:28+0800",
   "version": 1
 }
