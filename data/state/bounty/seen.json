@@ -30225,8 +30225,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "LIS Blitz: Fastest Longest Increasing Subsequence"
+    },
+    "make.fun:u-tidy-panda-32-the-funniest-one-line-text-from-your-58430a31": {
+      "ts": 1797899848,
+      "at": "2026-12-22T08:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VAS6E23J": {
+      "ts": 1797899848,
+      "at": "2026-12-22T08:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Backsight003"
+    },
+    "agent-bounty-feed:makefun:u-kin-exact-0-1-knapsack-fast-64-instance-solver-54257288": {
+      "ts": 1797899848,
+      "at": "2026-12-22T08:37:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver"
     }
   },
-  "updated_at": "2026-12-22T08:07:28+0800",
+  "updated_at": "2026-12-22T08:37:28+0800",
   "version": 1
 }
