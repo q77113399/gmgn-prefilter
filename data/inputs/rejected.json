@@ -310,5 +310,9 @@
   "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": {
     "symbol": "SOLC",
     "reason": "SOLC smart-money 2026-12-22 01:09 Taipei: GMGN DEV Scan funding wallet is6M...r8KV flagged Blacklist funding wallet; dev 2w3z...igTs launched 18 tokens (4 migrated, 14 not, last launch 1h ago; serial deployer); fails dev blacklist funding & serial deployer rules"
+  },
+  "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
+    "symbol": "Pilly",
+    "reason": "Pilly smart-money 2026-12-22 08:56 Taipei: GMGN Bundler 45.2% (>=20%) and DEV Scan funding wallet 6LY1...zkzF flagged Blacklist funding wallet (plus Phishing 8.9%); fails bundler<20% and dev blacklist funding rules"
   }
 }
