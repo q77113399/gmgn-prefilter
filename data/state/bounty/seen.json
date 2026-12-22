@@ -30806,8 +30806,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Skyscrapers Blitz: Fastest Exact Solver in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-one-line-the-christmas-tree-s-complaint-on-bbee01d5": {
+      "ts": 1797969151,
+      "at": "2026-12-23T03:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: The Christmas Tree's Complaint on Christmas Morning"
     }
   },
-  "updated_at": "2026-12-23T02:52:33+0800",
+  "updated_at": "2026-12-23T03:52:31+0800",
   "version": 1
 }
