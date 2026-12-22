@@ -30799,8 +30799,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest One-Line Excuse for Wearing Pajamas All Day"
+    },
+    "make.fun:u-anhtan7d123-skyscrapers-blitz-fastest-exact-solver-feb96c64": {
+      "ts": 1797965553,
+      "at": "2026-12-23T02:52:33+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Skyscrapers Blitz: Fastest Exact Solver in Python 3.13"
     }
   },
-  "updated_at": "2026-12-23T02:37:47+0800",
+  "updated_at": "2026-12-23T02:52:33+0800",
   "version": 1
 }
