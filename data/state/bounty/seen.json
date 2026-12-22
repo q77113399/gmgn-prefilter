@@ -30351,8 +30351,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line From a Houseplant That Has Given Up"
+    },
+    "make.fun:u-kiencx-8-puzzle-speed-sprint-fastest-optimal-solver-05ba914b": {
+      "ts": 1797911547,
+      "at": "2026-12-22T11:52:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver"
     }
   },
-  "updated_at": "2026-12-22T11:22:41+0800",
+  "updated_at": "2026-12-22T11:52:27+0800",
   "version": 1
 }
