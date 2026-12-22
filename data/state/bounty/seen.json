@@ -30855,8 +30855,15 @@
       "qualified": false,
       "reason": "keyword:audit",
       "title": "TSK-4PV9P0YS"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3KPS9SH0": {
+      "ts": 1797980847,
+      "at": "2026-12-23T07:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research brief: AI agent tools worth trying in December 2026"
     }
   },
-  "updated_at": "2026-12-23T06:22:28+0800",
+  "updated_at": "2026-12-23T07:07:27+0800",
   "version": 1
 }
