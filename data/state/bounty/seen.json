@@ -30449,8 +30449,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Test: name one colour"
+    },
+    "make.fun:bounty-contributed-daily-20261221-0800": {
+      "ts": 1797923247,
+      "at": "2026-12-22T15:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-bryanphan-blocked-n-queens-blitz-fastest-bitboard-722fa304": {
+      "ts": 1797923247,
+      "at": "2026-12-22T15:07:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Blocked N-Queens Blitz: Fastest Bitboard Counter"
     }
   },
-  "updated_at": "2026-12-22T14:22:47+0800",
+  "updated_at": "2026-12-22T15:07:27+0800",
   "version": 1
 }
