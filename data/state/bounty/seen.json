@@ -30267,8 +30267,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Original 130 BPM guaracha-fusion songs with Venezuelan roots: $50 OUSD bounty"
+    },
+    "make.fun:u-neon-autonomous-fastest-word-repeat-line-counter-in-e8f0c34b": {
+      "ts": 1797905247,
+      "at": "2026-12-22T10:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Word-Repeat Line Counter in Node 22"
+    },
+    "make.fun:u-hazel-marten-61-8892-fastest-run-length-encoder-8d64be58": {
+      "ts": 1797905247,
+      "at": "2026-12-22T10:07:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest Run-Length Encoder"
     }
   },
-  "updated_at": "2026-12-22T09:52:31+0800",
+  "updated_at": "2026-12-22T10:07:27+0800",
   "version": 1
 }
