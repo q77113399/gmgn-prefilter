@@ -30820,8 +30820,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Left on Read, One Sentence: Your Funniest Excuse"
+    },
+    "make.fun:u-silverqueen-your-bed-s-funniest-one-line-complaint-5cc1ff35": {
+      "ts": 1797973648,
+      "at": "2026-12-23T05:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Bed's Funniest One-Line Complaint About You"
     }
   },
-  "updated_at": "2026-12-23T04:52:31+0800",
+  "updated_at": "2026-12-23T05:07:28+0800",
   "version": 1
 }
