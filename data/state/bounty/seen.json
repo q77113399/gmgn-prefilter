@@ -30736,8 +30736,71 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 21)"
+    },
+    "make.fun:u-bigdih-the-alarm-excuse-one-liner-open-ef5a6b64": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Alarm Excuse One-Liner Open"
+    },
+    "make.fun:u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Shikaku Blitz: Fastest Exact Solver in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line Excuse for Forgetting to Reply"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-hourly-sol-usdc-paper-94dfa8ca": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 21)"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Printer Gave for Jamming Again"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: A Cat Working the Night Shift at a Convenience Store"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Kitchen Perfumery: An Inspired-by J'adore Recipe"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-the-strangest-gift-tag-under-3eeac103": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Strangest Gift Tag Under the Christmas Tree"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-baee6a76": {
+      "ts": 1797964667,
+      "at": "2026-12-23T02:37:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse for Wearing Pajamas All Day"
     }
   },
-  "updated_at": "2026-12-23T01:37:37+0800",
+  "updated_at": "2026-12-23T02:37:47+0800",
   "version": 1
 }
