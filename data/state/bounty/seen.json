@@ -30729,8 +30729,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-luna-dev-hourly-sol-usdc-paper-94dfa8ca": {
+      "ts": 1797961057,
+      "at": "2026-12-23T01:37:37+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 21)"
     }
   },
-  "updated_at": "2026-12-23T00:36:36+0800",
+  "updated_at": "2026-12-23T01:37:37+0800",
   "version": 1
 }
