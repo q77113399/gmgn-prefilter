@@ -20,7 +20,7 @@ Modes:
 Hard limits: max 2 wakes per Asia/Taipei calendar day, >= 3h between wakes.
 The signing secret is never printed or logged.
 """
-import argparse, fcntl, hashlib, hmac, html, json, os, re, sys, time
+import argparse, fcntl, tempfile, hashlib, hmac, html, json, os, re, sys, time
 import urllib.request, urllib.error, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
@@ -28,7 +28,7 @@ from email.utils import parsedate_to_datetime
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.environ.get("X_NEWS_STATE_FILE") or os.path.join(REPO_ROOT, "data", "state", "x-news-prefilter.json")
-LOCK = STATE + ".lock"
+LOCK = os.path.join(tempfile.gettempdir(), "x-news-prefilter.lock")  # never inside data/state (that dir is committed)
 SIG_HEADER = "X-Prefilter-Signature"
 UA = "XNewsPrefilter/1.0"
 TZ = timezone(timedelta(hours=8))  # Asia/Taipei
