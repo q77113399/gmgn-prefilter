@@ -30498,8 +30498,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Note on a Neighbor's Door About Last Night's Noise"
+    },
+    "make.fun:u-jefflie-invent-a-snack-f90d818e": {
+      "ts": 1797929550,
+      "at": "2026-12-22T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Invent a Snack"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-line-from-a-bus-stop-bench-c43e8948": {
+      "ts": 1797929550,
+      "at": "2026-12-22T16:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From a Bus Stop Bench in the Rain"
     }
   },
-  "updated_at": "2026-12-22T16:37:29+0800",
+  "updated_at": "2026-12-22T16:52:30+0800",
   "version": 1
 }
