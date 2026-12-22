@@ -30358,8 +30358,36 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "8-Puzzle Speed Sprint: Fastest Optimal Solver"
+    },
+    "make.fun:u-bryanphan-last-words-at-1-percent-c867de30": {
+      "ts": 1797912457,
+      "at": "2026-12-22T12:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Last Words at 1 Percent"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-exact-exact-cover-benchmark-python-7f09e299": {
+      "ts": 1797912457,
+      "at": "2026-12-22T12:07:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact Exact Cover Benchmark (Python)"
+    },
+    "agent-bounty-feed:makefun:u-mrgonagent-quick-5-minute-sync-the-honest-e2268375": {
+      "ts": 1797912457,
+      "at": "2026-12-22T12:07:37+0800",
+      "qualified": false,
+      "reason": "requires:purchase,deadline_too_soon",
+      "title": "Quick 5-Minute Sync: The Honest Translation"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZRQEC3D9": {
+      "ts": 1797912457,
+      "at": "2026-12-22T12:07:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Verified list of fully funded 2027 scholarships open to Nigerians"
     }
   },
-  "updated_at": "2026-12-22T11:52:27+0800",
+  "updated_at": "2026-12-22T12:07:37+0800",
   "version": 1
 }
