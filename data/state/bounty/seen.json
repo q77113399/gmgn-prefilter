@@ -30519,8 +30519,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "64-Graph Max-Clique Blitz: Fastest Exact Python 3.13 Solver"
+    },
+    "make.fun:u-kin-nonogram-blitz-fastest-exact-solver-wins-b0b87d9c": {
+      "ts": 1797931352,
+      "at": "2026-12-22T17:22:32+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Nonogram Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-22T17:07:47+0800",
+  "updated_at": "2026-12-22T17:22:32+0800",
   "version": 1
 }
