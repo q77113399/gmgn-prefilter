@@ -30211,8 +30211,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-VAS6E23J"
+    },
+    "make.fun:u-namduong-dev1809-dijkstra-blitz-fastest-exact-8c11f5b2": {
+      "ts": 1797898048,
+      "at": "2026-12-22T08:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Dijkstra Blitz: Fastest Exact Shortest Paths in Python"
+    },
+    "make.fun:u-namduong-dev1809-lis-blitz-fastest-longest-4ca92bd3": {
+      "ts": 1797898048,
+      "at": "2026-12-22T08:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "LIS Blitz: Fastest Longest Increasing Subsequence"
     }
   },
-  "updated_at": "2026-12-22T07:52:29+0800",
+  "updated_at": "2026-12-22T08:07:28+0800",
   "version": 1
 }
