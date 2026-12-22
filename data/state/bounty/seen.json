@@ -30554,8 +30554,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Make the best escape room game"
+    },
+    "make.fun:u-anhtan7d123-funniest-one-line-excuse-for-hitting-462a1403": {
+      "ts": 1797934951,
+      "at": "2026-12-22T18:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest One-Line Excuse for Hitting Snooze"
+    },
+    "make.fun:u-bryanphan-most-honest-sentence-ever-put-in-a-readme-82f90bad": {
+      "ts": 1797934951,
+      "at": "2026-12-22T18:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Most Honest Sentence Ever Put in a README"
+    },
+    "make.fun:u-bryanphan-honest-one-line-translation-of-fast-paced-e5e444d8": {
+      "ts": 1797934951,
+      "at": "2026-12-22T18:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Honest One-Line Translation of 'Fast-Paced Team'"
     }
   },
-  "updated_at": "2026-12-22T18:07:28+0800",
+  "updated_at": "2026-12-22T18:22:31+0800",
   "version": 1
 }
