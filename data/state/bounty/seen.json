@@ -30575,8 +30575,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Honest One-Line Translation of 'Fast-Paced Team'"
+    },
+    "make.fun:u-bryanphan-ai-stocks-or-bitcoin-one-line-one-year-out-c498642b": {
+      "ts": 1797935852,
+      "at": "2026-12-22T18:37:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "AI Stocks or Bitcoin: One Line, One Year Out"
+    },
+    "make.fun:boost-x-daily-20261221-2000": {
+      "ts": 1797935852,
+      "at": "2026-12-22T18:37:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-22T18:22:31+0800",
+  "updated_at": "2026-12-22T18:37:32+0800",
   "version": 1
 }
