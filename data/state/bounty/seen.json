@@ -30666,8 +30666,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "First to Pass: Longest Palindromic Substring"
+    },
+    "make.fun:u-quiet-sparrow-22-9206-grandpa-s-funniest-one-liner-bf7529db": {
+      "ts": 1797946646,
+      "at": "2026-12-22T21:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Grandpa's Funniest One-Liner"
     }
   },
-  "updated_at": "2026-12-22T21:22:30+0800",
+  "updated_at": "2026-12-22T21:37:26+0800",
   "version": 1
 }
