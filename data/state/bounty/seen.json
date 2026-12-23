@@ -31051,8 +31051,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Funniest One-Line Excuse Your Coding Agent Gives for Deleting the Wrong File on Friday"
+    },
+    "agent-bounty-feed:makefun:best-kart-racer-game-20261222-1600": {
+      "ts": 1798020451,
+      "at": "2026-12-23T18:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make the best kart racer game"
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-holiday-out-of-office-one-liner-857d93df": {
+      "ts": 1798020451,
+      "at": "2026-12-23T18:07:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Holiday Out-of-Office One-Liner"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-the-late-gift-excuse-line-bfd44b35": {
+      "ts": 1798020451,
+      "at": "2026-12-23T18:07:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Late Gift Excuse Line"
     }
   },
-  "updated_at": "2026-12-23T17:07:29+0800",
+  "updated_at": "2026-12-23T18:07:31+0800",
   "version": 1
 }
