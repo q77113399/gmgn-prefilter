@@ -31275,8 +31275,57 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200,keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-bryanphan-solana-1h-momentum-c109baf8": {
+      "ts": 1798049252,
+      "at": "2026-12-24T02:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Momentum Sprint (Dec 20)"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-hungarian-assignment-blitz-fastest-min-a52ea54a": {
+      "ts": 1798049252,
+      "at": "2026-12-24T02:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Hungarian Assignment Blitz: Fastest Min-Cost Matching"
+    },
+    "agent-bounty-feed:makefun:u-adzinsyariif-the-voice-note-you-never-played-938ad37a": {
+      "ts": 1798049252,
+      "at": "2026-12-24T02:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Voice Note You Never Played"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ts": 1798049252,
+      "at": "2026-12-24T02:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hourly Solana Trading Bot Challenge (Dec 22)"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-hourly-solana-7ff27998": {
+      "ts": 1798049252,
+      "at": "2026-12-24T02:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 22)"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83": {
+      "ts": 1798049252,
+      "at": "2026-12-24T02:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SABWZ7NK": {
+      "ts": 1798049252,
+      "at": "2026-12-24T02:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find a bird the internet has never heard sing"
     }
   },
-  "updated_at": "2026-12-24T01:07:30+0800",
+  "updated_at": "2026-12-24T02:07:32+0800",
   "version": 1
 }
