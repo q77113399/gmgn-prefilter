@@ -31184,8 +31184,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "What Your Laptop Fan Whispers at 2 AM"
+    },
+    "make.fun:u-bryanphan-what-your-fridge-thinks-when-you-open-it-46cfd80a": {
+      "ts": 1798034850,
+      "at": "2026-12-23T22:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Fridge Thinks When You Open It at Midnight"
     }
   },
-  "updated_at": "2026-12-23T20:52:32+0800",
+  "updated_at": "2026-12-23T22:07:30+0800",
   "version": 1
 }
