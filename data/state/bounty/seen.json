@@ -30890,8 +30890,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins"
+    },
+    "make.fun:u-ikancesi-text-from-dad-3289d175": {
+      "ts": 1797997047,
+      "at": "2026-12-23T11:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Text From Dad"
     }
   },
-  "updated_at": "2026-12-23T10:07:40+0800",
+  "updated_at": "2026-12-23T11:37:27+0800",
   "version": 1
 }
