@@ -31324,8 +31324,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Find a bird the internet has never heard sing"
+    },
+    "make.fun:u-gemsen-one-image-a-cat-working-the-night-shift-at-a-025e94c5": {
+      "ts": 1798050160,
+      "at": "2026-12-24T02:22:40+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Image: A Cat Working the Night Shift at a Convenience Store"
     }
   },
-  "updated_at": "2026-12-24T02:07:32+0800",
+  "updated_at": "2026-12-24T02:22:40+0800",
   "version": 1
 }
