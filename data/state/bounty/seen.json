@@ -31191,8 +31191,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "What Your Fridge Thinks When You Open It at Midnight"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271": {
+      "ts": 1798036649,
+      "at": "2026-12-23T22:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-maze-shortest-path-blitz-f32488cf": {
+      "ts": 1798036649,
+      "at": "2026-12-23T22:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maze Shortest Path Blitz"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-03002835": {
+      "ts": 1798036649,
+      "at": "2026-12-23T22:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 23 12Z)"
     }
   },
-  "updated_at": "2026-12-23T22:07:30+0800",
+  "updated_at": "2026-12-23T22:37:29+0800",
   "version": 1
 }
