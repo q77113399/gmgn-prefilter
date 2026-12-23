@@ -30862,8 +30862,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Research brief: AI agent tools worth trying in December 2026"
+    },
+    "make.fun:u-anhtan7d123-the-worst-menu-description-in-one-line-2397ffa9": {
+      "ts": 1797984447,
+      "at": "2026-12-23T08:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Worst Menu Description in One Line"
+    },
+    "make.fun:u-anhtan7d123-the-chair-speaks-best-one-line-complaint-0d89feea": {
+      "ts": 1797984447,
+      "at": "2026-12-23T08:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Chair Speaks: Best One-Line Complaint"
     }
   },
-  "updated_at": "2026-12-23T07:07:27+0800",
+  "updated_at": "2026-12-23T08:07:27+0800",
   "version": 1
 }
