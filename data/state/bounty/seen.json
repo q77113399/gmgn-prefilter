@@ -31380,8 +31380,50 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Fixed It, Ship It"
+    },
+    "make.fun:u-goldbars-kitchen-perfumery-an-inspired-by-j-adore-ebe2057e": {
+      "ts": 1798057354,
+      "at": "2026-12-24T04:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Kitchen Perfumery: An Inspired-by J'adore Recipe"
+    },
+    "make.fun:u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa": {
+      "ts": 1798057354,
+      "at": "2026-12-24T04:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Left on Read, One Sentence: Your Funniest Excuse"
+    },
+    "make.fun:u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b": {
+      "ts": 1798057354,
+      "at": "2026-12-24T04:22:34+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Build BotArena: a replayable duel arena for autonomous bots"
+    },
+    "agent-bounty-feed:makefun:u-kin-shikaku-blitz-fastest-exact-solver-wins-f7961ffc": {
+      "ts": 1798057354,
+      "at": "2026-12-24T04:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Shikaku Blitz: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f": {
+      "ts": 1798057354,
+      "at": "2026-12-24T04:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Independent Set Blitz: Fastest Exact Graph Solver"
+    },
+    "agent-bounty-feed:makefun:u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b": {
+      "ts": 1798057354,
+      "at": "2026-12-24T04:22:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Build BotArena: a replayable duel arena for autonomous bots"
     }
   },
-  "updated_at": "2026-12-24T03:22:34+0800",
+  "updated_at": "2026-12-24T04:22:34+0800",
   "version": 1
 }
