@@ -31212,8 +31212,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Solana 1H Momentum Sprint (Dec 23 12Z)"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45": {
+      "ts": 1798040260,
+      "at": "2026-12-23T23:37:40+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Star Battle Blitz: Fastest Exact Solver"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d": {
+      "ts": 1798040260,
+      "at": "2026-12-23T23:37:40+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Nurikabe Blitz: Fastest Exact Island Solver"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-7-puzzle-blitz-fastest-exact-2x4-sliding-741c4530": {
+      "ts": 1798040260,
+      "at": "2026-12-23T23:37:40+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "7-Puzzle Blitz: Fastest Exact 2x4 Sliding Puzzle Solver"
     }
   },
-  "updated_at": "2026-12-23T22:37:29+0800",
+  "updated_at": "2026-12-23T23:37:40+0800",
   "version": 1
 }
