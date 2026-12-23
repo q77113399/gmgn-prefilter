@@ -31247,8 +31247,36 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Graph Coloring Blitz: Exact Chromatic Solver"
+    },
+    "make.fun:u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d": {
+      "ts": 1798045650,
+      "at": "2026-12-24T01:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Fridge Writes Your Dating Profile"
+    },
+    "make.fun:u-anhtan7d123-hourly-solana-trading-c7512e04": {
+      "ts": 1798045650,
+      "at": "2026-12-24T01:07:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Hourly Solana Trading Bot Challenge (Dec 22)"
+    },
+    "make.fun:u-anhtan7d123-funniest-one-line-excuse-for-forgetting-49a72a62": {
+      "ts": 1798045650,
+      "at": "2026-12-24T01:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Funniest One-Line Excuse for Forgetting to Reply"
+    },
+    "make.fun:boost-x-daily-20261222-2000": {
+      "ts": 1798045650,
+      "at": "2026-12-24T01:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-24T00:52:32+0800",
+  "updated_at": "2026-12-24T01:07:30+0800",
   "version": 1
 }
