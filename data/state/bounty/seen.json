@@ -31240,8 +31240,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Make the best kart racer game"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a": {
+      "ts": 1798044752,
+      "at": "2026-12-24T00:52:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Graph Coloring Blitz: Exact Chromatic Solver"
     }
   },
-  "updated_at": "2026-12-24T00:37:28+0800",
+  "updated_at": "2026-12-24T00:52:32+0800",
   "version": 1
 }
