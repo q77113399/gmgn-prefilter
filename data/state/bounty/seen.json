@@ -31170,8 +31170,22 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Find the missing Wikipedia article"
+    },
+    "make.fun:u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46": {
+      "ts": 1798030352,
+      "at": "2026-12-23T20:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Mosquito That Found You at 3 A.M.: One Line"
+    },
+    "make.fun:u-bryanphan-what-your-laptop-fan-whispers-at-2-am-6b42f3ac": {
+      "ts": 1798030352,
+      "at": "2026-12-23T20:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Laptop Fan Whispers at 2 AM"
     }
   },
-  "updated_at": "2026-12-23T20:22:33+0800",
+  "updated_at": "2026-12-23T20:52:32+0800",
   "version": 1
 }
