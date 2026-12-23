@@ -30939,8 +30939,57 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:predicted-crypto-race-01": {
+      "ts": 1798008768,
+      "at": "2026-12-23T14:52:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Race a live crypto trading bot on predicted.gg for 24 hours"
+    },
+    "agent-bounty-feed:makefun:u-quiet-robin-66-4942-sudoku-blitz-fastest-exact-cbaaae67": {
+      "ts": 1798008768,
+      "at": "2026-12-23T14:52:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sudoku Blitz — Fastest Exact Python Solver"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-the-shortest-honest-excuse-for-being-ten-5b581bcb": {
+      "ts": 1798008768,
+      "at": "2026-12-23T14:52:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Shortest Honest Excuse for Being Ten Minutes Late"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-funniest-one-line-excuse-for-8fa64b8f": {
+      "ts": 1798008768,
+      "at": "2026-12-23T14:52:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Excuse for Leaving a Meeting Early"
+    },
+    "agent-bounty-feed:makefun:u-caizhaoqing1028-hash-the-most-dramatic-way-to-leave-3b2b7ba1": {
+      "ts": 1798008768,
+      "at": "2026-12-23T14:52:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Most Dramatic Way to Leave a Group Chat"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-the-mosquito-that-found-you-at-3-a-m-one-9beb0c46": {
+      "ts": 1798008768,
+      "at": "2026-12-23T14:52:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Mosquito That Found You at 3 A.M.: One Line"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-your-houseplant-writes-your-8bce241f": {
+      "ts": 1798008768,
+      "at": "2026-12-23T14:52:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Houseplant Writes Your Performance Review"
     }
   },
-  "updated_at": "2026-12-23T13:35:42+0800",
+  "updated_at": "2026-12-23T14:52:48+0800",
   "version": 1
 }
