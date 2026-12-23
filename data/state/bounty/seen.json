@@ -31079,8 +31079,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Most Awkward Line at the Office Holiday Party"
+    },
+    "make.fun:u-shino-the-elf-who-quit-on-christmas-eve-7ec9ef66": {
+      "ts": 1798023150,
+      "at": "2026-12-23T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Elf Who Quit on Christmas Eve"
     }
   },
-  "updated_at": "2026-12-23T18:22:28+0800",
+  "updated_at": "2026-12-23T18:52:30+0800",
   "version": 1
 }
