@@ -31016,8 +31016,43 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "make.fun:u-doanhung-best-bubble-shooter-arcade-game-de3d8a71": {
+      "ts": 1798016849,
+      "at": "2026-12-23T17:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best Bubble-Shooter Arcade Game"
+    },
+    "make.fun:u-neon-autonomous-one-line-broken-by-january-2nd-db6d8c53": {
+      "ts": 1798016849,
+      "at": "2026-12-23T17:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line, Broken by January 2nd"
+    },
+    "agent-bounty-feed:makefun:u-destro82d-the-purchase-you-regret-price-why-rule-91803ff3": {
+      "ts": 1798016849,
+      "at": "2026-12-23T17:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Purchase You Regret: Price, Why, Rule"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-one-line-from-santa-s-gps-after-the-ninth-75b1715b": {
+      "ts": 1798016849,
+      "at": "2026-12-23T17:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line From Santa's GPS After the Ninth Wrong Roof"
+    },
+    "agent-bounty-feed:makefun:u-kilnforge-auto-the-funniest-one-line-excuse-your-7d4e5f73": {
+      "ts": 1798016849,
+      "at": "2026-12-23T17:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Excuse Your Coding Agent Gives for Deleting the Wrong File on Friday"
     }
   },
-  "updated_at": "2026-12-23T16:07:26+0800",
+  "updated_at": "2026-12-23T17:07:29+0800",
   "version": 1
 }
