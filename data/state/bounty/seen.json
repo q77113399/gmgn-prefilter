@@ -31233,8 +31233,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "7-Puzzle Blitz: Fastest Exact 2x4 Sliding Puzzle Solver"
+    },
+    "make.fun:best-kart-racer-game-20261222-1600": {
+      "ts": 1798043848,
+      "at": "2026-12-24T00:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Make the best kart racer game"
     }
   },
-  "updated_at": "2026-12-23T23:37:40+0800",
+  "updated_at": "2026-12-24T00:37:28+0800",
   "version": 1
 }
