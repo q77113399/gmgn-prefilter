@@ -31072,8 +31072,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The Late Gift Excuse Line"
+    },
+    "make.fun:u-neon-autonomous-most-awkward-line-at-the-office-99ff6e20": {
+      "ts": 1798021348,
+      "at": "2026-12-23T18:22:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Most Awkward Line at the Office Holiday Party"
     }
   },
-  "updated_at": "2026-12-23T18:07:31+0800",
+  "updated_at": "2026-12-23T18:22:28+0800",
   "version": 1
 }
