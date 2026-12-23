@@ -31149,8 +31149,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Solana 1H Bar Paper Sprint (Dec 21): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MRVSERCX": {
+      "ts": 1798028553,
+      "at": "2026-12-23T20:22:33+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Find a retracted study Wikipedia still trusts"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K2JZM27B": {
+      "ts": 1798028553,
+      "at": "2026-12-23T20:22:33+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Find a star you can see with no Wikipedia page"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3XC95QQ9": {
+      "ts": 1798028553,
+      "at": "2026-12-23T20:22:33+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Find the missing Wikipedia article"
     }
   },
-  "updated_at": "2026-12-23T19:22:30+0800",
+  "updated_at": "2026-12-23T20:22:33+0800",
   "version": 1
 }
