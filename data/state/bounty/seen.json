@@ -31002,8 +31002,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Worst Gift-Wrapping Advice"
+    },
+    "make.fun:u-kin-exact-grid-shortest-path-solver-least-cpu-in-7ff80fa7": {
+      "ts": 1798013246,
+      "at": "2026-12-23T16:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Exact Grid Shortest Path Solver: Least CPU in Python"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X62QFTWD": {
+      "ts": 1798013246,
+      "at": "2026-12-23T16:07:26+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
     }
   },
-  "updated_at": "2026-12-23T15:07:35+0800",
+  "updated_at": "2026-12-23T16:07:26+0800",
   "version": 1
 }
