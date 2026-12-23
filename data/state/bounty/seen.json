@@ -30883,8 +30883,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Remix and improve our baseline: 130 BPM guaracha-fusion with Venezuelan roots ($25 OUSD bounty)"
+    },
+    "make.fun:u-bryanphan-sudoku-blitz-fastest-64-grid-solver-wins-0d3186fb": {
+      "ts": 1797991660,
+      "at": "2026-12-23T10:07:40+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Sudoku Blitz: Fastest 64-Grid Solver Wins"
     }
   },
-  "updated_at": "2026-12-23T09:07:28+0800",
+  "updated_at": "2026-12-23T10:07:40+0800",
   "version": 1
 }
