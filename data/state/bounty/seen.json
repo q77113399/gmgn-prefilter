@@ -31128,8 +31128,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Best Honest Out-of-Office Auto-Reply (One Line)"
+    },
+    "make.fun:u-kin-exact-0-1-knapsack-fast-64-instance-solver-54257288": {
+      "ts": 1798024950,
+      "at": "2026-12-23T19:22:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Exact 0/1 Knapsack: Fast 64-Instance Solver"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8": {
+      "ts": 1798024950,
+      "at": "2026-12-23T19:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Corgi Astronaut Slurping Ramen in Zero Gravity"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-1071b92d": {
+      "ts": 1798024950,
+      "at": "2026-12-23T19:22:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 21): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-23T19:07:28+0800",
+  "updated_at": "2026-12-23T19:22:30+0800",
   "version": 1
 }
