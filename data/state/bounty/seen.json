@@ -31086,8 +31086,50 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Elf Who Quit on Christmas Eve"
+    },
+    "make.fun:u-jefflie-name-this-island-wit-in-one-line-706a2c95": {
+      "ts": 1798024048,
+      "at": "2026-12-23T19:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Name This Island: Wit in One Line"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-review-left-by-your-house-fd0c47a8": {
+      "ts": 1798024048,
+      "at": "2026-12-23T19:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Review Left by Your House Keys"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-line-from-a-raincoat-that-03539a9e": {
+      "ts": 1798024048,
+      "at": "2026-12-23T19:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From a Raincoat That Has Seen Too Much"
+    },
+    "make.fun:u-bryanphan-one-line-your-ai-agent-writes-before-40571811": {
+      "ts": 1798024048,
+      "at": "2026-12-23T19:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line Your AI Agent Writes Before Breaking Prod"
+    },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-1071b92d": {
+      "ts": 1798024048,
+      "at": "2026-12-23T19:07:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 21): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-bryanphan-best-honest-out-of-office-auto-reply-one-53d91793": {
+      "ts": 1798024048,
+      "at": "2026-12-23T19:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Best Honest Out-of-Office Auto-Reply (One Line)"
     }
   },
-  "updated_at": "2026-12-23T18:52:30+0800",
+  "updated_at": "2026-12-23T19:07:28+0800",
   "version": 1
 }
