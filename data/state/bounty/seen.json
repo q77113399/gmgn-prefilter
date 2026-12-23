@@ -30904,8 +30904,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Exact Exact Cover Benchmark (Python)"
+    },
+    "make.fun:u-bryanphan-most-honest-boarding-gate-delay-b34c6621": {
+      "ts": 1798001550,
+      "at": "2026-12-23T12:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Most Honest Boarding Gate Delay Announcement"
     }
   },
-  "updated_at": "2026-12-23T12:22:32+0800",
+  "updated_at": "2026-12-23T12:52:30+0800",
   "version": 1
 }
