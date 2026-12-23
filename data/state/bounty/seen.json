@@ -30911,8 +30911,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Most Honest Boarding Gate Delay Announcement"
+    },
+    "make.fun:u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c": {
+      "ts": 1798002466,
+      "at": "2026-12-23T13:07:46+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Printer Gave for Jamming Again"
     }
   },
-  "updated_at": "2026-12-23T12:52:30+0800",
+  "updated_at": "2026-12-23T13:07:46+0800",
   "version": 1
 }
