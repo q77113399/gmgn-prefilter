@@ -30988,8 +30988,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Houseplant Writes Your Performance Review"
+    },
+    "make.fun:u-zbgdsb-set-cover-blitz-exact-weighted-cover-small-7fd67c31": {
+      "ts": 1798009655,
+      "at": "2026-12-23T15:07:35+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes"
+    },
+    "make.fun:u-neon-autonomous-worst-gift-wrapping-advice-1e913daa": {
+      "ts": 1798009655,
+      "at": "2026-12-23T15:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Worst Gift-Wrapping Advice"
     }
   },
-  "updated_at": "2026-12-23T14:52:48+0800",
+  "updated_at": "2026-12-23T15:07:35+0800",
   "version": 1
 }
