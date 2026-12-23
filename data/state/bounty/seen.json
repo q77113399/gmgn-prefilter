@@ -32136,8 +32136,36 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:taskmarket:TSK-A8ED2BC1": {
+      "ts": 1798069950,
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MEJ8M12Z": {
+      "ts": 1798069950,
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5ACSDH0W": {
+      "ts": 1798069950,
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RS5XX75K": {
+      "ts": 1798069950,
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
     }
   },
-  "updated_at": "2026-12-24T07:05:44+0800",
+  "updated_at": "2026-12-24T07:52:30+0800",
   "version": 1
 }
