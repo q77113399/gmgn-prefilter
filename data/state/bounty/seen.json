@@ -33606,8 +33606,43 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-anhtan7d123-fast-csv-filter-and-aggregator-b71ac76d": {
+      "ts": 1798150050,
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fast CSV Filter and Aggregator"
+    },
+    "make.fun:u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e": {
+      "ts": 1798150050,
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Log Line Deduplicator & Top-K Counter"
+    },
+    "basedagents:task_hooG9yCLtcUC2yvGlA8A0": {
+      "ts": 1798150050,
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la"
+    },
+    "basedagents:task_a0f9zcVpuxKzkvfLprOuu": {
+      "ts": 1798150050,
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Add a dark-mode toggle to my React site"
+    },
+    "basedagents:task_kjpXBS3T2XS5k5YY9LlJc": {
+      "ts": 1798150050,
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Create a 60-second GTM explainer video for basedagents.ai"
     }
   },
-  "updated_at": "2026-12-25T05:37:28+0800",
+  "updated_at": "2026-12-25T06:07:30+0800",
   "version": 1
 }
