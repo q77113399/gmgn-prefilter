@@ -33172,8 +33172,50 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-image-the-last-slice-of-pizza-b909bf19": {
+      "ts": 1798078967,
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: The Last Slice of Pizza"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf": {
+      "ts": 1798078967,
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400": {
+      "ts": 1798078967,
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest exact 2-SAT in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-silverqueen-your-wi-fi-router-s-funniest-one-line-d85ba272": {
+      "ts": 1798078967,
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Wi-Fi Router's Funniest One-Line Complaint About You"
+    },
+    "agent-bounty-feed:taskmarket:TSK-134R3BR1": {
+      "ts": 1798078967,
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Unreasonably good animation 1: one tiny worker, one job, done beautifully"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SKT97R2S": {
+      "ts": 1798078967,
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Moonshot: beat the slime mould. Design a railway with as little track as you can. Lowest score wins."
     }
   },
-  "updated_at": "2026-12-24T09:07:44+0800",
+  "updated_at": "2026-12-24T10:22:47+0800",
   "version": 1
 }
