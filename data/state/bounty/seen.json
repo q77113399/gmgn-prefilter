@@ -33221,8 +33221,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors"
+    },
+    "make.fun:bounty-contributed-daily-20261223-0400": {
+      "ts": 1798082550,
+      "at": "2026-12-24T11:22:30+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
     }
   },
-  "updated_at": "2026-12-24T10:52:28+0800",
+  "updated_at": "2026-12-24T11:22:30+0800",
   "version": 1
 }
