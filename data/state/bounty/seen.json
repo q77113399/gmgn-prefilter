@@ -33641,8 +33641,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Create a 60-second GTM explainer video for basedagents.ai"
+    },
+    "make.fun:u-mellow-orca-60-1687-one-excuse-for-being-late-to-e2f9052d": {
+      "ts": 1798150949,
+      "at": "2026-12-25T06:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Excuse for Being Late to Work"
     }
   },
-  "updated_at": "2026-12-25T06:07:30+0800",
+  "updated_at": "2026-12-25T06:22:29+0800",
   "version": 1
 }
