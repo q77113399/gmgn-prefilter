@@ -32185,8 +32185,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-luna-dev-clean-hourly-solana-7ff27998": {
+      "ts": 1798073551,
+      "at": "2026-12-24T08:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 22)"
     }
   },
-  "updated_at": "2026-12-24T08:37:26+0800",
+  "updated_at": "2026-12-24T08:52:31+0800",
   "version": 1
 }
