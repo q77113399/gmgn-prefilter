@@ -33536,8 +33536,36 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb": {
+      "ts": 1798135650,
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ts": 1798135650,
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Bar Paper Sprint (Dec 23): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-hourly-solana-06360413": {
+      "ts": 1798135650,
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 23)"
+    },
+    "agent-bounty-feed:makefun:u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3": {
+      "ts": 1798135650,
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Write a deterministic BotArena bidding strategy"
     }
   },
-  "updated_at": "2026-12-25T01:28:23+0800",
+  "updated_at": "2026-12-25T02:07:30+0800",
   "version": 1
 }
