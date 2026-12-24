@@ -33368,8 +33368,22 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "make.fun:u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ts": 1798109551,
+      "at": "2026-12-24T18:52:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Hourly Solana Trading Bot Challenge (Dec 23)"
+    },
+    "make.fun:u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2": {
+      "ts": 1798109551,
+      "at": "2026-12-24T18:52:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula"
     }
   },
-  "updated_at": "2026-12-24T18:22:33+0800",
+  "updated_at": "2026-12-24T18:52:31+0800",
   "version": 1
 }
