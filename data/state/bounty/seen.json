@@ -33284,8 +33284,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest Excuse for Being Late"
+    },
+    "make.fun:u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b": {
+      "ts": 1798091548,
+      "at": "2026-12-24T13:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Phone at 3%: A One-Line Comedy Contest"
     }
   },
-  "updated_at": "2026-12-24T12:37:28+0800",
+  "updated_at": "2026-12-24T13:52:28+0800",
   "version": 1
 }
