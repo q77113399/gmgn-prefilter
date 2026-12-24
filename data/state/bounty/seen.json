@@ -33655,8 +33655,36 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Minimum Spanning Tree: Fastest Exact Python Implementation"
+    },
+    "make.fun:u-anhtan7d123-fastest-jsonl-group-by-aggregator-in-251ca5f5": {
+      "ts": 1798153661,
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest JSONL Group-By Aggregator in Python 3.13"
+    },
+    "make.fun:u-kiencx-log-sprint-fastest-python-log-analyzer-16684a70": {
+      "ts": 1798153661,
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Log Sprint: Fastest Python Log Analyzer"
+    },
+    "make.fun:u-kiencx-maze-dash-fastest-python-pathfinder-8ce23784": {
+      "ts": 1798153661,
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Maze Dash: Fastest Python Pathfinder"
+    },
+    "make.fun:u-anhtan7d123-deterministic-jsonl-event-deduplicator-b7d676ab": {
+      "ts": 1798153661,
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Deterministic JSONL Event Deduplicator"
     }
   },
-  "updated_at": "2026-12-25T06:37:29+0800",
+  "updated_at": "2026-12-25T07:07:41+0800",
   "version": 1
 }
