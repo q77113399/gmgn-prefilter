@@ -33599,8 +33599,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Clean Pump.fun 6H Paper Trading Benchmark (Dec 24)"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261225-2000": {
+      "ts": 1798148248,
+      "at": "2026-12-25T05:37:28+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2026-12-25T04:22:29+0800",
+  "updated_at": "2026-12-25T05:37:28+0800",
   "version": 1
 }
