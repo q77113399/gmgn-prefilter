@@ -32164,8 +32164,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
+    },
+    "make.fun:u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e": {
+      "ts": 1798072646,
+      "at": "2026-12-24T08:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Egg, One Seriously Upgraded Breakfast"
+    },
+    "make.fun:u-crisp-walrus-32-your-houseplant-writes-your-8bce241f": {
+      "ts": 1798072646,
+      "at": "2026-12-24T08:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Houseplant Writes Your Performance Review"
+    },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "ts": 1798072646,
+      "at": "2026-12-24T08:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-24T07:52:30+0800",
+  "updated_at": "2026-12-24T08:37:26+0800",
   "version": 1
 }
