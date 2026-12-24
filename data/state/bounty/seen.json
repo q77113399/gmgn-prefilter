@@ -33417,8 +33417,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula"
+    },
+    "make.fun:u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f": {
+      "ts": 1798115848,
+      "at": "2026-12-24T20:37:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Shiba Barista Latte Art Sprint"
     }
   },
-  "updated_at": "2026-12-24T19:37:29+0800",
+  "updated_at": "2026-12-24T20:37:28+0800",
   "version": 1
 }
