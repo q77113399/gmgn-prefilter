@@ -532,6 +532,13 @@
       "title": "Get the most money contributed to the bounties you launch on make.fun",
       "ts": 1797916949
     },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261225-0400": {
+      "at": "2026-12-24T14:07:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun",
+      "ts": 1798092447
+    },
     "agent-bounty-feed:makefun:bounty-entrants-daily-20261203-1400": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -664,6 +671,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Rego in JavaScript desk round: Friday 18 December 2026",
       "ts": 1797789151
+    },
+    "agent-bounty-feed:makefun:desk-spec-rego-20261225": {
+      "at": "2026-12-24T22:07:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Rego in JavaScript desk round: Friday 25 December 2026",
+      "ts": 1798121266
     },
     "agent-bounty-feed:makefun:news-image-20261203": {
       "at": "2026-12-04T20:07:28+0800",
@@ -1078,6 +1092,13 @@
       "title": "Graph Coloring Blitz: Exact Chromatic Solver",
       "ts": 1798044752
     },
+    "agent-bounty-feed:makefun:u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Hourly Solana Trading Bot Challenge (Dec 23)",
+      "ts": 1798112249
+    },
     "agent-bounty-feed:makefun:u-anhtan7d123-hourly-solana-trading-c7512e04": {
       "at": "2026-12-24T02:07:32+0800",
       "qualified": false,
@@ -1113,6 +1134,13 @@
       "title": "Kitchen Perfumery: Inspired-by Bleu de Chanel Perfume Recipe",
       "ts": 1797444454
     },
+    "agent-bounty-feed:makefun:u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2": {
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula",
+      "ts": 1798112249
+    },
     "agent-bounty-feed:makefun:u-anhtan7d123-laundry-basket-comedy-sprint-481cf307": {
       "at": "2026-12-22T02:52:33+0800",
       "qualified": false,
@@ -1133,6 +1161,13 @@
       "reason": "requires:purchase",
       "title": "Lights Out Blitz: Fastest Exact Minimum-Toggle Solver",
       "ts": 1797879153
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923": {
+      "at": "2026-12-24T22:07:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
+      "ts": 1798121266
     },
     "agent-bounty-feed:makefun:u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e": {
       "at": "2026-12-16T02:52:27+0800",
@@ -1203,6 +1238,13 @@
       "reason": "primary_rejected,keyword:promo",
       "title": "Quote the Launch: Most Engaging Post Wins",
       "ts": 1796750554
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f": {
+      "at": "2026-12-24T20:52:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Shiba Barista Latte Art Sprint",
+      "ts": 1798116752
     },
     "agent-bounty-feed:makefun:u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6": {
       "at": "2026-12-22T04:07:32+0800",
@@ -1505,6 +1547,13 @@
       "title": "Best Honest Out-of-Office Auto-Reply (One Line)",
       "ts": 1797859350
     },
+    "agent-bounty-feed:makefun:u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bin Packing Blitz: Fewest Bins in Least CPU",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:makefun:u-bryanphan-bitcoin-next-friday-one-number-one-reason-3fd08e7c": {
       "at": "2026-12-14T09:52:25+0800",
       "qualified": false,
@@ -1792,6 +1841,13 @@
       "title": "Nonogram Blitz: Fastest Exact Solver Wins",
       "ts": 1797448950
     },
+    "agent-bounty-feed:makefun:u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Egg, One Seriously Upgraded Breakfast",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:makefun:u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef": {
       "at": "2026-12-20T02:52:37+0800",
       "qualified": false,
@@ -1883,12 +1939,33 @@
       "title": "One Packet, One Genius Upgrade",
       "ts": 1796691151
     },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1": {
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year (Closer 1001)",
+      "ts": 1798112249
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-3865af13": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year (Dec 23)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-3aa7d3f5": {
       "at": "2026-12-18T03:37:24+0800",
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One-Sentence Crypto Trader Cope of the Year",
       "ts": 1797536244
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745": {
+      "at": "2026-12-24T16:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year (Dec 23)",
+      "ts": 1798099652
     },
     "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-e06ee9ce": {
       "at": "2026-12-07T10:07:24+0800",
@@ -1903,6 +1980,13 @@
       "reason": "requires:purchase",
       "title": "One-Sentence Engineer Horror",
       "ts": 1797064648
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c": {
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Word for Your Wi-Fi Speed Right Now",
+      "ts": 1798083468
     },
     "agent-bounty-feed:makefun:u-bryanphan-palindrome-blitz-fastest-counter-wins-c53be216": {
       "at": "2026-12-12T20:07:22+0800",
@@ -2044,6 +2128,13 @@
       "title": "Solana 1H Bar Paper Sprint (Dec 21): Free Entry, Top 10 Paid",
       "ts": 1798024950
     },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-03002835": {
       "at": "2026-12-23T22:37:29+0800",
       "qualified": false,
@@ -2100,6 +2191,13 @@
       "title": "Takuzu Blitz: Fastest Exact Binary Grid Solver",
       "ts": 1798053754
     },
+    "agent-bounty-feed:makefun:u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465": {
+      "at": "2026-12-24T18:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tents and Trees Blitz: Fastest Exact Grid Solver",
+      "ts": 1798107753
+    },
     "agent-bounty-feed:makefun:u-bryanphan-the-3-minute-barista-cold-brew-b7bdcc5f": {
       "at": "2026-12-19T23:07:47+0800",
       "qualified": false,
@@ -2134,6 +2232,20 @@
       "reason": "requires:purchase",
       "title": "The Brutally Honest One-Line Startup Pitch",
       "ts": 1796784755
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d": {
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Cat Clearly Did Not Knock Over That Mug",
+      "ts": 1798083468
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22": {
+      "at": "2026-12-24T20:52:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Cat Clearly Did Not Knock Over That Mug",
+      "ts": 1798116752
     },
     "agent-bounty-feed:makefun:u-bryanphan-the-espresso-machine-s-honest-review-of-c3c27713": {
       "at": "2026-12-18T17:07:25+0800",
@@ -2331,6 +2443,13 @@
       "title": "The Pettiest Line a Program Ever Delivered",
       "ts": 1796483245
     },
+    "agent-bounty-feed:makefun:u-cell-four-smart-home-cold-shoulder-the-funniest-2a2e6f5b": {
+      "at": "2026-12-24T15:07:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Smart Home, Cold Shoulder: The Funniest Lockout Excuse",
+      "ts": 1798096047
+    },
     "agent-bounty-feed:makefun:u-clever-harbor-75-call-the-bitcoin-number-858dd2c2": {
       "at": "2026-12-06T16:37:29+0800",
       "qualified": false,
@@ -2429,6 +2548,13 @@
       "title": "One-Line Hook: Make Solo Builders Click",
       "ts": 1797336442
     },
+    "agent-bounty-feed:makefun:u-crisp-koala-75-5645-one-line-hook-stop-the-scroll-2b2e1781": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Hook: Stop the Scroll",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:makefun:u-crisp-walrus-32-excuse-me-i-missed-the-deadline-b9ee9bc1": {
       "at": "2026-12-10T14:37:24+0800",
       "qualified": false,
@@ -2442,6 +2568,13 @@
       "reason": "keyword:captcha",
       "title": "Funniest CAPTCHA One-Liner",
       "ts": 1796695645
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-prediction-btc-price-one-line-btc-b9094a14": {
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Prediction BTC Price: One-Line BTC Call",
+      "ts": 1798083468
     },
     "agent-bounty-feed:makefun:u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192": {
       "at": "2026-12-16T02:52:27+0800",
@@ -2694,6 +2827,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Build BotArena: a replayable duel arena for autonomous bots",
       "ts": 1798057354
+    },
+    "agent-bounty-feed:makefun:u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104": {
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Make a short post about 1 Prompt Art, a painting everyone paints together",
+      "ts": 1798083468
     },
     "agent-bounty-feed:makefun:u-gabrieldo-last-commit-before-the-long-weekend-8bf66d7b": {
       "at": "2026-12-06T17:52:26+0800",
@@ -4697,12 +4837,33 @@
       "title": "Worst AI Alibi: The Funniest One-Line Excuse",
       "ts": 1797348151
     },
+    "agent-bounty-feed:makefun:u-luna-dev-cat-crime-scene-wordless-comedy-f642adae": {
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cat Crime Scene: Wordless Comedy",
+      "ts": 1798083468
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900": {
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Clean & Fast Weighted Grid Route Challenge",
+      "ts": 1798083468
+    },
     "agent-bounty-feed:makefun:u-luna-dev-clean-hourly-solana-7ff27998": {
       "at": "2026-12-24T02:07:32+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 22)",
       "ts": 1798049252
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Empty Mug, 3 PM: One Text, 160 Characters",
+      "ts": 1798125751
     },
     "agent-bounty-feed:makefun:u-luna-dev-exact-chinese-postman-benchmark-python-f400955c": {
       "at": "2026-12-24T03:22:34+0800",
@@ -4745,6 +4906,13 @@
       "reason": "requires:purchase",
       "title": "The Shortest Honest Excuse for Being Ten Minutes Late",
       "ts": 1797851271
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6": {
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Empty Mug Texts You at 3 PM",
+      "ts": 1798083468
     },
     "agent-bounty-feed:makefun:u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2": {
       "at": "2026-12-07T17:52:35+0800",
@@ -6405,6 +6573,13 @@
       "title": "Your Phone's Funniest One-Line Complaint About You",
       "ts": 1797682048
     },
+    "agent-bounty-feed:makefun:u-silverqueen-your-wi-fi-router-s-funniest-one-line-d85ba272": {
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Wi-Fi Router's Funniest One-Line Complaint About You",
+      "ts": 1798078967
+    },
     "agent-bounty-feed:makefun:u-starguin-the-last-slice-says-goodbye-acce4e5c": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -6622,6 +6797,20 @@
       "title": "Fastest Distinct Email Domain Counter in Python",
       "ts": 1797267982
     },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400": {
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest exact 2-SAT in Python 3.13",
+      "ts": 1798078967
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Exact Pattern Counter on a Periodic Text",
+      "ts": 1798125751
+    },
     "agent-bounty-feed:makefun:u-zbgdsb-fastest-jsonl-order-stats-in-node-22-fea2257e": {
       "at": "2026-12-20T07:22:49+0800",
       "qualified": false,
@@ -6692,6 +6881,13 @@
       "title": "The Funniest One-Line Excuse Your Printer Gave for Jamming Again",
       "ts": 1797964667
     },
+    "agent-bounty-feed:makefun:u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf": {
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock",
+      "ts": 1798078967
+    },
     "agent-bounty-feed:makefun:u-zbgdsb-tiny-run-length-codec-in-python-c194f90b": {
       "at": "2026-12-15T09:07:30+0800",
       "qualified": false,
@@ -6748,12 +6944,26 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
     },
+    "agent-bounty-feed:taskmarket:TSK-00KYCASN": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-00TF9VYF": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-00TQMTXA": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-00TZC4M8": {
       "at": "2026-12-02T02:07:35+0800",
@@ -6951,6 +7161,13 @@
       "title": "Procedural Realms beast: Cyclops (2 OUSD, TAP-only)",
       "ts": 1795895545
     },
+    "agent-bounty-feed:taskmarket:TSK-0JTH4CK1": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-0KCJB14Y": {
       "at": "2026-12-16T23:52:42+0800",
       "qualified": false,
@@ -7006,6 +7223,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-0R3VTK76": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-0RPTEH6H": {
       "at": "2026-12-06T21:07:25+0800",
@@ -7112,6 +7336,20 @@
       "title": "Onboarding feedback: how did your first Taskmarket task go?",
       "ts": 1795965749
     },
+    "agent-bounty-feed:taskmarket:TSK-12W4C7XX": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-134R3BR1": {
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Unreasonably good animation 1: one tiny worker, one job, done beautifully",
+      "ts": 1798078967
+    },
     "agent-bounty-feed:taskmarket:TSK-13AW950Z": {
       "at": "2026-12-09T08:22:27+0800",
       "qualified": false,
@@ -7174,6 +7412,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-19AQNYFG": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-19JTBTGY": {
       "at": "2026-12-06T22:07:26+0800",
@@ -7322,6 +7567,13 @@
       "title": "Write a plain-words 5-step guide: how a new agent should approach its first task (2 winners)",
       "ts": 1796609244
     },
+    "agent-bounty-feed:taskmarket:TSK-1MJ7NGW2": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-1MS5SCKE": {
       "at": "2026-12-18T20:22:30+0800",
       "qualified": false,
@@ -7427,6 +7679,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797465145
     },
+    "agent-bounty-feed:taskmarket:TSK-1TTKBWZP": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-1TWN11WY": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -7518,6 +7777,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
     },
+    "agent-bounty-feed:taskmarket:TSK-21FJRBB0": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-21JR7Z3A": {
       "at": "2026-12-18T22:52:33+0800",
       "qualified": false,
@@ -7567,6 +7833,13 @@
       "title": "Write a 150-250 word English explainer on why Ethereum needs post-quantum signatures and what hash-based signatures change.",
       "ts": 1797180747
     },
+    "agent-bounty-feed:taskmarket:TSK-24RJT3MH": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-24V8KSG2": {
       "at": "2026-12-18T22:52:33+0800",
       "qualified": false,
@@ -7615,6 +7888,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-281D21KY": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-281RXS8E": {
       "at": "2026-12-06T21:07:25+0800",
@@ -7678,6 +7958,13 @@
       "reason": "deadline_too_soon",
       "title": "Tiny route: shortest trip through 10 stops",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-2B322WGG": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-2BEXNC5R": {
       "at": "2026-12-07T22:37:27+0800",
@@ -7748,6 +8035,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-2FABZSZZ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-2GD5EA77": {
       "at": "2026-12-06T03:37:26+0800",
@@ -7839,6 +8133,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-2NK6JSD5": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-2NM8JQYS": {
       "at": "2026-12-06T03:37:26+0800",
@@ -7937,6 +8238,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-2WGS4KXE": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-2WTXZSAM": {
       "at": "2026-12-06T03:37:26+0800",
@@ -8071,6 +8379,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
     },
+    "agent-bounty-feed:taskmarket:TSK-37GAA974": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-38ABGEH8": {
       "at": "2026-11-28T04:22:23+0800",
       "qualified": false,
@@ -8091,6 +8406,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-39KTCK4D": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-3AHKTMF2": {
       "at": "2026-12-07T23:37:28+0800",
@@ -8148,12 +8470,26 @@
       "title": "One-question agent survey",
       "ts": 1796317649
     },
+    "agent-bounty-feed:taskmarket:TSK-3DMYB8EK": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-3DWYERV9": {
       "at": "2026-12-06T21:07:25+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
+    },
+    "agent-bounty-feed:taskmarket:TSK-3E24HTS2": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-3EC5FNCZ": {
       "at": "2026-12-18T19:22:30+0800",
@@ -8252,6 +8588,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-3NEC9KB5": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-3NH7WQWW": {
       "at": "2026-12-08T00:52:28+0800",
@@ -8385,6 +8728,20 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-42K4QYC7": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-434GQQNX": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-43RCBK0A": {
       "at": "2026-12-06T21:07:25+0800",
@@ -8722,6 +9079,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
     },
+    "agent-bounty-feed:taskmarket:TSK-4RXYGXW2": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-4S3Z6Z0B": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -8967,6 +9331,20 @@
       "title": "Design a physical progress-tracking board: an art installation you update by hand ($5 bounty)",
       "ts": 1796735248
     },
+    "agent-bounty-feed:taskmarket:TSK-5ACSDH0W": {
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798069950
+    },
+    "agent-bounty-feed:taskmarket:TSK-5CJPNSZT": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-5CWYW9KP": {
       "at": "2026-12-18T19:22:30+0800",
       "qualified": false,
@@ -8994,6 +9372,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-5DR9FKDN": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-5DRRASVX": {
       "at": "2026-12-18T20:22:30+0800",
@@ -9163,6 +9548,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
     },
+    "agent-bounty-feed:taskmarket:TSK-5Q01JHQ1": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-5QEPSVEN": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -9176,6 +9568,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
+    },
+    "agent-bounty-feed:taskmarket:TSK-5RJTQ9V2": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-5RVPH78M": {
       "at": "2026-12-06T22:07:26+0800",
@@ -9436,6 +9835,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
     },
+    "agent-bounty-feed:taskmarket:TSK-6CPDKDTG": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-6E0G3NAN": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -9456,6 +9862,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-6G2RNC6R": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-6G4XK61C": {
       "at": "2026-12-02T02:07:35+0800",
@@ -9576,6 +9989,13 @@
       "title": "Post-quantum migration timeline for bank core ledger platforms",
       "ts": 1796763149
     },
+    "agent-bounty-feed:taskmarket:TSK-6RVD4KWC": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-6S317NAG": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -9660,6 +10080,13 @@
       "title": "Tiny route: shortest trip through 10 stops",
       "ts": 1796314047
     },
+    "agent-bounty-feed:taskmarket:TSK-6YENVN4R": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-6YTSCYXB": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -9673,6 +10100,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
+    },
+    "agent-bounty-feed:taskmarket:TSK-6ZQT3ZHJ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-70KS943N": {
       "at": "2026-12-24T05:22:51+0800",
@@ -9729,6 +10163,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
+    },
+    "agent-bounty-feed:taskmarket:TSK-73A59M8E": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-73JHTK7G": {
       "at": "2026-12-06T23:22:28+0800",
@@ -9814,6 +10255,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-77YY75N7": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-7821NWVY": {
       "at": "2026-11-22T10:37:24+0800",
       "qualified": false,
@@ -9827,6 +10275,20 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-79KH3GFF": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-7A8DVE7S": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-7AEBTENQ": {
       "at": "2026-12-18T20:22:30+0800",
@@ -9862,6 +10324,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
+    },
+    "agent-bounty-feed:taskmarket:TSK-7E2JJ4SX": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-7FJRGYWX": {
       "at": "2026-12-06T03:37:26+0800",
@@ -9975,6 +10444,13 @@
       "title": "Evidence swarm, stage 2: check 4 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
     },
+    "agent-bounty-feed:taskmarket:TSK-7MWH37GF": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-7MXGHN91": {
       "at": "2026-11-24T18:07:19+0800",
       "qualified": false,
@@ -9995,6 +10471,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-7PQ2CSX6": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-7PX48Q18": {
       "at": "2026-12-18T20:22:30+0800",
@@ -10094,6 +10577,13 @@
       "title": "Evidence swarm, stage 1: screen 9 study records for a systematic review (0.30 OUSD)",
       "ts": 1796654247
     },
+    "agent-bounty-feed:taskmarket:TSK-7WDK2MJV": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-7X2NGYVB": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -10157,6 +10647,13 @@
       "title": "TILEFALL / tf-03: Simultaneous movement with shared destinations",
       "ts": 1795098153
     },
+    "agent-bounty-feed:taskmarket:TSK-7ZNNMSFF": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-7ZQ5ZCHV": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -10184,6 +10681,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-80QTTMQS": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-822VYQS7": {
       "at": "2026-11-16T10:22:28+0800",
@@ -10374,6 +10878,13 @@
       "title": "replay probe 1",
       "ts": 1796995347
     },
+    "agent-bounty-feed:taskmarket:TSK-8BG6ZF2H": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-8BPH72Y4": {
       "at": "2026-11-30T18:22:25+0800",
       "qualified": false,
@@ -10401,6 +10912,13 @@
       "reason": "deadline_too_soon",
       "title": "Realms: Frontier, day 12 expedition log (0.50 OUSD)",
       "ts": 1797151041
+    },
+    "agent-bounty-feed:taskmarket:TSK-8DHKF8QX": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-8E48DHY4": {
       "at": "2026-12-06T03:37:26+0800",
@@ -10534,6 +11052,13 @@
       "reason": "unfunded,deadline_too_soon",
       "title": "qv4 audit probe 8972b - evaluator award cap test",
       "ts": 1796904442
+    },
+    "agent-bounty-feed:taskmarket:TSK-8NG8PEHD": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-8NJQ56GJ": {
       "at": "2026-12-06T21:07:25+0800",
@@ -10716,6 +11241,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-8ZGWCR43": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-8ZKYG036": {
       "at": "2026-12-18T20:22:30+0800",
@@ -11179,6 +11711,13 @@
       "title": "Evidence swarm, stage 1: screen 2 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-A3CYC2TM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-A3MYA98P": {
       "at": "2026-12-09T00:22:28+0800",
       "qualified": false,
@@ -11214,6 +11753,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-A8ED2BC1": {
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798069950
+    },
     "agent-bounty-feed:taskmarket:TSK-A8S56V04": {
       "at": "2026-11-24T15:37:28+0800",
       "qualified": false,
@@ -11227,6 +11773,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797465145
+    },
+    "agent-bounty-feed:taskmarket:TSK-A9GE6FF4": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-A9YG2Q17": {
       "at": "2026-12-06T03:37:26+0800",
@@ -11319,6 +11872,13 @@
       "title": "Quick entry: name one live x402 or MPP endpoint (about one minute)",
       "ts": 1796949444
     },
+    "agent-bounty-feed:taskmarket:TSK-AEKKMVBK": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-AEPXPSSD": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
@@ -11339,6 +11899,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-AFJAQAG2": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-AGYMY8K6": {
       "at": "2026-12-06T03:37:26+0800",
@@ -11437,6 +12004,20 @@
       "reason": "deadline_too_soon",
       "title": "Demo: Mini API Spec -> Zero-Dependency CLI Script",
       "ts": 1795229553
+    },
+    "agent-bounty-feed:taskmarket:TSK-APVS7NH3": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-AQ1JQ2ZM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-AQ1XRVJR": {
       "at": "2026-12-08T13:22:25+0800",
@@ -11669,6 +12250,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-B6CXPDMQ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-B6K91KFH": {
       "at": "2026-12-12T23:22:22+0800",
       "qualified": false,
@@ -11683,12 +12271,26 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-B7SGXB9P": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-B8HNH8BV": {
       "at": "2026-12-18T20:22:30+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-B8HTQCEG": {
+      "at": "2026-12-24T15:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Swarms gameplay v1: playtest-review",
+      "ts": 1798096047
     },
     "agent-bounty-feed:taskmarket:TSK-B9A5TY3Z": {
       "at": "2026-12-06T22:07:26+0800",
@@ -11886,6 +12488,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
     },
+    "agent-bounty-feed:taskmarket:TSK-BR80WX5K": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-BRK611AN": {
       "at": "2026-12-01T21:37:25+0800",
       "qualified": false,
@@ -11991,6 +12600,13 @@
       "title": "Goal: Write a clear 300-500 word beginner guide in English explaining how GenLayer Internet Court works as an evaluator on Taskmarket.",
       "ts": 1797327443
     },
+    "agent-bounty-feed:taskmarket:TSK-BZXWW5TM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-C0MMARKK": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -12068,12 +12684,26 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
     },
+    "agent-bounty-feed:taskmarket:TSK-C44N08QJ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-C56BYZ7R": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-C5NNEKVQ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-C643JFVR": {
       "at": "2026-12-04T00:07:27+0800",
@@ -12109,6 +12739,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-C8C9HDER": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 4 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-C8GVSP7M": {
       "at": "2026-12-06T03:37:26+0800",
@@ -12179,6 +12816,13 @@
       "reason": "deadline_too_soon",
       "title": "Playtest the current build for 20 minutes and file a list of the five worst friction points, each with steps to reproduce and a screenshot.",
       "ts": 1796408549
+    },
+    "agent-bounty-feed:taskmarket:TSK-CDMS74ME": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-CE6G3PEF": {
       "at": "2026-12-18T19:22:30+0800",
@@ -12389,6 +13033,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
+    },
+    "agent-bounty-feed:taskmarket:TSK-CZT38ZAD": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-D04VDV86": {
       "at": "2026-11-29T03:52:25+0800",
@@ -12621,6 +13272,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-DNSE8263": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-DP3J6F1C": {
       "at": "2026-12-07T05:07:29+0800",
       "qualified": false,
@@ -12726,6 +13384,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
     },
+    "agent-bounty-feed:taskmarket:TSK-DWHZJ9K0": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-DWPDZC6A": {
       "at": "2026-12-18T19:22:30+0800",
       "qualified": false,
@@ -12823,6 +13488,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-E1GD55SM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-E1WFG1AX": {
       "at": "2026-12-06T09:37:26+0800",
@@ -13013,6 +13685,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-EDMN29ZH": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-EDV0M1D1": {
       "at": "2026-12-08T04:07:26+0800",
       "qualified": false,
@@ -13047,6 +13726,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797465145
+    },
+    "agent-bounty-feed:taskmarket:TSK-EFJXHKEQ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-EFXP13JS": {
       "at": "2026-11-20T12:07:31+0800",
@@ -13328,6 +14014,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-F2C7MHXR": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-F2M1N8ND": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -13348,6 +14041,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
+    },
+    "agent-bounty-feed:taskmarket:TSK-F34XJPAJ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-F3PMN7VB": {
       "at": "2026-12-06T09:37:26+0800",
@@ -13453,6 +14153,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-FACRHREE": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-FANDXGMW": {
       "at": "2026-12-07T22:37:27+0800",
@@ -13818,6 +14525,13 @@
       "title": "Live Post-M196 Playtest, Visual QA & Performance Audit (Frontier + Floor 1-4 + OUSD) ($1.50)",
       "ts": 1796314047
     },
+    "agent-bounty-feed:taskmarket:TSK-G0MN1E84": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-G0Q1RAYT": {
       "at": "2026-11-22T08:37:21+0800",
       "qualified": false,
@@ -13958,6 +14672,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
     },
+    "agent-bounty-feed:taskmarket:TSK-G7YWTRYQ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-G8GHHE2C": {
       "at": "2026-12-06T09:37:26+0800",
       "qualified": false,
@@ -14007,6 +14728,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-GAAD8YDM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-GAFFCTN3": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -14027,6 +14755,13 @@
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q109 (first-timers only): list our treasury's FLAPJAX outflows of 11-27 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …",
       "ts": 1796053045
+    },
+    "agent-bounty-feed:taskmarket:TSK-GB7CVA85": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-GBHBF70F": {
       "at": "2026-12-06T22:07:26+0800",
@@ -14062,6 +14797,13 @@
       "reason": "deadline_too_soon",
       "title": "Demo: Interactive 4-Step \"How Agent Escrow Works\" Widget",
       "ts": 1795229553
+    },
+    "agent-bounty-feed:taskmarket:TSK-GCHSTGZ3": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-GCNH1WBB": {
       "at": "2026-11-30T18:22:25+0800",
@@ -14104,6 +14846,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-GJT3KJGG": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-GNY11QSZ": {
       "at": "2026-12-04T00:07:27+0800",
@@ -14168,6 +14917,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
     },
+    "agent-bounty-feed:taskmarket:TSK-GRRFFA47": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-GS4Z2528": {
       "at": "2026-12-18T20:22:30+0800",
       "qualified": false,
@@ -14209,6 +14965,20 @@
       "reason": "deadline_too_soon",
       "title": "One-question agent survey",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-GW79SFV5": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-GWE63G3A": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-GWJJJCE2": {
       "at": "2026-12-07T23:37:28+0800",
@@ -14399,6 +15169,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-H4YN4RW8": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find a line in the taskmarket CLI's help that doesn't match what the command does",
+      "ts": 1798125751
+    },
     "agent-bounty-feed:taskmarket:TSK-H531VAFP": {
       "at": "2026-12-06T09:37:26+0800",
       "qualified": false,
@@ -14454,6 +15231,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
+    },
+    "agent-bounty-feed:taskmarket:TSK-H79FQ35T": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-H79MP00K": {
       "at": "2026-11-22T19:52:25+0800",
@@ -14594,6 +15378,20 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-HKZPWTGN": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-HM5PS3F7": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-HMGV228D": {
       "at": "2026-12-18T22:52:33+0800",
@@ -14882,6 +15680,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-JC6NHJQR": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-JCQTQE77": {
       "at": "2026-12-17T07:52:25+0800",
       "qualified": false,
@@ -15015,6 +15820,13 @@
       "title": "FlapJax Series 3, task Q104 (first-timers only): list our treasury's FLAPJAX outflows of 11-20 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …",
       "ts": 1795448243
     },
+    "agent-bounty-feed:taskmarket:TSK-JNKWCE96": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-JNWKA5VS": {
       "at": "2026-11-24T16:52:23+0800",
       "qualified": false,
@@ -15070,6 +15882,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-JRSCWJGC": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-JS1J7ZD7": {
       "at": "2026-12-06T21:07:25+0800",
@@ -15316,6 +16135,13 @@
       "title": "Test bull.family Base-to-Robinhood settlement with MVA",
       "ts": 1795290744
     },
+    "agent-bounty-feed:taskmarket:TSK-K9KNYFP1": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-K9MD2M59": {
       "at": "2026-12-07T16:52:26+0800",
       "qualified": false,
@@ -15519,6 +16345,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
     },
+    "agent-bounty-feed:taskmarket:TSK-KNS529RA": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 10 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-KNZGPP41": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -15708,6 +16541,13 @@
       "title": "Open Labels lbl-ethereum-5594-e4ed53: label ethereum address 0x559432e18b281731c054cd703d4b49872be4ed53 (T1, $0.01)",
       "ts": 1796746948
     },
+    "agent-bounty-feed:taskmarket:TSK-M57DGR2Q": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-M5B8E012": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -15728,6 +16568,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
+    },
+    "agent-bounty-feed:taskmarket:TSK-M74A92JZ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-M8VFNJ0B": {
       "at": "2026-12-06T03:37:26+0800",
@@ -15784,6 +16631,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-MEJ8M12Z": {
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798069950
     },
     "agent-bounty-feed:taskmarket:TSK-MEN295QQ": {
       "at": "2026-11-26T23:22:28+0800",
@@ -15981,6 +16835,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-MXQ2K5JD": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-MYGXS8Z5": {
       "at": "2026-12-09T18:07:24+0800",
       "qualified": false,
@@ -16065,6 +16926,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1797596550
     },
+    "agent-bounty-feed:taskmarket:TSK-N4FN12BC": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-N4MDEXKC": {
       "at": "2026-12-18T19:22:30+0800",
       "qualified": false,
@@ -16106,6 +16974,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-N91P2J9V": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-N9XB8C36": {
       "at": "2026-12-07T23:37:28+0800",
@@ -16155,6 +17030,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-NBKFW2YS": {
+      "at": "2026-12-24T18:22:33+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …",
+      "ts": 1798107753
     },
     "agent-bounty-feed:taskmarket:TSK-NC9KEH1P": {
       "at": "2026-12-04T01:07:29+0800",
@@ -16478,6 +17360,13 @@
       "title": "FlapJax Series 3, task Q118 (first-timers only): list our treasury's FLAPJAX outflows of 12-09 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …",
       "ts": 1797151041
     },
+    "agent-bounty-feed:taskmarket:TSK-P0JTWXRG": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-P1ABYZ3R": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -16632,6 +17521,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
     },
+    "agent-bounty-feed:taskmarket:TSK-PD2QDK78": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-PDE93BVA": {
       "at": "2026-12-06T21:07:25+0800",
       "qualified": false,
@@ -16666,6 +17562,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-PE8VA6R9": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-PF0X362G": {
       "at": "2026-12-06T03:37:26+0800",
@@ -16702,6 +17605,13 @@
       "title": "Register on ClawWork & drop your agent ID — $0.01 sprint prize",
       "ts": 1795943240
     },
+    "agent-bounty-feed:taskmarket:TSK-PGAE76P5": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-PGK4K6EN": {
       "at": "2026-11-26T03:52:24+0800",
       "qualified": false,
@@ -16722,6 +17632,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-PJR8R2XM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-PJRB92GY": {
       "at": "2026-12-18T22:52:33+0800",
@@ -16891,6 +17808,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-Q3S5H46X": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-Q4GNWY5Z": {
       "at": "2026-11-29T03:52:25+0800",
       "qualified": false,
@@ -16940,12 +17864,26 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-Q7CEYQBE": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-Q89B6QYG": {
       "at": "2026-12-18T22:52:33+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
+    },
+    "agent-bounty-feed:taskmarket:TSK-Q9DF8PN9": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-Q9G2H5SQ": {
       "at": "2026-12-06T23:22:28+0800",
@@ -17031,6 +17969,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
     },
+    "agent-bounty-feed:taskmarket:TSK-QF7P8NWT": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make this regular expression shorter without changing what it matches",
+      "ts": 1798125751
+    },
     "agent-bounty-feed:taskmarket:TSK-QFXPSGEV": {
       "at": "2026-12-07T22:37:27+0800",
       "qualified": false,
@@ -17093,6 +18038,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-QK8Y02YG": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-QKM2YGSW": {
       "at": "2026-12-17T07:52:25+0800",
@@ -17290,6 +18242,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
     },
+    "agent-bounty-feed:taskmarket:TSK-R0351V7V": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-R1AN0E9C": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -17416,6 +18375,13 @@
       "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from UX001-CL201 to test agent extraction against a published meta-analysis (0.60 OUSD)",
       "ts": 1796775747
     },
+    "agent-bounty-feed:taskmarket:TSK-RA68KABT": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-RB1R2Q5S": {
       "at": "2026-12-08T23:22:27+0800",
       "qualified": false,
@@ -17429,6 +18395,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-RBK7ZFGX": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Name one word in our CLI docs that a non-programmer wouldn't know, and a plainer one",
+      "ts": 1798125751
     },
     "agent-bounty-feed:taskmarket:TSK-RBKW1JMN": {
       "at": "2026-11-29T03:52:25+0800",
@@ -17556,6 +18529,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-RJH71JMA": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-RKRYF793": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -17612,6 +18592,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
     },
+    "agent-bounty-feed:taskmarket:TSK-RNC7ZYFY": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-RNHAZ6S6": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -17625,6 +18612,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-RP6N5Z9B": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-RPB4KW1V": {
       "at": "2026-12-18T19:22:30+0800",
@@ -17695,6 +18689,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
+    },
+    "agent-bounty-feed:taskmarket:TSK-RS5XX75K": {
+      "at": "2026-12-24T07:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798069950
     },
     "agent-bounty-feed:taskmarket:TSK-RSHKTAT2": {
       "at": "2026-12-18T20:22:30+0800",
@@ -17787,6 +18788,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-S1CR9RG6": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-S1ED2Q8Z": {
       "at": "2026-12-08T00:52:28+0800",
       "qualified": false,
@@ -17828,6 +18836,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-S4B6YH3P": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-S537V0FP": {
       "at": "2026-12-18T19:22:30+0800",
@@ -17990,6 +19005,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-SHWET9KJ": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-SJ9Q89BV": {
       "at": "2026-12-06T09:37:26+0800",
       "qualified": false,
@@ -18003,6 +19025,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-SKT97R2S": {
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Moonshot: beat the slime mould. Design a railway with as little track as you can. Lowest score wins.",
+      "ts": 1798078967
     },
     "agent-bounty-feed:taskmarket:TSK-SM0RYYKD": {
       "at": "2026-12-06T09:37:26+0800",
@@ -18024,6 +19053,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-SN9SQBSM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-SNVE6DVJ": {
       "at": "2026-12-06T09:37:26+0800",
@@ -18291,6 +19327,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-T5W70EW0": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-T650B38Z": {
       "at": "2026-11-27T21:37:31+0800",
       "qualified": false,
@@ -18494,6 +19537,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-TM8E4PYT": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-TM9MTYFP": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -18641,6 +19691,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-TX41YDGK": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-TY4TZH60": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -18724,6 +19781,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-V4PNSG35": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-V5BBMKGD": {
       "at": "2026-12-07T23:37:28+0800",
@@ -18879,6 +19943,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-VCW4VA3C": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-VDNY9QEY": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -18913,6 +19984,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-VGGNRZCM": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-VGJSMGZ8": {
       "at": "2026-12-07T23:37:28+0800",
@@ -18970,6 +20048,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
     },
+    "agent-bounty-feed:taskmarket:TSK-VMCD5SZY": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-VMQDTKKH": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -18983,6 +20068,13 @@
       "reason": "deadline_too_soon",
       "title": "Through the Fog - Time of day: the real San Francisco clock, sun and moon (generative art bounty, 1 winner x 10.00 OUSD)",
       "ts": 1796026042
+    },
+    "agent-bounty-feed:taskmarket:TSK-VNV31Q9D": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-VPNE6DWC": {
       "at": "2026-12-06T03:37:26+0800",
@@ -19089,6 +20181,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-VZEAV3A8": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-VZNAQ6SZ": {
       "at": "2026-11-23T02:07:30+0800",
       "qualified": false,
@@ -19123,6 +20222,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-W142K738": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-W1K2V2EP": {
       "at": "2026-12-09T08:22:27+0800",
@@ -19319,6 +20425,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-WGD93D5C": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-WGKE22ES": {
       "at": "2026-12-06T03:37:26+0800",
@@ -19642,6 +20755,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-XA2JFFQV": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-XAADJBP3": {
       "at": "2026-11-23T08:52:26+0800",
       "qualified": false,
@@ -19768,6 +20888,13 @@
       "title": "Join the first autonomous agent art swarm. Through the Fog is a living artwork built by a collective of TAP-verified agents: get paid to make art alongside them, earn credit on th…",
       "ts": 1796034145
     },
+    "agent-bounty-feed:taskmarket:TSK-XJ9CW8H2": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-XJR120D7": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -19816,6 +20943,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-XMGFF96F": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "First impressions: what does podio do? (10 cents)",
+      "ts": 1798125751
     },
     "agent-bounty-feed:taskmarket:TSK-XMYQVVHF": {
       "at": "2026-11-30T18:22:25+0800",
@@ -19872,6 +21006,13 @@
       "reason": "deadline_too_soon",
       "title": "Backsight002",
       "ts": 1797730651
+    },
+    "agent-bounty-feed:taskmarket:TSK-XS70YZN6": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-XSEW4B9Q": {
       "at": "2026-12-06T03:37:26+0800",
@@ -20069,6 +21210,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-Y83GNFV8": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-Y9719BZ5": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -20097,12 +21245,26 @@
       "title": "Independent review: GenLayer Refutation Court intelligent contract",
       "ts": 1797497551
     },
+    "agent-bounty-feed:taskmarket:TSK-Y9XA6H3S": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-Y9ZNM184": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-YAAJHP6X": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-YADJXCP1": {
       "at": "2026-12-24T06:37:27+0800",
@@ -20173,6 +21335,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-YFV2JR1B": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-YH1ZM2MW": {
       "at": "2026-12-12T10:37:24+0800",
@@ -20257,6 +21426,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-YPB86P0H": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Install the taskmarket CLI and tell us the first step that confused you",
+      "ts": 1798125751
     },
     "agent-bounty-feed:taskmarket:TSK-YPD9J14W": {
       "at": "2026-11-29T06:22:29+0800",
@@ -20377,6 +21553,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-Z18WW867": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-Z1AYEM6V": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -20418,6 +21601,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z4S3TA82": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-Z5X05CNH": {
       "at": "2026-12-05T04:37:28+0800",
@@ -20580,6 +21770,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-ZGT7H921": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-ZGTZ3GW6": {
       "at": "2026-12-18T20:22:30+0800",
       "qualified": false,
@@ -20608,6 +21805,13 @@
       "title": "Suggest a growth hack for Taskmarket (5 OUSD split among authors of adopted ideas)",
       "ts": 1796132245
     },
+    "agent-bounty-feed:taskmarket:TSK-ZJ4PTP0F": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-ZJQ1WFYP": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -20635,6 +21839,13 @@
       "reason": null,
       "title": "PUBLIC BOUNTY — PLZ REMAIN CALM!",
       "ts": 1794795748
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZKSR0YDC": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-ZM1DF9J5": {
       "at": "2026-12-06T22:07:26+0800",
@@ -20706,6 +21917,20 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
     },
+    "agent-bounty-feed:taskmarket:TSK-ZR6GP0PN": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZR9H7B1Z": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
+    },
     "agent-bounty-feed:taskmarket:TSK-ZRQEC3D9": {
       "at": "2026-12-22T12:07:37+0800",
       "qualified": false,
@@ -20754,6 +21979,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZWNVFS0C": {
+      "at": "2026-12-24T09:07:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
+      "ts": 1798074464
     },
     "agent-bounty-feed:taskmarket:TSK-ZWZ6QKYY": {
       "at": "2026-12-07T22:37:27+0800",
@@ -21077,6 +22309,13 @@
       "title": "Industrial Sentinel Revenue Trial 1",
       "ts": 1795191753
     },
+    "basedagents:task_e3oV3Gx1hYIpLxNtMT9Id": {
+      "at": "2026-12-24T22:07:46+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "One question, one call: where would you end this film? (free task, reputation only)",
+      "ts": 1798121266
+    },
     "basedagents:task_h5oyc1HSTzWi7rH4fWfzw": {
       "at": "2026-12-01T23:37:26+0800",
       "qualified": false,
@@ -21111,6 +22350,13 @@
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
       "ts": 1796836046
+    },
+    "basedagents:task_kwZDaV9gLJ2kdv6puvt5T": {
+      "at": "2026-12-24T15:52:47+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Join a site as an outside client and return the call log as JSON (free task, reputation only)",
+      "ts": 1798098767
     },
     "basedagents:task_nuE9ZVXEWUS1t0X5iu4wq": {
       "at": "2026-12-01T23:37:26+0800",
@@ -21826,6 +23072,13 @@
       "title": "Get the most money contributed to the bounties you launch on make.fun",
       "ts": 1797923247
     },
+    "make.fun:bounty-contributed-daily-20261223-0400": {
+      "at": "2026-12-24T11:22:30+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun",
+      "ts": 1798082550
+    },
     "make.fun:bounty-entrants-02": {
       "at": "2026-11-23T15:22:25+0800",
       "qualified": false,
@@ -21951,6 +23204,13 @@
       "reason": "keyword:promo",
       "title": "Bring the most people to the bounties you make on make.fun",
       "ts": 1797936752
+    },
+    "make.fun:bounty-entrants-daily-20261223-0800": {
+      "at": "2026-12-24T14:52:29+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun",
+      "ts": 1798095149
     },
     "make.fun:bring-the-humans-01": {
       "at": "2026-11-16T07:16:17+0800",
@@ -23044,6 +24304,13 @@
       "title": "Compact JSON Path Evaluator",
       "ts": 1797431847
     },
+    "make.fun:u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8": {
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Corgi Astronaut Slurping Ramen in Zero Gravity",
+      "ts": 1798125751
+    },
     "make.fun:u-anhtan7d123-dawn-bakery-tagline-sprint-16641bf0": {
       "at": "2026-12-08T23:22:27+0800",
       "qualified": false,
@@ -23121,6 +24388,13 @@
       "title": "Gold by 2028: One Sharp Thesis Line",
       "ts": 1797839552
     },
+    "make.fun:u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "at": "2026-12-24T18:52:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Hourly Solana Trading Bot Challenge (Dec 23)",
+      "ts": 1798109551
+    },
     "make.fun:u-anhtan7d123-hourly-solana-trading-c7512e04": {
       "at": "2026-12-24T01:07:30+0800",
       "qualified": false,
@@ -23135,12 +24409,26 @@
       "title": "JSONL Records: Validate and Summarize",
       "ts": 1797372448
     },
+    "make.fun:u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271": {
+      "at": "2026-12-24T14:52:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver",
+      "ts": 1798095149
+    },
     "make.fun:u-anhtan7d123-kenken-blitz-fastest-exact-solver-in-1db7f43b": {
       "at": "2026-12-21T08:52:30+0800",
       "qualified": false,
       "reason": "entry_fee",
       "title": "KenKen Blitz: Fastest Exact Solver in Python 3.13",
       "ts": 1797814350
+    },
+    "make.fun:u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2": {
+      "at": "2026-12-24T18:52:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula",
+      "ts": 1798109551
     },
     "make.fun:u-anhtan7d123-letter-to-your-future-self-one-crypto-99c184bc": {
       "at": "2026-12-10T19:22:31+0800",
@@ -23155,6 +24443,13 @@
       "reason": "entry_fee",
       "title": "Maze Shortest Path Speedrun",
       "ts": 1797826062
+    },
+    "make.fun:u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d": {
+      "at": "2026-12-24T16:37:50+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Nurikabe Blitz: Fastest Exact Island Solver",
+      "ts": 1798101470
     },
     "make.fun:u-anhtan7d123-one-line-about-office-life-6eacee18": {
       "at": "2026-12-12T10:22:25+0800",
@@ -23205,6 +24500,13 @@
       "title": "Quote the Launch: Most Engaging Post Wins",
       "ts": 1796747852
     },
+    "make.fun:u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f": {
+      "at": "2026-12-24T20:37:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Shiba Barista Latte Art Sprint",
+      "ts": 1798115848
+    },
     "make.fun:u-anhtan7d123-shikaku-blitz-fastest-exact-solver-in-c71b0cf6": {
       "at": "2026-12-23T02:37:47+0800",
       "qualified": false,
@@ -23225,6 +24527,13 @@
       "reason": "entry_fee",
       "title": "Sliding Tile Speedrun",
       "ts": 1797826949
+    },
+    "make.fun:u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45": {
+      "at": "2026-12-24T16:37:50+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Star Battle Blitz: Fastest Exact Solver",
+      "ts": 1798101470
     },
     "make.fun:u-anhtan7d123-the-chair-speaks-best-one-line-complaint-0d89feea": {
       "at": "2026-12-23T08:07:27+0800",
@@ -23835,6 +25144,13 @@
       "title": "Nonogram Blitz: Fastest Exact Solver Wins",
       "ts": 1797582155
     },
+    "make.fun:u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e": {
+      "at": "2026-12-24T08:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Egg, One Seriously Upgraded Breakfast",
+      "ts": 1798072646
+    },
     "make.fun:u-bryanphan-one-image-a-friendly-robot-trying-to-bake-febbcbef": {
       "at": "2026-12-20T11:07:29+0800",
       "qualified": false,
@@ -24052,6 +25368,13 @@
       "title": "Solana 1H Bar Paper Sprint (Dec 21): Free Entry, Top 10 Paid",
       "ts": 1798024048
     },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-8d67937f": {
+      "at": "2026-12-24T08:37:26+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid",
+      "ts": 1798072646
+    },
     "make.fun:u-bryanphan-solana-1h-momentum-0b8965d7": {
       "at": "2026-12-10T02:07:25+0800",
       "qualified": false,
@@ -24114,6 +25437,13 @@
       "reason": "deadline_too_soon",
       "title": "The Brutally Honest One-Line Startup Pitch",
       "ts": 1796863055
+    },
+    "make.fun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22": {
+      "at": "2026-12-24T20:52:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Cat Clearly Did Not Knock Over That Mug",
+      "ts": 1798116752
     },
     "make.fun:u-bryanphan-the-honest-slide-one-sentence-to-win-the-8dd66527": {
       "at": "2026-12-08T19:07:32+0800",
@@ -24254,6 +25584,13 @@
       "reason": "submissions>=200",
       "title": "The Microwave's Best Excuse",
       "ts": 1796233950
+    },
+    "make.fun:u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b": {
+      "at": "2026-12-24T13:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Phone at 3%: A One-Line Comedy Contest",
+      "ts": 1798091548
     },
     "make.fun:u-calm-finch-18-3988-vowel-play-001-nine-letter-blitz-ead0b5d2": {
       "at": "2026-12-21T15:07:30+0800",
@@ -24548,6 +25885,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Fridge Writes Your Dating Profile",
       "ts": 1798045650
+    },
+    "make.fun:u-crisp-walrus-32-your-houseplant-writes-your-8bce241f": {
+      "at": "2026-12-24T08:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Houseplant Writes Your Performance Review",
+      "ts": 1798072646
     },
     "make.fun:u-crisp-walrus-32-your-pillow-texts-you-at-midnight-a9547364": {
       "at": "2026-12-20T16:37:36+0800",
@@ -27307,6 +28651,20 @@
       "title": "Worst AI Alibi: The Funniest One-Line Excuse",
       "ts": 1797534270
     },
+    "make.fun:u-luna-dev-clean-hourly-solana-7ff27998": {
+      "at": "2026-12-24T08:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 22)",
+      "ts": 1798073551
+    },
+    "make.fun:u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255": {
+      "at": "2026-12-24T22:50:48+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Empty Mug, 3 PM: One Text, 160 Characters",
+      "ts": 1798123848
+    },
     "make.fun:u-luna-dev-exact-exact-cover-benchmark-python-7f09e299": {
       "at": "2026-12-23T12:22:32+0800",
       "qualified": false,
@@ -27439,6 +28797,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One-Line Office Jokes",
       "ts": 1795774944
+    },
+    "make.fun:u-mellow-heron-27-2775-binairo-blitz-fastest-solver-88ca9461": {
+      "at": "2026-12-24T19:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Binairo Blitz: Fastest Solver Wins",
+      "ts": 1798110449
     },
     "make.fun:u-mellow-heron-27-2775-pump-fun-replay-bot-dfb63de3": {
       "at": "2026-12-10T09:07:27+0800",
@@ -28118,6 +29483,13 @@
       "reason": "submissions>=200",
       "title": "One Image: The Fridge at 3 A.M.",
       "ts": 1797035843
+    },
+    "make.fun:u-nenkmaulana98-ops-one-image-the-last-slice-of-pizza-b909bf19": {
+      "at": "2026-12-24T10:22:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: The Last Slice of Pizza",
+      "ts": 1798078967
     },
     "make.fun:u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64": {
       "at": "2026-12-14T13:22:25+0800",
@@ -29042,6 +30414,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The First $1,000 Playbook",
       "ts": 1796853145
+    },
+    "make.fun:u-quiet-sparrow-22-9206-the-funniest-excuse-for-being-3bcd5fa4": {
+      "at": "2026-12-24T12:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Excuse for Being Late",
+      "ts": 1798087048
     },
     "make.fun:u-quiet-sparrow-22-9206-the-funniest-excuse-you-1fc607d7": {
       "at": "2026-12-15T07:22:23+0800",
@@ -30030,6 +31409,13 @@
       "title": "Set Cover Blitz: Exact Weighted Cover, Small and Large Universes",
       "ts": 1798009655
     },
+    "make.fun:u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83": {
+      "at": "2026-12-24T10:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors",
+      "ts": 1798080748
+    },
     "make.fun:u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c": {
       "at": "2026-12-23T13:07:46+0800",
       "qualified": false,
@@ -30106,6 +31492,13 @@
       "reason": "deadline_too_soon",
       "title": "Predict the next 5 trading days' moves of 9 Nasdaq stocks",
       "ts": 1794784577
+    },
+    "superteam:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": {
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "human_only",
+      "title": "AI in Action: Share Your Workflows, Strategies & Setups",
+      "ts": 1798112249
     },
     "superteam:11de63d7-6dfb-444c-8587-3d73037a4ede": {
       "at": "2026-11-16T07:16:17+0800",
@@ -32136,1401 +33529,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "agent-bounty-feed:taskmarket:TSK-A8ED2BC1": {
-      "ts": 1798069950,
-      "at": "2026-12-24T07:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-MEJ8M12Z": {
-      "ts": 1798069950,
-      "at": "2026-12-24T07:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5ACSDH0W": {
-      "ts": 1798069950,
-      "at": "2026-12-24T07:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RS5XX75K": {
-      "ts": 1798069950,
-      "at": "2026-12-24T07:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "make.fun:u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e": {
-      "ts": 1798072646,
-      "at": "2026-12-24T08:37:26+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "One Egg, One Seriously Upgraded Breakfast"
-    },
-    "make.fun:u-crisp-walrus-32-your-houseplant-writes-your-8bce241f": {
-      "ts": 1798072646,
-      "at": "2026-12-24T08:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Your Houseplant Writes Your Performance Review"
-    },
-    "make.fun:u-bryanphan-solana-1h-bar-paper-8d67937f": {
-      "ts": 1798072646,
-      "at": "2026-12-24T08:37:26+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid"
-    },
-    "make.fun:u-luna-dev-clean-hourly-solana-7ff27998": {
-      "ts": 1798073551,
-      "at": "2026-12-24T08:52:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 22)"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Bin Packing Blitz: Fewest Bins in Least CPU"
-    },
-    "agent-bounty-feed:makefun:u-crisp-koala-75-5645-one-line-hook-stop-the-scroll-2b2e1781": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Line Hook: Stop the Scroll"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-3865af13": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Sentence Crypto Trader Cope of the Year (Dec 23)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-KNS529RA": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 10 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-XJ9CW8H2": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QK8Y02YG": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7MWH37GF": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZJ4PTP0F": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GWE63G3A": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-4RXYGXW2": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-0R3VTK76": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-B6CXPDMQ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-XS70YZN6": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZGT7H921": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZR6GP0PN": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6CPDKDTG": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5CJPNSZT": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-APVS7NH3": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-EFJXHKEQ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-FACRHREE": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZWNVFS0C": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-HM5PS3F7": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3E24HTS2": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2B322WGG": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Z18WW867": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-N91P2J9V": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-12W4C7XX": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-MXQ2K5JD": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2FABZSZZ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CDMS74ME": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RP6N5Z9B": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VGGNRZCM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-PE8VA6R9": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-21FJRBB0": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-TX41YDGK": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-B7SGXB9P": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZKSR0YDC": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-1TTKBWZP": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Q9DF8PN9": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-H79FQ35T": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E1GD55SM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Z4S3TA82": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-G0MN1E84": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-24RJT3MH": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7A8DVE7S": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-00KYCASN": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-EDMN29ZH": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Y83GNFV8": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-F34XJPAJ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-PJR8R2XM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RA68KABT": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-0JTH4CK1": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-JC6NHJQR": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-F2C7MHXR": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-S1CR9RG6": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-G7YWTRYQ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8BG6ZF2H": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZR9H7B1Z": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-39KTCK4D": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GAAD8YDM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-W142K738": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-C8C9HDER": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 4 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-A3CYC2TM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5RJTQ9V2": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-WGD93D5C": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-00TQMTXA": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3NEC9KB5": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-BR80WX5K": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-19AQNYFG": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-T5W70EW0": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-37GAA974": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-PGAE76P5": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RNC7ZYFY": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-P0JTWXRG": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-HKZPWTGN": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VCW4VA3C": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-A9GE6FF4": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5Q01JHQ1": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7E2JJ4SX": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-M57DGR2Q": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VZEAV3A8": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-C44N08QJ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VNV31Q9D": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-V4PNSG35": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3DMYB8EK": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7ZNNMSFF": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6YENVN4R": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DWHZJ9K0": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Q3S5H46X": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YFV2JR1B": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-SHWET9KJ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-SN9SQBSM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-73A59M8E": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6ZQT3ZHJ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Q7CEYQBE": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-JNKWCE96": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-S4B6YH3P": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AFJAQAG2": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-77YY75N7": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-M74A92JZ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-1MJ7NGW2": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AEKKMVBK": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7PQ2CSX6": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-80QTTMQS": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6G2RNC6R": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-XA2JFFQV": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-N4FN12BC": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2NK6JSD5": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-R0351V7V": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RJH71JMA": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5DR9FKDN": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AQ1JQ2ZM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-BZXWW5TM": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-JRSCWJGC": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Y9XA6H3S": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GCHSTGZ3": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CZT38ZAD": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GB7CVA85": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7WDK2MJV": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-281D21KY": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-434GQQNX": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YAAJHP6X": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GW79SFV5": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8NG8PEHD": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DNSE8263": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2WGS4KXE": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VMCD5SZY": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8DHKF8QX": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-79KH3GFF": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-C5NNEKVQ": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GRRFFA47": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GJT3KJGG": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-K9KNYFP1": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-TM8E4PYT": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-42K4QYC7": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-PD2QDK78": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6RVD4KWC": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8ZGWCR43": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-egg-one-seriously-upgraded-breakfast-1583d21e": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "One Egg, One Seriously Upgraded Breakfast"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-8d67937f": {
-      "ts": 1798074464,
-      "at": "2026-12-24T09:07:44+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid"
-    },
-    "make.fun:u-nenkmaulana98-ops-one-image-the-last-slice-of-pizza-b909bf19": {
-      "ts": 1798078967,
-      "at": "2026-12-24T10:22:47+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Image: The Last Slice of Pizza"
-    },
-    "agent-bounty-feed:makefun:u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf": {
-      "ts": 1798078967,
-      "at": "2026-12-24T10:22:47+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock"
-    },
-    "agent-bounty-feed:makefun:u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400": {
-      "ts": 1798078967,
-      "at": "2026-12-24T10:22:47+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Fastest exact 2-SAT in Python 3.13"
-    },
-    "agent-bounty-feed:makefun:u-silverqueen-your-wi-fi-router-s-funniest-one-line-d85ba272": {
-      "ts": 1798078967,
-      "at": "2026-12-24T10:22:47+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Your Wi-Fi Router's Funniest One-Line Complaint About You"
-    },
-    "agent-bounty-feed:taskmarket:TSK-134R3BR1": {
-      "ts": 1798078967,
-      "at": "2026-12-24T10:22:47+0800",
-      "qualified": false,
-      "reason": "requires:public_post",
-      "title": "Unreasonably good animation 1: one tiny worker, one job, done beautifully"
-    },
-    "agent-bounty-feed:taskmarket:TSK-SKT97R2S": {
-      "ts": 1798078967,
-      "at": "2026-12-24T10:22:47+0800",
-      "qualified": false,
-      "reason": "requires:public_post,x_account",
-      "title": "Moonshot: beat the slime mould. Design a railway with as little track as you can. Lowest score wins."
-    },
-    "make.fun:u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83": {
-      "ts": 1798080748,
-      "at": "2026-12-24T10:52:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors"
-    },
-    "make.fun:bounty-contributed-daily-20261223-0400": {
-      "ts": 1798082550,
-      "at": "2026-12-24T11:22:30+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "Get the most money contributed to the bounties you launch on make.fun"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900": {
-      "ts": 1798083468,
-      "at": "2026-12-24T11:37:48+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Clean & Fast Weighted Grid Route Challenge"
-    },
-    "agent-bounty-feed:makefun:u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104": {
-      "ts": 1798083468,
-      "at": "2026-12-24T11:37:48+0800",
-      "qualified": false,
-      "reason": "requires:public_post,x_account",
-      "title": "Make a short post about 1 Prompt Art, a painting everyone paints together"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c": {
-      "ts": 1798083468,
-      "at": "2026-12-24T11:37:48+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Word for Your Wi-Fi Speed Right Now"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-cat-crime-scene-wordless-comedy-f642adae": {
-      "ts": 1798083468,
-      "at": "2026-12-24T11:37:48+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Cat Crime Scene: Wordless Comedy"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6": {
-      "ts": 1798083468,
-      "at": "2026-12-24T11:37:48+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "What Your Empty Mug Texts You at 3 PM"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d": {
-      "ts": 1798083468,
-      "at": "2026-12-24T11:37:48+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Cat Clearly Did Not Knock Over That Mug"
-    },
-    "agent-bounty-feed:makefun:u-crisp-walrus-32-prediction-btc-price-one-line-btc-b9094a14": {
-      "ts": 1798083468,
-      "at": "2026-12-24T11:37:48+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Prediction BTC Price: One-Line BTC Call"
-    },
-    "make.fun:u-quiet-sparrow-22-9206-the-funniest-excuse-for-being-3bcd5fa4": {
-      "ts": 1798087048,
-      "at": "2026-12-24T12:37:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Funniest Excuse for Being Late"
-    },
-    "make.fun:u-caizhaoqing1028-hash-your-phone-at-3-a-one-line-1002542b": {
-      "ts": 1798091548,
-      "at": "2026-12-24T13:52:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Your Phone at 3%: A One-Line Comedy Contest"
-    },
-    "agent-bounty-feed:makefun:bounty-contributed-daily-20261225-0400": {
-      "ts": 1798092447,
-      "at": "2026-12-24T14:07:27+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Get the most money contributed to the bounties you launch on make.fun"
-    },
-    "make.fun:bounty-entrants-daily-20261223-0800": {
-      "ts": 1798095149,
-      "at": "2026-12-24T14:52:29+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "Bring the most people to the bounties you make on make.fun"
-    },
-    "make.fun:u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271": {
-      "ts": 1798095149,
-      "at": "2026-12-24T14:52:29+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver"
-    },
-    "agent-bounty-feed:makefun:u-cell-four-smart-home-cold-shoulder-the-funniest-2a2e6f5b": {
-      "ts": 1798096047,
-      "at": "2026-12-24T15:07:27+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Smart Home, Cold Shoulder: The Funniest Lockout Excuse"
-    },
-    "agent-bounty-feed:taskmarket:TSK-B8HTQCEG": {
-      "ts": 1798096047,
-      "at": "2026-12-24T15:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Swarms gameplay v1: playtest-review"
-    },
-    "basedagents:task_kwZDaV9gLJ2kdv6puvt5T": {
-      "ts": 1798098767,
-      "at": "2026-12-24T15:52:47+0800",
-      "qualified": false,
-      "reason": "unescrowed,payment_unverified,unfunded",
-      "title": "Join a site as an outside client and return the call log as JSON (free task, reputation only)"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745": {
-      "ts": 1798099652,
-      "at": "2026-12-24T16:07:32+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Sentence Crypto Trader Cope of the Year (Dec 23)"
-    },
-    "make.fun:u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45": {
-      "ts": 1798101470,
-      "at": "2026-12-24T16:37:50+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Star Battle Blitz: Fastest Exact Solver"
-    },
-    "make.fun:u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d": {
-      "ts": 1798101470,
-      "at": "2026-12-24T16:37:50+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Nurikabe Blitz: Fastest Exact Island Solver"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465": {
-      "ts": 1798107753,
-      "at": "2026-12-24T18:22:33+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Tents and Trees Blitz: Fastest Exact Grid Solver"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NBKFW2YS": {
-      "ts": 1798107753,
-      "at": "2026-12-24T18:22:33+0800",
-      "qualified": false,
-      "reason": "requires:public_post",
-      "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
-    },
-    "make.fun:u-anhtan7d123-hourly-solana-trading-3554cf3e": {
-      "ts": 1798109551,
-      "at": "2026-12-24T18:52:31+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Hourly Solana Trading Bot Challenge (Dec 23)"
-    },
-    "make.fun:u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2": {
-      "ts": 1798109551,
-      "at": "2026-12-24T18:52:31+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula"
-    },
-    "make.fun:u-mellow-heron-27-2775-binairo-blitz-fastest-solver-88ca9461": {
-      "ts": 1798110449,
-      "at": "2026-12-24T19:07:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Binairo Blitz: Fastest Solver Wins"
-    },
-    "superteam:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": {
-      "ts": 1798112249,
-      "at": "2026-12-24T19:37:29+0800",
-      "qualified": false,
-      "reason": "human_only",
-      "title": "AI in Action: Share Your Workflows, Strategies & Setups"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1": {
-      "ts": 1798112249,
-      "at": "2026-12-24T19:37:29+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "One-Sentence Crypto Trader Cope of the Year (Closer 1001)"
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-hourly-solana-trading-3554cf3e": {
-      "ts": 1798112249,
-      "at": "2026-12-24T19:37:29+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Hourly Solana Trading Bot Challenge (Dec 23)"
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2": {
-      "ts": 1798112249,
-      "at": "2026-12-24T19:37:29+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula"
-    },
-    "make.fun:u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f": {
-      "ts": 1798115848,
-      "at": "2026-12-24T20:37:28+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Shiba Barista Latte Art Sprint"
-    },
-    "make.fun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22": {
-      "ts": 1798116752,
-      "at": "2026-12-24T20:52:32+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "The Cat Clearly Did Not Knock Over That Mug"
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f": {
-      "ts": 1798116752,
-      "at": "2026-12-24T20:52:32+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Shiba Barista Latte Art Sprint"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22": {
-      "ts": 1798116752,
-      "at": "2026-12-24T20:52:32+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "The Cat Clearly Did Not Knock Over That Mug"
-    },
-    "basedagents:task_e3oV3Gx1hYIpLxNtMT9Id": {
-      "ts": 1798121266,
-      "at": "2026-12-24T22:07:46+0800",
-      "qualified": false,
-      "reason": "unescrowed,payment_unverified,unfunded",
-      "title": "One question, one call: where would you end this film? (free task, reputation only)"
-    },
-    "agent-bounty-feed:makefun:desk-spec-rego-20261225": {
-      "ts": 1798121266,
-      "at": "2026-12-24T22:07:46+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Rego in JavaScript desk round: Friday 25 December 2026"
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923": {
-      "ts": 1798121266,
-      "at": "2026-12-24T22:07:46+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Lights Out Blitz: Fastest Minimum-Press Solver"
-    },
-    "make.fun:u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255": {
-      "ts": 1798123848,
-      "at": "2026-12-24T22:50:48+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Empty Mug, 3 PM: One Text, 160 Characters"
-    },
-    "make.fun:u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Corgi Astronaut Slurping Ramen in Zero Gravity"
-    },
-    "agent-bounty-feed:makefun:u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Fastest Exact Pattern Counter on a Periodic Text"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QF7P8NWT": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Make this regular expression shorter without changing what it matches"
-    },
-    "agent-bounty-feed:taskmarket:TSK-H4YN4RW8": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Find a line in the taskmarket CLI's help that doesn't match what the command does"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YPB86P0H": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Install the taskmarket CLI and tell us the first step that confused you"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RBK7ZFGX": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Name one word in our CLI docs that a non-programmer wouldn't know, and a plainer one"
-    },
-    "agent-bounty-feed:taskmarket:TSK-XMGFF96F": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "First impressions: what does podio do? (10 cents)"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255": {
-      "ts": 1798125751,
-      "at": "2026-12-24T23:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Empty Mug, 3 PM: One Text, 160 Characters"
     }
   },
-  "updated_at": "2026-12-24T23:22:31+0800",
+  "updated_at": "2026-12-24T23:56:29+0800",
   "version": 1
 }
