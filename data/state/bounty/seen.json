@@ -33445,8 +33445,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Cat Clearly Did Not Knock Over That Mug"
+    },
+    "basedagents:task_e3oV3Gx1hYIpLxNtMT9Id": {
+      "ts": 1798121266,
+      "at": "2026-12-24T22:07:46+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "One question, one call: where would you end this film? (free task, reputation only)"
+    },
+    "agent-bounty-feed:makefun:desk-spec-rego-20261225": {
+      "ts": 1798121266,
+      "at": "2026-12-24T22:07:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Rego in JavaScript desk round: Friday 25 December 2026"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923": {
+      "ts": 1798121266,
+      "at": "2026-12-24T22:07:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver"
     }
   },
-  "updated_at": "2026-12-24T20:52:32+0800",
+  "updated_at": "2026-12-24T22:07:46+0800",
   "version": 1
 }
