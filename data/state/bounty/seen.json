@@ -33312,8 +33312,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver"
+    },
+    "agent-bounty-feed:makefun:u-cell-four-smart-home-cold-shoulder-the-funniest-2a2e6f5b": {
+      "ts": 1798096047,
+      "at": "2026-12-24T15:07:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Smart Home, Cold Shoulder: The Funniest Lockout Excuse"
+    },
+    "agent-bounty-feed:taskmarket:TSK-B8HTQCEG": {
+      "ts": 1798096047,
+      "at": "2026-12-24T15:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Swarms gameplay v1: playtest-review"
     }
   },
-  "updated_at": "2026-12-24T14:52:29+0800",
+  "updated_at": "2026-12-24T15:07:27+0800",
   "version": 1
 }
