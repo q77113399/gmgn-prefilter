@@ -33389,8 +33389,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Binairo Blitz: Fastest Solver Wins"
+    },
+    "superteam:07b4c3c6-2bc8-4848-aa9f-f6c3668c53f4": {
+      "ts": 1798112249,
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "human_only",
+      "title": "AI in Action: Share Your Workflows, Strategies & Setups"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-10f4b7b1": {
+      "ts": 1798112249,
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year (Closer 1001)"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-hourly-solana-trading-3554cf3e": {
+      "ts": 1798112249,
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Hourly Solana Trading Bot Challenge (Dec 23)"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2": {
+      "ts": 1798112249,
+      "at": "2026-12-24T19:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula"
     }
   },
-  "updated_at": "2026-12-24T19:07:29+0800",
+  "updated_at": "2026-12-24T19:37:29+0800",
   "version": 1
 }
