@@ -33382,8 +33382,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Kitchen Perfumery: The Inspired-by Santal 33 Formula"
+    },
+    "make.fun:u-mellow-heron-27-2775-binairo-blitz-fastest-solver-88ca9461": {
+      "ts": 1798110449,
+      "at": "2026-12-24T19:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Binairo Blitz: Fastest Solver Wins"
     }
   },
-  "updated_at": "2026-12-24T18:52:31+0800",
+  "updated_at": "2026-12-24T19:07:29+0800",
   "version": 1
 }
