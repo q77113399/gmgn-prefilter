@@ -33228,8 +33228,57 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900": {
+      "ts": 1798083468,
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Clean & Fast Weighted Grid Route Challenge"
+    },
+    "agent-bounty-feed:makefun:u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104": {
+      "ts": 1798083468,
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Make a short post about 1 Prompt Art, a painting everyone paints together"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c": {
+      "ts": 1798083468,
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Word for Your Wi-Fi Speed Right Now"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-cat-crime-scene-wordless-comedy-f642adae": {
+      "ts": 1798083468,
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Cat Crime Scene: Wordless Comedy"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-what-your-empty-mug-texts-you-at-3-pm-bb82c7d6": {
+      "ts": 1798083468,
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What Your Empty Mug Texts You at 3 PM"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d": {
+      "ts": 1798083468,
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Cat Clearly Did Not Knock Over That Mug"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-prediction-btc-price-one-line-btc-b9094a14": {
+      "ts": 1798083468,
+      "at": "2026-12-24T11:37:48+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Prediction BTC Price: One-Line BTC Call"
     }
   },
-  "updated_at": "2026-12-24T11:22:30+0800",
+  "updated_at": "2026-12-24T11:37:48+0800",
   "version": 1
 }
