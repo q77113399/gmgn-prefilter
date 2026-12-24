@@ -33578,8 +33578,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Interval Scheduling — Python 3.13 Time Trial"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-963a6e61": {
+      "ts": 1798143749,
+      "at": "2026-12-25T04:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 24 Closing 18Z)"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b": {
+      "ts": 1798143749,
+      "at": "2026-12-25T04:22:29+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 24 Alpha): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-pump-fun-6h-paper-trading-02211280": {
+      "ts": 1798143749,
+      "at": "2026-12-25T04:22:29+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Clean Pump.fun 6H Paper Trading Benchmark (Dec 24)"
     }
   },
-  "updated_at": "2026-12-25T03:22:30+0800",
+  "updated_at": "2026-12-25T04:22:29+0800",
   "version": 1
 }
