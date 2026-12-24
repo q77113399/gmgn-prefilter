@@ -33214,8 +33214,15 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "Moonshot: beat the slime mould. Design a railway with as little track as you can. Lowest score wins."
+    },
+    "make.fun:u-zbgdsb-the-funniest-one-line-excuse-your-elevator-bca57d83": {
+      "ts": 1798080748,
+      "at": "2026-12-24T10:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Elevator Gave for Stopping Between Floors"
     }
   },
-  "updated_at": "2026-12-24T10:22:47+0800",
+  "updated_at": "2026-12-24T10:52:28+0800",
   "version": 1
 }
