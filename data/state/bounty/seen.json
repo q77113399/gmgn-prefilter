@@ -33340,8 +33340,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One-Sentence Crypto Trader Cope of the Year (Dec 23)"
+    },
+    "make.fun:u-anhtan7d123-star-battle-blitz-fastest-exact-solver-d68e3e45": {
+      "ts": 1798101470,
+      "at": "2026-12-24T16:37:50+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Star Battle Blitz: Fastest Exact Solver"
+    },
+    "make.fun:u-anhtan7d123-nurikabe-blitz-fastest-exact-island-611f791d": {
+      "ts": 1798101470,
+      "at": "2026-12-24T16:37:50+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Nurikabe Blitz: Fastest Exact Island Solver"
     }
   },
-  "updated_at": "2026-12-24T16:07:32+0800",
+  "updated_at": "2026-12-24T16:37:50+0800",
   "version": 1
 }
