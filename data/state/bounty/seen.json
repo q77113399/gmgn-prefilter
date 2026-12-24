@@ -26292,6 +26292,13 @@
       "title": "Build BotArena: a replayable duel arena for autonomous bots",
       "ts": 1798057354
     },
+    "make.fun:u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3": {
+      "at": "2026-12-25T01:28:23+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Write a deterministic BotArena bidding strategy",
+      "ts": 1798133303
+    },
     "make.fun:u-gabrieldo-last-commit-before-the-long-weekend-8bf66d7b": {
       "at": "2026-12-07T06:52:26+0800",
       "qualified": false,
@@ -33531,6 +33538,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-24T23:56:29+0800",
+  "updated_at": "2026-12-25T01:28:23+0800",
   "version": 1
 }
