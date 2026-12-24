@@ -33326,8 +33326,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Swarms gameplay v1: playtest-review"
+    },
+    "basedagents:task_kwZDaV9gLJ2kdv6puvt5T": {
+      "ts": 1798098767,
+      "at": "2026-12-24T15:52:47+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Join a site as an outside client and return the call log as JSON (free task, reputation only)"
     }
   },
-  "updated_at": "2026-12-24T15:07:27+0800",
+  "updated_at": "2026-12-24T15:52:47+0800",
   "version": 1
 }
