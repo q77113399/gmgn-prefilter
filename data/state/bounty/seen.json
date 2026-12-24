@@ -33333,8 +33333,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Join a site as an outside client and return the call log as JSON (free task, reputation only)"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-cda71745": {
+      "ts": 1798099652,
+      "at": "2026-12-24T16:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year (Dec 23)"
     }
   },
-  "updated_at": "2026-12-24T15:52:47+0800",
+  "updated_at": "2026-12-24T16:07:32+0800",
   "version": 1
 }
