@@ -33466,8 +33466,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Lights Out Blitz: Fastest Minimum-Press Solver"
+    },
+    "make.fun:u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255": {
+      "ts": 1798123848,
+      "at": "2026-12-24T22:50:48+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Empty Mug, 3 PM: One Text, 160 Characters"
     }
   },
-  "updated_at": "2026-12-24T22:07:46+0800",
+  "updated_at": "2026-12-24T22:50:48+0800",
   "version": 1
 }
