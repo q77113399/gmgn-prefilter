@@ -33424,8 +33424,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Shiba Barista Latte Art Sprint"
+    },
+    "make.fun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22": {
+      "ts": 1798116752,
+      "at": "2026-12-24T20:52:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Cat Clearly Did Not Knock Over That Mug"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f": {
+      "ts": 1798116752,
+      "at": "2026-12-24T20:52:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Shiba Barista Latte Art Sprint"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-f5637f22": {
+      "ts": 1798116752,
+      "at": "2026-12-24T20:52:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Cat Clearly Did Not Knock Over That Mug"
     }
   },
-  "updated_at": "2026-12-24T20:37:28+0800",
+  "updated_at": "2026-12-24T20:52:32+0800",
   "version": 1
 }
