@@ -33277,8 +33277,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Prediction BTC Price: One-Line BTC Call"
+    },
+    "make.fun:u-quiet-sparrow-22-9206-the-funniest-excuse-for-being-3bcd5fa4": {
+      "ts": 1798087048,
+      "at": "2026-12-24T12:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Excuse for Being Late"
     }
   },
-  "updated_at": "2026-12-24T11:37:48+0800",
+  "updated_at": "2026-12-24T12:37:28+0800",
   "version": 1
 }
