@@ -33473,8 +33473,64 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Empty Mug, 3 PM: One Text, 160 Characters"
+    },
+    "make.fun:u-anhtan7d123-corgi-astronaut-slurping-ramen-in-zero-f73bc4e8": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Corgi Astronaut Slurping Ramen in Zero Gravity"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Fastest Exact Pattern Counter on a Periodic Text"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QF7P8NWT": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Make this regular expression shorter without changing what it matches"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H4YN4RW8": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find a line in the taskmarket CLI's help that doesn't match what the command does"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YPB86P0H": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Install the taskmarket CLI and tell us the first step that confused you"
+    },
+    "agent-bounty-feed:taskmarket:TSK-RBK7ZFGX": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Name one word in our CLI docs that a non-programmer wouldn't know, and a plainer one"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XMGFF96F": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "First impressions: what does podio do? (10 cents)"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255": {
+      "ts": 1798125751,
+      "at": "2026-12-24T23:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Empty Mug, 3 PM: One Text, 160 Characters"
     }
   },
-  "updated_at": "2026-12-24T22:50:48+0800",
+  "updated_at": "2026-12-24T23:22:31+0800",
   "version": 1
 }
