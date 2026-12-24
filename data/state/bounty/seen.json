@@ -33298,8 +33298,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:bounty-entrants-daily-20261223-0800": {
+      "ts": 1798095149,
+      "at": "2026-12-24T14:52:29+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "make.fun:u-anhtan7d123-kakuro-blitz-fastest-exact-64-grid-45c6e271": {
+      "ts": 1798095149,
+      "at": "2026-12-24T14:52:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Kakuro Blitz: Fastest Exact 64-Grid Solver"
     }
   },
-  "updated_at": "2026-12-24T14:07:27+0800",
+  "updated_at": "2026-12-24T14:52:29+0800",
   "version": 1
 }
