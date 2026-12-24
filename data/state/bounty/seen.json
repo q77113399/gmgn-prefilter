@@ -33564,8 +33564,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Write a deterministic BotArena bidding strategy"
+    },
+    "make.fun:u-shino-the-christmas-tree-s-complaint-in-exactly-12-ccac8c13": {
+      "ts": 1798136564,
+      "at": "2026-12-25T02:22:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Christmas Tree's Complaint in Exactly 12 Words"
     }
   },
-  "updated_at": "2026-12-25T02:07:30+0800",
+  "updated_at": "2026-12-25T02:22:44+0800",
   "version": 1
 }
