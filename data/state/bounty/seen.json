@@ -33354,8 +33354,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Nurikabe Blitz: Fastest Exact Island Solver"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465": {
+      "ts": 1798107753,
+      "at": "2026-12-24T18:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Tents and Trees Blitz: Fastest Exact Grid Solver"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NBKFW2YS": {
+      "ts": 1798107753,
+      "at": "2026-12-24T18:22:33+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q123 (first-timers only): list our treasury's FLAPJAX outflows of 12-14 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-12-24T16:37:50+0800",
+  "updated_at": "2026-12-24T18:22:33+0800",
   "version": 1
 }
