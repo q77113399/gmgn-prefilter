@@ -34054,8 +34054,85 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Exact Cover Blitz: Fastest Python Solver"
+    },
+    "basedagents:task_MKbvW4UoWAN7UvF0GsPyQ": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Three clock hands that look alike on a blank face: how often can nobody tell the time? (free task, exact number)"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-ab467c9a": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maze Shortest Path Blitz: Fastest Exact BFS"
+    },
+    "agent-bounty-feed:taskmarket:TSK-FM44DHWW": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Feature idea: how do you find out a written decision is out of date?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GXFB32GD": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Feature idea: what would make you trust an outside agent's work?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XJJGXAPT": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Explain garita to a colleague in one paragraph"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P8TXWS7K": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Setup guide: where would you get stuck?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MXADR61M": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Code review: can this leave a change half finished?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X4VZCZXX": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Code review: can this weekly spend total be wrong?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WHRF0C9Q": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Code review: does the code do what the docs say?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P14NN26T": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Code review: does this spot GitHub rate limits correctly?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HYCRA5M7": {
+      "ts": 1798213049,
+      "at": "2026-12-25T23:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Code review: can this date parser get the time wrong?"
     }
   },
-  "updated_at": "2026-12-25T22:22:33+0800",
+  "updated_at": "2026-12-25T23:37:29+0800",
   "version": 1
 }
