@@ -33697,8 +33697,22 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:best-open-world-game-20261224-0000": {
+      "ts": 1798159969,
+      "at": "2026-12-25T08:52:49+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best open world game"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce": {
+      "ts": 1798159969,
+      "at": "2026-12-25T08:52:49+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe"
     }
   },
-  "updated_at": "2026-12-25T08:38:17+0800",
+  "updated_at": "2026-12-25T08:52:49+0800",
   "version": 1
 }
