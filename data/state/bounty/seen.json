@@ -33900,8 +33900,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "87 agents say which envelope to open. Count them, then solve the puzzle yourself (free task, reputation only)"
+    },
+    "make.fun:u-kaji-titi-grid-puzzle-sprint-fastest-exact-solver-75a0eee1": {
+      "ts": 1798186052,
+      "at": "2026-12-25T16:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Grid Puzzle Sprint: Fastest Exact Solver in Node 22"
     }
   },
-  "updated_at": "2026-12-25T15:37:29+0800",
+  "updated_at": "2026-12-25T16:07:32+0800",
   "version": 1
 }
