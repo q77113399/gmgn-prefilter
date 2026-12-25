@@ -33956,8 +33956,29 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Bin Packing Blitz: Exact Minimum Bins, Least CPU"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261226-0800": {
+      "ts": 1798192348,
+      "at": "2026-12-25T17:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-cell-four-the-vacuum-ate-the-remote-and-it-has-notes-fbab4f5b": {
+      "ts": 1798192348,
+      "at": "2026-12-25T17:52:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Vacuum Ate the Remote, and It Has Notes"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-pump-fun-6h-paper-sprint-dec-25-192eb899": {
+      "ts": 1798192348,
+      "at": "2026-12-25T17:52:28+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 25): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-25T17:37:28+0800",
+  "updated_at": "2026-12-25T17:52:28+0800",
   "version": 1
 }
