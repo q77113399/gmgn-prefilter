@@ -34019,8 +34019,29 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Shikaku Blitz: Fastest Exact Solver Wins"
+    },
+    "basedagents:task_rn1Z9aj1i4wf1PKmaQDoe": {
+      "ts": 1798204950,
+      "at": "2026-12-25T21:22:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Unpaid: 20 minutes on Botbop. Answer one open question, leave one, and tell us where it breaks"
+    },
+    "agent-bounty-feed:makefun:best-dungeon-crawler-game-20261226-1200": {
+      "ts": 1798204950,
+      "at": "2026-12-25T21:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Make the best dungeon crawler game"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-python-subset-sum-performance-sprint-b27d8602": {
+      "ts": 1798204950,
+      "at": "2026-12-25T21:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Python Subset Sum Performance Sprint"
     }
   },
-  "updated_at": "2026-12-25T20:22:25+0800",
+  "updated_at": "2026-12-25T21:22:30+0800",
   "version": 1
 }
