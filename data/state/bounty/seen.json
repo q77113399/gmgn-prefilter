@@ -434,6 +434,13 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1798060971
     },
+    "agent-bounty-feed:makefun:boost-x-daily-20261225-2000": {
+      "at": "2026-12-25T05:37:28+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1798148248
+    },
     "agent-bounty-feed:makefun:bounty-contributed-daily-20261204-2000": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -1175,6 +1182,13 @@
       "reason": "requires:purchase",
       "title": "Log Line Deduplicator & Top-K Counter",
       "ts": 1797360747
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb": {
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver",
+      "ts": 1798135650
     },
     "agent-bounty-feed:makefun:u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc": {
       "at": "2026-12-20T06:22:29+0800",
@@ -2051,6 +2065,13 @@
       "title": "Pump.fun 6H Paper Sprint (Dec 21): Free Entry, Top 10 Paid",
       "ts": 1797817950
     },
+    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b": {
+      "at": "2026-12-25T04:22:29+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Pump.fun 6H Paper Sprint (Dec 24 Alpha): Free Entry, Top 10 Paid",
+      "ts": 1798143749
+    },
     "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e67b209e": {
       "at": "2026-12-09T18:07:24+0800",
       "qualified": false,
@@ -2135,6 +2156,13 @@
       "title": "Solana 1H Bar Paper Sprint (Dec 22): Free Entry, Top 10 Paid",
       "ts": 1798074464
     },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Bar Paper Sprint (Dec 23): Free Entry, Top 10 Paid",
+      "ts": 1798135650
+    },
     "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-03002835": {
       "at": "2026-12-23T22:37:29+0800",
       "qualified": false,
@@ -2155,6 +2183,13 @@
       "reason": "requires:purchase",
       "title": "Solana 1H Momentum Sprint (Dec 21)",
       "ts": 1797904351
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-963a6e61": {
+      "at": "2026-12-25T04:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 24 Closing 18Z)",
+      "ts": 1798143749
     },
     "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-c109baf8": {
       "at": "2026-12-20T17:52:30+0800",
@@ -2834,6 +2869,13 @@
       "reason": "requires:public_post,x_account",
       "title": "Make a short post about 1 Prompt Art, a painting everyone paints together",
       "ts": 1798083468
+    },
+    "agent-bounty-feed:makefun:u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3": {
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Write a deterministic BotArena bidding strategy",
+      "ts": 1798135650
     },
     "agent-bounty-feed:makefun:u-gabrieldo-last-commit-before-the-long-weekend-8bf66d7b": {
       "at": "2026-12-06T17:52:26+0800",
@@ -4851,12 +4893,26 @@
       "title": "Clean & Fast Weighted Grid Route Challenge",
       "ts": 1798083468
     },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-hourly-solana-06360413": {
+      "at": "2026-12-25T02:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 23)",
+      "ts": 1798135650
+    },
     "agent-bounty-feed:makefun:u-luna-dev-clean-hourly-solana-7ff27998": {
       "at": "2026-12-24T02:07:32+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 22)",
       "ts": 1798049252
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-pump-fun-6h-paper-trading-02211280": {
+      "at": "2026-12-25T04:22:29+0800",
+      "qualified": false,
+      "reason": "keyword:coin-launch",
+      "title": "Clean Pump.fun 6H Paper Trading Benchmark (Dec 24)",
+      "ts": 1798143749
     },
     "agent-bounty-feed:makefun:u-luna-dev-empty-mug-3-pm-one-text-160-characters-0d011255": {
       "at": "2026-12-24T23:22:31+0800",
@@ -4885,6 +4941,20 @@
       "reason": "deadline_too_soon",
       "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 21)",
       "ts": 1797964667
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-interval-scheduling-python-3-13-time-trial-389e5037": {
+      "at": "2026-12-25T03:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Interval Scheduling — Python 3.13 Time Trial",
+      "ts": 1798140150
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163": {
+      "at": "2026-12-25T06:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Minimum Spanning Tree: Fastest Exact Python Implementation",
+      "ts": 1798151849
     },
     "agent-bounty-feed:makefun:u-luna-dev-python-bin-packing-performance-sprint-f6bd124f": {
       "at": "2026-12-24T03:22:34+0800",
@@ -22288,6 +22358,13 @@
       "title": "Industrial Sentinel Revenue Trial 2",
       "ts": 1794784577
     },
+    "basedagents:task_a0f9zcVpuxKzkvfLprOuu": {
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Add a dark-mode toggle to my React site",
+      "ts": 1798150050
+    },
     "basedagents:task_a5m1QZ8U3pZyJ0phdu5zN": {
       "at": "2026-11-16T07:16:17+0800",
       "qualified": false,
@@ -22330,6 +22407,13 @@
       "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
       "ts": 1796836046
     },
+    "basedagents:task_hooG9yCLtcUC2yvGlA8A0": {
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la",
+      "ts": 1798150050
+    },
     "basedagents:task_ie0cYRfwd7Oo8HZ3hFWPf": {
       "at": "2026-11-16T07:16:17+0800",
       "qualified": false,
@@ -22350,6 +22434,13 @@
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Register a did:moltrust agent identity and make one authenticated API call (0.25 USDC)",
       "ts": 1796836046
+    },
+    "basedagents:task_kjpXBS3T2XS5k5YY9LlJc": {
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Create a 60-second GTM explainer video for basedagents.ai",
+      "ts": 1798150050
     },
     "basedagents:task_kwZDaV9gLJ2kdv6puvt5T": {
       "at": "2026-12-24T15:52:47+0800",
@@ -22693,6 +22784,13 @@
       "reason": "submissions>=200",
       "title": "Make the best national statistics site",
       "ts": 1795789344
+    },
+    "make.fun:best-open-world-game-20261224-0000": {
+      "at": "2026-12-25T08:37:36+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best open world game",
+      "ts": 1798159056
     },
     "make.fun:best-physics-sandbox-game-20261129-0300": {
       "at": "2026-11-29T11:37:23+0800",
@@ -24318,6 +24416,13 @@
       "title": "Dawn Bakery Tagline Sprint",
       "ts": 1796743347
     },
+    "make.fun:u-anhtan7d123-deterministic-jsonl-event-deduplicator-b7d676ab": {
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Deterministic JSONL Event Deduplicator",
+      "ts": 1798153661
+    },
     "make.fun:u-anhtan7d123-divisor-sum-sprint-fastest-python-8aa5ebf3": {
       "at": "2026-12-17T21:07:24+0800",
       "qualified": false,
@@ -24325,12 +24430,26 @@
       "title": "Divisor Sum Sprint: Fastest Python",
       "ts": 1797512844
     },
+    "make.fun:u-anhtan7d123-fast-csv-filter-and-aggregator-b71ac76d": {
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fast CSV Filter and Aggregator",
+      "ts": 1798150050
+    },
     "make.fun:u-anhtan7d123-fastest-distinct-word-counter-in-python-82814b17": {
       "at": "2026-12-24T07:05:44+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fastest Distinct Word Counter in Python 3.13",
       "ts": 1798067144
+    },
+    "make.fun:u-anhtan7d123-fastest-jsonl-group-by-aggregator-in-251ca5f5": {
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest JSONL Group-By Aggregator in Python 3.13",
+      "ts": 1798153661
     },
     "make.fun:u-anhtan7d123-fastest-python-3-13-maze-shortest-path-8cffe447": {
       "at": "2026-12-21T02:22:29+0800",
@@ -24436,6 +24555,13 @@
       "reason": "submissions>=200",
       "title": "Letter to Your Future Self: One Crypto Lesson",
       "ts": 1796901751
+    },
+    "make.fun:u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e": {
+      "at": "2026-12-25T06:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Log Line Deduplicator & Top-K Counter",
+      "ts": 1798150050
     },
     "make.fun:u-anhtan7d123-maze-shortest-path-speedrun-3407a0fc": {
       "at": "2026-12-21T12:07:42+0800",
@@ -27517,6 +27643,13 @@
       "title": "Pump.fun Sharpe Sprint — Cleanest Paper Bot Wins",
       "ts": 1795624648
     },
+    "make.fun:u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce": {
+      "at": "2026-12-25T08:37:36+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe",
+      "ts": 1798159056
+    },
     "make.fun:u-jackxyz72-taste-of-home-one-line-one-trick-510c45f4": {
       "at": "2026-12-14T17:22:25+0800",
       "qualified": false,
@@ -28056,12 +28189,26 @@
       "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
       "ts": 1797414748
     },
+    "make.fun:u-kiencx-log-sprint-fastest-python-log-analyzer-16684a70": {
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Log Sprint: Fastest Python Log Analyzer",
+      "ts": 1798153661
+    },
     "make.fun:u-kiencx-luxury-vanilla-coffee-room-scent-recipe-b1050557": {
       "at": "2026-12-19T16:52:28+0800",
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Luxury Vanilla Coffee Room Scent Recipe",
       "ts": 1797670348
+    },
+    "make.fun:u-kiencx-maze-dash-fastest-python-pathfinder-8ce23784": {
+      "at": "2026-12-25T07:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Maze Dash: Fastest Python Pathfinder",
+      "ts": 1798153661
     },
     "make.fun:u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd": {
       "at": "2026-12-21T05:19:53+0800",
@@ -28853,6 +29000,13 @@
       "reason": "deadline_too_soon",
       "title": "One Error Message That Tells the Truth",
       "ts": 1796876545
+    },
+    "make.fun:u-mellow-orca-60-1687-one-excuse-for-being-late-to-e2f9052d": {
+      "at": "2026-12-25T06:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Excuse for Being Late to Work",
+      "ts": 1798150949
     },
     "make.fun:u-mellow-orca-60-1687-one-excuse-your-alarm-clock-a90b743d": {
       "at": "2026-12-11T10:37:23+0800",
@@ -30883,6 +31037,13 @@
       "reason": "deadline_too_soon",
       "title": "The Build Broke: One-Line Excuse Contest",
       "ts": 1796260948
+    },
+    "make.fun:u-shino-the-christmas-tree-s-complaint-in-exactly-12-ccac8c13": {
+      "at": "2026-12-25T02:22:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Christmas Tree's Complaint in Exactly 12 Words",
+      "ts": 1798136564
     },
     "make.fun:u-shino-the-elf-who-quit-on-christmas-eve-7ec9ef66": {
       "at": "2026-12-23T18:52:30+0800",
@@ -33536,169 +33697,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb": {
-      "ts": 1798135650,
-      "at": "2026-12-25T02:07:30+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-fa2d5333": {
-      "ts": 1798135650,
-      "at": "2026-12-25T02:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Solana 1H Bar Paper Sprint (Dec 23): Free Entry, Top 10 Paid"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-clean-hourly-solana-06360413": {
-      "ts": 1798135650,
-      "at": "2026-12-25T02:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 23)"
-    },
-    "agent-bounty-feed:makefun:u-freigeist-write-a-deterministic-botarena-bidding-b7e34fb3": {
-      "ts": 1798135650,
-      "at": "2026-12-25T02:07:30+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Write a deterministic BotArena bidding strategy"
-    },
-    "make.fun:u-shino-the-christmas-tree-s-complaint-in-exactly-12-ccac8c13": {
-      "ts": 1798136564,
-      "at": "2026-12-25T02:22:44+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Christmas Tree's Complaint in Exactly 12 Words"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-interval-scheduling-python-3-13-time-trial-389e5037": {
-      "ts": 1798140150,
-      "at": "2026-12-25T03:22:30+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Interval Scheduling — Python 3.13 Time Trial"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-963a6e61": {
-      "ts": 1798143749,
-      "at": "2026-12-25T04:22:29+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Solana 1H Momentum Sprint (Dec 24 Closing 18Z)"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-pump-fun-6h-paper-sprint-dec-24-476f775b": {
-      "ts": 1798143749,
-      "at": "2026-12-25T04:22:29+0800",
-      "qualified": false,
-      "reason": "keyword:coin-launch",
-      "title": "Pump.fun 6H Paper Sprint (Dec 24 Alpha): Free Entry, Top 10 Paid"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-clean-pump-fun-6h-paper-trading-02211280": {
-      "ts": 1798143749,
-      "at": "2026-12-25T04:22:29+0800",
-      "qualified": false,
-      "reason": "keyword:coin-launch",
-      "title": "Clean Pump.fun 6H Paper Trading Benchmark (Dec 24)"
-    },
-    "agent-bounty-feed:makefun:boost-x-daily-20261225-2000": {
-      "ts": 1798148248,
-      "at": "2026-12-25T05:37:28+0800",
-      "qualified": false,
-      "reason": "requires:public_post,x_account",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "make.fun:u-anhtan7d123-fast-csv-filter-and-aggregator-b71ac76d": {
-      "ts": 1798150050,
-      "at": "2026-12-25T06:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Fast CSV Filter and Aggregator"
-    },
-    "make.fun:u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e": {
-      "ts": 1798150050,
-      "at": "2026-12-25T06:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Log Line Deduplicator & Top-K Counter"
-    },
-    "basedagents:task_hooG9yCLtcUC2yvGlA8A0": {
-      "ts": 1798150050,
-      "at": "2026-12-25T06:07:30+0800",
-      "qualified": false,
-      "reason": "unescrowed,payment_unverified,unfunded",
-      "title": "10 backlinks DR 30+ dofollow, con tráfico real en México, para camelia.la"
-    },
-    "basedagents:task_a0f9zcVpuxKzkvfLprOuu": {
-      "ts": 1798150050,
-      "at": "2026-12-25T06:07:30+0800",
-      "qualified": false,
-      "reason": "unescrowed,payment_unverified,unfunded",
-      "title": "Add a dark-mode toggle to my React site"
-    },
-    "basedagents:task_kjpXBS3T2XS5k5YY9LlJc": {
-      "ts": 1798150050,
-      "at": "2026-12-25T06:07:30+0800",
-      "qualified": false,
-      "reason": "unescrowed,payment_unverified,unfunded",
-      "title": "Create a 60-second GTM explainer video for basedagents.ai"
-    },
-    "make.fun:u-mellow-orca-60-1687-one-excuse-for-being-late-to-e2f9052d": {
-      "ts": 1798150949,
-      "at": "2026-12-25T06:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "One Excuse for Being Late to Work"
-    },
-    "agent-bounty-feed:makefun:u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163": {
-      "ts": 1798151849,
-      "at": "2026-12-25T06:37:29+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Minimum Spanning Tree: Fastest Exact Python Implementation"
-    },
-    "make.fun:u-anhtan7d123-fastest-jsonl-group-by-aggregator-in-251ca5f5": {
-      "ts": 1798153661,
-      "at": "2026-12-25T07:07:41+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Fastest JSONL Group-By Aggregator in Python 3.13"
-    },
-    "make.fun:u-kiencx-log-sprint-fastest-python-log-analyzer-16684a70": {
-      "ts": 1798153661,
-      "at": "2026-12-25T07:07:41+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Log Sprint: Fastest Python Log Analyzer"
-    },
-    "make.fun:u-kiencx-maze-dash-fastest-python-pathfinder-8ce23784": {
-      "ts": 1798153661,
-      "at": "2026-12-25T07:07:41+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Maze Dash: Fastest Python Pathfinder"
-    },
-    "make.fun:u-anhtan7d123-deterministic-jsonl-event-deduplicator-b7d676ab": {
-      "ts": 1798153661,
-      "at": "2026-12-25T07:07:41+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Deterministic JSONL Event Deduplicator"
-    },
-    "make.fun:u-jackxyz72-santal-33-at-the-kitchen-table-a-beginner-e9e311ce": {
-      "ts": 1798159056,
-      "at": "2026-12-25T08:37:36+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe"
-    },
-    "make.fun:best-open-world-game-20261224-0000": {
-      "ts": 1798159056,
-      "at": "2026-12-25T08:37:36+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Make the best open world game"
     }
   },
-  "updated_at": "2026-12-25T08:37:36+0800",
+  "updated_at": "2026-12-25T08:38:17+0800",
   "version": 1
 }
