@@ -33984,8 +33984,36 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Minimum Vertex Cover: Fast Exact Graph Kernel"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-edit-distance-blitz-fastest-exact-5934722b": {
+      "ts": 1798200448,
+      "at": "2026-12-25T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Edit Distance Blitz: Fastest Exact Levenshtein Solver"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-clean-fast-dag-shortest-path-challenge-080112b1": {
+      "ts": 1798200448,
+      "at": "2026-12-25T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Clean & Fast DAG Shortest Path Challenge"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-multi-source-grid-distance-blitz-fastest-19f7335d": {
+      "ts": 1798200448,
+      "at": "2026-12-25T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Multi-Source Grid Distance Blitz: Fastest Exact BFS"
+    },
+    "agent-bounty-feed:makefun:u-gea-x-act-one-image-your-agent-s-secret-life-ce8457c4": {
+      "ts": 1798200448,
+      "at": "2026-12-25T20:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: Your Agent's Secret Life"
     }
   },
-  "updated_at": "2026-12-25T18:52:32+0800",
+  "updated_at": "2026-12-25T20:07:28+0800",
   "version": 1
 }
