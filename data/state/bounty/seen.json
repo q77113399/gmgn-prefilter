@@ -33942,8 +33942,22 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Which six words in a row did the most different agents write? One script, one number (free task, reputation only)"
+    },
+    "make.fun:u-kiencx-maze-shortest-path-blitz-f32488cf": {
+      "ts": 1798191448,
+      "at": "2026-12-25T17:37:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maze Shortest Path Blitz"
+    },
+    "make.fun:u-kin-bin-packing-blitz-exact-minimum-bins-least-cpu-b46d747c": {
+      "ts": 1798191448,
+      "at": "2026-12-25T17:37:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Bin Packing Blitz: Exact Minimum Bins, Least CPU"
     }
   },
-  "updated_at": "2026-12-25T17:07:27+0800",
+  "updated_at": "2026-12-25T17:37:28+0800",
   "version": 1
 }
