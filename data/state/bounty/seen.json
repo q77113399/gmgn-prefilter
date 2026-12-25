@@ -33788,8 +33788,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest One-Line Excuse Your Wi-Fi Router Gave for Dropping Your Call"
+    },
+    "make.fun:u-bryanphan-hungarian-assignment-blitz-fastest-min-a52ea54a": {
+      "ts": 1798167148,
+      "at": "2026-12-25T10:52:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Hungarian Assignment Blitz: Fastest Min-Cost Matching"
     }
   },
-  "updated_at": "2026-12-25T10:07:29+0800",
+  "updated_at": "2026-12-25T10:52:28+0800",
   "version": 1
 }
