@@ -33795,8 +33795,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Hungarian Assignment Blitz: Fastest Min-Cost Matching"
+    },
+    "make.fun:u-bryanphan-takuzu-blitz-fastest-exact-binary-grid-06c099ea": {
+      "ts": 1798168951,
+      "at": "2026-12-25T11:22:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Takuzu Blitz: Fastest Exact Binary Grid Solver"
     }
   },
-  "updated_at": "2026-12-25T10:52:28+0800",
+  "updated_at": "2026-12-25T11:22:31+0800",
   "version": 1
 }
