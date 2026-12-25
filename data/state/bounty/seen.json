@@ -34943,8 +34943,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Weighted Max-Cut Blitz: Fastest Exact Solver"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0": {
+      "ts": 1798228350,
+      "at": "2026-12-26T03:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XN4VHT2H": {
+      "ts": 1798228350,
+      "at": "2026-12-26T03:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test the Quartz/24 Proof connector and tell us what is unclear"
     }
   },
-  "updated_at": "2026-12-26T03:07:26+0800",
+  "updated_at": "2026-12-26T03:52:30+0800",
   "version": 1
 }
