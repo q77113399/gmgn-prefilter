@@ -34012,8 +34012,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Image: Your Agent's Secret Life"
+    },
+    "make.fun:u-kin-shikaku-blitz-fastest-exact-solver-wins-f7961ffc": {
+      "ts": 1798201345,
+      "at": "2026-12-25T20:22:25+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Shikaku Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-25T20:07:28+0800",
+  "updated_at": "2026-12-25T20:22:25+0800",
   "version": 1
 }
