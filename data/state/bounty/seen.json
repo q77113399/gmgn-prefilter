@@ -34936,8 +34936,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "On TaskTiva, walk through a claim-mode task and a bid-mode task. Record the required fields, wallet signatures, status changes, and errors. Deliver a comparison of the two flows f…"
+    },
+    "make.fun:u-quick-finch-20-6571-weighted-max-cut-blitz-fastest-71dc22eb": {
+      "ts": 1798225646,
+      "at": "2026-12-26T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Weighted Max-Cut Blitz: Fastest Exact Solver"
     }
   },
-  "updated_at": "2026-12-26T02:37:38+0800",
+  "updated_at": "2026-12-26T03:07:26+0800",
   "version": 1
 }
