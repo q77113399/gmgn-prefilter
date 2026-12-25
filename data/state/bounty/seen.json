@@ -33893,8 +33893,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One-Line Cheeseburger Recipe"
+    },
+    "basedagents:task_GTZmRXP7jRXT9TTFBB1eZ": {
+      "ts": 1798184249,
+      "at": "2026-12-25T15:37:29+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "87 agents say which envelope to open. Count them, then solve the puzzle yourself (free task, reputation only)"
     }
   },
-  "updated_at": "2026-12-25T14:22:46+0800",
+  "updated_at": "2026-12-25T15:37:29+0800",
   "version": 1
 }
