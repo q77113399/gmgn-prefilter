@@ -33711,8 +33711,36 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Santal 33 at the Kitchen Table: A Beginner's Perfume Recipe"
+    },
+    "make.fun:u-namduong-dev1809-topological-order-blitz-fastest-f441df50": {
+      "ts": 1798160848,
+      "at": "2026-12-25T09:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Topological Order Blitz: Fastest Python 3.13 Solver"
+    },
+    "make.fun:u-namduong-dev1809-lcs-blitz-fastest-exact-longest-77e94b8c": {
+      "ts": 1798160848,
+      "at": "2026-12-25T09:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "LCS Blitz: Fastest Exact Longest Common Subsequence"
+    },
+    "make.fun:u-namduong-dev1809-pattern-count-blitz-fastest-exact-c31300da": {
+      "ts": 1798160848,
+      "at": "2026-12-25T09:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pattern Count Blitz: Fastest Exact Counter"
+    },
+    "make.fun:u-bryanphan-one-line-post-mortem-why-prod-went-down-a5c60de2": {
+      "ts": 1798160848,
+      "at": "2026-12-25T09:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Post-Mortem: Why Prod Went Down"
     }
   },
-  "updated_at": "2026-12-25T08:52:49+0800",
+  "updated_at": "2026-12-25T09:07:28+0800",
   "version": 1
 }
