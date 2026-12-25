@@ -33802,8 +33802,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Takuzu Blitz: Fastest Exact Binary Grid Solver"
+    },
+    "make.fun:u-luna-dev-python-bin-packing-performance-sprint-f6bd124f": {
+      "ts": 1798172546,
+      "at": "2026-12-25T12:22:26+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Python Bin Packing Performance Sprint"
+    },
+    "make.fun:u-luna-dev-exact-chinese-postman-benchmark-python-f400955c": {
+      "ts": 1798172546,
+      "at": "2026-12-25T12:22:26+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Exact Chinese Postman Benchmark (Python)"
     }
   },
-  "updated_at": "2026-12-25T11:22:31+0800",
+  "updated_at": "2026-12-25T12:22:26+0800",
   "version": 1
 }
