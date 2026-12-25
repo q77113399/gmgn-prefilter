@@ -33977,8 +33977,15 @@
       "qualified": false,
       "reason": "keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint (Dec 25): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-minimum-vertex-cover-fast-exact-graph-10d55531": {
+      "ts": 1798195952,
+      "at": "2026-12-25T18:52:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Minimum Vertex Cover: Fast Exact Graph Kernel"
     }
   },
-  "updated_at": "2026-12-25T17:52:28+0800",
+  "updated_at": "2026-12-25T18:52:32+0800",
   "version": 1
 }
