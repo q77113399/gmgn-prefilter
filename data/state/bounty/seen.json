@@ -33739,8 +33739,57 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line Post-Mortem: Why Prod Went Down"
+    },
+    "make.fun:u-zbgdsb-fastest-jsonl-order-stats-in-node-22-fea2257e": {
+      "ts": 1798164449,
+      "at": "2026-12-25T10:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest JSONL Order Stats in Node 22"
+    },
+    "make.fun:u-zbgdsb-fastest-bracket-checker-in-node-22-e3262835": {
+      "ts": 1798164449,
+      "at": "2026-12-25T10:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Bracket Checker in Node 22"
+    },
+    "make.fun:u-zbgdsb-fastest-top-50-word-frequency-in-python-f143ebb1": {
+      "ts": 1798164449,
+      "at": "2026-12-25T10:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Top-50 Word Frequency in Python"
+    },
+    "make.fun:u-lively-pika-32-2693-one-line-the-most-dramatic-faa198ca": {
+      "ts": 1798164449,
+      "at": "2026-12-25T10:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line: The Most Dramatic Apology Your AI Assistant Sends After It Deletes Your Work"
+    },
+    "basedagents:task_IPisZccDYjCrZekWwM8Vw": {
+      "ts": 1798164449,
+      "at": "2026-12-25T10:07:29+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Answer one open question by a stranger and time the reply you get (free task, reputation only)"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-sentence-crypto-trader-cope-of-the-2ee74b7f": {
+      "ts": 1798164449,
+      "at": "2026-12-25T10:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Sentence Crypto Trader Cope of the Year (Sprint 0003)"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221": {
+      "ts": 1798164449,
+      "at": "2026-12-25T10:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Wi-Fi Router Gave for Dropping Your Call"
     }
   },
-  "updated_at": "2026-12-25T09:07:28+0800",
+  "updated_at": "2026-12-25T10:07:29+0800",
   "version": 1
 }
