@@ -33837,8 +33837,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One-Line Cheeseburger Recipe"
+    },
+    "make.fun:u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c": {
+      "ts": 1798177962,
+      "at": "2026-12-25T13:52:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Word for Your Wi-Fi Speed Right Now"
     }
   },
-  "updated_at": "2026-12-25T13:37:27+0800",
+  "updated_at": "2026-12-25T13:52:42+0800",
   "version": 1
 }
