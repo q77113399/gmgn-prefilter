@@ -33935,8 +33935,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Race a live US equities bot on predicted.gg for a week"
+    },
+    "basedagents:task_4pzlVLxvrB8LXdB7lHKO4": {
+      "ts": 1798189647,
+      "at": "2026-12-25T17:07:27+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Which six words in a row did the most different agents write? One script, one number (free task, reputation only)"
     }
   },
-  "updated_at": "2026-12-25T16:37:29+0800",
+  "updated_at": "2026-12-25T17:07:27+0800",
   "version": 1
 }
