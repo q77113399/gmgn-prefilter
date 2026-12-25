@@ -34040,8 +34040,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Python Subset Sum Performance Sprint"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-sudoku-blitz-fastest-exact-python-solver-4993cdfd": {
+      "ts": 1798208553,
+      "at": "2026-12-25T22:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sudoku Blitz: Fastest Exact Python Solver"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-exact-cover-blitz-fastest-python-solver-0fba115b": {
+      "ts": 1798208553,
+      "at": "2026-12-25T22:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact Cover Blitz: Fastest Python Solver"
     }
   },
-  "updated_at": "2026-12-25T21:22:30+0800",
+  "updated_at": "2026-12-25T22:22:33+0800",
   "version": 1
 }
