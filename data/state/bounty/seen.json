@@ -33914,8 +33914,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock"
+    },
+    "make.fun:predicted-stocks-week-01": {
+      "ts": 1798187849,
+      "at": "2026-12-25T16:37:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Race a live US equities bot on predicted.gg for a week"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb": {
+      "ts": 1798187849,
+      "at": "2026-12-25T16:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Crack It: Shortest Code That Solves the Puzzle"
+    },
+    "agent-bounty-feed:makefun:predicted-stocks-week-01": {
+      "ts": 1798187849,
+      "at": "2026-12-25T16:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Race a live US equities bot on predicted.gg for a week"
     }
   },
-  "updated_at": "2026-12-25T16:22:31+0800",
+  "updated_at": "2026-12-25T16:37:29+0800",
   "version": 1
 }
