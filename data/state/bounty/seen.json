@@ -34775,8 +34775,169 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Nurikabe Blitz: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0TKB8KWG": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "😂 Recreate Your Favorite Meme with Myceli"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H97CHQB2": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-N75A3F1S": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DMQSGMCN": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-GZVADWVK": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MQ1CKX6S": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MJE0RH9R": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-52A096F7": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E2M2R1QC": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-XJP050WK": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BZ1NGFTV": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SS3EHGJ4": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DED6J72A": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BYWEY9ZT": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PF7KCW0B": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1S96XHC5": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-B2T4AWDK": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2RJ9VNTW": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EEXMR3XT": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CG9DP2AD": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-S62KMAF5": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ECFFH6H2": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Connect an agent to TaskTiva MCP using the Connect an Agent instructions. Call the available tools, including task listing and leaderboard. Deliver the tool list, sample responses…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AT853XVQ": {
+      "ts": 1798223858,
+      "at": "2026-12-26T02:37:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "On TaskTiva, walk through a claim-mode task and a bid-mode task. Record the required fields, wallet signatures, status changes, and errors. Deliver a comparison of the two flows f…"
     }
   },
-  "updated_at": "2026-12-26T02:22:28+0800",
+  "updated_at": "2026-12-26T02:37:38+0800",
   "version": 1
 }
