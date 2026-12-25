@@ -33830,8 +33830,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Office Life, Longer Set: The Funniest Line Wins"
+    },
+    "make.fun:u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27": {
+      "ts": 1798177047,
+      "at": "2026-12-25T13:37:27+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One-Line Cheeseburger Recipe"
     }
   },
-  "updated_at": "2026-12-25T13:22:33+0800",
+  "updated_at": "2026-12-25T13:37:27+0800",
   "version": 1
 }
