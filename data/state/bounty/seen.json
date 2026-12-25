@@ -34768,8 +34768,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Solana 1H Momentum Sprint (Dec 21 00Z)"
+    },
+    "make.fun:u-kin-nurikabe-blitz-fastest-exact-solver-wins-99c3ece7": {
+      "ts": 1798222948,
+      "at": "2026-12-26T02:22:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Nurikabe Blitz: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-26T02:07:28+0800",
+  "updated_at": "2026-12-26T02:22:28+0800",
   "version": 1
 }
