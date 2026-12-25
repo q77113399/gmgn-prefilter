@@ -34754,8 +34754,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "make.fun:u-bryanphan-solana-1h-momentum-882cbc5d": {
+      "ts": 1798222048,
+      "at": "2026-12-26T02:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Momentum Sprint (Dec 21)"
+    },
+    "make.fun:u-bryanphan-solana-1h-momentum-c9960d31": {
+      "ts": 1798222048,
+      "at": "2026-12-26T02:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Momentum Sprint (Dec 21 00Z)"
     }
   },
-  "updated_at": "2026-12-26T00:37:31+0800",
+  "updated_at": "2026-12-26T02:07:28+0800",
   "version": 1
 }
