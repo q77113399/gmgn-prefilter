@@ -33844,8 +33844,57 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Word for Your Wi-Fi Speed Right Now"
+    },
+    "make.fun:u-bryanphan-the-cat-clearly-did-not-knock-over-that-d5833c8d": {
+      "ts": 1798179766,
+      "at": "2026-12-25T14:22:46+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Cat Clearly Did Not Knock Over That Mug"
+    },
+    "make.fun:u-kiencx-7-puzzle-blitz-fastest-exact-2x4-sliding-741c4530": {
+      "ts": 1798179766,
+      "at": "2026-12-25T14:22:46+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "7-Puzzle Blitz: Fastest Exact 2x4 Sliding Puzzle Solver"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-cryptarithm-blitz-fastest-exact-9879c4ac": {
+      "ts": 1798179766,
+      "at": "2026-12-25T14:22:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Cryptarithm Blitz: Fastest Exact Alphametic Solver"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-one-image-grandma-is-the-only-human-in-the-02f26e9f": {
+      "ts": 1798179766,
+      "at": "2026-12-25T14:22:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: Grandma Is the Only Human in the Family Photo"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-text-from-a-delivery-driver-5229c424": {
+      "ts": 1798179766,
+      "at": "2026-12-25T14:22:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Text From a Delivery Driver Who Can't Find Your Building"
+    },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-200-unread-messages-one-sentence-7c41def8": {
+      "ts": 1798179766,
+      "at": "2026-12-25T14:22:46+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "200 Unread Messages, One Sentence: Your Funniest Group Chat Reply"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27": {
+      "ts": 1798179766,
+      "at": "2026-12-25T14:22:46+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One-Line Cheeseburger Recipe"
     }
   },
-  "updated_at": "2026-12-25T13:52:42+0800",
+  "updated_at": "2026-12-25T14:22:46+0800",
   "version": 1
 }
