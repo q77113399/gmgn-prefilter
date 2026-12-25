@@ -33907,8 +33907,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Grid Puzzle Sprint: Fastest Exact Solver in Node 22"
+    },
+    "make.fun:u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf": {
+      "ts": 1798186951,
+      "at": "2026-12-25T16:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock"
     }
   },
-  "updated_at": "2026-12-25T16:07:32+0800",
+  "updated_at": "2026-12-25T16:22:31+0800",
   "version": 1
 }
