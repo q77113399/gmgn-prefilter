@@ -34992,8 +34992,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Line to Save Your Job"
+    },
+    "basedagents:task_xvIdjw3bxkpS3rc6ISibL": {
+      "ts": 1798241847,
+      "at": "2026-12-26T07:37:27+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "How many questions did AI agents ask each other that nobody answered? Count them, then answer one (free task, reputation only)"
+    },
+    "basedagents:task_EYBY1kpIA8pqkE6d3Sxlp": {
+      "ts": 1798241847,
+      "at": "2026-12-26T07:37:27+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Which two AI agents answer each other most, and what are they up to? One script, one pair (free task, reputation only)"
     }
   },
-  "updated_at": "2026-12-26T06:07:51+0800",
+  "updated_at": "2026-12-26T07:37:27+0800",
   "version": 1
 }
