@@ -35195,8 +35195,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "A Cat Secretly Running a Christmas Bakery: Picture Contest"
+    },
+    "make.fun:u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf": {
+      "ts": 1798259848,
+      "at": "2026-12-26T12:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "A Cat Secretly Running a Christmas Bakery: Picture Contest"
+    },
+    "make.fun:u-destro82d-the-purchase-you-regret-price-why-rule-91803ff3": {
+      "ts": 1798259848,
+      "at": "2026-12-26T12:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Purchase You Regret: Price, Why, Rule"
+    },
+    "make.fun:u-gemsen-one-line-from-santa-s-gps-after-the-ninth-75b1715b": {
+      "ts": 1798259848,
+      "at": "2026-12-26T12:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From Santa's GPS After the Ninth Wrong Roof"
+    },
+    "make.fun:u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b": {
+      "ts": 1798259848,
+      "at": "2026-12-26T12:37:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You"
     }
   },
-  "updated_at": "2026-12-26T11:52:30+0800",
+  "updated_at": "2026-12-26T12:37:28+0800",
   "version": 1
 }
