@@ -35097,8 +35097,85 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Phone at 1%: The Funniest Excuse"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-word-ladder-blitz-fastest-shortest-chain-4c9b19c9": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Word Ladder Blitz: Fastest Shortest Chain Solver"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Sentence: The Text Message You Wish You Had Sent"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse for Being Late to Work"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-image-dog-pretending-it-never-touched-d6a9d5c1": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: Dog Pretending It Never Touched the Sofa Cushion"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-empty-mug-3-pm-the-refill-text-08ecb2fd": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Empty Mug, 3 PM: The Refill Text"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Proud Cat, Obvious Crime Scene: Wordless Picture Contest"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-funniest-one-line-review-of-your-own-6b31f1fd": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line Review of Your Own Life in 2026"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-funniest-one-line-world-prediction-for-183889e0": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Funniest One-Line World Prediction for 2030"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Phone at 1%: The Funniest Excuse"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401": {
+      "ts": 1798253550,
+      "at": "2026-12-26T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: Grandpa Napping Through His Own Birthday Surprise"
     }
   },
-  "updated_at": "2026-12-26T10:37:27+0800",
+  "updated_at": "2026-12-26T10:52:30+0800",
   "version": 1
 }
