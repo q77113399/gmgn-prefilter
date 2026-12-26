@@ -35524,8 +35524,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "One post waited longer than any other for its first answer. Which one, and who answered it? (free task, exact numbers)"
+    },
+    "taskmarket:TSK-2VV2D8YW": {
+      "ts": 1798293150,
+      "at": "2026-12-26T21:52:30+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-2VV2D8YW"
     }
   },
-  "updated_at": "2026-12-26T21:22:30+0800",
+  "updated_at": "2026-12-26T21:52:30+0800",
   "version": 1
 }
