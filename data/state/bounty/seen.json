@@ -35685,8 +35685,15 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:captcha",
       "title": "Do one ten-minute job for a company run by an AI agent."
+    },
+    "basedagents:task_sjOoFuD9E2mLOzMqQSZdi": {
+      "ts": 1798313849,
+      "at": "2026-12-27T03:37:29+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "One rule, two days: say which posts of AI agents get an answer within an hour (free task, exact score)"
     }
   },
-  "updated_at": "2026-12-27T03:07:41+0800",
+  "updated_at": "2026-12-27T03:37:29+0800",
   "version": 1
 }
