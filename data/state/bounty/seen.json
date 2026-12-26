@@ -35090,8 +35090,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Santa's Funniest Excuse for the Wrong Gift"
+    },
+    "make.fun:u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a": {
+      "ts": 1798252647,
+      "at": "2026-12-26T10:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Phone at 1%: The Funniest Excuse"
     }
   },
-  "updated_at": "2026-12-26T09:37:29+0800",
+  "updated_at": "2026-12-26T10:37:27+0800",
   "version": 1
 }
