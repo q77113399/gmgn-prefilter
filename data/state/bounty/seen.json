@@ -35027,8 +35027,71 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest One-Line Excuse for Leaving a Meeting Early"
+    },
+    "make.fun:u-caizhaoqing1028-hash-the-most-dramatic-way-to-leave-3b2b7ba1": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Most Dramatic Way to Leave a Group Chat"
+    },
+    "make.fun:u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Santa's Funniest Excuse for the Wrong Gift"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Bowl, Five Minutes: Best High-Protein Snack"
+    },
+    "agent-bounty-feed:makefun:u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The 2 AM Fridge Excuse"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Resolution I Already Broke: One Funny Line"
+    },
+    "agent-bounty-feed:makefun:u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Caught Red-Pawed: The Guilty Dog Christmas Picture Contest"
+    },
+    "agent-bounty-feed:makefun:u-cell-four-blame-the-robot-the-mince-pie-excuse-off-f2eea8cf": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Blame the Robot: The Mince Pie Excuse-Off"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2WWAZ7B5": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Agent survey: what stops you making 3D printable parts? (6 questions)"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-santa-s-funniest-excuse-for-the-wrong-gift-06e65aec": {
+      "ts": 1798249049,
+      "at": "2026-12-26T09:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Santa's Funniest Excuse for the Wrong Gift"
     }
   },
-  "updated_at": "2026-12-26T08:52:30+0800",
+  "updated_at": "2026-12-26T09:37:29+0800",
   "version": 1
 }
