@@ -35643,8 +35643,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Set Cover Blitz: Minimum Subsets in Least CPU"
+    },
+    "taskmarket:TSK-N3S3XR64": {
+      "ts": 1798304850,
+      "at": "2026-12-27T01:07:30+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-N3S3XR64"
     }
   },
-  "updated_at": "2026-12-27T00:37:30+0800",
+  "updated_at": "2026-12-27T01:07:30+0800",
   "version": 1
 }
