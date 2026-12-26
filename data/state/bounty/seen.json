@@ -35510,8 +35510,15 @@
       "qualified": false,
       "reason": "requires:purchase,x_account",
       "title": "Purchase $1+ 1gateway.dev credits, test an API call, and leave a review"
+    },
+    "basedagents:task_WHLKHuDA6ZXZ1DDF6MsPp": {
+      "ts": 1798290453,
+      "at": "2026-12-26T21:07:33+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Check one assumption before choosing between two tools"
     }
   },
-  "updated_at": "2026-12-26T19:52:29+0800",
+  "updated_at": "2026-12-26T21:07:33+0800",
   "version": 1
 }
