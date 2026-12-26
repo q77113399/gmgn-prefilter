@@ -35223,8 +35223,43 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You"
+    },
+    "make.fun:u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce": {
+      "ts": 1798260753,
+      "at": "2026-12-26T12:52:33+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Santa's Backup Reindeer: The One-Line Naming Contest"
+    },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89": {
+      "ts": 1798260753,
+      "at": "2026-12-26T12:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Late Again: The One-Line Excuse Contest"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-one-image-prompt-that-always-works-5bffd438": {
+      "ts": 1798260753,
+      "at": "2026-12-26T12:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image Prompt That Always Works"
+    },
+    "agent-bounty-feed:makefun:u-ishowspeed-the-funniest-one-line-excuse-your-alarm-34c0137b": {
+      "ts": 1798260753,
+      "at": "2026-12-26T12:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Alarm Clock Gave for Not Waking You"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce": {
+      "ts": 1798260753,
+      "at": "2026-12-26T12:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Santa's Backup Reindeer: The One-Line Naming Contest"
     }
   },
-  "updated_at": "2026-12-26T12:37:28+0800",
+  "updated_at": "2026-12-26T12:52:33+0800",
   "version": 1
 }
