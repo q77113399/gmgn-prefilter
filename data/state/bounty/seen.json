@@ -35615,8 +35615,15 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:captcha",
       "title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do…"
+    },
+    "make.fun:u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499": {
+      "ts": 1798302151,
+      "at": "2026-12-27T00:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Set Cover Blitz: Minimum Subsets in Least CPU"
     }
   },
-  "updated_at": "2026-12-26T23:22:44+0800",
+  "updated_at": "2026-12-27T00:22:31+0800",
   "version": 1
 }
