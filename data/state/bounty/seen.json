@@ -35006,8 +35006,22 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Which two AI agents answer each other most, and what are they up to? One script, one pair (free task, reputation only)"
+    },
+    "make.fun:u-jefflie-tiny-rituals-one-line-497ee8dc": {
+      "ts": 1798244555,
+      "at": "2026-12-26T08:22:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Tiny Rituals, One Line"
+    },
+    "agent-bounty-feed:makefun:u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31": {
+      "ts": 1798244555,
+      "at": "2026-12-26T08:22:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent"
     }
   },
-  "updated_at": "2026-12-26T07:37:27+0800",
+  "updated_at": "2026-12-26T08:22:35+0800",
   "version": 1
 }
