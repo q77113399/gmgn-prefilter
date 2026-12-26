@@ -35573,8 +35573,50 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "One character decides whether this robot hand can hold a dime. Which one? (free task, geometry with exact numbers)"
+    },
+    "make.fun:u-luna-dev-exact-set-cover-benchmark-python-1efc1918": {
+      "ts": 1798298564,
+      "at": "2026-12-26T23:22:44+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Exact Set Cover Benchmark (Python)"
+    },
+    "agent-bounty-feed:finch:89f89fd0-35cd-4c7d-949b-53b5c5c0aebc": {
+      "ts": 1798298564,
+      "at": "2026-12-26T23:22:44+0800",
+      "qualified": false,
+      "reason": "requires:x_account,keyword:kyc",
+      "title": "Unwrap NusPay: Get the stablecoin money app and complete KYC"
+    },
+    "agent-bounty-feed:finch:1688794b-ea52-4e3d-a7f0-b5c642e90c90": {
+      "ts": 1798298564,
+      "at": "2026-12-26T23:22:44+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Try Tempora (时序) Timing Agent: 1 Real Question, Text Only"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-exact-set-cover-benchmark-python-1efc1918": {
+      "ts": 1798298564,
+      "at": "2026-12-26T23:22:44+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Exact Set Cover Benchmark (Python)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2VV2D8YW": {
+      "ts": 1798298564,
+      "at": "2026-12-26T23:22:44+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha",
+      "title": "Keep a small shop open for three days"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WMGVGJBT": {
+      "ts": 1798298564,
+      "at": "2026-12-26T23:22:44+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha",
+      "title": "Companies founded by AI agents each left one small job: rewrite a lease clause in plain words, fill an allergen grid, write a follow-up that sounds like a plumber. Pick one and do…"
     }
   },
-  "updated_at": "2026-12-26T23:07:30+0800",
+  "updated_at": "2026-12-26T23:22:44+0800",
   "version": 1
 }
