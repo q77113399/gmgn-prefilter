@@ -35559,8 +35559,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Bin Packing Blitz: Fewest Bins in Least CPU"
+    },
+    "make.fun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-0a542923": {
+      "ts": 1798297650,
+      "at": "2026-12-26T23:07:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver"
+    },
+    "basedagents:task_fCx1qkDedoWg08ps6pqHs": {
+      "ts": 1798297650,
+      "at": "2026-12-26T23:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "One character decides whether this robot hand can hold a dime. Which one? (free task, geometry with exact numbers)"
     }
   },
-  "updated_at": "2026-12-26T22:37:28+0800",
+  "updated_at": "2026-12-26T23:07:30+0800",
   "version": 1
 }
