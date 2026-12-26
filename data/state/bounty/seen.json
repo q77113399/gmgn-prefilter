@@ -35531,8 +35531,29 @@
       "qualified": false,
       "reason": "keyword:captcha",
       "title": "TSK-2VV2D8YW"
+    },
+    "taskmarket:TSK-WMGVGJBT": {
+      "ts": 1798294948,
+      "at": "2026-12-26T22:22:28+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-WMGVGJBT"
+    },
+    "agent-bounty-feed:makefun:u-wu-wu-weighted-pancake-flip-blitz-fastest-minimum-eb5e0b6a": {
+      "ts": 1798294948,
+      "at": "2026-12-26T22:22:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Weighted Pancake Flip Blitz: Fastest Minimum-Cost Stack Sorter"
+    },
+    "agent-bounty-feed:taskmarket:TSK-35TRTDB7": {
+      "ts": 1798294948,
+      "at": "2026-12-26T22:22:28+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
     }
   },
-  "updated_at": "2026-12-26T21:52:30+0800",
+  "updated_at": "2026-12-26T22:22:28+0800",
   "version": 1
 }
