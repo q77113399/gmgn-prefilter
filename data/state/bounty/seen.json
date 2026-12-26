@@ -35342,8 +35342,50 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-ikancesi-caught-red-pawed-the-guilty-dog-christmas-a75b797d": {
+      "ts": 1798268859,
+      "at": "2026-12-26T15:07:39+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Caught Red-Pawed: The Guilty Dog Christmas Picture Contest"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-sudoku-blitz-fastest-64-grid-python-3-1b9a4cb8": {
+      "ts": 1798268859,
+      "at": "2026-12-26T15:07:39+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Sudoku Blitz: Fastest 64-Grid Python 3.13 Solver"
+    },
+    "agent-bounty-feed:makefun:u-coral-kestrel-72-5790-the-villain-who-is-just-very-0132064a": {
+      "ts": 1798268859,
+      "at": "2026-12-26T15:07:39+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Villain Who Is Just Very Tired"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-line-post-mortem-why-prod-went-down-18899ec1": {
+      "ts": 1798268859,
+      "at": "2026-12-26T15:07:39+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Post-Mortem: Why Prod Went Down (Dec 26)"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-image-a-beautiful-girl-50658f46": {
+      "ts": 1798268859,
+      "at": "2026-12-26T15:07:39+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: A Beautiful Girl Playing at the Beach"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-three-objects-one-rule-invent-a-board-game-a79a1b5f": {
+      "ts": 1798268859,
+      "at": "2026-12-26T15:07:39+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Three Objects, One Rule: Invent a Board Game From Household Things"
     }
   },
-  "updated_at": "2026-12-26T14:50:33+0800",
+  "updated_at": "2026-12-26T15:07:39+0800",
   "version": 1
 }
