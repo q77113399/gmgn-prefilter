@@ -35398,8 +35398,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Fastest Run-Length Decoder in Python 3.13"
+    },
+    "make.fun:u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36": {
+      "ts": 1798273352,
+      "at": "2026-12-26T16:22:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Whitespace Squeezer: fastest Node 22 normalizer"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8": {
+      "ts": 1798273352,
+      "at": "2026-12-26T16:22:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Fastest Run-Length Decoder in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36": {
+      "ts": 1798273352,
+      "at": "2026-12-26T16:22:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Whitespace Squeezer: fastest Node 22 normalizer"
     }
   },
-  "updated_at": "2026-12-26T15:52:32+0800",
+  "updated_at": "2026-12-26T16:22:32+0800",
   "version": 1
 }
