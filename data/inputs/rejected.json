@@ -119,7 +119,8 @@
     "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
     "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
     "D4CzGsZgusVj2K8R1its5H8WWdo9mazbDwBc6qvsmfun",
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC"
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump"
   ],
   "note": "Pano may append permanently rejected mints (e.g. DEV Scan / rug flags). Accepts this object or a bare list of mint strings.",
   "reasons": {
@@ -174,7 +175,8 @@
       "symbol": "bun",
       "reason": "bun smart-money 2026-12-16 19:00 Taipei: GMGN bundler 23% and dev funded by GMGN Blacklist funding wallet; phishing 26.8%; fails bundler<20% and dev rules"
     },
-    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "SOLC smart-money 2026-12-22 01:09 Taipei: GMGN DEV Scan funding wallet is6M...r8KV flagged Blacklist funding wallet; dev 2w3z...igTs launched 18 tokens (4 migrated, 14 not, last launch 1h ago; serial deployer); fails dev blacklist funding & serial deployer rules"
+    "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC": "SOLC smart-money 2026-12-22 01:09 Taipei: GMGN DEV Scan funding wallet is6M...r8KV flagged Blacklist funding wallet; dev 2w3z...igTs launched 18 tokens (4 migrated, 14 not, last launch 1h ago; serial deployer); fails dev blacklist funding & serial deployer rules",
+    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": "TAPP smart-money 2026-12-26 10:31 Taipei: GMGN Bundler 21.9% (>=20%) and DEV Scan funding wallet iGdF...Sdwu flagged Blacklist funding wallet (plus Phishing 14.0-14.1%, honeypot not shown, rugcheck 650 graphInsiders / 29.43% insiderNetworks); fails bundler<20% and dev blacklist funding rules"
   },
   "CTsD5kMoPcwG8AYZQoaRZjbLmeC9xYtHib5u38Wmpump": {
     "name": "SHARE",
@@ -314,5 +316,9 @@
   "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
     "symbol": "Pilly",
     "reason": "Pilly smart-money 2026-12-22 08:56 Taipei: GMGN Bundler 45.2% (>=20%) and DEV Scan funding wallet 6LY1...zkzF flagged Blacklist funding wallet (plus Phishing 8.9%); fails bundler<20% and dev blacklist funding rules"
+  },
+  "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
+    "reason": "TAPP smart-money 2026-12-26 10:31 Taipei: GMGN Bundler 21.9% (>=20%) and DEV Scan funding wallet iGdF...Sdwu flagged Blacklist funding wallet (plus Phishing 14.0-14.1%, honeypot not shown, rugcheck 650 graphInsiders / 29.43% insiderNetworks); fails bundler<20% and dev blacklist funding rules",
+    "ts": "2026-12-26 10:31 Taipei"
   }
 }
