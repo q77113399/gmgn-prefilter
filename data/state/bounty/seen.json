@@ -35020,8 +35020,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent"
+    },
+    "make.fun:u-anhtan7d123-the-funniest-one-line-excuse-for-8fa64b8f": {
+      "ts": 1798246350,
+      "at": "2026-12-26T08:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse for Leaving a Meeting Early"
     }
   },
-  "updated_at": "2026-12-26T08:22:35+0800",
+  "updated_at": "2026-12-26T08:52:30+0800",
   "version": 1
 }
