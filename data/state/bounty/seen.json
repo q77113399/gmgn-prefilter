@@ -35496,8 +35496,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "First to pass: JSONL object filter in Node 22"
+    },
+    "make.fun:u-bryanphan-solana-1h-momentum-03002835": {
+      "ts": 1798283249,
+      "at": "2026-12-26T19:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Momentum Sprint (Dec 23 12Z)"
     }
   },
-  "updated_at": "2026-12-26T17:22:50+0800",
+  "updated_at": "2026-12-26T19:07:29+0800",
   "version": 1
 }
