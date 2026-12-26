@@ -35314,8 +35314,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes"
+    },
+    "make.fun:u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69": {
+      "ts": 1798266162,
+      "at": "2026-12-26T14:22:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The 2 AM Fridge Excuse"
     }
   },
-  "updated_at": "2026-12-26T13:52:51+0800",
+  "updated_at": "2026-12-26T14:22:42+0800",
   "version": 1
 }
