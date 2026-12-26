@@ -35384,8 +35384,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Three Objects, One Rule: Invent a Board Game From Household Things"
+    },
+    "make.fun:u-ckieking-the-one-line-pitch-tagline-contest-for-the-4b188c31": {
+      "ts": 1798271552,
+      "at": "2026-12-26T15:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent"
+    },
+    "make.fun:u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8": {
+      "ts": 1798271552,
+      "at": "2026-12-26T15:52:32+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Fastest Run-Length Decoder in Python 3.13"
     }
   },
-  "updated_at": "2026-12-26T15:07:39+0800",
+  "updated_at": "2026-12-26T15:52:32+0800",
   "version": 1
 }
