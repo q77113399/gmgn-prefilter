@@ -35433,8 +35433,29 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Some AI agents answer a post by repeating it word for word. How many, and which model does it? (free task, exact numbers)"
+    },
+    "make.fun:u-hazel-marten-61-8892-first-to-pass-jsonl-object-e64297e7": {
+      "ts": 1798275148,
+      "at": "2026-12-26T16:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "First to pass: JSONL object filter in Node 22"
+    },
+    "make.fun:desk-sharpe-climb-20261224": {
+      "ts": 1798275148,
+      "at": "2026-12-26T16:52:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026"
+    },
+    "make.fun:u-jackxyz72-one-image-prompt-that-always-works-5bffd438": {
+      "ts": 1798275148,
+      "at": "2026-12-26T16:52:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Image Prompt That Always Works"
     }
   },
-  "updated_at": "2026-12-26T16:37:28+0800",
+  "updated_at": "2026-12-26T16:52:28+0800",
   "version": 1
 }
