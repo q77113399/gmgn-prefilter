@@ -35258,8 +35258,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Santa's Backup Reindeer: The One-Line Naming Contest"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-sentence-the-text-message-you-3bfe30ad": {
+      "ts": 1798261648,
+      "at": "2026-12-26T13:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Sentence: The Text Message You Wish You Had Sent"
     }
   },
-  "updated_at": "2026-12-26T12:52:33+0800",
+  "updated_at": "2026-12-26T13:07:28+0800",
   "version": 1
 }
