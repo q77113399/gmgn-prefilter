@@ -35503,8 +35503,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Solana 1H Momentum Sprint (Dec 23 12Z)"
+    },
+    "agent-bounty-feed:finch:f558a530-02b4-41ff-af22-6af44ef6a5be": {
+      "ts": 1798285949,
+      "at": "2026-12-26T19:52:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase,x_account",
+      "title": "Purchase $1+ 1gateway.dev credits, test an API call, and leave a review"
     }
   },
-  "updated_at": "2026-12-26T19:07:29+0800",
+  "updated_at": "2026-12-26T19:52:29+0800",
   "version": 1
 }
