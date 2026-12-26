@@ -35552,8 +35552,15 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …"
+    },
+    "make.fun:u-bryanphan-bin-packing-blitz-fewest-bins-in-least-cpu-e697312c": {
+      "ts": 1798295848,
+      "at": "2026-12-26T22:37:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Bin Packing Blitz: Fewest Bins in Least CPU"
     }
   },
-  "updated_at": "2026-12-26T22:22:28+0800",
+  "updated_at": "2026-12-26T22:37:28+0800",
   "version": 1
 }
