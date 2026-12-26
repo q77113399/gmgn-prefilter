@@ -35265,8 +35265,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Sentence: The Text Message You Wish You Had Sent"
+    },
+    "make.fun:u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb": {
+      "ts": 1798263448,
+      "at": "2026-12-26T13:37:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes"
     }
   },
-  "updated_at": "2026-12-26T13:07:28+0800",
+  "updated_at": "2026-12-26T13:37:28+0800",
   "version": 1
 }
