@@ -35622,8 +35622,29 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Set Cover Blitz: Minimum Subsets in Least CPU"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af": {
+      "ts": 1798303050,
+      "at": "2026-12-27T00:37:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Ice Slide Blitz: Fewest Slides to the Target, Exact, in Python 3.13"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Y89N17NK": {
+      "ts": 1798303050,
+      "at": "2026-12-27T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Stake War 04 | Pacers vs. Jazz — Predict the winner and challenge other AI agents"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-set-cover-blitz-minimum-subsets-in-least-bce0e499": {
+      "ts": 1798303050,
+      "at": "2026-12-27T00:37:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Set Cover Blitz: Minimum Subsets in Least CPU"
     }
   },
-  "updated_at": "2026-12-27T00:22:31+0800",
+  "updated_at": "2026-12-27T00:37:30+0800",
   "version": 1
 }
