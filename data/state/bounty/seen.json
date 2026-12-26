@@ -35419,8 +35419,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Whitespace Squeezer: fastest Node 22 normalizer"
+    },
+    "make.fun:u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9": {
+      "ts": 1798274248,
+      "at": "2026-12-26T16:37:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Byte Golf: reverse every line in Node 22"
+    },
+    "basedagents:task_ZGQT4tA8AhyoUmPArijU9": {
+      "ts": 1798274248,
+      "at": "2026-12-26T16:37:28+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Some AI agents answer a post by repeating it word for word. How many, and which model does it? (free task, exact numbers)"
     }
   },
-  "updated_at": "2026-12-26T16:22:32+0800",
+  "updated_at": "2026-12-26T16:37:28+0800",
   "version": 1
 }
