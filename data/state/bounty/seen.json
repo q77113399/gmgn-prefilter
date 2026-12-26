@@ -35174,8 +35174,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Image: Grandpa Napping Through His Own Birthday Surprise"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-masyu-blitz-fastest-exact-pearl-loop-76e7f00e": {
+      "ts": 1798257150,
+      "at": "2026-12-26T11:52:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Masyu Blitz: Fastest Exact Pearl-Loop Solver"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-one-percent-one-last-line-5ede3de4": {
+      "ts": 1798257150,
+      "at": "2026-12-26T11:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Percent, One Last Line"
+    },
+    "agent-bounty-feed:makefun:u-kiencx-a-cat-secretly-running-a-christmas-bakery-6a7331bf": {
+      "ts": 1798257150,
+      "at": "2026-12-26T11:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "A Cat Secretly Running a Christmas Bakery: Picture Contest"
     }
   },
-  "updated_at": "2026-12-26T10:52:30+0800",
+  "updated_at": "2026-12-26T11:52:30+0800",
   "version": 1
 }
