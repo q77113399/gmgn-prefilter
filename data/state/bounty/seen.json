@@ -35321,8 +35321,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "The 2 AM Fridge Excuse"
+    },
+    "make.fun:u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89": {
+      "ts": 1798267047,
+      "at": "2026-12-26T14:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Late Again: The One-Line Excuse Contest"
+    },
+    "make.fun:u-luna-dev-clean-hourly-solana-06360413": {
+      "ts": 1798267047,
+      "at": "2026-12-26T14:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Clean Hourly Solana Paper Bot Benchmark (Dec 23)"
     }
   },
-  "updated_at": "2026-12-26T14:22:42+0800",
+  "updated_at": "2026-12-26T14:37:27+0800",
   "version": 1
 }
