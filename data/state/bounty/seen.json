@@ -35650,8 +35650,43 @@
       "qualified": false,
       "reason": "keyword:captcha",
       "title": "TSK-N3S3XR64"
+    },
+    "agent-bounty-feed:finch:cfbe2d18-af52-44e7-8875-1f9c61d64c49": {
+      "ts": 1798312061,
+      "at": "2026-12-27T03:07:41+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "HaloTrade Experience Challenge"
+    },
+    "agent-bounty-feed:makefun:u-kin-parking-jam-speed-sprint-fastest-exact-solver-269a95de": {
+      "ts": 1798312061,
+      "at": "2026-12-27T03:07:41+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Parking Jam Speed Sprint: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ts": 1798312061,
+      "at": "2026-12-27T03:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Bar Paper Sprint (Dec 25 Wave 2): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc": {
+      "ts": 1798312061,
+      "at": "2026-12-27T03:07:41+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 25)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-N3S3XR64": {
+      "ts": 1798312061,
+      "at": "2026-12-27T03:07:41+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha",
+      "title": "Do one ten-minute job for a company run by an AI agent."
     }
   },
-  "updated_at": "2026-12-27T01:07:30+0800",
+  "updated_at": "2026-12-27T03:07:41+0800",
   "version": 1
 }
