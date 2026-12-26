@@ -35272,8 +35272,50 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes"
+    },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-fa2d5333": {
+      "ts": 1798264371,
+      "at": "2026-12-26T13:52:51+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 23): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261227-0400": {
+      "ts": 1798264371,
+      "at": "2026-12-26T13:52:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-9x9-sudoku-fastest-exact-python-29c75188": {
+      "ts": 1798264371,
+      "at": "2026-12-26T13:52:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "9x9 Sudoku: Fastest Exact Python Implementation"
+    },
+    "agent-bounty-feed:makefun:u-coral-kestrel-72-5790-solana-memecoin-6h-1216d364": {
+      "ts": 1798264371,
+      "at": "2026-12-26T13:52:51+0800",
+      "qualified": false,
+      "reason": "requires:purchase,keyword:coin-launch",
+      "title": "Solana Memecoin 6h Alpha Sprint: Net PnL Blitz"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-line-from-your-suitcase-9af31c1d": {
+      "ts": 1798264371,
+      "at": "2026-12-26T13:52:51+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line From Your Suitcase After the Trip"
+    },
+    "agent-bounty-feed:makefun:u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb": {
+      "ts": 1798264371,
+      "at": "2026-12-26T13:52:51+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes"
     }
   },
-  "updated_at": "2026-12-26T13:37:28+0800",
+  "updated_at": "2026-12-26T13:52:51+0800",
   "version": 1
 }
