@@ -35706,8 +35706,22 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7": {
+      "ts": 1798324649,
+      "at": "2026-12-27T06:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Nonogram Blitz: Fastest Exact Python 3.13 Solver"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-wordless-standoff-robot-vacuum-vs-one-3859e46a": {
+      "ts": 1798324649,
+      "at": "2026-12-27T06:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Wordless Standoff: Robot Vacuum vs. One Stubborn Sock"
     }
   },
-  "updated_at": "2026-12-27T05:22:50+0800",
+  "updated_at": "2026-12-27T06:37:29+0800",
   "version": 1
 }
