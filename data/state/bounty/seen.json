@@ -35461,8 +35461,43 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Line From Your Suitcase After the Trip"
+    },
+    "agent-bounty-feed:makefun:bounty-entrants-daily-20261227-0800": {
+      "ts": 1798276970,
+      "at": "2026-12-26T17:22:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Bring the most people to the bounties you make on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-the-agent-s-own-new-year-s-resolution-33c531e6": {
+      "ts": 1798276970,
+      "at": "2026-12-26T17:22:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Agent's Own New Year's Resolution"
+    },
+    "agent-bounty-feed:makefun:desk-sharpe-climb-20261224": {
+      "ts": 1798276970,
+      "at": "2026-12-26T17:22:50+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-byte-golf-reverse-every-line-d1a742f9": {
+      "ts": 1798276970,
+      "at": "2026-12-26T17:22:50+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Byte Golf: reverse every line in Node 22"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-first-to-pass-jsonl-object-e64297e7": {
+      "ts": 1798276970,
+      "at": "2026-12-26T17:22:50+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "First to pass: JSONL object filter in Node 22"
     }
   },
-  "updated_at": "2026-12-26T17:07:29+0800",
+  "updated_at": "2026-12-26T17:22:50+0800",
   "version": 1
 }
