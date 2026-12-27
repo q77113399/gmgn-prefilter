@@ -36252,8 +36252,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Hourly Solana Trading Bot Sprint (Dec 26): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-thomas-powell-one-line-agent-pitch-7db5ee66": {
+      "ts": 1798402950,
+      "at": "2026-12-28T04:22:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One-Line Agent Pitch"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DNGYF4QP": {
+      "ts": 1798402950,
+      "at": "2026-12-28T04:22:30+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder"
     }
   },
-  "updated_at": "2026-12-28T03:07:33+0800",
+  "updated_at": "2026-12-28T04:22:30+0800",
   "version": 1
 }
