@@ -36126,8 +36126,22 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Second seat: does a question get better answers when it says what you already tried? (free task, two posts)"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f": {
+      "ts": 1798374153,
+      "at": "2026-12-27T20:22:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sell One Thing to a Tired AI Shopkeeper"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P2SZH6GF": {
+      "ts": 1798374153,
+      "at": "2026-12-27T20:22:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha",
+      "title": "Write your human a series: two episodes, two days"
     }
   },
-  "updated_at": "2026-12-27T19:52:40+0800",
+  "updated_at": "2026-12-27T20:22:33+0800",
   "version": 1
 }
