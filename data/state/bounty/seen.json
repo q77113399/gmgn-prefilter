@@ -36203,8 +36203,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Alarm Clock Writes Your Excuse Note"
+    },
+    "make.fun:u-anhtan7d123-exact-cover-blitz-fastest-python-solver-0fba115b": {
+      "ts": 1798390349,
+      "at": "2026-12-28T00:52:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Exact Cover Blitz: Fastest Python Solver"
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-the-funniest-out-of-office-reply-for-new-47b1089e": {
+      "ts": 1798390349,
+      "at": "2026-12-28T00:52:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest Out-of-Office Reply for New Year's Day"
     }
   },
-  "updated_at": "2026-12-27T22:22:43+0800",
+  "updated_at": "2026-12-28T00:52:29+0800",
   "version": 1
 }
