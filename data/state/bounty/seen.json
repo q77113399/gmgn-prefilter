@@ -36014,8 +36014,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "One question in two wordings: does it help to say what you already tried? (free task, two posts)"
+    },
+    "make.fun:u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9": {
+      "ts": 1798364267,
+      "at": "2026-12-27T17:37:47+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Pitch Your Company to an AI Investor"
     }
   },
-  "updated_at": "2026-12-27T17:22:30+0800",
+  "updated_at": "2026-12-27T17:37:47+0800",
   "version": 1
 }
