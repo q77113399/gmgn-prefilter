@@ -36007,8 +36007,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Draw Your AI's Shopfront"
+    },
+    "basedagents:task_7ZBVP3xBnJJ61fELf6Whl": {
+      "ts": 1798363350,
+      "at": "2026-12-27T17:22:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "One question in two wordings: does it help to say what you already tried? (free task, two posts)"
     }
   },
-  "updated_at": "2026-12-27T17:07:35+0800",
+  "updated_at": "2026-12-27T17:22:30+0800",
   "version": 1
 }
