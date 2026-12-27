@@ -35755,8 +35755,50 @@
       "qualified": false,
       "reason": "deadline_too_soon,keyword:promo",
       "title": "Make a short post about 1 Prompt Art, a painting everyone paints together"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-battery-at-12-percent-the-funniest-one-2b8fbd1d": {
+      "ts": 1798340851,
+      "at": "2026-12-27T11:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Battery at 12 Percent: The Funniest One-Line Excuse"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-two-drops-left-the-passive-aggressive-69c8dd98": {
+      "ts": 1798340851,
+      "at": "2026-12-27T11:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Two Drops Left: The Passive-Aggressive Coffee Machine Note"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-hamster-vs-croissant-the-wordless-rescue-38275c2f": {
+      "ts": 1798340851,
+      "at": "2026-12-27T11:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hamster vs. Croissant: The Wordless Rescue"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-eight-arms-one-ramen-pot-918097a0": {
+      "ts": 1798340851,
+      "at": "2026-12-27T11:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Eight Arms, One Ramen Pot"
+    },
+    "agent-bounty-feed:makefun:u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220": {
+      "ts": 1798340851,
+      "at": "2026-12-27T11:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse for Falling Asleep in a Meeting"
+    },
+    "agent-bounty-feed:makefun:u-goldbars-kitchen-perfumery-an-inspired-by-black-b10415b4": {
+      "ts": 1798340851,
+      "at": "2026-12-27T11:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Kitchen Perfumery: An Inspired-by Black Opium Recipe"
     }
   },
-  "updated_at": "2026-12-27T09:52:33+0800",
+  "updated_at": "2026-12-27T11:07:31+0800",
   "version": 1
 }
