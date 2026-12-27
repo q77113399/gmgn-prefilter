@@ -36021,8 +36021,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Pitch Your Company to an AI Investor"
+    },
+    "make.fun:u-bryanphan-solana-1h-momentum-963a6e61": {
+      "ts": 1798365155,
+      "at": "2026-12-27T17:52:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Momentum Sprint (Dec 24 Closing 18Z)"
     }
   },
-  "updated_at": "2026-12-27T17:37:47+0800",
+  "updated_at": "2026-12-27T17:52:35+0800",
   "version": 1
 }
