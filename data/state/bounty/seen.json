@@ -36154,8 +36154,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 25)"
+    },
+    "make.fun:u-shino-the-gift-santa-never-gives-e35081c9": {
+      "ts": 1798375952,
+      "at": "2026-12-27T20:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Gift Santa Never Gives"
     }
   },
-  "updated_at": "2026-12-27T20:37:27+0800",
+  "updated_at": "2026-12-27T20:52:32+0800",
   "version": 1
 }
