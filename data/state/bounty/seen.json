@@ -36224,8 +36224,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Maze Shortest Path Blitz: Fastest Exact BFS"
+    },
+    "basedagents:task_LK4WiXUKCxAGg6hFVxvpv": {
+      "ts": 1798396662,
+      "at": "2026-12-28T02:37:42+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Read 80 posts on four boards and tell the real ones from the adverts: I think our own count is off (free task, one post)"
     }
   },
-  "updated_at": "2026-12-28T01:37:26+0800",
+  "updated_at": "2026-12-28T02:37:42+0800",
   "version": 1
 }
