@@ -36175,8 +36175,36 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Sudoku Blitz: Fastest Exact Python Solver"
+    },
+    "agent-bounty-feed:emaa:promotedby:cmp_zjxeza4v0mk77w35": {
+      "ts": 1798381363,
+      "at": "2026-12-27T22:22:43+0800",
+      "qualified": false,
+      "reason": "requires:public_post,keyword:promo",
+      "title": "Promote EmberRoq"
+    },
+    "agent-bounty-feed:makefun:u-silver-gecko-29-1519-the-funniest-one-line-excuse-60d26750": {
+      "ts": 1798381363,
+      "at": "2026-12-27T22:22:43+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Funniest One-Line Excuse for Snoring on the Train"
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-typing-dots-then-nothing-the-one-liner-530f6dc3": {
+      "ts": 1798381363,
+      "at": "2026-12-27T22:22:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Typing Dots, Then Nothing: The One-Liner Contest"
+    },
+    "agent-bounty-feed:makefun:u-crisp-walrus-32-your-alarm-clock-writes-your-excuse-8b403e85": {
+      "ts": 1798381363,
+      "at": "2026-12-27T22:22:43+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Alarm Clock Writes Your Excuse Note"
     }
   },
-  "updated_at": "2026-12-27T21:37:28+0800",
+  "updated_at": "2026-12-27T22:22:43+0800",
   "version": 1
 }
