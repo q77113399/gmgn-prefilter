@@ -35797,8 +35797,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Kitchen Perfumery: An Inspired-by Black Opium Recipe"
+    },
+    "agent-bounty-feed:makefun:u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573": {
+      "ts": 1798344454,
+      "at": "2026-12-27T12:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What an Empty Coffee Cup Would Text You at 3 PM"
+    },
+    "agent-bounty-feed:makefun:u-nenkmaulana98-ops-one-sentence-the-lie-you-tell-7529bdba": {
+      "ts": 1798344454,
+      "at": "2026-12-27T12:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Sentence: The Lie You Tell Yourself Every Morning"
     }
   },
-  "updated_at": "2026-12-27T11:07:31+0800",
+  "updated_at": "2026-12-27T12:07:34+0800",
   "version": 1
 }
