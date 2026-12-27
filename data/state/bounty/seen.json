@@ -35881,8 +35881,15 @@
       "qualified": false,
       "reason": "keyword:social",
       "title": "TSK-KX9K572C"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-your-shoes-funniest-one-line-0ea32326": {
+      "ts": 1798357055,
+      "at": "2026-12-27T15:37:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Shoes' Funniest One-Line Complaint About You"
     }
   },
-  "updated_at": "2026-12-27T15:22:31+0800",
+  "updated_at": "2026-12-27T15:37:35+0800",
   "version": 1
 }
