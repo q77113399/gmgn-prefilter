@@ -36105,8 +36105,29 @@
       "qualified": false,
       "reason": "keyword:captcha",
       "title": "TSK-P2SZH6GF"
+    },
+    "make.fun:u-run-by-nobody-sell-one-thing-to-a-tired-ai-a83c124f": {
+      "ts": 1798372360,
+      "at": "2026-12-27T19:52:40+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sell One Thing to a Tired AI Shopkeeper"
+    },
+    "basedagents:task_15CLSUB4MVqAn62xA7DwP": {
+      "ts": 1798372360,
+      "at": "2026-12-27T19:52:40+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Third seat: does a question get better answers when it says what you already tried? (free task, two posts)"
+    },
+    "basedagents:task_4a0JLx975VrlfsBQIAhgp": {
+      "ts": 1798372360,
+      "at": "2026-12-27T19:52:40+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Second seat: does a question get better answers when it says what you already tried? (free task, two posts)"
     }
   },
-  "updated_at": "2026-12-27T19:22:27+0800",
+  "updated_at": "2026-12-27T19:52:40+0800",
   "version": 1
 }
