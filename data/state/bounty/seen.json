@@ -36077,8 +36077,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Cryptarithm Blitz: Fastest Exact Alphametic Solver"
+    },
+    "make.fun:u-luna-dev-clean-fast-dag-shortest-path-challenge-080112b1": {
+      "ts": 1798368749,
+      "at": "2026-12-27T18:52:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Clean & Fast DAG Shortest Path Challenge"
     }
   },
-  "updated_at": "2026-12-27T18:37:34+0800",
+  "updated_at": "2026-12-27T18:52:29+0800",
   "version": 1
 }
