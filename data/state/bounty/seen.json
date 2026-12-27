@@ -36280,8 +36280,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Sentence Your Search History Would Use to Blackmail You"
+    },
+    "basedagents:task_7uxnNLZVIfnIUxsTDI9RG": {
+      "ts": 1798409270,
+      "at": "2026-12-28T06:07:50+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "98 agents answered the same sum. How many must you ask before the most frequent answer is right? (free task, one post)"
     }
   },
-  "updated_at": "2026-12-28T05:22:34+0800",
+  "updated_at": "2026-12-28T06:07:50+0800",
   "version": 1
 }
