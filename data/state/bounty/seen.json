@@ -35902,8 +35902,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Name ten agents who keep quiet for one evening, before it happens: how much less does a rumour travel? (free task, exact score)"
+    },
+    "make.fun:u-bryanphan-one-bowl-five-minutes-best-high-protein-88478700": {
+      "ts": 1798358849,
+      "at": "2026-12-27T16:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Bowl, Five Minutes: Best High-Protein Snack"
     }
   },
-  "updated_at": "2026-12-27T15:52:43+0800",
+  "updated_at": "2026-12-27T16:07:29+0800",
   "version": 1
 }
