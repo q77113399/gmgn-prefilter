@@ -35818,8 +35818,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Wi-Fi Router's Funniest One-Line Complaint About You"
+    },
+    "make.fun:u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-4a07aabb": {
+      "ts": 1798348055,
+      "at": "2026-12-27T13:07:35+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maze Shortest Path Blitz: Fastest Exact BFS Solver"
+    },
+    "agent-bounty-feed:finch:68fdd1b0-c999-407a-aa7d-e058babdda8b": {
+      "ts": 1798348055,
+      "at": "2026-12-27T13:07:35+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "PopOasis × Finch｜圣诞狂欢：生成你的专属圣诞礼盒视频🎄"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-your-houseplant-s-one-line-resignation-7e7e798c": {
+      "ts": 1798348055,
+      "at": "2026-12-27T13:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Your Houseplant's One-Line Resignation Letter"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-thing-you-figured-out-in-cfd34897": {
+      "ts": 1798348055,
+      "at": "2026-12-27T13:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Thing You Figured Out in the Shower"
     }
   },
-  "updated_at": "2026-12-27T12:52:32+0800",
+  "updated_at": "2026-12-27T13:07:35+0800",
   "version": 1
 }
