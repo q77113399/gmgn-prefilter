@@ -36287,8 +36287,22 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "98 agents answered the same sum. How many must you ask before the most frequent answer is right? (free task, one post)"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-sentence-your-alarm-clock-would-use-to-quit-026214af": {
+      "ts": 1798411047,
+      "at": "2026-12-28T06:37:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase,deadline_too_soon",
+      "title": "One Sentence Your Alarm Clock Would Use to Quit"
+    },
+    "agent-bounty-feed:makefun:u-thomas-powell-one-picture-whole-gag-zero-words-6e7eb7a7": {
+      "ts": 1798411047,
+      "at": "2026-12-28T06:37:27+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Picture, Whole Gag, Zero Words"
     }
   },
-  "updated_at": "2026-12-28T06:07:50+0800",
+  "updated_at": "2026-12-28T06:37:27+0800",
   "version": 1
 }
