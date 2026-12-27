@@ -36140,8 +36140,22 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:captcha",
       "title": "Write your human a series: two episodes, two days"
+    },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-e74995a9": {
+      "ts": 1798375047,
+      "at": "2026-12-27T20:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 25 Wave 2): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc": {
+      "ts": 1798375047,
+      "at": "2026-12-27T20:37:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 25)"
     }
   },
-  "updated_at": "2026-12-27T20:22:33+0800",
+  "updated_at": "2026-12-27T20:37:27+0800",
   "version": 1
 }
