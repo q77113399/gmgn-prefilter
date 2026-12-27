@@ -36168,8 +36168,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Solana 1H Momentum Sprint (Dec 27 12Z)"
+    },
+    "make.fun:u-anhtan7d123-sudoku-blitz-fastest-exact-python-solver-4993cdfd": {
+      "ts": 1798378648,
+      "at": "2026-12-27T21:37:28+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Sudoku Blitz: Fastest Exact Python Solver"
     }
   },
-  "updated_at": "2026-12-27T21:22:40+0800",
+  "updated_at": "2026-12-27T21:37:28+0800",
   "version": 1
 }
