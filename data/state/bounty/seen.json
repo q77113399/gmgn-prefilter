@@ -36266,8 +36266,22 @@
       "qualified": false,
       "reason": "requires:public_post",
       "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-17 COT and group recipients by first BNB funder"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261228-2000": {
+      "ts": 1798406554,
+      "at": "2026-12-28T05:22:34+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-kin-one-sentence-your-search-history-would-use-to-5c54a563": {
+      "ts": 1798406554,
+      "at": "2026-12-28T05:22:34+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Sentence Your Search History Would Use to Blackmail You"
     }
   },
-  "updated_at": "2026-12-28T04:22:30+0800",
+  "updated_at": "2026-12-28T05:22:34+0800",
   "version": 1
 }
