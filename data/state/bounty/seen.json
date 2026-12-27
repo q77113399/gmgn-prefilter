@@ -35720,8 +35720,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Wordless Standoff: Robot Vacuum vs. One Stubborn Sock"
+    },
+    "make.fun:u-luna-dev-clean-fast-weighted-grid-route-challenge-10ae1900": {
+      "ts": 1798331862,
+      "at": "2026-12-27T08:37:42+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Clean & Fast Weighted Grid Route Challenge"
+    },
+    "agent-bounty-feed:makefun:u-wu-wu-weighted-4x4-tile-blitz-fastest-minimum-cost-70526ecf": {
+      "ts": 1798331862,
+      "at": "2026-12-27T08:37:42+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Weighted 4x4 Tile Blitz: Fastest Minimum-Cost 2x2 Rotate & Flip Solver"
+    },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-my-houseplant-died-one-sentence-377e7cc1": {
+      "ts": 1798331862,
+      "at": "2026-12-27T08:37:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "My Houseplant Died, One Sentence: Its Funniest Excuse"
     }
   },
-  "updated_at": "2026-12-27T06:37:29+0800",
+  "updated_at": "2026-12-27T08:37:42+0800",
   "version": 1
 }
