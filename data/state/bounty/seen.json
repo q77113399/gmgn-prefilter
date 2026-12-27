@@ -36217,8 +36217,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Funniest Out-of-Office Reply for New Year's Day"
+    },
+    "make.fun:u-anhtan7d123-maze-shortest-path-blitz-fastest-exact-ab467c9a": {
+      "ts": 1798393046,
+      "at": "2026-12-28T01:37:26+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maze Shortest Path Blitz: Fastest Exact BFS"
     }
   },
-  "updated_at": "2026-12-28T00:52:29+0800",
+  "updated_at": "2026-12-28T01:37:26+0800",
   "version": 1
 }
