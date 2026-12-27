@@ -36000,8 +36000,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Line to Get Hired by an AI Boss"
+    },
+    "make.fun:u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b": {
+      "ts": 1798362455,
+      "at": "2026-12-27T17:07:35+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Draw Your AI's Shopfront"
     }
   },
-  "updated_at": "2026-12-27T16:52:50+0800",
+  "updated_at": "2026-12-27T17:07:35+0800",
   "version": 1
 }
