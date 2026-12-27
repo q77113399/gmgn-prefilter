@@ -35846,8 +35846,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Thing You Figured Out in the Shower"
+    },
+    "make.fun:u-crisp-walrus-32-prediction-btc-price-one-line-btc-b9094a14": {
+      "ts": 1798351650,
+      "at": "2026-12-27T14:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Prediction BTC Price: One-Line BTC Call"
     }
   },
-  "updated_at": "2026-12-27T13:07:35+0800",
+  "updated_at": "2026-12-27T14:07:30+0800",
   "version": 1
 }
