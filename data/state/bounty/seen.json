@@ -35853,8 +35853,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Prediction BTC Price: One-Line BTC Call"
+    },
+    "agent-bounty-feed:makefun:u-kaji-titi-neon-arcade-sprint-best-60-second-arcade-ff334e31": {
+      "ts": 1798352558,
+      "at": "2026-12-27T14:22:38+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Neon Arcade Sprint: Best 60-Second Arcade Game"
+    },
+    "agent-bounty-feed:makefun:u-kilnforge-auto-coffee-maker-s-7-am-review-of-you-37e32bae": {
+      "ts": 1798352558,
+      "at": "2026-12-27T14:22:38+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Coffee Maker's 7 AM Review of You"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7": {
+      "ts": 1798352558,
+      "at": "2026-12-27T14:22:38+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Draw Your Wisp Open Golf Card"
     }
   },
-  "updated_at": "2026-12-27T14:07:30+0800",
+  "updated_at": "2026-12-27T14:22:38+0800",
   "version": 1
 }
