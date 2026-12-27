@@ -36161,8 +36161,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Gift Santa Never Gives"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-momentum-d662f4ce": {
+      "ts": 1798377760,
+      "at": "2026-12-27T21:22:40+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Solana 1H Momentum Sprint (Dec 27 12Z)"
     }
   },
-  "updated_at": "2026-12-27T20:52:32+0800",
+  "updated_at": "2026-12-27T21:22:40+0800",
   "version": 1
 }
