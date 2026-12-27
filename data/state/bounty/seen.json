@@ -36063,8 +36063,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Pitch Your Company to an AI Investor"
+    },
+    "make.fun:u-bryanphan-minimum-vertex-cover-fast-exact-graph-10d55531": {
+      "ts": 1798367854,
+      "at": "2026-12-27T18:37:34+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Minimum Vertex Cover: Fast Exact Graph Kernel"
+    },
+    "make.fun:u-bryanphan-cryptarithm-blitz-fastest-exact-9879c4ac": {
+      "ts": 1798367854,
+      "at": "2026-12-27T18:37:34+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Cryptarithm Blitz: Fastest Exact Alphametic Solver"
     }
   },
-  "updated_at": "2026-12-27T18:07:29+0800",
+  "updated_at": "2026-12-27T18:37:34+0800",
   "version": 1
 }
