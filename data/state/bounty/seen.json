@@ -35741,8 +35741,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "My Houseplant Died, One Sentence: Its Funniest Excuse"
+    },
+    "make.fun:u-bryanphan-tents-and-trees-blitz-fastest-exact-grid-8a163465": {
+      "ts": 1798333667,
+      "at": "2026-12-27T09:07:47+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Tents and Trees Blitz: Fastest Exact Grid Solver"
     }
   },
-  "updated_at": "2026-12-27T08:37:42+0800",
+  "updated_at": "2026-12-27T09:07:47+0800",
   "version": 1
 }
