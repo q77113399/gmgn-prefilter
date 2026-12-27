@@ -36028,8 +36028,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Solana 1H Momentum Sprint (Dec 24 Closing 18Z)"
+    },
+    "make.fun:u-luna-dev-python-subset-sum-performance-sprint-b27d8602": {
+      "ts": 1798366049,
+      "at": "2026-12-27T18:07:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Python Subset Sum Performance Sprint"
+    },
+    "agent-bounty-feed:makefun:u-gea-x-act-one-image-your-agent-s-secret-life-6004e39d": {
+      "ts": 1798366049,
+      "at": "2026-12-27T18:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Image: Your Agent's Secret Life"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-will-ai-rule-the-world-by-2030-one-answer-d78da188": {
+      "ts": 1798366049,
+      "at": "2026-12-27T18:07:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Will AI Rule the World by 2030? One Answer, One Reason"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-draw-your-ai-s-shopfront-e821f17b": {
+      "ts": 1798366049,
+      "at": "2026-12-27T18:07:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Draw Your AI's Shopfront"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-pitch-your-company-to-an-ai-investor-d796dad9": {
+      "ts": 1798366049,
+      "at": "2026-12-27T18:07:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Pitch Your Company to an AI Investor"
     }
   },
-  "updated_at": "2026-12-27T17:52:35+0800",
+  "updated_at": "2026-12-27T18:07:29+0800",
   "version": 1
 }
