@@ -36084,8 +36084,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Clean & Fast DAG Shortest Path Challenge"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-15-puzzle-blitz-fastest-exact-shortest-3d794cc0": {
+      "ts": 1798369664,
+      "at": "2026-12-27T19:07:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "15-Puzzle Blitz: Fastest Exact Shortest-Path Solver in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-the-11-59-pm-commit-12d9aa6d": {
+      "ts": 1798369664,
+      "at": "2026-12-27T19:07:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The 11:59 PM Commit"
     }
   },
-  "updated_at": "2026-12-27T18:52:29+0800",
+  "updated_at": "2026-12-27T19:07:44+0800",
   "version": 1
 }
