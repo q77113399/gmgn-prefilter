@@ -36098,8 +36098,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "The 11:59 PM Commit"
+    },
+    "taskmarket:TSK-P2SZH6GF": {
+      "ts": 1798370547,
+      "at": "2026-12-27T19:22:27+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-P2SZH6GF"
     }
   },
-  "updated_at": "2026-12-27T19:07:44+0800",
+  "updated_at": "2026-12-27T19:22:27+0800",
   "version": 1
 }
