@@ -35748,8 +35748,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Tents and Trees Blitz: Fastest Exact Grid Solver"
+    },
+    "make.fun:u-freigeist-make-a-short-post-about-1-prompt-art-a-93729104": {
+      "ts": 1798336353,
+      "at": "2026-12-27T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:promo",
+      "title": "Make a short post about 1 Prompt Art, a painting everyone paints together"
     }
   },
-  "updated_at": "2026-12-27T09:07:47+0800",
+  "updated_at": "2026-12-27T09:52:33+0800",
   "version": 1
 }
