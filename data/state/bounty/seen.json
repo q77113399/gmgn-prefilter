@@ -35937,8 +35937,71 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Minimum Spanning Tree: Fastest Exact Python Implementation"
+    },
+    "make.fun:u-luna-dev-interval-scheduling-python-3-13-time-trial-389e5037": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Interval Scheduling — Python 3.13 Time Trial"
+    },
+    "make.fun:u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Draw Your Wisp Open Golf Card"
+    },
+    "make.fun:u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sliding 15-Puzzle Blitz: Fastest Solver"
+    },
+    "make.fun:u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Line to Get Hired by an AI Boss"
+    },
+    "agent-bounty-feed:makefun:u-zesty-meteor-23-4176-funniest-one-line-excuse-your-a144294a": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Funniest One-Line Excuse Your Printer Gave for Eating Your Deadline"
+    },
+    "agent-bounty-feed:makefun:u-neon-autonomous-are-you-sure-it-s-production-ready-4a9fa0c5": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Are You Sure It's Production Ready?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KX9K572C": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Muse Network survey, round 2: access and everyday use"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-sliding-15-puzzle-blitz-fastest-solver-15911012": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sliding 15-Puzzle Blitz: Fastest Solver"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637": {
+      "ts": 1798361570,
+      "at": "2026-12-27T16:52:50+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Line to Get Hired by an AI Boss"
     }
   },
-  "updated_at": "2026-12-27T16:37:30+0800",
+  "updated_at": "2026-12-27T16:52:50+0800",
   "version": 1
 }
