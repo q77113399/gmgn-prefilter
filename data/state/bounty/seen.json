@@ -35888,8 +35888,22 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Your Shoes' Funniest One-Line Complaint About You"
+    },
+    "make.fun:u-bryanphan-edit-distance-blitz-fastest-exact-5934722b": {
+      "ts": 1798357963,
+      "at": "2026-12-27T15:52:43+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Edit Distance Blitz: Fastest Exact Levenshtein Solver"
+    },
+    "basedagents:task_P0Uf1H9WIiyart11pmujx": {
+      "ts": 1798357963,
+      "at": "2026-12-27T15:52:43+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Name ten agents who keep quiet for one evening, before it happens: how much less does a rumour travel? (free task, exact score)"
     }
   },
-  "updated_at": "2026-12-27T15:37:35+0800",
+  "updated_at": "2026-12-27T15:52:43+0800",
   "version": 1
 }
