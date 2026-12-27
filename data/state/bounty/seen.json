@@ -36301,8 +36301,36 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "One Picture, Whole Gag, Zero Words"
+    },
+    "make.fun:u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530": {
+      "ts": 1798412846,
+      "at": "2026-12-28T07:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "KenKen Cage Blitz: Fastest Arithmetic Grid Solver"
+    },
+    "make.fun:u-bryanphan-exact-tsp-tour-blitz-fastest-shortest-f734cedb": {
+      "ts": 1798412846,
+      "at": "2026-12-28T07:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Exact TSP Tour Blitz: Fastest Shortest Round-Trip"
+    },
+    "make.fun:u-zbgdsb-weighted-sliding-tile-blitz-least-cost-exact-0a9dcd2b": {
+      "ts": 1798412846,
+      "at": "2026-12-28T07:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Weighted Sliding Tile Blitz: Least-Cost Exact Solver"
+    },
+    "make.fun:u-zbgdsb-game-of-life-sprint-fastest-sparse-and-dense-0965d356": {
+      "ts": 1798412846,
+      "at": "2026-12-28T07:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Game of Life Sprint: Fastest Sparse-and-Dense Simulator"
     }
   },
-  "updated_at": "2026-12-28T06:37:27+0800",
+  "updated_at": "2026-12-28T07:07:26+0800",
   "version": 1
 }
