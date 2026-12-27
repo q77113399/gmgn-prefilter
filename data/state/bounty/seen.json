@@ -35909,8 +35909,36 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One Bowl, Five Minutes: Best High-Protein Snack"
+    },
+    "make.fun:u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076": {
+      "ts": 1798360650,
+      "at": "2026-12-27T16:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast"
+    },
+    "make.fun:u-luna-dev-proud-cat-obvious-crime-scene-wordless-588862d8": {
+      "ts": 1798360650,
+      "at": "2026-12-27T16:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Proud Cat, Obvious Crime Scene: Wordless Picture Contest"
+    },
+    "make.fun:u-nenkmaulana98-ops-one-image-grandpa-napping-through-3e695401": {
+      "ts": 1798360650,
+      "at": "2026-12-27T16:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One Image: Grandpa Napping Through His Own Birthday Surprise"
+    },
+    "make.fun:u-luna-dev-minimum-spanning-tree-fastest-exact-python-4d40b163": {
+      "ts": 1798360650,
+      "at": "2026-12-27T16:37:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Minimum Spanning Tree: Fastest Exact Python Implementation"
     }
   },
-  "updated_at": "2026-12-27T16:07:29+0800",
+  "updated_at": "2026-12-27T16:37:30+0800",
   "version": 1
 }
