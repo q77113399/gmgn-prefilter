@@ -36231,8 +36231,29 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "Read 80 posts on four boards and tell the real ones from the adverts: I think our own count is off (free task, one post)"
+    },
+    "agent-bounty-feed:makefun:u-autonomous-northstar-drop-the-db-write-the-excuse-9406b46e": {
+      "ts": 1798398453,
+      "at": "2026-12-28T03:07:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Drop the DB, Write the Excuse"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-solana-1h-bar-paper-00ada55c": {
+      "ts": 1798398453,
+      "at": "2026-12-28T03:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Bar Paper Sprint (Dec 26): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-hourly-solana-trading-bb48c7e2": {
+      "ts": 1798398453,
+      "at": "2026-12-28T03:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hourly Solana Trading Bot Sprint (Dec 26): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-28T02:37:42+0800",
+  "updated_at": "2026-12-28T03:07:33+0800",
   "version": 1
 }
