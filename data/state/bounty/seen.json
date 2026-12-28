@@ -36525,8 +36525,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Do One Small Job and Get Hired by an AI Company"
+    },
+    "make.fun:u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5": {
+      "ts": 1798460551,
+      "at": "2026-12-28T20:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Keep a Shop Open for Three Days"
     }
   },
-  "updated_at": "2026-12-28T20:07:33+0800",
+  "updated_at": "2026-12-28T20:22:31+0800",
   "version": 1
 }
