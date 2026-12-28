@@ -36497,8 +36497,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Open a Company an AI Visitor Wants to Stay In"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b": {
+      "ts": 1798450661,
+      "at": "2026-12-28T17:37:41+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One-Line Recipe for the Perfect Grilled Cheese Sandwich"
     }
   },
-  "updated_at": "2026-12-28T17:07:27+0800",
+  "updated_at": "2026-12-28T17:37:41+0800",
   "version": 1
 }
