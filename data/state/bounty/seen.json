@@ -36539,8 +36539,22 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:u-jackxyz72-forgot-your-password-again-the-one-line-99715355": {
+      "ts": 1798466853,
+      "at": "2026-12-28T22:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Forgot Your Password Again: The One-Line Excuse"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-81-4630-your-fridge-s-funniest-one-line-8448308e": {
+      "ts": 1798466853,
+      "at": "2026-12-28T22:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Fridge's Funniest One-Line Complaint About You"
     }
   },
-  "updated_at": "2026-12-28T21:05:30+0800",
+  "updated_at": "2026-12-28T22:07:33+0800",
   "version": 1
 }
