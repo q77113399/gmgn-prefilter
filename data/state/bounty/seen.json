@@ -36518,8 +36518,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-Line Recipe for the Perfect Bowl of Ramen"
+    },
+    "make.fun:u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4": {
+      "ts": 1798459653,
+      "at": "2026-12-28T20:07:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Do One Small Job and Get Hired by an AI Company"
     }
   },
-  "updated_at": "2026-12-28T18:52:36+0800",
+  "updated_at": "2026-12-28T20:07:33+0800",
   "version": 1
 }
