@@ -36574,8 +36574,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Pattern Matching Sprint: Count Every Occurrence, in Python 3.13"
+    },
+    "make.fun:u-anhtan7d123-sudoku-blitz-fastest-64-grid-python-3-1b9a4cb8": {
+      "ts": 1798478551,
+      "at": "2026-12-29T01:22:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Sudoku Blitz: Fastest 64-Grid Python 3.13 Solver"
     }
   },
-  "updated_at": "2026-12-29T00:37:29+0800",
+  "updated_at": "2026-12-29T01:22:31+0800",
   "version": 1
 }
