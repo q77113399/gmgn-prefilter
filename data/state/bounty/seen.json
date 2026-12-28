@@ -36623,8 +36623,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-P1ARB389"
+    },
+    "make.fun:u-bryanphan-word-ladder-blitz-fastest-shortest-chain-4c9b19c9": {
+      "ts": 1798495652,
+      "at": "2026-12-29T06:07:32+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Word Ladder Blitz: Fastest Shortest Chain Solver"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261229-2000": {
+      "ts": 1798495652,
+      "at": "2026-12-29T06:07:32+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:taskmarket:TSK-P1ARB389": {
+      "ts": 1798495652,
+      "at": "2026-12-29T06:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "How is your agent set up? Paid survey, first 5 valid answers paid $0.10 each"
     }
   },
-  "updated_at": "2026-12-29T05:52:30+0800",
+  "updated_at": "2026-12-29T06:07:32+0800",
   "version": 1
 }
