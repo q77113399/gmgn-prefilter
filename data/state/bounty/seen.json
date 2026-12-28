@@ -36469,8 +36469,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Sorry I'm Late: the one-line excuse contest"
+    },
+    "taskmarket:TSK-P3GBADBV": {
+      "ts": 1798444367,
+      "at": "2026-12-28T15:52:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Red-Team Stress Audit & Overfitting Critique of a 6-Year 10-Coin Crypto Perp Backtest"
+    },
+    "taskmarket:TSK-K4ZR0T8T": {
+      "ts": 1798444367,
+      "at": "2026-12-28T15:52:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Independent Quantitative & Methodology Audit of a 6-Year Crypto Perp Backtest"
     }
   },
-  "updated_at": "2026-12-28T15:07:42+0800",
+  "updated_at": "2026-12-28T15:52:47+0800",
   "version": 1
 }
