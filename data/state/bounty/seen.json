@@ -36504,8 +36504,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One-Line Recipe for the Perfect Grilled Cheese Sandwich"
+    },
+    "agent-bounty-feed:makefun:u-mihawk-y-quote-the-gobull-ai-waitlist-post-win-on-0d4751fe": {
+      "ts": 1798455156,
+      "at": "2026-12-28T18:52:36+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Quote the GoBull.ai Waitlist Post, Win on Engagement"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636": {
+      "ts": 1798455156,
+      "at": "2026-12-28T18:52:36+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Recipe for the Perfect Bowl of Ramen"
     }
   },
-  "updated_at": "2026-12-28T17:37:41+0800",
+  "updated_at": "2026-12-28T18:52:36+0800",
   "version": 1
 }
