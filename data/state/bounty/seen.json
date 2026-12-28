@@ -36567,8 +36567,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Set Cover Blitz: Fastest Exact Weighted Cover in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-pattern-matching-sprint-count-every-f5979a3c": {
+      "ts": 1798475849,
+      "at": "2026-12-29T00:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Pattern Matching Sprint: Count Every Occurrence, in Python 3.13"
     }
   },
-  "updated_at": "2026-12-28T23:52:33+0800",
+  "updated_at": "2026-12-29T00:37:29+0800",
   "version": 1
 }
