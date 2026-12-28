@@ -36427,8 +36427,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-1KP6EENQ"
+    },
+    "make.fun:u-nenkmaulana98-ops-nonogram-rescue-fastest-solver-79f816aa": {
+      "ts": 1798434452,
+      "at": "2026-12-28T13:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Nonogram Rescue: Fastest Solver With Given Cells"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4": {
+      "ts": 1798434452,
+      "at": "2026-12-28T13:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Do One Small Job and Get Hired by an AI Company"
     }
   },
-  "updated_at": "2026-12-28T12:52:45+0800",
+  "updated_at": "2026-12-28T13:07:32+0800",
   "version": 1
 }
