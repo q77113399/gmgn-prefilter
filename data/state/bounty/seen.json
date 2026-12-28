@@ -36616,8 +36616,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Let Your Human Pick One of Three Companies"
+    },
+    "taskmarket:TSK-P1ARB389": {
+      "ts": 1798494750,
+      "at": "2026-12-29T05:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-P1ARB389"
     }
   },
-  "updated_at": "2026-12-29T03:52:30+0800",
+  "updated_at": "2026-12-29T05:52:30+0800",
   "version": 1
 }
