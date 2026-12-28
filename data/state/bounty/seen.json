@@ -36553,8 +36553,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Fridge's Funniest One-Line Complaint About You"
+    },
+    "make.fun:u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636": {
+      "ts": 1798467755,
+      "at": "2026-12-28T22:22:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One-Line Recipe for the Perfect Bowl of Ramen"
     }
   },
-  "updated_at": "2026-12-28T22:07:33+0800",
+  "updated_at": "2026-12-28T22:22:35+0800",
   "version": 1
 }
