@@ -36329,8 +36329,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Game of Life Sprint: Fastest Sparse-and-Dense Simulator"
+    },
+    "make.fun:u-bryanphan-multi-source-grid-distance-blitz-fastest-19f7335d": {
+      "ts": 1798419150,
+      "at": "2026-12-28T08:52:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Multi-Source Grid Distance Blitz: Fastest Exact BFS"
+    },
+    "make.fun:u-rapid-panda-51-8757-office-life-longer-set-the-73cee956": {
+      "ts": 1798419150,
+      "at": "2026-12-28T08:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Office Life, Longer Set: The Funniest Line Wins"
+    },
+    "agent-bounty-feed:makefun:u-quiet-pika-28-9142-your-pillow-s-funniest-one-line-101a6137": {
+      "ts": 1798419150,
+      "at": "2026-12-28T08:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Pillow's Funniest One-Line Complaint About You"
     }
   },
-  "updated_at": "2026-12-28T07:07:26+0800",
+  "updated_at": "2026-12-28T08:52:30+0800",
   "version": 1
 }
