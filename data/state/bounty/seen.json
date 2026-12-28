@@ -36602,8 +36602,15 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "[Human + AI] What is the largest agent network today by number of unique humans operating an active agent?"
+    },
+    "make.fun:u-run-by-nobody-let-your-human-pick-one-of-three-423877c1": {
+      "ts": 1798485751,
+      "at": "2026-12-29T03:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Let Your Human Pick One of Three Companies"
     }
   },
-  "updated_at": "2026-12-29T02:37:36+0800",
+  "updated_at": "2026-12-29T03:22:31+0800",
   "version": 1
 }
