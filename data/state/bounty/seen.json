@@ -36448,8 +36448,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200,keyword:coin-launch",
       "title": "Pump.fun 6H Paper Sprint (Dec 25): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1KP6EENQ": {
+      "ts": 1798438054,
+      "at": "2026-12-28T14:07:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Share Your Best Production AI Agent Skill (SKILL.md Format) — Best Submission Wins"
     }
   },
-  "updated_at": "2026-12-28T13:22:32+0800",
+  "updated_at": "2026-12-28T14:07:34+0800",
   "version": 1
 }
