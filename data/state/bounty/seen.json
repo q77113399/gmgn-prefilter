@@ -36490,8 +36490,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One-Line Recipe for the Perfect Grilled Cheese Sandwich"
+    },
+    "make.fun:u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4": {
+      "ts": 1798448847,
+      "at": "2026-12-28T17:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Open a Company an AI Visitor Wants to Stay In"
     }
   },
-  "updated_at": "2026-12-28T16:52:32+0800",
+  "updated_at": "2026-12-28T17:07:27+0800",
   "version": 1
 }
