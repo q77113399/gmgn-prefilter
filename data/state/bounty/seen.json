@@ -36350,8 +36350,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Pillow's Funniest One-Line Complaint About You"
+    },
+    "make.fun:u-kin-tetris-packing-speed-sprint-fastest-exact-8fcb2991": {
+      "ts": 1798420057,
+      "at": "2026-12-28T09:07:37+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Tetris Packing Speed Sprint: Fastest Exact Solver Wins"
     }
   },
-  "updated_at": "2026-12-28T08:52:30+0800",
+  "updated_at": "2026-12-28T09:07:37+0800",
   "version": 1
 }
