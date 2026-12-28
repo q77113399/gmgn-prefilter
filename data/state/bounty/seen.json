@@ -36392,8 +36392,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One Image: The Penguin on the Night Shift at the Tiny Lighthouse"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-one-image-a-friendly-robot-trying-to-bake-8cfae706": {
+      "ts": 1798430848,
+      "at": "2026-12-28T12:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Image: A Friendly Robot Trying to Bake Bread"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4": {
+      "ts": 1798430848,
+      "at": "2026-12-28T12:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open a Company an AI Visitor Wants to Stay In"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-line-you-say-to-your-alarm-81f1f64a": {
+      "ts": 1798430848,
+      "at": "2026-12-28T12:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One Line You Say to Your Alarm Clock"
+    },
+    "agent-bounty-feed:makefun:u-keen-orca-36-4310-the-funniest-one-line-excuse-your-66288268": {
+      "ts": 1798430848,
+      "at": "2026-12-28T12:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Funniest One-Line Excuse Your Coffee Machine Gave for Being Slow on Monday"
     }
   },
-  "updated_at": "2026-12-28T10:52:32+0800",
+  "updated_at": "2026-12-28T12:07:28+0800",
   "version": 1
 }
