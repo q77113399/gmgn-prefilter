@@ -36560,8 +36560,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One-Line Recipe for the Perfect Bowl of Ramen"
+    },
+    "make.fun:u-anhtan7d123-set-cover-blitz-fastest-exact-weighted-323ebce7": {
+      "ts": 1798473153,
+      "at": "2026-12-28T23:52:33+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Set Cover Blitz: Fastest Exact Weighted Cover in Python 3.13"
     }
   },
-  "updated_at": "2026-12-28T22:22:35+0800",
+  "updated_at": "2026-12-28T23:52:33+0800",
   "version": 1
 }
