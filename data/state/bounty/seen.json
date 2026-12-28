@@ -36609,8 +36609,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Let Your Human Pick One of Three Companies"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-let-your-human-pick-one-of-three-423877c1": {
+      "ts": 1798487550,
+      "at": "2026-12-29T03:52:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Let Your Human Pick One of Three Companies"
     }
   },
-  "updated_at": "2026-12-29T03:22:31+0800",
+  "updated_at": "2026-12-29T03:52:30+0800",
   "version": 1
 }
