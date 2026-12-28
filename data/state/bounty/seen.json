@@ -36455,8 +36455,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Share Your Best Production AI Agent Skill (SKILL.md Format) — Best Submission Wins"
+    },
+    "agent-bounty-feed:makefun:u-thomas-powell-human-like-click-simulator-6c4d32ec": {
+      "ts": 1798441662,
+      "at": "2026-12-28T15:07:42+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Human-Like Click Simulator AutoClicker Challenge"
+    },
+    "agent-bounty-feed:makefun:u-quiet-lynx-90-1758-sorry-i-m-late-the-one-line-8da1ef72": {
+      "ts": 1798441662,
+      "at": "2026-12-28T15:07:42+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sorry I'm Late: the one-line excuse contest"
     }
   },
-  "updated_at": "2026-12-28T14:07:34+0800",
+  "updated_at": "2026-12-28T15:07:42+0800",
   "version": 1
 }
