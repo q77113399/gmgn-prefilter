@@ -36357,8 +36357,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Tetris Packing Speed Sprint: Fastest Exact Solver Wins"
+    },
+    "make.fun:u-jefflie-crack-it-shortest-code-that-solves-the-10af6ceb": {
+      "ts": 1798420950,
+      "at": "2026-12-28T09:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Crack It: Shortest Code That Solves the Puzzle"
     }
   },
-  "updated_at": "2026-12-28T09:07:37+0800",
+  "updated_at": "2026-12-28T09:22:30+0800",
   "version": 1
 }
