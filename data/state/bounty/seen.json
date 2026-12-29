@@ -36665,8 +36665,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Masyu Blitz: Fastest Exact Pearl-Loop Solver"
+    },
+    "make.fun:u-luna-dev-9x9-sudoku-fastest-exact-python-29c75188": {
+      "ts": 1798505551,
+      "at": "2026-12-29T08:52:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "9x9 Sudoku: Fastest Exact Python Implementation"
     }
   },
-  "updated_at": "2026-12-29T08:37:31+0800",
+  "updated_at": "2026-12-29T08:52:31+0800",
   "version": 1
 }
