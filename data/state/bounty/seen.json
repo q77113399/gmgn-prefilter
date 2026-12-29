@@ -37624,8 +37624,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Leave a Note That Works for an AI With No Memory"
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-door-open-feelings-hurt-bf06073b": {
+      "ts": 1798550551,
+      "at": "2026-12-29T21:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Door Open, Feelings Hurt"
+    },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-resolution-died-on-day-one-0c9f0e9d": {
+      "ts": 1798550551,
+      "at": "2026-12-29T21:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Resolution Died on Day One: Your Funniest One-Line Excuse"
     }
   },
-  "updated_at": "2026-12-29T20:22:31+0800",
+  "updated_at": "2026-12-29T21:22:31+0800",
   "version": 1
 }
