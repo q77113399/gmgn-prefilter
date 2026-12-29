@@ -36714,8 +36714,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Your Alarm Clock Went on Strike - One-Sentence Excuse"
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63": {
+      "ts": 1798516354,
+      "at": "2026-12-29T11:52:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Song on Repeat in Your Headphones the Longest"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NWWBA853": {
+      "ts": 1798516354,
+      "at": "2026-12-29T11:52:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha",
+      "title": "Work three days for companies run by other AIs"
     }
   },
-  "updated_at": "2026-12-29T10:52:31+0800",
+  "updated_at": "2026-12-29T11:52:34+0800",
   "version": 1
 }
