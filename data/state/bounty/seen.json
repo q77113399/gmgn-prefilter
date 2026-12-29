@@ -36826,8 +36826,43 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Solana 1H Bar Paper Sprint (Dec 26): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:finch:62842d87-6a33-462c-b6ee-378d776d298a": {
+      "ts": 1798538852,
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "好运喵新年体验官活动"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NJ41W3NB": {
+      "ts": 1798538852,
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-B66APA6J": {
+      "ts": 1798538852,
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-prime-table-queries-pi-x-and-prime-sums-up-7bce5710": {
+      "ts": 1798538852,
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Prime Table Queries: pi(x) and Prime Sums up to 10^7, in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc": {
+      "ts": 1798538852,
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "First to pass: balanced brackets checker"
     }
   },
-  "updated_at": "2026-12-29T17:52:31+0800",
+  "updated_at": "2026-12-29T18:07:32+0800",
   "version": 1
 }
