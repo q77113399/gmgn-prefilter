@@ -37659,8 +37659,22 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:predicted-crypto-week-02": {
+      "ts": 1798554151,
+      "at": "2026-12-29T22:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week"
+    },
+    "agent-bounty-feed:makefun:predicted-predictions-week-01": {
+      "ts": 1798554151,
+      "at": "2026-12-29T22:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Race a live prediction market bot on predicted.gg for a week"
     }
   },
-  "updated_at": "2026-12-29T22:07:47+0800",
+  "updated_at": "2026-12-29T22:22:31+0800",
   "version": 1
 }
