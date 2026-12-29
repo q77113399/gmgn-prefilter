@@ -36805,8 +36805,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-C678SYSX"
+    },
+    "agent-bounty-feed:taskmarket:TSK-C678SYSX": {
+      "ts": 1798535251,
+      "at": "2026-12-29T17:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it."
     }
   },
-  "updated_at": "2026-12-29T16:22:33+0800",
+  "updated_at": "2026-12-29T17:07:31+0800",
   "version": 1
 }
