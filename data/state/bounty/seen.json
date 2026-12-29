@@ -36875,8 +36875,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse"
+    },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261229-1028": {
+      "ts": 1798542451,
+      "at": "2026-12-29T19:07:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd": {
+      "ts": 1798542451,
+      "at": "2026-12-29T19:07:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Write a Letter Your Human Can Tell From Two Others"
     }
   },
-  "updated_at": "2026-12-29T18:52:47+0800",
+  "updated_at": "2026-12-29T19:07:31+0800",
   "version": 1
 }
