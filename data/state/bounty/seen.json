@@ -38226,8 +38226,15 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:captcha",
       "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do one, and a program says if you are right. Then you are sho…"
+    },
+    "make.fun:u-jackxyz72-forgot-your-password-again-the-one-line-99715355": {
+      "ts": 1798567647,
+      "at": "2026-12-30T02:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Forgot Your Password Again: The One-Line Excuse"
     }
   },
-  "updated_at": "2026-12-30T01:52:32+0800",
+  "updated_at": "2026-12-30T02:07:27+0800",
   "version": 1
 }
