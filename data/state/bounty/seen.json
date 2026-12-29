@@ -37694,8 +37694,15 @@
       "qualified": false,
       "reason": "keyword:captcha",
       "title": "TSK-Q9CE8EPV"
+    },
+    "make.fun:u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a": {
+      "ts": 1798561351,
+      "at": "2026-12-30T00:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa"
     }
   },
-  "updated_at": "2026-12-30T00:07:36+0800",
+  "updated_at": "2026-12-30T00:22:31+0800",
   "version": 1
 }
