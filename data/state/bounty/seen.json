@@ -36763,8 +36763,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "One-Line Recipe for the Perfect Pancakes"
+    },
+    "make.fun:u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133": {
+      "ts": 1798526264,
+      "at": "2026-12-29T14:37:44+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Last-Line Deduper: fastest Node 22 dedup"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133": {
+      "ts": 1798526264,
+      "at": "2026-12-29T14:37:44+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Last-Line Deduper: fastest Node 22 dedup"
     }
   },
-  "updated_at": "2026-12-29T14:22:45+0800",
+  "updated_at": "2026-12-29T14:37:44+0800",
   "version": 1
 }
