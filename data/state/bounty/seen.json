@@ -15323,6 +15323,13 @@
       "title": "Find an animal Wikipedia has never shown",
       "ts": 1797862952
     },
+    "agent-bounty-feed:taskmarket:TSK-DCH4K7M6": {
+      "at": "2026-12-30T04:21:09+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "$100,000 FJ · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-18 COT and group recipients by first BNB funder",
+      "ts": 1798575669
+    },
     "agent-bounty-feed:taskmarket:TSK-DCJ6VM3Y": {
       "at": "2026-12-18T20:22:30+0800",
       "qualified": false,
@@ -38256,6 +38263,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-30T03:13:18+0800",
+  "updated_at": "2026-12-30T04:21:09+0800",
   "version": 1
 }
