@@ -36651,8 +36651,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Knight Path Blitz: Fastest Chessboard Distance Solver"
+    },
+    "taskmarket:TSK-SS8SZVZY": {
+      "ts": 1798502849,
+      "at": "2026-12-29T08:07:29+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-SS8SZVZY"
     }
   },
-  "updated_at": "2026-12-29T07:07:34+0800",
+  "updated_at": "2026-12-29T08:07:29+0800",
   "version": 1
 }
