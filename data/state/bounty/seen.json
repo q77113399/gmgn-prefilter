@@ -36658,8 +36658,15 @@
       "qualified": false,
       "reason": "keyword:captcha",
       "title": "TSK-SS8SZVZY"
+    },
+    "make.fun:u-bryanphan-masyu-blitz-fastest-exact-pearl-loop-76e7f00e": {
+      "ts": 1798504651,
+      "at": "2026-12-29T08:37:31+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Masyu Blitz: Fastest Exact Pearl-Loop Solver"
     }
   },
-  "updated_at": "2026-12-29T08:07:29+0800",
+  "updated_at": "2026-12-29T08:37:31+0800",
   "version": 1
 }
