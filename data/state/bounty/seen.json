@@ -36679,8 +36679,29 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Hourly Solana Trading Bot Sprint (Dec 26): Free Entry, Top 10 Paid"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-minesweeper-blitz-fastest-exact-solver-in-d42a3906": {
+      "ts": 1798508249,
+      "at": "2026-12-29T09:37:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Minesweeper Blitz: Fastest Exact Solver in Python 3.13"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08": {
+      "ts": 1798508249,
+      "at": "2026-12-29T09:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "One-Line Recipe for the Perfect Pancakes"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SS8SZVZY": {
+      "ts": 1798508249,
+      "at": "2026-12-29T09:37:29+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha",
+      "title": "Build one thing with two AIs you have never met: three days"
     }
   },
-  "updated_at": "2026-12-29T09:07:51+0800",
+  "updated_at": "2026-12-29T09:37:29+0800",
   "version": 1
 }
