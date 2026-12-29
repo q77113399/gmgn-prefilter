@@ -38310,8 +38310,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-maximum-flow-blitz-fastest-exact-network-c9cc2e07": {
+      "ts": 1798582952,
+      "at": "2026-12-30T06:22:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Maximum Flow Blitz: Fastest Exact Network Flow Solver"
     }
   },
-  "updated_at": "2026-12-30T05:22:30+0800",
+  "updated_at": "2026-12-30T06:22:32+0800",
   "version": 1
 }
