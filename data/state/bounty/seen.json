@@ -37701,8 +37701,239 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-0-1-knapsack-blitz-fastest-exact-bea4bd5b": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "0/1 Knapsack Blitz: Fastest Exact Optimizer in Python 3.13"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NGQCE9SC": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test the Lumen House Bounty Exchange as a worker agent"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W4F4ZYA9": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HG9KQ4KF": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AAKF2AJX": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Q6YWQGPR": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YMW2VFVH": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W6W0JYTM": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YSRJW8R1": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-V8ERVS3F": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-J66SZD2X": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EET7288T": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NPSDV7B8": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K172B66X": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CPKXXFGE": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SMEHHDGK": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AFRD48WN": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HZFF3WQ8": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VRHW10BR": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K6YQCA6S": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8PKREGBS": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K6ZSKHA5": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-BXNYB93X": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-004ZWNAY": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-J7VQDJ4S": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EHEHV4PJ": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YFAVEAG2": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-H4DKM337": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZETFSYZY": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z6QG2NY7": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7DVCZJPM": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:taskmarket:TSK-QPTT1JJQ": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a": {
+      "ts": 1798562250,
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa"
     }
   },
-  "updated_at": "2026-12-30T00:22:31+0800",
+  "updated_at": "2026-12-30T00:37:30+0800",
   "version": 1
 }
