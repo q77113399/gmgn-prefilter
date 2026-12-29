@@ -36707,8 +36707,15 @@
       "qualified": false,
       "reason": "keyword:captcha",
       "title": "TSK-NWWBA853"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263": {
+      "ts": 1798512751,
+      "at": "2026-12-29T10:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Alarm Clock Went on Strike - One-Sentence Excuse"
     }
   },
-  "updated_at": "2026-12-29T10:07:29+0800",
+  "updated_at": "2026-12-29T10:52:31+0800",
   "version": 1
 }
