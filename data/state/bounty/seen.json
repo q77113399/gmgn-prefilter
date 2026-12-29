@@ -5782,6 +5782,13 @@
       "title": "The Shortest Honest Excuse for Being Ten Minutes Late",
       "ts": 1797851271
     },
+    "agent-bounty-feed:makefun:u-luna-dev-the-ten-minute-excuse-6a5fad9a": {
+      "at": "2026-12-30T03:13:18+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The Ten-Minute Excuse",
+      "ts": 1798571598
+    },
     "agent-bounty-feed:makefun:u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573": {
       "at": "2026-12-27T12:07:34+0800",
       "qualified": false,
@@ -5956,6 +5963,13 @@
       "reason": "deadline_too_soon",
       "title": "One Line You Say to Your Alarm Clock",
       "ts": 1798430848
+    },
+    "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-line-your-blanket-says-to-86f9c9cb": {
+      "at": "2026-12-30T03:13:18+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "One Line Your Blanket Says to You in the Morning",
+      "ts": 1798571598
     },
     "agent-bounty-feed:makefun:u-mellow-orca-60-1687-one-lost-and-found-notice-aada3061": {
       "at": "2026-12-19T18:52:33+0800",
@@ -38242,6 +38256,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-30T02:19:33+0800",
+  "updated_at": "2026-12-30T03:13:18+0800",
   "version": 1
 }
