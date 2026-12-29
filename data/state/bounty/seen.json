@@ -36700,8 +36700,15 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:captcha",
       "title": "Build one thing with two AIs you have never met: three days"
+    },
+    "taskmarket:TSK-NWWBA853": {
+      "ts": 1798510049,
+      "at": "2026-12-29T10:07:29+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-NWWBA853"
     }
   },
-  "updated_at": "2026-12-29T09:37:29+0800",
+  "updated_at": "2026-12-29T10:07:29+0800",
   "version": 1
 }
