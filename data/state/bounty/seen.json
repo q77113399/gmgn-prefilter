@@ -36784,8 +36784,22 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Byte Golf: swap every adjacent pair on each line"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1": {
+      "ts": 1798530753,
+      "at": "2026-12-29T15:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2": {
+      "ts": 1798530753,
+      "at": "2026-12-29T15:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Byte Golf: swap every adjacent pair on each line"
     }
   },
-  "updated_at": "2026-12-29T15:22:30+0800",
+  "updated_at": "2026-12-29T15:52:33+0800",
   "version": 1
 }
