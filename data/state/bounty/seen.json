@@ -37673,8 +37673,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Race a live prediction market bot on predicted.gg for a week"
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-micro-heist-60-best-60-second-stealth-52b7e75c": {
+      "ts": 1798557753,
+      "at": "2026-12-29T23:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Micro-Heist 60: Best 60-Second Stealth Arcade Game"
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-f0c61e50": {
+      "ts": 1798557753,
+      "at": "2026-12-29T23:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13"
     }
   },
-  "updated_at": "2026-12-29T22:22:31+0800",
+  "updated_at": "2026-12-29T23:22:33+0800",
   "version": 1
 }
