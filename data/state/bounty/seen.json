@@ -36819,8 +36819,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "First to pass: balanced brackets checker"
+    },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-00ada55c": {
+      "ts": 1798537951,
+      "at": "2026-12-29T17:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 26): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-29T17:22:33+0800",
+  "updated_at": "2026-12-29T17:52:31+0800",
   "version": 1
 }
