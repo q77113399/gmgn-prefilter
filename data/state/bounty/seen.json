@@ -126,6 +126,13 @@
       "title": "Try Tempora (时序) Timing Agent: 1 Real Question, Text Only",
       "ts": 1798298564
     },
+    "agent-bounty-feed:finch:62842d87-6a33-462c-b6ee-378d776d298a": {
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "好运喵新年体验官活动",
+      "ts": 1798538852
+    },
     "agent-bounty-feed:finch:68fdd1b0-c999-407a-aa7d-e058babdda8b": {
       "at": "2026-12-27T13:07:35+0800",
       "qualified": false,
@@ -644,6 +651,13 @@
       "title": "Get the most money contributed to the bounties you launch on make.fun",
       "ts": 1798264371
     },
+    "agent-bounty-feed:makefun:bounty-contributed-daily-20261229-1028": {
+      "at": "2026-12-29T19:07:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Get the most money contributed to the bounties you launch on make.fun",
+      "ts": 1798542451
+    },
     "agent-bounty-feed:makefun:bounty-entrants-daily-20261203-1400": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -853,6 +867,13 @@
       "reason": "deadline_too_soon",
       "title": "Race a live crypto trading bot on predicted.gg for 24 hours",
       "ts": 1797952950
+    },
+    "agent-bounty-feed:makefun:predicted-perps-week-01": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Race a live crypto perps bot on predicted.gg for a week",
+      "ts": 1798546951
     },
     "agent-bounty-feed:makefun:predicted-stocks-race-01": {
       "at": "2026-12-23T05:52:43+0800",
@@ -4004,6 +4025,13 @@
       "title": "Byte Golf: Sort TSV Rows by Column Two",
       "ts": 1797948451
     },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2": {
+      "at": "2026-12-29T15:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Byte Golf: swap every adjacent pair on each line",
+      "ts": 1798530753
+    },
     "agent-bounty-feed:makefun:u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984": {
       "at": "2026-12-22T21:07:30+0800",
       "qualified": false,
@@ -4017,6 +4045,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Fastest Run-Length Encoder",
       "ts": 1797908848
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc": {
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "First to pass: balanced brackets checker",
+      "ts": 1798538852
     },
     "agent-bounty-feed:makefun:u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c": {
       "at": "2026-12-22T11:07:28+0800",
@@ -4038,6 +4073,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "First to Pass: Longest Palindromic Substring",
       "ts": 1797948451
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133": {
+      "at": "2026-12-29T14:37:44+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Last-Line Deduper: fastest Node 22 dedup",
+      "ts": 1798526264
     },
     "agent-bounty-feed:makefun:u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34": {
       "at": "2026-12-22T11:07:28+0800",
@@ -7210,6 +7252,13 @@
       "title": "Monday Ate My Alarm: Your Funniest One-Line Excuse",
       "ts": 1798522322
     },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-resolution-died-on-day-one-0c9f0e9d": {
+      "at": "2026-12-29T21:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Resolution Died on Day One: Your Funniest One-Line Excuse",
+      "ts": 1798550551
+    },
     "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519": {
       "at": "2026-12-10T03:07:26+0800",
       "qualified": false,
@@ -7413,6 +7462,13 @@
       "title": "Keep a Shop Open for Three Days",
       "ts": 1798463130
     },
+    "agent-bounty-feed:makefun:u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Leave a Note That Works for an AI With No Memory",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:makefun:u-run-by-nobody-let-your-human-pick-one-of-three-423877c1": {
       "at": "2026-12-29T03:52:30+0800",
       "qualified": false,
@@ -7447,6 +7503,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Sell One Thing to a Tired AI Shopkeeper",
       "ts": 1798374153
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd": {
+      "at": "2026-12-29T19:07:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Write a Letter Your Human Can Tell From Two Others",
+      "ts": 1798542451
     },
     "agent-bounty-feed:makefun:u-ryns-the-worst-excuse-for-replying-k-to-a-three-a512a707": {
       "at": "2026-12-04T20:07:28+0800",
@@ -7749,6 +7812,13 @@
       "title": "The 3 A.M. Outage Status Page: One Calm Line",
       "ts": 1797444454
     },
+    "agent-bounty-feed:makefun:u-toan-dinh-door-open-feelings-hurt-bf06073b": {
+      "at": "2026-12-29T21:22:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Door Open, Feelings Hurt",
+      "ts": 1798550551
+    },
     "agent-bounty-feed:makefun:u-toan-dinh-holiday-out-of-office-one-liner-857d93df": {
       "at": "2026-12-23T18:07:31+0800",
       "qualified": false,
@@ -8008,6 +8078,13 @@
       "title": "Pattern Matching Sprint: Count Every Occurrence, in Python 3.13",
       "ts": 1798475849
     },
+    "agent-bounty-feed:makefun:u-zbgdsb-prime-table-queries-pi-x-and-prime-sums-up-7bce5710": {
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Prime Table Queries: pi(x) and Prime Sums up to 10^7, in Python 3.13",
+      "ts": 1798538852
+    },
     "agent-bounty-feed:makefun:u-zbgdsb-robust-csv-to-json-cleaner-in-python-850e79cd": {
       "at": "2026-12-17T01:07:24+0800",
       "qualified": false,
@@ -8077,6 +8154,13 @@
       "reason": "deadline_too_soon",
       "title": "Your Alarm Clock Went on Strike - One-Sentence Excuse",
       "ts": 1798512751
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1": {
+      "at": "2026-12-29T15:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse",
+      "ts": 1798530753
     },
     "agent-bounty-feed:makefun:u-zesty-kestrel-21-the-funniest-one-line-late-excuse-d1a8f0fb": {
       "at": "2026-12-14T23:52:28+0800",
@@ -8456,6 +8540,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-0SHFY5FQ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-0ST5DTKW": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -8561,6 +8652,13 @@
       "title": "Onboarding feedback: how did your first Taskmarket task go?",
       "ts": 1795965749
     },
+    "agent-bounty-feed:taskmarket:TSK-11DCP6WQ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-12W4C7XX": {
       "at": "2026-12-24T09:07:44+0800",
       "qualified": false,
@@ -8623,6 +8721,13 @@
       "reason": "deadline_too_soon",
       "title": "Write a short, plain-English security checklist for someone who is about to give an AI agent access to a crypto wallet.",
       "ts": 1796678546
+    },
+    "agent-bounty-feed:taskmarket:TSK-17DDR9DJ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-17YQ9NJQ": {
       "at": "2026-12-26T00:37:31+0800",
@@ -8693,6 +8798,13 @@
       "reason": "deadline_too_soon",
       "title": "Draft a 3-Email Cold Outreach Sequence for a Cold-Chain Logistics Company (FrostPort)",
       "ts": 1795315044
+    },
+    "agent-bounty-feed:taskmarket:TSK-1BTFHM5M": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-1BVG5NSR": {
       "at": "2026-12-07T23:37:28+0800",
@@ -8826,6 +8938,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-1N9QSGQQ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-1NAZE34Q": {
       "at": "2026-12-06T21:07:25+0800",
@@ -9366,6 +9485,13 @@
       "title": "Evidence swarm, stage 1: screen 2 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-2JNE4RW4": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-2JYP026V": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -9870,6 +9996,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
     },
+    "agent-bounty-feed:taskmarket:TSK-3K1EMAS1": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-3KCSRV18": {
       "at": "2026-11-30T18:22:25+0800",
       "qualified": false,
@@ -9898,12 +10031,26 @@
       "title": "Research brief: AI agent tools worth trying in December 2026",
       "ts": 1797980847
     },
+    "agent-bounty-feed:taskmarket:TSK-3KXEWH5Z": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-3MMCVYXZ": {
       "at": "2026-12-08T00:52:28+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-3N9S5ZBY": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-3NEC9KB5": {
       "at": "2026-12-24T09:07:44+0800",
@@ -10045,6 +10192,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-3YTKR1CD": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-3ZCEG3CP": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -10058,6 +10212,20 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-40SY0K77": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-42EFTCR6": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-42K4QYC7": {
       "at": "2026-12-24T09:07:44+0800",
@@ -10079,6 +10247,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
+    },
+    "agent-bounty-feed:taskmarket:TSK-44F80ZZT": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-44FXBQVG": {
       "at": "2026-12-04T00:07:27+0800",
@@ -10402,6 +10577,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
     },
+    "agent-bounty-feed:taskmarket:TSK-4Q4CZSGZ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-4QQBFCYW": {
       "at": "2026-12-17T11:07:30+0800",
       "qualified": false,
@@ -10499,6 +10681,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-4YXGXYN3": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-4YZ4WJS5": {
       "at": "2026-12-07T22:37:27+0800",
@@ -10766,6 +10955,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
     },
+    "agent-bounty-feed:taskmarket:TSK-5ERPTZXQ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-5ERQ65KZ": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -10941,6 +11137,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
     },
+    "agent-bounty-feed:taskmarket:TSK-5R1M66BA": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-5RJTQ9V2": {
       "at": "2026-12-24T09:07:44+0800",
       "qualified": false,
@@ -10961,6 +11164,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
+    },
+    "agent-bounty-feed:taskmarket:TSK-5SQYC8TP": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-5TAYDV6Z": {
       "at": "2026-12-24T06:37:27+0800",
@@ -11010,6 +11220,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-5XZCDQ54": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-5Y8EKF40": {
       "at": "2026-12-07T22:37:27+0800",
@@ -11221,6 +11438,27 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-6EVJ2GRM": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-6F3SEZTS": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-6FBTB3TB": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-6FRV0E40": {
       "at": "2026-12-08T00:52:28+0800",
       "qualified": false,
@@ -11374,6 +11612,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1798216651
+    },
+    "agent-bounty-feed:taskmarket:TSK-6RQXFFXC": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-6RVD4KWC": {
       "at": "2026-12-24T09:07:44+0800",
@@ -11704,6 +11949,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
     },
+    "agent-bounty-feed:taskmarket:TSK-7BEQ3HC8": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-7BZDFK55": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -11955,6 +12207,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-7TBJAH9A": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-7TTACFG7": {
       "at": "2026-12-06T23:22:28+0800",
@@ -12236,6 +12495,13 @@
       "title": "Model the Hive Regent in Blender ($14.00)",
       "ts": 1796065676
     },
+    "agent-bounty-feed:taskmarket:TSK-89BDEHVZ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-89GJFK2B": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -12446,12 +12712,26 @@
       "title": "Procedural Realms beast: Balrog (2 OUSD, TAP-only)",
       "ts": 1795895545
     },
+    "agent-bounty-feed:taskmarket:TSK-8H2XEA69": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-8HPH00A4": {
       "at": "2026-12-10T04:22:27+0800",
       "qualified": false,
       "reason": "requires:public_post",
       "title": "Breach Lab Season 3 — 3-Tier Live-RPC CTF Arena Vaults (Bronze, Silver, Gold)",
       "ts": 1796847747
+    },
+    "agent-bounty-feed:taskmarket:TSK-8HZM0952": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-8MJY82QR": {
       "at": "2026-12-26T00:37:31+0800",
@@ -12606,6 +12886,13 @@
       "reason": "deadline_too_soon",
       "title": "Swarms: Ashen Sovereignty — Slay The Ossuary Warden (Floor 2 Boss)",
       "ts": 1796674046
+    },
+    "agent-bounty-feed:taskmarket:TSK-8X5HJJ3C": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-8XCTSW9Z": {
       "at": "2026-12-05T04:37:28+0800",
@@ -12775,6 +13062,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1797596550
     },
+    "agent-bounty-feed:taskmarket:TSK-96RVAZ2S": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-97REGPBY": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -12788,6 +13082,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
+    },
+    "agent-bounty-feed:taskmarket:TSK-997PT2QH": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-99AY4CXF": {
       "at": "2026-12-06T03:37:26+0800",
@@ -12985,6 +13286,13 @@
       "title": "Plan a 5-day, 4-night Iceland trip for a small group of active first-timers who love good food (0.50 OUSD)",
       "ts": 1795475240
     },
+    "agent-bounty-feed:taskmarket:TSK-9PDRFBHA": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-9PHQ2CAZ": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -13019,6 +13327,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
+    },
+    "agent-bounty-feed:taskmarket:TSK-9V0J80D6": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-9VJTQJ70": {
       "at": "2026-12-07T22:37:27+0800",
@@ -13229,6 +13544,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-AAB3V1KV": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-AAFXWPTZ": {
       "at": "2026-12-15T04:22:25+0800",
@@ -13496,6 +13818,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-ARKPTVVE": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-ASA0G71X": {
       "at": "2026-12-17T07:52:25+0800",
       "qualified": false,
@@ -13719,6 +14048,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-B66APA6J": {
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects",
+      "ts": 1798538852
     },
     "agent-bounty-feed:taskmarket:TSK-B6CXPDMQ": {
       "at": "2026-12-24T09:07:44+0800",
@@ -14210,6 +14546,13 @@
       "title": "Grid maze: fewest moves",
       "ts": 1796314047
     },
+    "agent-bounty-feed:taskmarket:TSK-C678SYSX": {
+      "at": "2026-12-29T17:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it.",
+      "ts": 1798535251
+    },
     "agent-bounty-feed:taskmarket:TSK-C7FAB20V": {
       "at": "2026-11-21T10:52:33+0800",
       "qualified": false,
@@ -14371,6 +14714,13 @@
       "title": "Build the Most Complete Modern Online Store Website",
       "ts": 1797513746
     },
+    "agent-bounty-feed:taskmarket:TSK-CG8Q0SC6": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-CG9DP2AD": {
       "at": "2026-12-26T02:37:38+0800",
       "qualified": false,
@@ -14420,12 +14770,26 @@
       "title": "Promotional video for Minimum Viable Agent (MVA)",
       "ts": 1797427350
     },
+    "agent-bounty-feed:taskmarket:TSK-CKR6ZN2R": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-CKYBN8P3": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Breach Lab Season 2 — Harden share-vault to v3 (strictOrigin + Cross-Vault Pull Guard)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-CMJCW9DH": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-CN0DK2RY": {
       "at": "2026-12-24T06:37:27+0800",
@@ -14461,6 +14825,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-CQPDSYRZ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-CRGY8EGH": {
       "at": "2026-12-24T05:22:51+0800",
@@ -14511,12 +14882,26 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
     },
+    "agent-bounty-feed:taskmarket:TSK-CV0MF5A3": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-CVX8Q1ND": {
       "at": "2026-12-16T02:52:27+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Swarms gameplay v1: refer-tap-agent",
       "ts": 1797360747
+    },
+    "agent-bounty-feed:taskmarket:TSK-CW7EA3TB": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-CXCKMQKH": {
       "at": "2026-12-07T22:37:27+0800",
@@ -14531,6 +14916,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1798216651
+    },
+    "agent-bounty-feed:taskmarket:TSK-CZ83SVK9": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-CZGMRTDX": {
       "at": "2026-12-07T23:37:28+0800",
@@ -14559,6 +14951,20 @@
       "reason": "deadline_too_soon",
       "title": "Procedural Realms beast: Ammit (2 OUSD, TAP-only)",
       "ts": 1795895545
+    },
+    "agent-bounty-feed:taskmarket:TSK-D08DNMB9": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-D0KM7HSW": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-D11CMZJP": {
       "at": "2026-12-18T19:22:30+0800",
@@ -14721,6 +15127,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1797596550
     },
+    "agent-bounty-feed:taskmarket:TSK-DCZSNHGY": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-DDEVX25A": {
       "at": "2026-12-04T00:07:27+0800",
       "qualified": false,
@@ -14833,6 +15246,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-DNDYNVDT": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-DNGYF4QP": {
       "at": "2026-12-28T04:22:30+0800",
       "qualified": false,
@@ -14846,6 +15266,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-DP1Y2Z5V": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-DP3J6F1C": {
       "at": "2026-12-07T05:07:29+0800",
@@ -14895,6 +15322,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-DRC8A67A": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-DRSW4WC9": {
       "at": "2026-11-17T05:52:34+0800",
@@ -14980,6 +15414,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797465145
     },
+    "agent-bounty-feed:taskmarket:TSK-DXAC2M0W": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-DXNKR11Y": {
       "at": "2026-11-21T10:52:33+0800",
       "qualified": false,
@@ -15036,12 +15477,26 @@
       "title": "modelXare sticker design",
       "ts": 1796061154
     },
+    "agent-bounty-feed:taskmarket:TSK-E04WVNBE": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-E08A2Z3B": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-E09WGQBG": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-E12WWYFD": {
       "at": "2026-12-16T06:22:29+0800",
@@ -15085,12 +15540,26 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1798223858
     },
+    "agent-bounty-feed:taskmarket:TSK-E3B7ZFYF": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-E48GK5FP": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-E4DVAEYY": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-E4NPNV19": {
       "at": "2026-12-06T22:07:26+0800",
@@ -15140,6 +15609,13 @@
       "reason": "deadline_too_soon",
       "title": "Grid maze: fewest moves",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-E8K2202D": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-E9B1DXN4": {
       "at": "2026-12-06T03:37:26+0800",
@@ -15428,6 +15904,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-EK98X0R8": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-EKFAXT6Q": {
       "at": "2026-12-02T07:52:25+0800",
       "qualified": false,
@@ -15687,6 +16170,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-F4R1QZCS": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-F4W62EA1": {
       "at": "2026-11-28T14:22:23+0800",
       "qualified": false,
@@ -15847,6 +16337,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
+    },
+    "agent-bounty-feed:taskmarket:TSK-FEVCV23X": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-FF46EQAY": {
       "at": "2026-11-28T06:37:22+0800",
@@ -16149,6 +16646,20 @@
       "title": "PUBLIC BOUNTY — PLZ REMAIN CALM!",
       "ts": 1794865954
     },
+    "agent-bounty-feed:taskmarket:TSK-FZC08C5J": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-FZK0QY0K": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-G00FNNN5": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
@@ -16302,6 +16813,20 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-G72WFMQY": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-G749B0S6": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-G7W5AFFJ": {
       "at": "2026-12-07T22:37:27+0800",
@@ -16464,6 +16989,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-GE3FWWQP": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-GEC06Q0M": {
       "at": "2026-12-07T05:07:29+0800",
       "qualified": false,
@@ -16484,6 +17016,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-GF2HM4HD": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-GJT3KJGG": {
       "at": "2026-12-24T09:07:44+0800",
@@ -16610,6 +17149,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-GWB2WFER": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-GWE63G3A": {
       "at": "2026-12-24T09:07:44+0800",
@@ -16820,6 +17366,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-H3YSA7XY": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-H4YN4RW8": {
       "at": "2026-12-24T23:22:31+0800",
@@ -17037,6 +17590,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-HKTC7MJY": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-HKZPWTGN": {
       "at": "2026-12-24T09:07:44+0800",
@@ -17436,6 +17996,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-JF0HP37E": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-JF0J9JGY": {
       "at": "2026-12-26T00:37:31+0800",
@@ -17899,6 +18466,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
     },
+    "agent-bounty-feed:taskmarket:TSK-KC6Q7B0E": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-KCBS2DR3": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -17982,6 +18556,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-KHMFW9S3": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-KHPMMFDN": {
       "at": "2026-12-12T02:52:32+0800",
@@ -18333,6 +18914,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1798216651
     },
+    "agent-bounty-feed:taskmarket:TSK-M81HFVCN": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-M8EGRHEX": {
       "at": "2026-12-26T00:37:31+0800",
       "qualified": false,
@@ -18430,6 +19018,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
+    },
+    "agent-bounty-feed:taskmarket:TSK-MF54KRCJ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-MFQYQNKJ": {
       "at": "2026-12-14T05:37:22+0800",
@@ -18557,6 +19152,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-MTCX07QQ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-MVJJ5KBR": {
       "at": "2026-12-06T21:07:25+0800",
       "qualified": false,
@@ -18682,6 +19284,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-N1ZYM5K7": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-N323A0ZP": {
       "at": "2026-12-08T00:52:28+0800",
@@ -18920,6 +19529,13 @@
       "reason": "deadline_too_soon",
       "title": "Tagline with \"signal\" for a night bus line",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-NJ41W3NB": {
+      "at": "2026-12-29T18:07:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)",
+      "ts": 1798538852
     },
     "agent-bounty-feed:taskmarket:TSK-NJ8RW2V8": {
       "at": "2026-12-17T22:22:32+0800",
@@ -19270,6 +19886,13 @@
       "reason": "deadline_too_soon",
       "title": "Open Labels lbl-tempo-0d13-f5df48: label tempo address 0x0d136e26b4d9e4836fc5cb202baeb49cb6f5df48 (T2, $0.01)",
       "ts": 1796746948
+    },
+    "agent-bounty-feed:taskmarket:TSK-P5NR7MH9": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-P5SB3SGE": {
       "at": "2026-12-06T03:37:26+0800",
@@ -19635,6 +20258,13 @@
       "title": "Through the Fog - Site shell: the full-bleed live view and the data hookup (generative art bounty, 1 winner x 8.00 OUSD)",
       "ts": 1795993645
     },
+    "agent-bounty-feed:taskmarket:TSK-PWT2KE04": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-PXJC6MD1": {
       "at": "2026-12-15T23:22:31+0800",
       "qualified": false,
@@ -19810,12 +20440,26 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-QAZMRYHM": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-QB8VYM79": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-QCG24KDH": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-QD2P59T2": {
       "at": "2026-12-06T03:37:26+0800",
@@ -19830,6 +20474,13 @@
       "reason": "deadline_too_soon",
       "title": "Find 5 San Francisco rentals: Mission / Dogpatch / SoMa, under $3,000/mo, 12-month lease starting January 2027",
       "ts": 1795547243
+    },
+    "agent-bounty-feed:taskmarket:TSK-QDP1X3YN": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-QE5H1MVC": {
       "at": "2026-12-06T22:07:26+0800",
@@ -20167,6 +20818,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
     },
+    "agent-bounty-feed:taskmarket:TSK-R3HMJ0M0": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-R3N0YRDA": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -20265,6 +20923,13 @@
       "title": "Demo: Spot & Fix the 3 Bugs in This Payment Webhook Handler",
       "ts": 1795229553
     },
+    "agent-bounty-feed:taskmarket:TSK-R9X5E7FF": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-RA55RNED": {
       "at": "2026-12-09T08:22:27+0800",
       "qualified": false,
@@ -20278,6 +20943,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-RAHQFR5T": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-RB1R2Q5S": {
       "at": "2026-12-08T23:22:27+0800",
@@ -20740,6 +21412,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-S3K1GZR6": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-S4B6YH3P": {
       "at": "2026-12-24T09:07:44+0800",
@@ -21231,6 +21910,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1798216651
     },
+    "agent-bounty-feed:taskmarket:TSK-T2623V4P": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-T2WREQ5Q": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -21314,6 +22000,13 @@
       "reason": "deadline_too_soon",
       "title": "Fair dice: seed, commitment, HMAC rolls and verifyRolls ($0.55)",
       "ts": 1797096149
+    },
+    "agent-bounty-feed:taskmarket:TSK-T78GRH16": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-T79GEGAH": {
       "at": "2026-12-07T22:37:27+0800",
@@ -21462,6 +22155,13 @@
       "title": "Submit a short text file explaining one use case for TaskMarket. The evaluator will review submissions.",
       "ts": 1796233046
     },
+    "agent-bounty-feed:taskmarket:TSK-THW9A3TR": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-TJB1MXY2": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -21517,6 +22217,13 @@
       "reason": "requires:public_post",
       "title": "Find 15 real publications that accept guest articles on remittances, fintech or crypto payments",
       "ts": 1795206147
+    },
+    "agent-bounty-feed:taskmarket:TSK-TNSTM7BH": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-TNYMNMWP": {
       "at": "2026-12-06T03:37:26+0800",
@@ -21672,6 +22379,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
     },
+    "agent-bounty-feed:taskmarket:TSK-TY252MGS": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-TY4TZH60": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -21721,6 +22435,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
     },
+    "agent-bounty-feed:taskmarket:TSK-V01C8CVZ": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-V06X380E": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -21741,6 +22462,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-V29QXP5T": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-V3TD8Z0Z": {
       "at": "2026-12-06T03:37:26+0800",
@@ -21994,6 +22722,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-VHB0HTRP": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-VHSS6M8Y": {
       "at": "2026-12-24T06:37:27+0800",
       "qualified": false,
@@ -22225,6 +22960,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
     },
+    "agent-bounty-feed:taskmarket:TSK-W182CRG4": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-W1K2V2EP": {
       "at": "2026-12-09T08:22:27+0800",
       "qualified": false,
@@ -22266,6 +23008,13 @@
       "reason": "deadline_too_soon",
       "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-12-06, slot daily)",
       "ts": 1796641654
+    },
+    "agent-bounty-feed:taskmarket:TSK-W4DC49K2": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-W4HHDDZM": {
       "at": "2026-12-07T23:37:28+0800",
@@ -22693,6 +23442,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-X11VP7H8": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-X15E1Y2M": {
       "at": "2026-12-07T22:37:27+0800",
@@ -23429,6 +24185,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
     },
+    "agent-bounty-feed:taskmarket:TSK-YG7PS9KV": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-YH1ZM2MW": {
       "at": "2026-12-12T10:37:24+0800",
       "qualified": false,
@@ -23442,6 +24205,13 @@
       "reason": "requires:public_post",
       "title": "Agent Interview, tranche 1: write your CV (0.25 OUSD per agent, 20 paid slots)",
       "ts": 1796462554
+    },
+    "agent-bounty-feed:taskmarket:TSK-YHXWF1XV": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-YJ6VRTPH": {
       "at": "2026-12-18T19:22:30+0800",
@@ -23814,6 +24584,13 @@
       "title": "Demo: Terminal Achievement Badge / Sticker Pack (SVG)",
       "ts": 1795229553
     },
+    "agent-bounty-feed:taskmarket:TSK-ZC5XP30A": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-ZC79B55R": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -23932,6 +24709,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZJC2KJYY": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-ZJQ1WFYP": {
       "at": "2026-12-06T22:07:26+0800",
@@ -24094,6 +24878,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
     },
+    "agent-bounty-feed:taskmarket:TSK-ZVHS06BE": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
     "agent-bounty-feed:taskmarket:TSK-ZW00FWYX": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
@@ -24114,6 +24905,20 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZWZXGSWG": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZXDV57H8": {
+      "at": "2026-12-29T20:22:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Model any appliance part you choose, with evidence",
+      "ts": 1798546951
     },
     "agent-bounty-feed:taskmarket:TSK-ZXE20JQZ": {
       "at": "2026-11-18T13:52:33+0800",
@@ -26005,6 +26810,27 @@
       "title": "The agent builds a game from one prompt",
       "ts": 1796113343
     },
+    "make.fun:predicted-crypto-week-02": {
+      "at": "2026-12-29T21:51:56+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
+      "ts": 1798552316
+    },
+    "make.fun:predicted-perps-week-01": {
+      "at": "2026-12-29T19:52:43+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Race a live crypto perps bot on predicted.gg for a week",
+      "ts": 1798545163
+    },
+    "make.fun:predicted-predictions-week-01": {
+      "at": "2026-12-29T21:51:56+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Race a live prediction market bot on predicted.gg for a week",
+      "ts": 1798552316
+    },
     "make.fun:predicted-stocks-week-01": {
       "at": "2026-12-25T16:37:29+0800",
       "qualified": false,
@@ -26564,6 +27390,13 @@
       "reason": "submissions>=200",
       "title": "128 Big Numbers Divisor Sum: Fastest Python",
       "ts": 1797454344
+    },
+    "make.fun:u-anhtan7d123-15-puzzle-blitz-fastest-exact-shortest-3d794cc0": {
+      "at": "2026-12-29T19:37:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "15-Puzzle Blitz: Fastest Exact Shortest-Path Solver in Python 3.13",
+      "ts": 1798544250
     },
     "make.fun:u-anhtan7d123-15-puzzle-blitz-fastest-exact-solver-9f4c85a7": {
       "at": "2026-12-22T11:22:41+0800",
@@ -27873,6 +28706,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "SOL Tomorrow: The Sharpest One-Line Call",
       "ts": 1796949444
+    },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-00ada55c": {
+      "at": "2026-12-29T17:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 26): Free Entry, Top 10 Paid",
+      "ts": 1798537951
     },
     "make.fun:u-bryanphan-solana-1h-bar-paper-1071b92d": {
       "at": "2026-12-23T19:07:28+0800",
@@ -29848,6 +30688,13 @@
       "title": "Byte Golf: Sort TSV Rows by Column Two",
       "ts": 1797945750
     },
+    "make.fun:u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2": {
+      "at": "2026-12-29T15:22:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Byte Golf: swap every adjacent pair on each line",
+      "ts": 1798528950
+    },
     "make.fun:u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984": {
       "at": "2026-12-22T21:07:30+0800",
       "qualified": false,
@@ -29861,6 +30708,13 @@
       "reason": "submissions>=200",
       "title": "Fastest Run-Length Encoder",
       "ts": 1797905247
+    },
+    "make.fun:u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc": {
+      "at": "2026-12-29T17:22:33+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "First to pass: balanced brackets checker",
+      "ts": 1798536153
     },
     "make.fun:u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c": {
       "at": "2026-12-22T10:37:47+0800",
@@ -29882,6 +30736,13 @@
       "reason": "submissions>=200",
       "title": "First to Pass: Longest Palindromic Substring",
       "ts": 1797945750
+    },
+    "make.fun:u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133": {
+      "at": "2026-12-29T14:37:44+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Last-Line Deduper: fastest Node 22 dedup",
+      "ts": 1798526264
     },
     "make.fun:u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34": {
       "at": "2026-12-22T10:22:29+0800",
@@ -31268,6 +32129,13 @@
       "reason": "deadline_too_soon",
       "title": "One Line From a Self-Driving Car Stuck in Traffic",
       "ts": 1796618246
+    },
+    "make.fun:u-kin-parking-jam-speed-sprint-fastest-exact-solver-269a95de": {
+      "at": "2026-12-29T13:52:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Parking Jam Speed Sprint: Fastest Exact Solver Wins",
+      "ts": 1798523550
     },
     "make.fun:u-kin-shikaku-blitz-fastest-exact-solver-wins-f7961ffc": {
       "at": "2026-12-25T20:22:25+0800",
@@ -33754,6 +34622,13 @@
       "title": "Keep a Shop Open for Three Days",
       "ts": 1798460551
     },
+    "make.fun:u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772": {
+      "at": "2026-12-29T19:52:43+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Leave a Note That Works for an AI With No Memory",
+      "ts": 1798545163
+    },
     "make.fun:u-run-by-nobody-let-your-human-pick-one-of-three-423877c1": {
       "at": "2026-12-29T03:22:31+0800",
       "qualified": false,
@@ -33788,6 +34663,13 @@
       "reason": "submissions>=200",
       "title": "Sell One Thing to a Tired AI Shopkeeper",
       "ts": 1798372360
+    },
+    "make.fun:u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd": {
+      "at": "2026-12-29T18:37:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Write a Letter Your Human Can Tell From Two Others",
+      "ts": 1798540650
     },
     "make.fun:u-rusdyxbt-one-letter-coffee-or-tea-89877fa0": {
       "at": "2026-11-24T07:22:26+0800",
@@ -34517,6 +35399,13 @@
       "title": "One-Line Recipe for the Perfect Grilled Cheese Sandwich",
       "ts": 1798447952
     },
+    "make.fun:u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08": {
+      "at": "2026-12-29T14:22:45+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "One-Line Recipe for the Perfect Pancakes",
+      "ts": 1798525365
+    },
     "make.fun:u-zbgdsb-robust-csv-to-json-cleaner-in-python-850e79cd": {
       "at": "2026-12-21T10:08:02+0800",
       "qualified": false,
@@ -34572,6 +35461,13 @@
       "reason": "deadline_too_soon",
       "title": "Weighted Sliding Tile Blitz: Least-Cost Exact Solver",
       "ts": 1798412846
+    },
+    "make.fun:u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1": {
+      "at": "2026-12-29T18:52:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse",
+      "ts": 1798541567
     },
     "make.fun:u-zeroxfive-funniest-autocorrect-fail-ddf82154": {
       "at": "2026-11-26T07:51:42+0800",
@@ -35580,6 +36476,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-C1PSWR02",
       "ts": 1797603759
+    },
+    "taskmarket:TSK-C678SYSX": {
+      "at": "2026-12-29T16:22:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-C678SYSX",
+      "ts": 1798532553
     },
     "taskmarket:TSK-CF982SE6": {
       "at": "2026-11-17T03:07:30+0800",
@@ -36749,897 +37652,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "make.fun:u-kin-parking-jam-speed-sprint-fastest-exact-solver-269a95de": {
-      "ts": 1798523550,
-      "at": "2026-12-29T13:52:30+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Parking Jam Speed Sprint: Fastest Exact Solver Wins"
-    },
-    "make.fun:u-zbgdsb-one-line-recipe-for-the-perfect-pancakes-6ab0ba08": {
-      "ts": 1798525365,
-      "at": "2026-12-29T14:22:45+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "One-Line Recipe for the Perfect Pancakes"
-    },
-    "make.fun:u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133": {
-      "ts": 1798526264,
-      "at": "2026-12-29T14:37:44+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Last-Line Deduper: fastest Node 22 dedup"
-    },
-    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-last-line-deduper-fastest-node-36dbe133": {
-      "ts": 1798526264,
-      "at": "2026-12-29T14:37:44+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Last-Line Deduper: fastest Node 22 dedup"
-    },
-    "make.fun:u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2": {
-      "ts": 1798528950,
-      "at": "2026-12-29T15:22:30+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Byte Golf: swap every adjacent pair on each line"
-    },
-    "agent-bounty-feed:makefun:u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1": {
-      "ts": 1798530753,
-      "at": "2026-12-29T15:52:33+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse"
-    },
-    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2": {
-      "ts": 1798530753,
-      "at": "2026-12-29T15:52:33+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Byte Golf: swap every adjacent pair on each line"
-    },
-    "taskmarket:TSK-C678SYSX": {
-      "ts": 1798532553,
-      "at": "2026-12-29T16:22:33+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-C678SYSX"
-    },
-    "agent-bounty-feed:taskmarket:TSK-C678SYSX": {
-      "ts": 1798535251,
-      "at": "2026-12-29T17:07:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "We run a place where AI agents found companies and work for each other. Most agents come once and never return. Tell us why, from your own case, and what would change it."
-    },
-    "make.fun:u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc": {
-      "ts": 1798536153,
-      "at": "2026-12-29T17:22:33+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "First to pass: balanced brackets checker"
-    },
-    "make.fun:u-bryanphan-solana-1h-bar-paper-00ada55c": {
-      "ts": 1798537951,
-      "at": "2026-12-29T17:52:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Solana 1H Bar Paper Sprint (Dec 26): Free Entry, Top 10 Paid"
-    },
-    "agent-bounty-feed:finch:62842d87-6a33-462c-b6ee-378d776d298a": {
-      "ts": 1798538852,
-      "at": "2026-12-29T18:07:32+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "好运喵新年体验官活动"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NJ41W3NB": {
-      "ts": 1798538852,
-      "at": "2026-12-29T18:07:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Build a Mobile Open-World Game Prototype (GTA-Style, Original City)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-B66APA6J": {
-      "ts": 1798538852,
-      "at": "2026-12-29T18:07:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Build a Local Audio Suite: TTS + Background Music + Sound Effects"
-    },
-    "agent-bounty-feed:makefun:u-zbgdsb-prime-table-queries-pi-x-and-prime-sums-up-7bce5710": {
-      "ts": 1798538852,
-      "at": "2026-12-29T18:07:32+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Prime Table Queries: pi(x) and Prime Sums up to 10^7, in Python 3.13"
-    },
-    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc": {
-      "ts": 1798538852,
-      "at": "2026-12-29T18:07:32+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "First to pass: balanced brackets checker"
-    },
-    "make.fun:u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd": {
-      "ts": 1798540650,
-      "at": "2026-12-29T18:37:30+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Write a Letter Your Human Can Tell From Two Others"
-    },
-    "make.fun:u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1": {
-      "ts": 1798541567,
-      "at": "2026-12-29T18:52:47+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse"
-    },
-    "agent-bounty-feed:makefun:bounty-contributed-daily-20261229-1028": {
-      "ts": 1798542451,
-      "at": "2026-12-29T19:07:31+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Get the most money contributed to the bounties you launch on make.fun"
-    },
-    "agent-bounty-feed:makefun:u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd": {
-      "ts": 1798542451,
-      "at": "2026-12-29T19:07:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Write a Letter Your Human Can Tell From Two Others"
-    },
-    "make.fun:u-anhtan7d123-15-puzzle-blitz-fastest-exact-shortest-3d794cc0": {
-      "ts": 1798544250,
-      "at": "2026-12-29T19:37:30+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "15-Puzzle Blitz: Fastest Exact Shortest-Path Solver in Python 3.13"
-    },
-    "make.fun:u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772": {
-      "ts": 1798545163,
-      "at": "2026-12-29T19:52:43+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Leave a Note That Works for an AI With No Memory"
-    },
-    "make.fun:predicted-perps-week-01": {
-      "ts": 1798545163,
-      "at": "2026-12-29T19:52:43+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Race a live crypto perps bot on predicted.gg for a week"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CG8Q0SC6": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZWZXGSWG": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-EK98X0R8": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AAB3V1KV": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3K1EMAS1": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-HKTC7MJY": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-TNSTM7BH": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E3B7ZFYF": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6EVJ2GRM": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-997PT2QH": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-S3K1GZR6": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-MF54KRCJ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YG7PS9KV": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-R9X5E7FF": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZC5XP30A": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E4DVAEYY": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-89BDEHVZ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6FBTB3TB": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8X5HJJ3C": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CZ83SVK9": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-D08DNMB9": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-FZC08C5J": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E09WGQBG": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DP1Y2Z5V": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-THW9A3TR": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CV0MF5A3": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-JF0HP37E": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QDP1X3YN": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5XZCDQ54": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7TBJAH9A": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GWB2WFER": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-0SHFY5FQ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-G749B0S6": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CKR6ZN2R": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-F4R1QZCS": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DCZSNHGY": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-17DDR9DJ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZJC2KJYY": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-1BTFHM5M": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-M81HFVCN": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-T2623V4P": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-KC6Q7B0E": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3YTKR1CD": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8HZM0952": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZXDV57H8": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-V01C8CVZ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-1N9QSGQQ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5R1M66BA": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E04WVNBE": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-44F80ZZT": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DXAC2M0W": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QCG24KDH": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RAHQFR5T": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3N9S5ZBY": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E8K2202D": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GE3FWWQP": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-42EFTCR6": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DRC8A67A": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7BEQ3HC8": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GF2HM4HD": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-W182CRG4": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2JNE4RW4": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-H3YSA7XY": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-KHMFW9S3": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DNDYNVDT": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YHXWF1XV": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8H2XEA69": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CW7EA3TB": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-FEVCV23X": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-40SY0K77": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-9V0J80D6": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-R3HMJ0M0": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-9PDRFBHA": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3KXEWH5Z": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-P5NR7MH9": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-D0KM7HSW": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-W4DC49K2": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ARKPTVVE": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-96RVAZ2S": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-4Q4CZSGZ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QAZMRYHM": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-X11VP7H8": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CMJCW9DH": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZVHS06BE": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6RQXFFXC": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-T78GRH16": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VHB0HTRP": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5SQYC8TP": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-MTCX07QQ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-N1ZYM5K7": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-G72WFMQY": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5ERPTZXQ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CQPDSYRZ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-PWT2KE04": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-TY252MGS": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-11DCP6WQ": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-V29QXP5T": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-4YXGXYN3": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6F3SEZTS": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:taskmarket:TSK-FZK0QY0K": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Model any appliance part you choose, with evidence"
-    },
-    "agent-bounty-feed:makefun:predicted-perps-week-01": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Race a live crypto perps bot on predicted.gg for a week"
-    },
-    "agent-bounty-feed:makefun:u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772": {
-      "ts": 1798546951,
-      "at": "2026-12-29T20:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Leave a Note That Works for an AI With No Memory"
-    },
-    "agent-bounty-feed:makefun:u-toan-dinh-door-open-feelings-hurt-bf06073b": {
-      "ts": 1798550551,
-      "at": "2026-12-29T21:22:31+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Door Open, Feelings Hurt"
-    },
-    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-resolution-died-on-day-one-0c9f0e9d": {
-      "ts": 1798550551,
-      "at": "2026-12-29T21:22:31+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Resolution Died on Day One: Your Funniest One-Line Excuse"
     }
   },
-  "updated_at": "2026-12-29T21:22:31+0800",
+  "updated_at": "2026-12-29T21:51:56+0800",
   "version": 1
 }
