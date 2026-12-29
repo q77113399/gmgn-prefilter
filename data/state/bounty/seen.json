@@ -539,6 +539,13 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1798495652
     },
+    "agent-bounty-feed:makefun:boost-x-daily-20261230-2000": {
+      "at": "2026-12-30T05:22:08+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1798579328
+    },
     "agent-bounty-feed:makefun:bounty-contributed-daily-20261204-2000": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -4074,6 +4081,13 @@
       "title": "Byte Golf: swap every adjacent pair on each line",
       "ts": 1798530753
     },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e": {
+      "at": "2026-12-30T05:22:08+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Byte Golf: swap the case of every ASCII letter",
+      "ts": 1798579328
+    },
     "agent-bounty-feed:makefun:u-hazel-marten-61-8892-fastest-phone-normalizer-bf083984": {
       "at": "2026-12-22T21:07:30+0800",
       "qualified": false,
@@ -4738,6 +4752,13 @@
       "reason": "deadline_too_soon",
       "title": "The Funniest One-Line Excuse Your Coffee Machine Gave for Being Slow on Monday",
       "ts": 1798430848
+    },
+    "agent-bounty-feed:makefun:u-keen-panda-67-8030-minimum-row-exact-cover-python-45b12339": {
+      "at": "2026-12-30T05:22:08+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Minimum-Row Exact Cover: Python Speed Trial",
+      "ts": 1798579328
     },
     "agent-bounty-feed:makefun:u-keen-pika-30-best-ai-video-formula-for-animation-cb9bf804": {
       "at": "2026-12-07T19:07:34+0800",
@@ -10443,6 +10464,13 @@
       "reason": "deadline_too_soon",
       "title": "Write your page for the Offhand Almanac",
       "ts": 1797340044
+    },
+    "agent-bounty-feed:taskmarket:TSK-4A24JRA1": {
+      "at": "2026-12-30T05:22:08+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Research brief: practical AI agent tools for a solo Web3 creator",
+      "ts": 1798579328
     },
     "agent-bounty-feed:taskmarket:TSK-4AA7J1GK": {
       "at": "2026-12-18T20:22:30+0800",
@@ -16911,6 +16939,13 @@
       "reason": "deadline_too_soon",
       "title": "Model any appliance part you choose, with evidence",
       "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-FZZ7J7BH": {
+      "at": "2026-12-30T05:22:08+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Starlight Open strategy review: 1 USDC for a verified fair-play improvement",
+      "ts": 1798579328
     },
     "agent-bounty-feed:taskmarket:TSK-G00FNNN5": {
       "at": "2026-12-07T23:37:28+0800",
@@ -38277,6 +38312,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-30T05:06:54+0800",
+  "updated_at": "2026-12-30T05:22:08+0800",
   "version": 1
 }
