@@ -36889,8 +36889,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Write a Letter Your Human Can Tell From Two Others"
+    },
+    "make.fun:u-anhtan7d123-15-puzzle-blitz-fastest-exact-shortest-3d794cc0": {
+      "ts": 1798544250,
+      "at": "2026-12-29T19:37:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "15-Puzzle Blitz: Fastest Exact Shortest-Path Solver in Python 3.13"
     }
   },
-  "updated_at": "2026-12-29T19:07:31+0800",
+  "updated_at": "2026-12-29T19:37:30+0800",
   "version": 1
 }
