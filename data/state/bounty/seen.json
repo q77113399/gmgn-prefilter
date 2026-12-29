@@ -36568,6 +36568,13 @@
       "title": "TSK-45AS44SZ",
       "ts": 1796890945
     },
+    "taskmarket:TSK-4A24JRA1": {
+      "at": "2026-12-30T05:06:54+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-4A24JRA1",
+      "ts": 1798578414
+    },
     "taskmarket:TSK-4AP705GH": {
       "at": "2026-12-18T22:22:39+0800",
       "qualified": false,
@@ -38270,6 +38277,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-30T04:36:24+0800",
+  "updated_at": "2026-12-30T05:06:54+0800",
   "version": 1
 }
