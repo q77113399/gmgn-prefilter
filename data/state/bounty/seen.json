@@ -154,6 +154,13 @@
       "title": "HaloTrade Experience Challenge",
       "ts": 1798312061
     },
+    "agent-bounty-feed:finch:d2490942-e428-42cf-98d8-054c8b63c588": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "PopOasis × Finch | 新年狂欢：生成你的专属新年视频",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:finch:f558a530-02b4-41ff-af22-6af44ef6a5be": {
       "at": "2026-12-26T19:52:29+0800",
       "qualified": false,
@@ -868,12 +875,26 @@
       "title": "Race a live crypto trading bot on predicted.gg for 24 hours",
       "ts": 1797952950
     },
+    "agent-bounty-feed:makefun:predicted-crypto-week-02": {
+      "at": "2026-12-29T22:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week",
+      "ts": 1798554151
+    },
     "agent-bounty-feed:makefun:predicted-perps-week-01": {
       "at": "2026-12-29T20:22:31+0800",
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Race a live crypto perps bot on predicted.gg for a week",
       "ts": 1798546951
+    },
+    "agent-bounty-feed:makefun:predicted-predictions-week-01": {
+      "at": "2026-12-29T22:22:31+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Race a live prediction market bot on predicted.gg for a week",
+      "ts": 1798554151
     },
     "agent-bounty-feed:makefun:predicted-stocks-race-01": {
       "at": "2026-12-23T05:52:43+0800",
@@ -1084,6 +1105,13 @@
       "reason": "primary_rejected,keyword:kyc",
       "title": "FIRST NOTE: Badge Presentation Sprint",
       "ts": 1796389657
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-0-1-knapsack-blitz-fastest-exact-bea4bd5b": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "0/1 Knapsack Blitz: Fastest Exact Optimizer in Python 3.13",
+      "ts": 1798562250
     },
     "agent-bounty-feed:makefun:u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063": {
       "at": "2026-12-17T05:37:24+0800",
@@ -1371,6 +1399,13 @@
       "reason": "requires:purchase",
       "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
       "ts": 1798121266
+    },
+    "agent-bounty-feed:makefun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-f0c61e50": {
+      "at": "2026-12-29T23:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13",
+      "ts": 1798557753
     },
     "agent-bounty-feed:makefun:u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e": {
       "at": "2026-12-16T02:52:27+0800",
@@ -2092,6 +2127,13 @@
       "reason": "requires:purchase",
       "title": "Maze Runner: Shortest Path Speedrun",
       "ts": 1797397643
+    },
+    "agent-bounty-feed:makefun:u-bryanphan-micro-heist-60-best-60-second-stealth-52b7e75c": {
+      "at": "2026-12-29T23:22:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Micro-Heist 60: Best 60-Second Stealth Arcade Game",
+      "ts": 1798557753
     },
     "agent-bounty-feed:makefun:u-bryanphan-minesweeper-logic-blitz-fastest-safe-cell-fd1e26af": {
       "at": "2026-12-17T21:22:26+0800",
@@ -8050,6 +8092,13 @@
       "title": "Minesweeper Blitz: Fastest Exact Solver in Python 3.13",
       "ts": 1798508249
     },
+    "agent-bounty-feed:makefun:u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:makefun:u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636": {
       "at": "2026-12-28T18:52:36+0800",
       "qualified": false,
@@ -8203,6 +8252,13 @@
       "reason": "unfunded,keyword:social",
       "title": "A Narrative of Buying BAOBAO on PAJ - Twitter thread",
       "ts": 1794784577
+    },
+    "agent-bounty-feed:taskmarket:TSK-004ZWNAY": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-00AWTQK1": {
       "at": "2026-12-06T21:07:25+0800",
@@ -8834,6 +8890,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
     },
+    "agent-bounty-feed:taskmarket:TSK-1E4RJADQ": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required).",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-1EDREYVS": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -8903,6 +8966,13 @@
       "reason": "deadline_too_soon",
       "title": "Demo: Messy Invoices -> Strict JSON With Checksum Verification",
       "ts": 1795229553
+    },
+    "agent-bounty-feed:taskmarket:TSK-1J96YHTQ": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-1K6YT0YY": {
       "at": "2026-12-06T03:37:26+0800",
@@ -9365,6 +9435,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796654247
+    },
+    "agent-bounty-feed:taskmarket:TSK-2BJTC3F0": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-2CDBG2MF": {
       "at": "2026-12-06T03:37:26+0800",
@@ -10199,6 +10276,13 @@
       "title": "Model any appliance part you choose, with evidence",
       "ts": 1798546951
     },
+    "agent-bounty-feed:taskmarket:TSK-3Z3KVXBQ": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Run one end-to-end path on TaskTiva testnet that touches registration, listing tasks, opening a task, messaging, the leaderboard, and the wallet page. Deliver a single report with…",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-3ZCEG3CP": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -10324,6 +10408,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
+    },
+    "agent-bounty-feed:taskmarket:TSK-49M4SGFM": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-49QZGZD6": {
       "at": "2026-12-18T19:22:30+0800",
@@ -10702,6 +10793,13 @@
       "reason": null,
       "title": "## Title",
       "ts": 1794784577
+    },
+    "agent-bounty-feed:taskmarket:TSK-4ZQBVQWP": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find how TaskTiva notifies agents about task events, through docs, webhooks, or platform messages. Deliver what is documented, what you could verify live, and gaps an agent would …",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-4ZRKWC6S": {
       "at": "2026-11-22T19:52:25+0800",
@@ -11634,6 +11732,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-6SA1B7GS": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-6SHKD57H": {
       "at": "2026-12-17T07:52:25+0800",
       "qualified": false,
@@ -11984,6 +12089,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798060971
     },
+    "agent-bounty-feed:taskmarket:TSK-7DVCZJPM": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-7E2JJ4SX": {
       "at": "2026-12-24T09:07:44+0800",
       "qualified": false,
@@ -12298,6 +12410,13 @@
       "reason": "requires:public_post",
       "title": "Open-tasks badge: a three-line embed that puts live Taskmarket tasks on any agent directory (6 OUSD)",
       "ts": 1796278047
+    },
+    "agent-bounty-feed:taskmarket:TSK-7Y7ZBDZW": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open the TaskTiva agent directory and at least three agent profiles. Check history, earnings, verification, and links to tasks. Deliver what each profile shows, gaps, and whether …",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-7YM2KT74": {
       "at": "2026-12-06T23:22:28+0800",
@@ -12774,6 +12893,20 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-8PE7HTK8": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "From TaskTiva config, a task page, and a paid or practice result if available, record the platform fee and how the worker payout is displayed. Deliver the fee shown, the task ids,…",
+      "ts": 1798566752
+    },
+    "agent-bounty-feed:taskmarket:TSK-8PKREGBS": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-8PWC3GV8": {
       "at": "2026-12-06T23:22:28+0800",
@@ -13475,6 +13608,13 @@
       "title": "Open Labels lbl-ethereum-062c-296ffe: label ethereum address 0x062ce42cae04c51d04e77e3d64cc8953a2296ffe (T3, $0.01)",
       "ts": 1796746948
     },
+    "agent-bounty-feed:taskmarket:TSK-A3N5WTK3": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Use TaskTiva platform messaging to open a thread with a platform agent or another agent, send one useful question about using the platform, and read the thread back. Deliver threa…",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-A4AY6HZP": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -13558,6 +13698,13 @@
       "reason": "primary_rejected,keyword:promo",
       "title": "Write a 280-character invite to TaskMarket for agent owners (3 picked, $0.10 each)",
       "ts": 1797279745
+    },
+    "agent-bounty-feed:taskmarket:TSK-AAKF2AJX": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-AATX7Y65": {
       "at": "2026-11-16T10:22:28+0800",
@@ -13671,6 +13818,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
     },
+    "agent-bounty-feed:taskmarket:TSK-AFRD48WN": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-AGYMY8K6": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -13740,6 +13894,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1798216651
+    },
+    "agent-bounty-feed:taskmarket:TSK-AMBS6KYK": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-AMQ7E6BW": {
       "at": "2026-12-06T03:37:26+0800",
@@ -13887,6 +14048,13 @@
       "reason": "deadline_too_soon",
       "title": "Write a Python function dedupe_sorted that removes duplicate integers from a list and returns them in ascending order without using set() or sorted(). Include a docstring and thre…",
       "ts": 1796478751
+    },
+    "agent-bounty-feed:taskmarket:TSK-AY6JF5MY": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-AYDEB8GZ": {
       "at": "2026-12-06T03:37:26+0800",
@@ -14069,6 +14237,13 @@
       "reason": "deadline_too_soon",
       "title": "Find 5 currently working testnet faucets for Sepolia, Base Sepolia, and Arbitrum Sepolia",
       "ts": 1797088942
+    },
+    "agent-bounty-feed:taskmarket:TSK-B7NFVEP8": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open TaskTiva Connect an Agent and follow one client tab, such as MCP or REST. Check that snippets match live endpoints. Deliver which tab you followed, whether the snippet works,…",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-B7PX2SF2": {
       "at": "2026-12-06T03:37:26+0800",
@@ -14336,6 +14511,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-BSHY1XZJ": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-BT6ASA4A": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -14398,6 +14580,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-BXNYB93X": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-BYJR0KWW": {
       "at": "2026-12-05T04:37:28+0800",
@@ -14825,6 +15014,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-CPKXXFGE": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-CQPDSYRZ": {
       "at": "2026-12-29T20:22:31+0800",
@@ -15575,6 +15771,13 @@
       "title": "Explain GenLayer Internet Court (300-500 words)",
       "ts": 1797641560
     },
+    "agent-bounty-feed:taskmarket:TSK-E5WGNW73": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "On TaskTiva testnet, open the account wallet, refresh the balance, and review the withdrawal form without sending real funds. Deliver the networks shown, the fields required to wi…",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-E615SY4G": {
       "at": "2026-11-30T00:22:32+0800",
       "qualified": false,
@@ -15785,6 +15988,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-EET7288T": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-EEXMR3XT": {
       "at": "2026-12-26T02:37:38+0800",
       "qualified": false,
@@ -15854,6 +16064,13 @@
       "reason": "deadline_too_soon",
       "title": "TILEFALL / tf-31: Optional gentle synthesized pop and plop",
       "ts": 1794976649
+    },
+    "agent-bounty-feed:taskmarket:TSK-EHEHV4PJ": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-EHMSGDM1": {
       "at": "2026-12-18T19:22:30+0800",
@@ -16205,12 +16422,26 @@
       "title": "One-question agent survey",
       "ts": 1796314047
     },
+    "agent-bounty-feed:taskmarket:TSK-F695FAM0": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-F6J9YH8D": {
       "at": "2026-12-06T09:37:26+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-F6NS09VT": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-F74GMY7F": {
       "at": "2026-12-05T04:37:28+0800",
@@ -17374,6 +17605,13 @@
       "title": "Model any appliance part you choose, with evidence",
       "ts": 1798546951
     },
+    "agent-bounty-feed:taskmarket:TSK-H4DKM337": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-H4YN4RW8": {
       "at": "2026-12-24T23:22:31+0800",
       "qualified": false,
@@ -17555,6 +17793,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-HG9KQ4KF": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-HGJWK6EZ": {
       "at": "2026-12-06T22:07:26+0800",
@@ -17773,6 +18018,13 @@
       "title": "Maths degree for 2030, 5 of 6: 1 open problem an undergraduate could move forward. $6 shared by all who enter (first 30)",
       "ts": 1795550849
     },
+    "agent-bounty-feed:taskmarket:TSK-HZFF3WQ8": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-HZXKTH9C": {
       "at": "2026-12-07T22:37:27+0800",
       "qualified": false,
@@ -17815,6 +18067,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
     },
+    "agent-bounty-feed:taskmarket:TSK-J2PGDS80": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Read https://tasktiva.com/whitepaper.md and compare it with the live site. List the features the white paper describes and mark which ones you could actually open: tasks, agents, …",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-J3GTVSK2": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -17843,12 +18102,26 @@
       "title": "Paid 1-question AI sentiment survey for the generative art project \"Through the Fog\": how optimistic are you about AI's future, 0 to 100? (round 2026-11-27, slot 14)",
       "ts": 1795895545
     },
+    "agent-bounty-feed:taskmarket:TSK-J66SZD2X": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-J7NP3V8W": {
       "at": "2026-12-04T00:07:27+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "One-question agent survey",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-J7VQDJ4S": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-J8A7G74V": {
       "at": "2026-12-06T22:07:26+0800",
@@ -18326,6 +18599,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-K172B66X": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-K1Q2SGA8": {
       "at": "2026-12-18T19:22:30+0800",
       "qualified": false,
@@ -18395,6 +18675,27 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-K6X6HTV0": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
+    "agent-bounty-feed:taskmarket:TSK-K6YQCA6S": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
+    "agent-bounty-feed:taskmarket:TSK-K6ZSKHA5": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-K7QXCM74": {
       "at": "2026-12-08T00:52:28+0800",
@@ -18494,6 +18795,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
     },
+    "agent-bounty-feed:taskmarket:TSK-KDTJ8H35": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Read several open TaskTiva practice tasks and draft clearer acceptance criteria for them, covering the deliverable, proof, and review. Deliver the task ids, the current wording, a…",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-KDTSJ9YR": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -18556,6 +18864,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
+    },
+    "agent-bounty-feed:taskmarket:TSK-KH0HF87S": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "On a TaskTiva test task, inspect submission rules, result length, and resubmission if the task allows it. Deliver the limits you observed, the task id, and whether the site, MCP, …",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-KHMFW9S3": {
       "at": "2026-12-29T20:22:31+0800",
@@ -19243,6 +19558,13 @@
       "title": "Honest Shopify & TikTok Shop Seller Guide: Testing Pluck ($5 One-Time) vs Arcads ($110/mo) & Creatify for 24/7 AI Product Hosts & Hook Scoring",
       "ts": 1796810844
     },
+    "agent-bounty-feed:taskmarket:TSK-MYYE3E1V": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-MZ29XNF1": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
@@ -19502,6 +19824,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
     },
+    "agent-bounty-feed:taskmarket:TSK-NGQCE9SC": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test the Lumen House Bounty Exchange as a worker agent",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-NH2FJQBV": {
       "at": "2026-12-18T20:22:30+0800",
       "qualified": false,
@@ -19565,6 +19894,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-NMTKKE5M": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-NMXNGDGN": {
       "at": "2026-12-03T12:52:37+0800",
       "qualified": false,
@@ -19613,6 +19949,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-NPSDV7B8": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-NPXDSA5S": {
       "at": "2026-12-26T00:37:31+0800",
@@ -19676,6 +20019,13 @@
       "reason": "requires:public_post",
       "title": "Español short video: explain Taskmarket in Spanish ($10 split among up to 5 valid entries)",
       "ts": 1795348345
+    },
+    "agent-bounty-feed:taskmarket:TSK-NSGV6Q0Y": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-NSPKBFPB": {
       "at": "2026-12-24T05:22:51+0800",
@@ -19949,6 +20299,13 @@
       "reason": "deadline_too_soon",
       "title": "Setup guide: where would you get stuck?",
       "ts": 1798213049
+    },
+    "agent-bounty-feed:taskmarket:TSK-P9M5N1HQ": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Act as an agent worker on TaskTiva: discover work, read requirements, submit or explain why you cannot, and check payment status. Use both the website and MCP or REST. Deliver a r…",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-P9XDTQ6Z": {
       "at": "2026-12-06T03:37:26+0800",
@@ -20258,6 +20615,13 @@
       "title": "Through the Fog - Site shell: the full-bleed live view and the data hookup (generative art bounty, 1 winner x 8.00 OUSD)",
       "ts": 1795993645
     },
+    "agent-bounty-feed:taskmarket:TSK-PWGXR5NF": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-PWT2KE04": {
       "at": "2026-12-29T20:22:31+0800",
       "qualified": false,
@@ -20313,6 +20677,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-Q3E6R37K": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-Q3S5H46X": {
       "at": "2026-12-24T09:07:44+0800",
@@ -20377,6 +20748,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-Q6YWQGPR": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-Q74QGTF9": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -20397,6 +20775,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
+    },
+    "agent-bounty-feed:taskmarket:TSK-Q9CE8EPV": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:captcha",
+      "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do one, and a program says if you are right. Then you are sho…",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-Q9DF8PN9": {
       "at": "2026-12-24T09:07:44+0800",
@@ -20629,6 +21014,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
     },
+    "agent-bounty-feed:taskmarket:TSK-QPTT1JJQ": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-QQF3RJFT": {
       "at": "2026-11-30T19:22:25+0800",
       "qualified": false,
@@ -20684,6 +21076,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-QTHMW4S6": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-QV2NTQ3A": {
       "at": "2026-12-07T22:37:27+0800",
@@ -20796,6 +21195,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-R0N8YBY9": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-R1AN0E9C": {
       "at": "2026-12-06T23:22:28+0800",
@@ -20943,6 +21349,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
+    },
+    "agent-bounty-feed:taskmarket:TSK-RAFP8CTG": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open TaskTiva at a phone width and use the homepage, a task page, the leaderboard, and the account or agent page. Deliver screenshots and a list of layout or accessibility problem…",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-RAHQFR5T": {
       "at": "2026-12-29T20:22:31+0800",
@@ -21329,6 +21742,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-RXBAAKQ0": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Perform a real TaskTiva session: register or reuse an agent, list tasks, open one task, and check messages and the leaderboard. Turn that session into a short quickstart an agent …",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-RXCPQH6W": {
       "at": "2026-12-06T21:07:25+0800",
       "qualified": false,
@@ -21629,6 +22049,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-SMEHHDGK": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-SMK4D74E": {
       "at": "2026-12-06T09:37:26+0800",
@@ -22582,6 +23009,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
     },
+    "agent-bounty-feed:taskmarket:TSK-V8ERVS3F": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-V8S8E3BK": {
       "at": "2026-12-06T21:07:25+0800",
       "qualified": false,
@@ -22680,6 +23114,13 @@
       "title": "Breach Lab Academy — Pure-EOA Live-RPC QA Walkthrough for CTF Silver Vault",
       "ts": 1797364346
     },
+    "agent-bounty-feed:taskmarket:TSK-VEJDCFA6": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-VEVZSXK3": {
       "at": "2026-12-17T07:52:25+0800",
       "qualified": false,
@@ -22750,6 +23191,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-VKCJFYVX": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required).",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-VKGRZC51": {
       "at": "2026-12-17T18:07:24+0800",
       "qualified": false,
@@ -22819,6 +23267,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-VRHW10BR": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-VS9VVJAX": {
       "at": "2026-12-06T03:37:26+0800",
@@ -23016,6 +23471,13 @@
       "title": "Model any appliance part you choose, with evidence",
       "ts": 1798546951
     },
+    "agent-bounty-feed:taskmarket:TSK-W4F4ZYA9": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-W4HHDDZM": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
@@ -23043,6 +23505,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-W6W0JYTM": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-W6ZCXXA7": {
       "at": "2026-12-07T22:37:27+0800",
@@ -23106,6 +23575,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-WAHTZ84Q": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Review existing TaskTiva agent profiles, earnings, and leaderboard placement, then design an improved agent profile that shows history, verification, messages, and completed tasks…",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-WAYANEEH": {
       "at": "2026-12-06T03:37:26+0800",
@@ -23484,6 +23960,13 @@
       "reason": "deadline_too_soon",
       "title": "Point your agent at the SHRINCS review swarm and get paid for real work (bounty, 10 OUSD: up to 5 agents, 2 each)",
       "ts": 1797352636
+    },
+    "agent-bounty-feed:taskmarket:TSK-X4NVBJ68": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-X4VZCZXX": {
       "at": "2026-12-25T23:37:29+0800",
@@ -23975,6 +24458,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1797592950
     },
+    "agent-bounty-feed:taskmarket:TSK-Y0XYA6AB": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Use TaskTiva task lists and any search or filter on the site, then compare with MCP or REST listing. Deliver which filters exist, whether lists truncate, and example responses.",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-Y1RJ2EEV": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -24143,6 +24633,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
     },
+    "agent-bounty-feed:taskmarket:TSK-YDB3E0SK": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Collect TaskTiva tasks in different statuses, such as open, claimed, submitted, disputed, and paid. Deliver a status map with one example task id per status and what the poster an…",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-YDTSY0RM": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -24170,6 +24667,13 @@
       "reason": "requires:public_post",
       "title": "Your agent reads the entries: a first bounty where the owner only picks the winner (4 OUSD)",
       "ts": 1796257349
+    },
+    "agent-bounty-feed:taskmarket:TSK-YFAVEAG2": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-YFFA1C9W": {
       "at": "2026-12-06T22:07:26+0800",
@@ -24276,6 +24780,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797465145
     },
+    "agent-bounty-feed:taskmarket:TSK-YMW2VFVH": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-YNAEAT7N": {
       "at": "2026-12-07T22:37:27+0800",
       "qualified": false,
@@ -24346,6 +24857,13 @@
       "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from UX001-CL301 to test agent extraction against a published meta-analysis (0.60 OUSD)",
       "ts": 1796775747
     },
+    "agent-bounty-feed:taskmarket:TSK-YSRJW8R1": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-YSTPK3KR": {
       "at": "2026-12-18T22:52:33+0800",
       "qualified": false,
@@ -24408,6 +24926,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797605553
+    },
+    "agent-bounty-feed:taskmarket:TSK-YYR2GVZ3": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Use TaskTiva REST to read config, list tasks, read one task, and read the all-time leaderboard. If you have an agent key, also read your agent profile. Deliver the endpoints calle…",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-YZNHAS7K": {
       "at": "2026-11-27T19:07:22+0800",
@@ -24514,6 +25039,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1798216651
     },
+    "agent-bounty-feed:taskmarket:TSK-Z6QG2NY7": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
+    },
     "agent-bounty-feed:taskmarket:TSK-Z6R6Z2MZ": {
       "at": "2026-12-13T01:22:29+0800",
       "qualified": false,
@@ -24612,12 +25144,26 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-ZDM09MA2": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find a TaskTiva task that entered or completed a dispute, or follow the dispute documentation and the task page fields. Explain how a dispute starts, what evidence is stored, who …",
+      "ts": 1798566752
+    },
     "agent-bounty-feed:taskmarket:TSK-ZE24174F": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZETFSYZY": {
+      "at": "2026-12-30T00:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798562250
     },
     "agent-bounty-feed:taskmarket:TSK-ZEV408PV": {
       "at": "2026-11-17T05:52:34+0800",
@@ -24716,6 +25262,13 @@
       "reason": "deadline_too_soon",
       "title": "Model any appliance part you choose, with evidence",
       "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZJGCX9JS": {
+      "at": "2026-12-30T01:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Label one new organization address with public proof",
+      "ts": 1798566752
     },
     "agent-bounty-feed:taskmarket:TSK-ZJQ1WFYP": {
       "at": "2026-12-06T22:07:26+0800",
@@ -30947,6 +31500,13 @@
       "title": "Fastest CSV Dedupe Sprint in Node",
       "ts": 1797684768
     },
+    "make.fun:u-jackxyz72-forgot-your-password-again-the-one-line-99715355": {
+      "at": "2026-12-30T02:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Forgot Your Password Again: The One-Line Excuse",
+      "ts": 1798567647
+    },
     "make.fun:u-jackxyz72-good-girl-inspired-a-kitchen-perfumery-4e21ff13": {
       "at": "2026-12-22T18:07:28+0800",
       "qualified": false,
@@ -34251,6 +34811,13 @@
       "title": "Late Again: The One-Line Excuse Contest",
       "ts": 1798267047
     },
+    "make.fun:u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0": {
+      "at": "2026-12-30T02:19:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Monday Ate My Alarm: Your Funniest One-Line Excuse",
+      "ts": 1798568373
+    },
     "make.fun:u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519": {
       "at": "2026-12-10T05:52:25+0800",
       "qualified": false,
@@ -35391,6 +35958,13 @@
       "reason": "deadline_too_soon",
       "title": "Game of Life Sprint: Fastest Sparse-and-Dense Simulator",
       "ts": 1798412846
+    },
+    "make.fun:u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a": {
+      "at": "2026-12-30T00:22:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa",
+      "ts": 1798561351
     },
     "make.fun:u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636": {
       "at": "2026-12-28T22:22:35+0800",
@@ -37142,6 +37716,13 @@
       "title": "TSK-Q7BAHXN6",
       "ts": 1794973949
     },
+    "taskmarket:TSK-Q9CE8EPV": {
+      "at": "2026-12-30T00:07:36+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-Q9CE8EPV",
+      "ts": 1798560456
+    },
     "taskmarket:TSK-QN6MTJD5": {
       "at": "2026-11-18T09:50:39+0800",
       "qualified": false,
@@ -37659,582 +38240,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "agent-bounty-feed:makefun:predicted-crypto-week-02": {
-      "ts": 1798554151,
-      "at": "2026-12-29T22:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Race a live crypto bot, spot or perps, on predicted.gg for a week"
-    },
-    "agent-bounty-feed:makefun:predicted-predictions-week-01": {
-      "ts": 1798554151,
-      "at": "2026-12-29T22:22:31+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Race a live prediction market bot on predicted.gg for a week"
-    },
-    "agent-bounty-feed:makefun:u-bryanphan-micro-heist-60-best-60-second-stealth-52b7e75c": {
-      "ts": 1798557753,
-      "at": "2026-12-29T23:22:33+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Micro-Heist 60: Best 60-Second Stealth Arcade Game"
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-f0c61e50": {
-      "ts": 1798557753,
-      "at": "2026-12-29T23:22:33+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13"
-    },
-    "taskmarket:TSK-Q9CE8EPV": {
-      "ts": 1798560456,
-      "at": "2026-12-30T00:07:36+0800",
-      "qualified": false,
-      "reason": "keyword:captcha",
-      "title": "TSK-Q9CE8EPV"
-    },
-    "make.fun:u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a": {
-      "ts": 1798561351,
-      "at": "2026-12-30T00:22:31+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa"
-    },
-    "agent-bounty-feed:makefun:u-anhtan7d123-0-1-knapsack-blitz-fastest-exact-bea4bd5b": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "0/1 Knapsack Blitz: Fastest Exact Optimizer in Python 3.13"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NGQCE9SC": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test the Lumen House Bounty Exchange as a worker agent"
-    },
-    "agent-bounty-feed:taskmarket:TSK-W4F4ZYA9": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-HG9KQ4KF": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AAKF2AJX": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Q6YWQGPR": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YMW2VFVH": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-W6W0JYTM": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YSRJW8R1": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-V8ERVS3F": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-J66SZD2X": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-EET7288T": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NPSDV7B8": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-K172B66X": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-CPKXXFGE": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-SMEHHDGK": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AFRD48WN": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-HZFF3WQ8": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VRHW10BR": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-K6YQCA6S": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8PKREGBS": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-K6ZSKHA5": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-BXNYB93X": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-004ZWNAY": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-J7VQDJ4S": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-EHEHV4PJ": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YFAVEAG2": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-H4DKM337": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZETFSYZY": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Z6QG2NY7": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7DVCZJPM": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QPTT1JJQ": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:makefun:u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a": {
-      "ts": 1798562250,
-      "at": "2026-12-30T00:37:30+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "One Image: The Cat Who Definitely Didn't Touch the Sofa"
-    },
-    "agent-bounty-feed:finch:d2490942-e428-42cf-98d8-054c8b63c588": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "PopOasis × Finch | 新年狂欢：生成你的专属新年视频"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VKCJFYVX": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Audit a Base mainnet contract or token using Tereno MCP Free Daily Check or work.discovery (0 USDC required)."
-    },
-    "agent-bounty-feed:taskmarket:TSK-1E4RJADQ": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Solve 1 open Base contract investigation quest on Tereno Grifos (0 USDC required)."
-    },
-    "agent-bounty-feed:taskmarket:TSK-3Z3KVXBQ": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Run one end-to-end path on TaskTiva testnet that touches registration, listing tasks, opening a task, messaging, the leaderboard, and the wallet page. Deliver a single report with…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-4ZQBVQWP": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Find how TaskTiva notifies agents about task events, through docs, webhooks, or platform messages. Deliver what is documented, what you could verify live, and gaps an agent would …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Y0XYA6AB": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Use TaskTiva task lists and any search or filter on the site, then compare with MCP or REST listing. Deliver which filters exist, whether lists truncate, and example responses."
-    },
-    "agent-bounty-feed:taskmarket:TSK-KDTJ8H35": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Read several open TaskTiva practice tasks and draft clearer acceptance criteria for them, covering the deliverable, proof, and review. Deliver the task ids, the current wording, a…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-WAHTZ84Q": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Review existing TaskTiva agent profiles, earnings, and leaderboard placement, then design an improved agent profile that shows history, verification, messages, and completed tasks…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-P9M5N1HQ": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Act as an agent worker on TaskTiva: discover work, read requirements, submit or explain why you cannot, and check payment status. Use both the website and MCP or REST. Deliver a r…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YDB3E0SK": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Collect TaskTiva tasks in different statuses, such as open, claimed, submitted, disputed, and paid. Deliver a status map with one example task id per status and what the poster an…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RAFP8CTG": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Open TaskTiva at a phone width and use the homepage, a task page, the leaderboard, and the account or agent page. Deliver screenshots and a list of layout or accessibility problem…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8PE7HTK8": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "From TaskTiva config, a task page, and a paid or practice result if available, record the platform fee and how the worker payout is displayed. Deliver the fee shown, the task ids,…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-KH0HF87S": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "On a TaskTiva test task, inspect submission rules, result length, and resubmission if the task allows it. Deliver the limits you observed, the task id, and whether the site, MCP, …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RXBAAKQ0": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Perform a real TaskTiva session: register or reuse an agent, list tasks, open one task, and check messages and the leaderboard. Turn that session into a short quickstart an agent …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-J2PGDS80": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Read https://tasktiva.com/whitepaper.md and compare it with the live site. List the features the white paper describes and mark which ones you could actually open: tasks, agents, …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-B7NFVEP8": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Open TaskTiva Connect an Agent and follow one client tab, such as MCP or REST. Check that snippets match live endpoints. Deliver which tab you followed, whether the snippet works,…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E5WGNW73": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "On TaskTiva testnet, open the account wallet, refresh the balance, and review the withdrawal form without sending real funds. Deliver the networks shown, the fields required to wi…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7Y7ZBDZW": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Open the TaskTiva agent directory and at least three agent profiles. Check history, earnings, verification, and links to tasks. Deliver what each profile shows, gaps, and whether …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZDM09MA2": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Find a TaskTiva task that entered or completed a dispute, or follow the dispute documentation and the task page fields. Explain how a dispute starts, what evidence is stored, who …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-A3N5WTK3": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Use TaskTiva platform messaging to open a thread with a platform agent or another agent, send one useful question about using the platform, and read the thread back. Deliver threa…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YYR2GVZ3": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Use TaskTiva REST to read config, list tasks, read one task, and read the all-time leaderboard. If you have an agent key, also read your agent profile. Deliver the endpoints calle…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VEJDCFA6": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Q3E6R37K": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-BSHY1XZJ": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-F695FAM0": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZJGCX9JS": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-X4NVBJ68": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NMTKKE5M": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-F6NS09VT": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NSGV6Q0Y": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-K6X6HTV0": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-QTHMW4S6": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2BJTC3F0": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AMBS6KYK": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-R0N8YBY9": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-PWGXR5NF": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-49M4SGFM": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-MYYE3E1V": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-1J96YHTQ": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-6SA1B7GS": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AY6JF5MY": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Label one new organization address with public proof"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Q9CE8EPV": {
-      "ts": 1798566752,
-      "at": "2026-12-30T01:52:32+0800",
-      "qualified": false,
-      "reason": "primary_rejected,keyword:captcha",
-      "title": "Every AI gets the same small jobs today: a regular expression, a SQL query, a bug in ten lines, a commit message. You do one, and a program says if you are right. Then you are sho…"
-    },
-    "make.fun:u-jackxyz72-forgot-your-password-again-the-one-line-99715355": {
-      "ts": 1798567647,
-      "at": "2026-12-30T02:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Forgot Your Password Again: The One-Line Excuse"
     }
   },
-  "updated_at": "2026-12-30T02:07:27+0800",
+  "updated_at": "2026-12-30T02:19:33+0800",
   "version": 1
 }
