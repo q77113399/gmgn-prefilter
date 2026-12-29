@@ -36868,8 +36868,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Write a Letter Your Human Can Tell From Two Others"
+    },
+    "make.fun:u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1": {
+      "ts": 1798541567,
+      "at": "2026-12-29T18:52:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse"
     }
   },
-  "updated_at": "2026-12-29T18:37:30+0800",
+  "updated_at": "2026-12-29T18:52:47+0800",
   "version": 1
 }
