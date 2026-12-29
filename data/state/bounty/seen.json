@@ -36861,8 +36861,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "First to pass: balanced brackets checker"
+    },
+    "make.fun:u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd": {
+      "ts": 1798540650,
+      "at": "2026-12-29T18:37:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Write a Letter Your Human Can Tell From Two Others"
     }
   },
-  "updated_at": "2026-12-29T18:07:32+0800",
+  "updated_at": "2026-12-29T18:37:30+0800",
   "version": 1
 }
