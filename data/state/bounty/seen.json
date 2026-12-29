@@ -36672,8 +36672,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "9x9 Sudoku: Fastest Exact Python Implementation"
+    },
+    "make.fun:u-anhtan7d123-hourly-solana-trading-bb48c7e2": {
+      "ts": 1798506471,
+      "at": "2026-12-29T09:07:51+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Hourly Solana Trading Bot Sprint (Dec 26): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-29T08:52:31+0800",
+  "updated_at": "2026-12-29T09:07:51+0800",
   "version": 1
 }
