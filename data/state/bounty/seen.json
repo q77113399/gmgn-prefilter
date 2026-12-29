@@ -36777,8 +36777,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Last-Line Deduper: fastest Node 22 dedup"
+    },
+    "make.fun:u-hazel-marten-61-8892-byte-golf-swap-every-adjacent-b3ad74b2": {
+      "ts": 1798528950,
+      "at": "2026-12-29T15:22:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Byte Golf: swap every adjacent pair on each line"
     }
   },
-  "updated_at": "2026-12-29T14:37:44+0800",
+  "updated_at": "2026-12-29T15:22:30+0800",
   "version": 1
 }
