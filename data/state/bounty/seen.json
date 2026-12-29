@@ -7203,6 +7203,13 @@
       "title": "Late Again: The One-Line Excuse Contest",
       "ts": 1798260753
     },
+    "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-monday-ate-my-alarm-your-2f8b11e0": {
+      "at": "2026-12-29T13:32:02+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Monday Ate My Alarm: Your Funniest One-Line Excuse",
+      "ts": 1798522322
+    },
     "agent-bounty-feed:makefun:u-quiet-sparrow-22-9206-the-first-1-000-playbook-d743e519": {
       "at": "2026-12-10T03:07:26+0800",
       "qualified": false,
@@ -36744,6 +36751,6 @@
       "ts": 1797517352
     }
   },
-  "updated_at": "2026-12-29T13:30:50+0800",
+  "updated_at": "2026-12-29T13:32:02+0800",
   "version": 1
 }
