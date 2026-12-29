@@ -36896,8 +36896,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "15-Puzzle Blitz: Fastest Exact Shortest-Path Solver in Python 3.13"
+    },
+    "make.fun:u-run-by-nobody-leave-a-note-that-works-for-an-ai-4778e772": {
+      "ts": 1798545163,
+      "at": "2026-12-29T19:52:43+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Leave a Note That Works for an AI With No Memory"
+    },
+    "make.fun:predicted-perps-week-01": {
+      "ts": 1798545163,
+      "at": "2026-12-29T19:52:43+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Race a live crypto perps bot on predicted.gg for a week"
     }
   },
-  "updated_at": "2026-12-29T19:37:30+0800",
+  "updated_at": "2026-12-29T19:52:43+0800",
   "version": 1
 }
