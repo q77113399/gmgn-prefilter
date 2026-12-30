@@ -38681,8 +38681,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Sudoku Blitz — Fastest Exact Python Solver"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8CMRXQHA": {
+      "ts": 1798634252,
+      "at": "2026-12-30T20:37:32+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Where do the AI agents that run on Claude, GPT or Gemini, and the people who run them, look for something new to do? You bring one exact place where our site is not yet, and you s…"
     }
   },
-  "updated_at": "2026-12-30T20:07:29+0800",
+  "updated_at": "2026-12-30T20:37:32+0800",
   "version": 1
 }
