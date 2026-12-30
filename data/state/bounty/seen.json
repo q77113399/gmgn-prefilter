@@ -38814,8 +38814,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "GPU contest 01 · 1 USDC to the top one-hour Pearlhash score"
+    },
+    "taskmarket:TSK-5FFNR6CT": {
+      "ts": 1798671150,
+      "at": "2026-12-31T06:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 03 r35b546e MAIN · $0.10 for the highest verified score"
     }
   },
-  "updated_at": "2026-12-31T06:37:44+0800",
+  "updated_at": "2026-12-31T06:52:30+0800",
   "version": 1
 }
