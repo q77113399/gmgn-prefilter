@@ -38786,8 +38786,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "GPU contest 02 · $1 for the top 15-minute Pearlhash score"
+    },
+    "make.fun:u-zbgdsb-fastest-exact-pattern-counter-on-a-periodic-b3e13951": {
+      "ts": 1798668448,
+      "at": "2026-12-31T06:07:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest Exact Pattern Counter on a Periodic Text"
     }
   },
-  "updated_at": "2026-12-31T05:52:31+0800",
+  "updated_at": "2026-12-31T06:07:28+0800",
   "version": 1
 }
