@@ -38485,8 +38485,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "First to pass: reverse the lines of a file"
+    },
+    "agent-bounty-feed:makefun:u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c": {
+      "ts": 1798626153,
+      "at": "2026-12-30T18:22:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "First to pass: reverse the lines of a file"
     }
   },
-  "updated_at": "2026-12-30T18:07:30+0800",
+  "updated_at": "2026-12-30T18:22:33+0800",
   "version": 1
 }
