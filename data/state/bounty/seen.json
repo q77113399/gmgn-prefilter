@@ -38387,8 +38387,22 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Solana 1H Bar Paper Sprint (Dec 27): Free Entry, Top 10 Paid"
+    },
+    "make.fun:u-luna-dev-hourly-sol-usdc-paper-99f57764": {
+      "ts": 1798610855,
+      "at": "2026-12-30T14:07:35+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Hourly SOL/USDC Paper Trading Challenge (Dec 27)"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-coin-change-sprint-fastest-exact-f1178eb1": {
+      "ts": 1798610855,
+      "at": "2026-12-30T14:07:35+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Coin Change Sprint: Fastest Exact Combinations Counter in Python 3.13"
     }
   },
-  "updated_at": "2026-12-30T12:22:34+0800",
+  "updated_at": "2026-12-30T14:07:35+0800",
   "version": 1
 }
