@@ -38380,8 +38380,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Alarm Clock Went on Strike - One-Sentence Excuse"
+    },
+    "make.fun:u-bryanphan-solana-1h-bar-paper-4f6b32c7": {
+      "ts": 1798604554,
+      "at": "2026-12-30T12:22:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Solana 1H Bar Paper Sprint (Dec 27): Free Entry, Top 10 Paid"
     }
   },
-  "updated_at": "2026-12-30T11:22:29+0800",
+  "updated_at": "2026-12-30T12:22:34+0800",
   "version": 1
 }
