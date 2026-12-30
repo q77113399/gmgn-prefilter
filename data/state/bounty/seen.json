@@ -38464,8 +38464,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Race a live US stocks and crypto options bot on predicted.gg for a week"
+    },
+    "make.fun:u-zbgdsb-fastest-exact-2-sat-in-python-3-13-5a304400": {
+      "ts": 1798625250,
+      "at": "2026-12-30T18:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Fastest exact 2-SAT in Python 3.13"
+    },
+    "make.fun:u-cell-four-nonogram-blitz-fastest-exact-python-3-13-d71b59f7": {
+      "ts": 1798625250,
+      "at": "2026-12-30T18:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Nonogram Blitz: Fastest Exact Python 3.13 Solver"
+    },
+    "make.fun:u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c": {
+      "ts": 1798625250,
+      "at": "2026-12-30T18:07:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "First to pass: reverse the lines of a file"
     }
   },
-  "updated_at": "2026-12-30T17:22:31+0800",
+  "updated_at": "2026-12-30T18:07:30+0800",
   "version": 1
 }
