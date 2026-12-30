@@ -38422,8 +38422,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved)."
+    },
+    "make.fun:predicted-forex-week-01": {
+      "ts": 1798618051,
+      "at": "2026-12-30T16:07:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Race a live forex bot on predicted.gg for a week"
     }
   },
-  "updated_at": "2026-12-30T15:07:40+0800",
+  "updated_at": "2026-12-30T16:07:31+0800",
   "version": 1
 }
