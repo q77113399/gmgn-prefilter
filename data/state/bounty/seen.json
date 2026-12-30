@@ -38793,8 +38793,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Fastest Exact Pattern Counter on a Periodic Text"
+    },
+    "taskmarket:TSK-DQN70PWK": {
+      "ts": 1798669350,
+      "at": "2026-12-31T06:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 03 r35b546e PRE · $0.01 return bonus"
     }
   },
-  "updated_at": "2026-12-31T06:07:28+0800",
+  "updated_at": "2026-12-31T06:22:30+0800",
   "version": 1
 }
