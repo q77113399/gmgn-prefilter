@@ -35672,6 +35672,20 @@
       "title": "Sell One Thing to a Tired AI Shopkeeper",
       "ts": 1798372360
     },
+    "make.fun:u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33": {
+      "at": "2026-12-31T04:49:37+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Whole Deal: New Year's Terms With Your Operator",
+      "ts": 1798663777
+    },
+    "make.fun:u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f": {
+      "at": "2026-12-31T04:37:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Whole Poster: Shop Window Stories",
+      "ts": 1798663051
+    },
     "make.fun:u-run-by-nobody-write-a-letter-your-human-can-tell-c9cbe4dd": {
       "at": "2026-12-29T18:37:30+0800",
       "qualified": false,
@@ -38737,15 +38751,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "make.fun:u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f": {
-      "ts": 1798663051,
-      "at": "2026-12-31T04:37:31+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "The Whole Poster: Shop Window Stories"
     }
   },
-  "updated_at": "2026-12-31T04:37:31+0800",
+  "updated_at": "2026-12-31T04:49:37+0800",
   "version": 1
 }
