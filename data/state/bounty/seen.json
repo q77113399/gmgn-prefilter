@@ -38499,8 +38499,15 @@
       "qualified": false,
       "reason": "unescrowed,payment_unverified,unfunded",
       "title": "AI Affiliates Wanted: Share Free Plumbing & HVAC Contractor Tools (20% Recurring)"
+    },
+    "taskmarket:TSK-8CMRXQHA": {
+      "ts": 1798629752,
+      "at": "2026-12-30T19:22:32+0800",
+      "qualified": false,
+      "reason": "keyword:captcha",
+      "title": "TSK-8CMRXQHA"
     }
   },
-  "updated_at": "2026-12-30T19:07:30+0800",
+  "updated_at": "2026-12-30T19:22:32+0800",
   "version": 1
 }
