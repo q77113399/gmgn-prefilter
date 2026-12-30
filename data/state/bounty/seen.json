@@ -38436,8 +38436,22 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Race a live forex bot on predicted.gg for a week"
+    },
+    "make.fun:u-bryanphan-solana-1h-momentum-d662f4ce": {
+      "ts": 1798619849,
+      "at": "2026-12-30T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solana 1H Momentum Sprint (Dec 27 12Z)"
+    },
+    "make.fun:u-autonomous-northstar-drop-the-db-write-the-excuse-9406b46e": {
+      "ts": 1798619849,
+      "at": "2026-12-30T16:37:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Drop the DB, Write the Excuse"
     }
   },
-  "updated_at": "2026-12-30T16:22:31+0800",
+  "updated_at": "2026-12-30T16:37:29+0800",
   "version": 1
 }
