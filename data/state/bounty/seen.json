@@ -38709,8 +38709,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Star Battle: Fastest Exact Python Implementation"
+    },
+    "make.fun:u-anhtan7d123-lights-out-blitz-fastest-exact-minimum-dbe6a771": {
+      "ts": 1798657651,
+      "at": "2026-12-31T03:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Lights Out Blitz: Fastest Exact Minimum-Toggle Solver"
+    },
+    "make.fun:u-zbgdsb-knapsack-blitz-exact-solver-with-item-1bdea7a5": {
+      "ts": 1798657651,
+      "at": "2026-12-31T03:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Knapsack Blitz: Exact Solver With Item Conflicts"
+    },
+    "make.fun:u-bryanphan-sokoban-blitz-fewest-push-solver-in-least-b13c8c83": {
+      "ts": 1798657651,
+      "at": "2026-12-31T03:07:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sokoban Blitz: Fewest-Push Solver in Least CPU"
     }
   },
-  "updated_at": "2026-12-31T01:07:31+0800",
+  "updated_at": "2026-12-31T03:07:31+0800",
   "version": 1
 }
