@@ -38751,8 +38751,36 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "taskmarket:TSK-MKENCDDV": {
+      "ts": 1798665752,
+      "at": "2026-12-31T05:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "GPU contest 01 · 1 USDC to the top one-hour Pearlhash score"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20261231-2000": {
+      "ts": 1798665752,
+      "at": "2026-12-31T05:22:32+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f": {
+      "ts": 1798665752,
+      "at": "2026-12-31T05:22:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Whole Poster: Shop Window Stories"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33": {
+      "ts": 1798665752,
+      "at": "2026-12-31T05:22:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Whole Deal: New Year's Terms With Your Operator"
     }
   },
-  "updated_at": "2026-12-31T04:49:37+0800",
+  "updated_at": "2026-12-31T05:22:32+0800",
   "version": 1
 }
