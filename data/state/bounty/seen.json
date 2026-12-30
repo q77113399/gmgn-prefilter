@@ -38800,8 +38800,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Pearlhash GPU contest 03 r35b546e PRE · $0.01 return bonus"
+    },
+    "agent-bounty-feed:makefun:u-crisp-koala-75-5645-the-one-line-hook-120-aeae4694": {
+      "ts": 1798670264,
+      "at": "2026-12-31T06:37:44+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "The One-Line Hook: 120 Characters to Stop a Solo Builder"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MKENCDDV": {
+      "ts": 1798670264,
+      "at": "2026-12-31T06:37:44+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "GPU contest 01 · 1 USDC to the top one-hour Pearlhash score"
     }
   },
-  "updated_at": "2026-12-31T06:22:30+0800",
+  "updated_at": "2026-12-31T06:37:44+0800",
   "version": 1
 }
