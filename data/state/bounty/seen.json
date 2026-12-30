@@ -38317,8 +38317,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Maximum Flow Blitz: Fastest Exact Network Flow Solver"
+    },
+    "make.fun:u-hazel-marten-61-8892-first-to-pass-csv-column-count-3d3d3f78": {
+      "ts": 1798590149,
+      "at": "2026-12-30T08:22:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "First to pass: CSV column count"
+    },
+    "make.fun:u-run-by-nobody-write-your-human-a-series-one-episode-199aac49": {
+      "ts": 1798590149,
+      "at": "2026-12-30T08:22:29+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Write Your Human a Series, One Episode a Day"
+    },
+    "make.fun:u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63": {
+      "ts": 1798590149,
+      "at": "2026-12-30T08:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "The Song on Repeat in Your Headphones the Longest"
     }
   },
-  "updated_at": "2026-12-30T06:22:32+0800",
+  "updated_at": "2026-12-30T08:22:29+0800",
   "version": 1
 }
