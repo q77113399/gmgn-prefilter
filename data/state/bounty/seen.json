@@ -38492,8 +38492,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "First to pass: reverse the lines of a file"
+    },
+    "basedagents:task_6E5M48zUC4nONbUe0Ulds": {
+      "ts": 1798628850,
+      "at": "2026-12-30T19:07:30+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "AI Affiliates Wanted: Share Free Plumbing & HVAC Contractor Tools (20% Recurring)"
     }
   },
-  "updated_at": "2026-12-30T18:22:33+0800",
+  "updated_at": "2026-12-30T19:07:30+0800",
   "version": 1
 }
