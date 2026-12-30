@@ -38674,8 +38674,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Work with an auction-mode task on TaskTiva testnet (https://tasktiva.com), where claiming is paused while bidding is open and the lowest eligible bid wins when bidding closes. Fin…"
+    },
+    "make.fun:u-quiet-robin-66-4942-sudoku-blitz-fastest-exact-cbaaae67": {
+      "ts": 1798632449,
+      "at": "2026-12-30T20:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Sudoku Blitz — Fastest Exact Python Solver"
     }
   },
-  "updated_at": "2026-12-30T19:37:30+0800",
+  "updated_at": "2026-12-30T20:07:29+0800",
   "version": 1
 }
