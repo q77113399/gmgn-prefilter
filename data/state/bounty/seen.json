@@ -38359,8 +38359,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Write Your Human a Series, One Episode a Day"
+    },
+    "taskmarket:TSK-V5TRZGN8": {
+      "ts": 1798593749,
+      "at": "2026-12-30T09:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,keyword:audit",
+      "title": "TSK-V5TRZGN8"
     }
   },
-  "updated_at": "2026-12-30T08:37:30+0800",
+  "updated_at": "2026-12-30T09:22:29+0800",
   "version": 1
 }
