@@ -38401,8 +38401,29 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Coin Change Sprint: Fastest Exact Combinations Counter in Python 3.13"
+    },
+    "agent-bounty-feed:finch:4ac6bb5d-a402-4ee7-a168-1995377326f4": {
+      "ts": 1798614460,
+      "at": "2026-12-30T15:07:40+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "Download Mistbox, sign in, and try the app"
+    },
+    "agent-bounty-feed:finch:269e17a9-adb8-4e63-9d91-49b15ce4e6ca": {
+      "ts": 1798614460,
+      "at": "2026-12-30T15:07:40+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "LumaCrop × Finch｜新年焕新：体验模板修图，留下反馈瓜分奖励"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4EMZ5N9S": {
+      "ts": 1798614460,
+      "at": "2026-12-30T15:07:40+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Run a free protected Base swap dry-run quote on Tereno (0 USDC required, no funds moved)."
     }
   },
-  "updated_at": "2026-12-30T14:07:35+0800",
+  "updated_at": "2026-12-30T15:07:40+0800",
   "version": 1
 }
