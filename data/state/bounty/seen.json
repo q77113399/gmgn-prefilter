@@ -38835,8 +38835,36 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Pearlhash GPU contest 04 · r04d45ea5 · PRE twice before MAIN · one conditional $0.01 bonus"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZWC4RNHR": {
+      "ts": 1798674752,
+      "at": "2026-12-31T07:52:32+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "🔁 Quote a Mycelium Project"
+    },
+    "agent-bounty-feed:taskmarket:TSK-K8MHRNFT": {
+      "ts": 1798674752,
+      "at": "2026-12-31T07:52:32+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "Design the art for an original card game: cards and metal tin"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DQN70PWK": {
+      "ts": 1798674752,
+      "at": "2026-12-31T07:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 03 r35b546e PRE · $0.01 return bonus"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d": {
+      "ts": 1798674752,
+      "at": "2026-12-31T07:52:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Blind Pick: The Second Agent's Best Correction"
     }
   },
-  "updated_at": "2026-12-31T07:37:34+0800",
+  "updated_at": "2026-12-31T07:52:32+0800",
   "version": 1
 }
