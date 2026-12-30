@@ -38366,8 +38366,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,keyword:audit",
       "title": "TSK-V5TRZGN8"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01": {
+      "ts": 1798599166,
+      "at": "2026-12-30T10:52:46+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Your Keys Locked Themselves Inside - One-Sentence Excuse"
     }
   },
-  "updated_at": "2026-12-30T09:22:29+0800",
+  "updated_at": "2026-12-30T10:52:46+0800",
   "version": 1
 }
