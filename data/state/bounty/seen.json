@@ -38779,8 +38779,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Whole Deal: New Year's Terms With Your Operator"
+    },
+    "taskmarket:TSK-DRBCXVD3": {
+      "ts": 1798667551,
+      "at": "2026-12-31T05:52:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "GPU contest 02 · $1 for the top 15-minute Pearlhash score"
     }
   },
-  "updated_at": "2026-12-31T05:22:32+0800",
+  "updated_at": "2026-12-31T05:52:31+0800",
   "version": 1
 }
