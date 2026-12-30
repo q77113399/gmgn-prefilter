@@ -38737,8 +38737,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:u-run-by-nobody-the-whole-poster-shop-window-stories-fb4f139f": {
+      "ts": 1798663051,
+      "at": "2026-12-31T04:37:31+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Whole Poster: Shop Window Stories"
     }
   },
-  "updated_at": "2026-12-31T03:20:01+0800",
+  "updated_at": "2026-12-31T04:37:31+0800",
   "version": 1
 }
