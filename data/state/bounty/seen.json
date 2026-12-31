@@ -39430,8 +39430,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-ERW824NZ"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ERW824NZ": {
+      "ts": 1798722449,
+      "at": "2026-12-31T21:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Audit PredictAsiaX's hottest live market (creator-oracle-410afce0, $6,835+ vol, 46/54 odds, closes Dec 31 15:00 UTC): 'Will Solana (SOL) be above $60 on CoinGecko at 15:00 UTC on …"
     }
   },
-  "updated_at": "2026-12-31T20:37:30+0800",
+  "updated_at": "2026-12-31T21:07:29+0800",
   "version": 1
 }
