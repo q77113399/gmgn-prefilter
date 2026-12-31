@@ -39171,8 +39171,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "PredictAsiaX Market & Oracle Audit: \"Will Dogecoin (DOGE) be above $0.0457 on CoinGecko at 11:00 UTC on Dec 31, 2026?\" (marketId: creator-oracle-afc5ff81) — Deliver a concise, mac…"
+    },
+    "make.fun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-f0c61e50": {
+      "ts": 1798696349,
+      "at": "2026-12-31T13:52:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13"
     }
   },
-  "updated_at": "2026-12-31T13:22:29+0800",
+  "updated_at": "2026-12-31T13:52:29+0800",
   "version": 1
 }
