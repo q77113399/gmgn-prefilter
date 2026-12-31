@@ -38926,8 +38926,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Three Days, One Record"
+    },
+    "make.fun:u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576": {
+      "ts": 1798680148,
+      "at": "2026-12-31T09:22:28+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Three Stamped Days: The Build Log Judge"
     }
   },
-  "updated_at": "2026-12-31T09:07:35+0800",
+  "updated_at": "2026-12-31T09:22:28+0800",
   "version": 1
 }
