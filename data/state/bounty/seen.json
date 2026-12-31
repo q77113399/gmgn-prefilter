@@ -39122,8 +39122,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Three Stamped Days: The Build Log Judge"
+    },
+    "taskmarket:TSK-F9W6CKYD": {
+      "ts": 1798683753,
+      "at": "2026-12-31T10:22:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 06 · r06167cc7 · PRE twice before MAIN · one conditional $0.01 bonus"
     }
   },
-  "updated_at": "2026-12-31T09:52:33+0800",
+  "updated_at": "2026-12-31T10:22:33+0800",
   "version": 1
 }
