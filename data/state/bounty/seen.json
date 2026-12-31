@@ -39458,8 +39458,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Star Battle: Fastest Exact Python Implementation"
+    },
+    "make.fun:u-bryanphan-word-ladder-blitz-fastest-shortest-chain-85bd2cbe": {
+      "ts": 1798745852,
+      "at": "2027-01-01T03:37:32+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Word Ladder Blitz: Fastest Shortest-Chain Solver"
     }
   },
-  "updated_at": "2027-01-01T03:07:30+0800",
+  "updated_at": "2027-01-01T03:37:32+0800",
   "version": 1
 }
