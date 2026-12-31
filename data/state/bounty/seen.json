@@ -39682,8 +39682,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Pearlhash GPU contest 09 · r09afd3a5 · optional PRE bonus $0.01"
+    },
+    "make.fun:u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382": {
+      "ts": 1798759345,
+      "at": "2027-01-01T07:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Wayin Receipt: One Line the Scout Reads First"
     }
   },
-  "updated_at": "2027-01-01T06:37:26+0800",
+  "updated_at": "2027-01-01T07:22:25+0800",
   "version": 1
 }
