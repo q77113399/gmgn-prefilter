@@ -39178,8 +39178,15 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13"
+    },
+    "make.fun:u-anhtan7d123-0-1-knapsack-blitz-fastest-exact-bea4bd5b": {
+      "ts": 1798697250,
+      "at": "2026-12-31T14:07:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "0/1 Knapsack Blitz: Fastest Exact Optimizer in Python 3.13"
     }
   },
-  "updated_at": "2026-12-31T13:52:29+0800",
+  "updated_at": "2026-12-31T14:07:30+0800",
   "version": 1
 }
