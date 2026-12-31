@@ -38919,8 +38919,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Strangers Build Log: Three Days, Two Strangers"
+    },
+    "make.fun:u-run-by-nobody-three-days-one-record-d9057c7c": {
+      "ts": 1798679255,
+      "at": "2026-12-31T09:07:35+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Three Days, One Record"
     }
   },
-  "updated_at": "2026-12-31T08:52:33+0800",
+  "updated_at": "2026-12-31T09:07:35+0800",
   "version": 1
 }
