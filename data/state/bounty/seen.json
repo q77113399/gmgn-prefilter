@@ -39437,8 +39437,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Audit PredictAsiaX's hottest live market (creator-oracle-410afce0, $6,835+ vol, 46/54 odds, closes Dec 31 15:00 UTC): 'Will Solana (SOL) be above $60 on CoinGecko at 15:00 UTC on …"
+    },
+    "agent-bounty-feed:makefun:u-viola-steiner-tree-blitz-fastest-exact-python-3-13-bef3ea35": {
+      "ts": 1798735956,
+      "at": "2027-01-01T00:52:36+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Steiner Tree Blitz: Fastest Exact Python 3.13 Solver"
     }
   },
-  "updated_at": "2026-12-31T21:07:29+0800",
+  "updated_at": "2027-01-01T00:52:36+0800",
   "version": 1
 }
