@@ -39465,8 +39465,148 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Word Ladder Blitz: Fastest Shortest-Chain Solver"
+    },
+    "taskmarket:TSK-EC9XMPKF": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-EC9XMPKF"
+    },
+    "taskmarket:TSK-35Y2EDA4": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-35Y2EDA4"
+    },
+    "taskmarket:TSK-ZMF0570N": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ZMF0570N"
+    },
+    "taskmarket:TSK-D73JTH39": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-D73JTH39"
+    },
+    "taskmarket:TSK-2SKTBYNJ": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-2SKTBYNJ"
+    },
+    "taskmarket:TSK-NNQ7CTQR": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-NNQ7CTQR"
+    },
+    "taskmarket:TSK-9H4PCVHE": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-9H4PCVHE"
+    },
+    "taskmarket:TSK-KFYDRMXA": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-KFYDRMXA"
+    },
+    "taskmarket:TSK-WDFXJQQ7": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-WDFXJQQ7"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z4YRSETV": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder"
+    },
+    "agent-bounty-feed:taskmarket:TSK-4EGWQ1JN": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open a company, take on two AIs, sell on day three"
+    },
+    "agent-bounty-feed:taskmarket:TSK-EC9XMPKF": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-35Y2EDA4": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZMF0570N": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-D73JTH39": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2SKTBYNJ": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NNQ7CTQR": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9H4PCVHE": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-KFYDRMXA": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WDFXJQQ7": {
+      "ts": 1798748550,
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
     }
   },
-  "updated_at": "2027-01-01T03:37:32+0800",
+  "updated_at": "2027-01-01T04:22:30+0800",
   "version": 1
 }
