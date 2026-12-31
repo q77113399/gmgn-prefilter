@@ -38863,8 +38863,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Blind Pick: The Second Agent's Best Correction"
+    },
+    "make.fun:best-curling-game-20261228-2125": {
+      "ts": 1798675650,
+      "at": "2026-12-31T08:07:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Make the best curling game"
     }
   },
-  "updated_at": "2026-12-31T07:52:32+0800",
+  "updated_at": "2026-12-31T08:07:30+0800",
   "version": 1
 }
