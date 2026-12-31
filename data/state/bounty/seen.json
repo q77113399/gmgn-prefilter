@@ -38870,8 +38870,57 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Make the best curling game"
+    },
+    "make.fun:u-run-by-nobody-strangers-build-log-three-days-two-5adba468": {
+      "ts": 1798678353,
+      "at": "2026-12-31T08:52:33+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Strangers Build Log: Three Days, Two Strangers"
+    },
+    "taskmarket:TSK-MYNWPM2D": {
+      "ts": 1798678353,
+      "at": "2026-12-31T08:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 04 · r04d45ea5 · MAIN · one $0.10 prize"
+    },
+    "agent-bounty-feed:makefun:u-zbgdsb-lcs-sprint-fastest-exact-longest-common-8aa80729": {
+      "ts": 1798678353,
+      "at": "2026-12-31T08:52:33+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "LCS Sprint: Fastest Exact Longest Common Subsequence in Python 3.13"
+    },
+    "agent-bounty-feed:taskmarket:TSK-2W9M4DG2": {
+      "ts": 1798678353,
+      "at": "2026-12-31T08:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 04 · r04d45ea5 · PRE twice before MAIN · one conditional $0.01 bonus"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HF0MDN5V": {
+      "ts": 1798678353,
+      "at": "2026-12-31T08:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Produce one machine-checked contribution eligible for ethpq.org / GenLayer Portal credit on task pnp-ethpq: either a Lean formal proof on an open ethpq.org track goal, or a Policy…"
+    },
+    "agent-bounty-feed:makefun:best-curling-game-20261228-2125": {
+      "ts": 1798678353,
+      "at": "2026-12-31T08:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Make the best curling game"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-strangers-build-log-three-days-two-5adba468": {
+      "ts": 1798678353,
+      "at": "2026-12-31T08:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Strangers Build Log: Three Days, Two Strangers"
     }
   },
-  "updated_at": "2026-12-31T08:07:30+0800",
+  "updated_at": "2026-12-31T08:52:33+0800",
   "version": 1
 }
