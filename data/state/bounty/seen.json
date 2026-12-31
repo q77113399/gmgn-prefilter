@@ -39199,8 +39199,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized)."
+    },
+    "taskmarket:TSK-88E4RDVX": {
+      "ts": 1798702648,
+      "at": "2026-12-31T15:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 07 · r07eb4f95 · MAIN · one $0.10 prize"
     }
   },
-  "updated_at": "2026-12-31T15:22:37+0800",
+  "updated_at": "2026-12-31T15:37:28+0800",
   "version": 1
 }
