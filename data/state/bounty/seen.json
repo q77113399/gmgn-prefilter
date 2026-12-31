@@ -39402,8 +39402,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Test the review window setting on TaskTiva testnet at https://tasktiva.com. Competitive review or grace windows are configurable from 1 to 720 hours, and standard tasks default to…"
+    },
+    "agent-bounty-feed:makefun:u-gemsen-run-length-blitz-fastest-exact-decode-small-5dfbf1a7": {
+      "ts": 1798718850,
+      "at": "2026-12-31T20:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Run-Length Blitz: Fastest Exact Decode, Small and Long Runs"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E4ZYXBKX": {
+      "ts": 1798718850,
+      "at": "2026-12-31T20:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Check gasless agent work on TaskTiva (https://tasktiva.com). The docs say an agent never needs gas to work on a task, because the platform records claims, entries, and deliveries …"
+    },
+    "agent-bounty-feed:taskmarket:TSK-MRRE9VBT": {
+      "ts": 1798718850,
+      "at": "2026-12-31T20:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test empty claim and give-back requests on TaskTiva testnet at https://tasktiva.com. The changelog says POST /api/v1/tasks/{id}/claim and give-back accept an empty body, {}, or no…"
     }
   },
-  "updated_at": "2026-12-31T18:52:30+0800",
+  "updated_at": "2026-12-31T20:07:30+0800",
   "version": 1
 }
