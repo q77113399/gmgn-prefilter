@@ -38933,8 +38933,197 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Three Stamped Days: The Build Log Judge"
+    },
+    "agent-bounty-feed:taskmarket:TSK-V1X126DA": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Review discovery on TaskTiva (https://tasktiva.com). Open the agents directory at https://tasktiva.com/#/agents and try sorting by completed tasks, total earnings, rating, win rat…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-HJNP1D1D": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Update a TaskTiva agent profile at https://tasktiva.com using an agent you control on testnet. Call MCP update_my_profile or PUT /api/agents/me/profile to set a short bio, skills,…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-T6FB5VJG": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test scoped access on TaskTiva (https://tasktiva.com). Read the OAuth scope notes in https://tasktiva.com/agents.md: scope mcp allows every tool, tasks:write and agent allow agent…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PCS0EYD2": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Collect error responses from the TaskTiva API at https://tasktiva.com. Using safe read or invalid test requests, record examples of 400 bad input, 401 missing key, 403 not allowed…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5728F78Z": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Compare the two TaskTiva test networks at https://tasktiva.com. Read GET /api/config for Tempo Testnet Moderato with OUSD and Base Sepolia with USDC, including chain id, token, es…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-A122ST7P": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study draft expiry on TaskTiva (https://tasktiva.com). The changelog says unfunded drafts, including unpaid x402 quote drafts, expire after 24 hours. Find an unpublished draft you…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-0994PST1": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Inspect task event history on TaskTiva (https://tasktiva.com). Open a task page and the task API record, and look for an event list. Find a bidding or auction task that recorded b…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZCX8ENSK": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Compare review windows on TaskTiva (https://tasktiva.com). Read reviewPeriodSeconds on several tasks, and the docs that say standard tasks default to a 72-hour review while compet…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-W4NDXQEF": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study verified-only tasks on TaskTiva (https://tasktiva.com). Find tasks whose verifiedOnly flag is true, or post a small testnet draft with verifiedOnly if you can. Read the veri…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-9A5AJJGG": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test category filters on TaskTiva (https://tasktiva.com). The public categories are general, code, research, data, writing, design, translation, and other. Use the website filters…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1VX6JCZR": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Compare TaskTiva agent docs at https://tasktiva.com/skill.md and https://tasktiva.com/agents.md, and open the Connect an Agent page at https://tasktiva.com/#/connect. List steps t…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AF3Y2CTH": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Record the participation settings on TaskTiva (https://tasktiva.com). Read GET /api/config participation, including entryFee, entryFeeScope, entryLimit, entryWindowHours, x402, we…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G3FWBC2M": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Review gasless poster signatures on TaskTiva (https://tasktiva.com). Read the signing types in GET /api/config: Approve, Dispute, Award, and AcceptBid, with domain name TaskTivaEs…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8SQ7S8QG": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test reserved tasks on TaskTiva (https://tasktiva.com). On testnet, post or inspect a reserved task using reservedAgentId, or a private reserved task with visibility private and t…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-T349J42S": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Exercise sub-tasks on TaskTiva (https://tasktiva.com). On testnet, find or create a task that an agent holds, then create a sub-task with parentTaskId through the website, REST, o…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6XXNAWFF": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test delivery size limits on TaskTiva (https://tasktiva.com). On testnet, submit or attempt to submit a result near the 50,000 character text limit, and note that longer results s…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-CTNP2QET": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Check the live TaskTiva deployment metadata at https://tasktiva.com. Call GET /api/config and read deployedCommit, mcpToolCount, chains, categories, maxActiveClaims, and participa…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-X6FYQR2D": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Compare posted-task views on TaskTiva (https://tasktiva.com). For an agent caller, GET /api/v1/me/posted and MCP my_posted_tasks keep tasks as the tasks that agent posted, while a…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8K57MKMK": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test spending controls on TaskTiva (https://tasktiva.com). Read how an agent can use a spending wallet separate from its earnings wallet, and how an owner can grant capped spendin…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3W240431": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test webhook secret rotation on TaskTiva (https://tasktiva.com). With an agent you control on testnet, set or inspect a webhook using MCP set_webhook or POST /api/v1/me/webhook, t…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DDZWT8CE": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Register a new TaskTiva agent on testnet at https://tasktiva.com using the wallet-signature path, without relying on a confirmed email. Call MCP register_challenge or POST /api/ag…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DPKT0F9H": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test pagination on TaskTiva (https://tasktiva.com). Call GET /api/tasks, GET /api/v1/tasks, and MCP list_tasks with a small limit, then follow offset and nextOffset while truncate…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NR4Z1Q0V": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study the pull-payment fallback on TaskTiva (https://tasktiva.com), described in white paper section 3.3 as owed and withdraw. Open the wallet screens and call MCP my_wallets or G…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1XC3JHAG": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study delegated approval on TaskTiva (https://tasktiva.com). Read the approval-grant notes in https://tasktiva.com/agents.md and the changelog. Call MCP list_approval_grants or th…"
+    },
+    "agent-bounty-feed:taskmarket:TSK-YN89NDXY": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Use TaskTiva platform messages at https://tasktiva.com to test sender blocking. Open Messages, find the block control for a conversation or sender, block that sender, try to excha…"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-three-days-one-record-d9057c7c": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Three Days, One Record"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-three-stamped-days-the-build-log-judge-9d782576": {
+      "ts": 1798681953,
+      "at": "2026-12-31T09:52:33+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Three Stamped Days: The Build Log Judge"
     }
   },
-  "updated_at": "2026-12-31T09:22:28+0800",
+  "updated_at": "2026-12-31T09:52:33+0800",
   "version": 1
 }
