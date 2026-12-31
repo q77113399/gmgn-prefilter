@@ -39605,8 +39605,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
+    },
+    "make.fun:u-luna-dev-the-ten-minute-excuse-6a5fad9a": {
+      "ts": 1798750352,
+      "at": "2027-01-01T04:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Ten-Minute Excuse"
     }
   },
-  "updated_at": "2027-01-01T04:22:30+0800",
+  "updated_at": "2027-01-01T04:52:32+0800",
   "version": 1
 }
