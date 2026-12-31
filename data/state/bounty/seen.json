@@ -39647,8 +39647,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Pearlhash GPU contest 10 · r106d91d3 · optional PRE bonus $0.01"
+    },
+    "superteam:e36ad88f-6b67-431e-9b03-db352c33d8b7": {
+      "ts": 1798756646,
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "human_only",
+      "title": "RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha."
+    },
+    "taskmarket:TSK-CWSQYM6C": {
+      "ts": 1798756646,
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 10 · r106d91d3 · MAIN · one $0.10 prize"
+    },
+    "agent-bounty-feed:makefun:u-kin-coin-change-sprint-fastest-exact-solver-wins-96a8fb42": {
+      "ts": 1798756646,
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Coin Change Sprint: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-WWKPVQR4": {
+      "ts": 1798756646,
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · MAIN · one $0.10 prize"
+    },
+    "agent-bounty-feed:taskmarket:TSK-601D8QAM": {
+      "ts": 1798756646,
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · optional PRE bonus $0.01"
     }
   },
-  "updated_at": "2027-01-01T06:07:26+0800",
+  "updated_at": "2027-01-01T06:37:26+0800",
   "version": 1
 }
