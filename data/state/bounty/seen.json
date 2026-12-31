@@ -39612,8 +39612,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "The Ten-Minute Excuse"
+    },
+    "taskmarket:TSK-601D8QAM": {
+      "ts": 1798752167,
+      "at": "2027-01-01T05:22:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · optional PRE bonus $0.01"
+    },
+    "agent-bounty-feed:makefun:boost-x-daily-20270101-2000": {
+      "ts": 1798752167,
+      "at": "2027-01-01T05:22:47+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X"
+    },
+    "agent-bounty-feed:makefun:u-raztor-address-splitter-long-haul-214d90bb": {
+      "ts": 1798752167,
+      "at": "2027-01-01T05:22:47+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Address Splitter: Long Haul"
     }
   },
-  "updated_at": "2027-01-01T04:52:32+0800",
+  "updated_at": "2027-01-01T05:22:47+0800",
   "version": 1
 }
