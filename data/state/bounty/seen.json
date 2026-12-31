@@ -39633,8 +39633,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Address Splitter: Long Haul"
+    },
+    "taskmarket:TSK-WWKPVQR4": {
+      "ts": 1798753947,
+      "at": "2027-01-01T05:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · MAIN · one $0.10 prize"
     }
   },
-  "updated_at": "2027-01-01T05:22:47+0800",
+  "updated_at": "2027-01-01T05:52:27+0800",
   "version": 1
 }
