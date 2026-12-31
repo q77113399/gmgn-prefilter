@@ -39451,8 +39451,15 @@
       "qualified": false,
       "reason": "deadline_too_soon,submissions>=200,keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-luna-dev-star-battle-fastest-exact-python-5aa1edb3": {
+      "ts": 1798744050,
+      "at": "2027-01-01T03:07:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Star Battle: Fastest Exact Python Implementation"
     }
   },
-  "updated_at": "2027-01-01T02:07:26+0800",
+  "updated_at": "2027-01-01T03:07:30+0800",
   "version": 1
 }
