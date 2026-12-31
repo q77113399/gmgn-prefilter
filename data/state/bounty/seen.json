@@ -39423,8 +39423,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Test empty claim and give-back requests on TaskTiva testnet at https://tasktiva.com. The changelog says POST /api/v1/tasks/{id}/claim and give-back accept an empty body, {}, or no…"
+    },
+    "taskmarket:TSK-ERW824NZ": {
+      "ts": 1798720650,
+      "at": "2026-12-31T20:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ERW824NZ"
     }
   },
-  "updated_at": "2026-12-31T20:07:30+0800",
+  "updated_at": "2026-12-31T20:37:30+0800",
   "version": 1
 }
