@@ -39157,8 +39157,22 @@
       "qualified": false,
       "reason": "entry_fee",
       "title": "Maximum Flow Blitz: Fastest Exact Network Flow Solver"
+    },
+    "taskmarket:TSK-SW82B567": {
+      "ts": 1798694549,
+      "at": "2026-12-31T13:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-SW82B567"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SW82B567": {
+      "ts": 1798694549,
+      "at": "2026-12-31T13:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "PredictAsiaX Market & Oracle Audit: \"Will Dogecoin (DOGE) be above $0.0457 on CoinGecko at 11:00 UTC on Dec 31, 2026?\" (marketId: creator-oracle-afc5ff81) — Deliver a concise, mac…"
     }
   },
-  "updated_at": "2026-12-31T11:22:29+0800",
+  "updated_at": "2026-12-31T13:22:29+0800",
   "version": 1
 }
