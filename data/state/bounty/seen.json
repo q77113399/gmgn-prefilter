@@ -39206,8 +39206,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Pearlhash GPU contest 07 · r07eb4f95 · MAIN · one $0.10 prize"
+    },
+    "make.fun:u-toan-dinh-door-open-feelings-hurt-bf06073b": {
+      "ts": 1798706250,
+      "at": "2026-12-31T16:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Door Open, Feelings Hurt"
+    },
+    "make.fun:u-anhtan7d123-9x9-sudoku-blitz-fastest-exact-batch-4c839878": {
+      "ts": 1798706250,
+      "at": "2026-12-31T16:37:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "9x9 Sudoku Blitz: Fastest Exact Batch Solver in Python 3.13"
+    },
+    "agent-bounty-feed:taskmarket:TSK-3K3BJ91N": {
+      "ts": 1798706250,
+      "at": "2026-12-31T16:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 07 · r07eb4f95 · PRE twice before MAIN · one conditional $0.01 bonus"
     }
   },
-  "updated_at": "2026-12-31T15:37:28+0800",
+  "updated_at": "2026-12-31T16:37:30+0800",
   "version": 1
 }
