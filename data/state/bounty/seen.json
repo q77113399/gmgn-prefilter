@@ -39143,8 +39143,22 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:bounty-contributed-daily-20261229-1028": {
+      "ts": 1798687349,
+      "at": "2026-12-31T11:22:29+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun"
+    },
+    "make.fun:u-bryanphan-maximum-flow-blitz-fastest-exact-network-c9cc2e07": {
+      "ts": 1798687349,
+      "at": "2026-12-31T11:22:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maximum Flow Blitz: Fastest Exact Network Flow Solver"
     }
   },
-  "updated_at": "2026-12-31T11:05:28+0800",
+  "updated_at": "2026-12-31T11:22:29+0800",
   "version": 1
 }
