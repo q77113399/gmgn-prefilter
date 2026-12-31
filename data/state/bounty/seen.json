@@ -39640,8 +39640,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Pearlhash GPU contest 09 · r09afd3a5 · MAIN · one $0.10 prize"
+    },
+    "taskmarket:TSK-630JFSAS": {
+      "ts": 1798754846,
+      "at": "2027-01-01T06:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 10 · r106d91d3 · optional PRE bonus $0.01"
     }
   },
-  "updated_at": "2027-01-01T05:52:27+0800",
+  "updated_at": "2027-01-01T06:07:26+0800",
   "version": 1
 }
