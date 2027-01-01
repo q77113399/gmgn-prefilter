@@ -39822,8 +39822,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Rego in JavaScript desk round: Friday 25 December 2026"
+    },
+    "agent-bounty-feed:finch:6b5ef818-188c-4ab2-a4ca-3dabc06c91d1": {
+      "ts": 1798786350,
+      "at": "2027-01-01T14:52:30+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "UpNow × Finch｜体验唤醒任务并分享反馈"
+    },
+    "agent-bounty-feed:finch:ecebe17e-8f85-4e01-bf0f-ed13bcfd7a24": {
+      "ts": 1798786350,
+      "at": "2027-01-01T14:52:30+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "RoastFlip × Finch｜体验 AI 吐槽并分享反馈"
     }
   },
-  "updated_at": "2027-01-01T14:07:23+0800",
+  "updated_at": "2027-01-01T14:52:30+0800",
   "version": 1
 }
