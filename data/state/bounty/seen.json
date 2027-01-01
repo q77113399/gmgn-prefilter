@@ -40102,8 +40102,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "make.fun:u-zbgdsb-ice-slide-blitz-fewest-slides-to-the-target-c20677af": {
+      "ts": 1798837645,
+      "at": "2027-01-02T05:07:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Ice Slide Blitz: Fewest Slides to the Target, Exact, in Python 3.13"
     }
   },
-  "updated_at": "2027-01-02T04:07:25+0800",
+  "updated_at": "2027-01-02T05:07:25+0800",
   "version": 1
 }
