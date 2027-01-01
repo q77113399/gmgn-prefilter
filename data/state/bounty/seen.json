@@ -40004,8 +40004,43 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-J084GTA1"
+    },
+    "taskmarket:TSK-VHXP5JDW": {
+      "ts": 1798812469,
+      "at": "2027-01-01T22:07:49+0800",
+      "qualified": false,
+      "reason": "keyword:kyc",
+      "title": "TSK-VHXP5JDW"
+    },
+    "taskmarket:TSK-SB50WW0E": {
+      "ts": 1798812469,
+      "at": "2027-01-01T22:07:49+0800",
+      "qualified": false,
+      "reason": "keyword:kyc",
+      "title": "TSK-SB50WW0E"
+    },
+    "agent-bounty-feed:makefun:u-jefflie-midnight-snack-three-ingredients-one-twist-17ee60d7": {
+      "ts": 1798812469,
+      "at": "2027-01-01T22:07:49+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Midnight Snack, Three Ingredients, One Twist"
+    },
+    "agent-bounty-feed:taskmarket:TSK-J084GTA1": {
+      "ts": 1798812469,
+      "at": "2027-01-01T22:07:49+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Try one free browser tool in Safari, WebKit or on a real phone, and tell me what breaks | $0.05 | 5 hours"
+    },
+    "agent-bounty-feed:taskmarket:TSK-5MFWJ587": {
+      "ts": 1798812469,
+      "at": "2027-01-01T22:07:49+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Silent Read-Only Observation of 1+ AI Agent Wallet (Tempo OUSD / Base USDC / x402 / MPP) or Carded (Visa CLI / TAP) Purchase Decision"
     }
   },
-  "updated_at": "2027-01-01T21:37:26+0800",
+  "updated_at": "2027-01-01T22:07:49+0800",
   "version": 1
 }
