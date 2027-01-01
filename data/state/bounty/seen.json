@@ -39759,8 +39759,15 @@
       "qualified": false,
       "reason": "keyword:promo",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "taskmarket:TSK-Z895D83Q": {
+      "ts": 1798771043,
+      "at": "2027-01-01T10:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-Z895D83Q"
     }
   },
-  "updated_at": "2027-01-01T10:07:27+0800",
+  "updated_at": "2027-01-01T10:37:23+0800",
   "version": 1
 }
