@@ -40060,8 +40060,15 @@
       "qualified": false,
       "reason": "primary_rejected,keyword:kyc",
       "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-04 (paid in FLAPJAX)"
+    },
+    "taskmarket:TSK-6PMJ4ES6": {
+      "ts": 1798822345,
+      "at": "2027-01-02T00:52:25+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-6PMJ4ES6"
     }
   },
-  "updated_at": "2027-01-01T23:22:24+0800",
+  "updated_at": "2027-01-02T00:52:25+0800",
   "version": 1
 }
