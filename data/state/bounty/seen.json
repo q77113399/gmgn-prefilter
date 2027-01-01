@@ -40039,8 +40039,29 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "Silent Read-Only Observation of 1+ AI Agent Wallet (Tempo OUSD / Base USDC / x402 / MPP) or Carded (Visa CLI / TAP) Purchase Decision"
+    },
+    "agent-bounty-feed:makefun:u-toan-dinh-jammed-jaw-apology-2c1f0348": {
+      "ts": 1798816944,
+      "at": "2027-01-01T23:22:24+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Jammed Jaw Apology"
+    },
+    "agent-bounty-feed:taskmarket:TSK-VHXP5JDW": {
+      "ts": 1798816944,
+      "at": "2027-01-01T23:22:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:kyc",
+      "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-31 (paid in FLAPJAX)"
+    },
+    "agent-bounty-feed:taskmarket:TSK-SB50WW0E": {
+      "ts": 1798816944,
+      "at": "2027-01-01T23:22:24+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:kyc",
+      "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-04 (paid in FLAPJAX)"
     }
   },
-  "updated_at": "2027-01-01T22:07:49+0800",
+  "updated_at": "2027-01-01T23:22:24+0800",
   "version": 1
 }
