@@ -39836,8 +39836,15 @@
       "qualified": false,
       "reason": "requires:x_account",
       "title": "RoastFlip × Finch｜体验 AI 吐槽并分享反馈"
+    },
+    "taskmarket:TSK-T0JFPTT8": {
+      "ts": 1798788146,
+      "at": "2027-01-01T15:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-T0JFPTT8"
     }
   },
-  "updated_at": "2027-01-01T14:52:30+0800",
+  "updated_at": "2027-01-01T15:22:26+0800",
   "version": 1
 }
