@@ -39976,8 +39976,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "agent-bounty-feed:finch:da35dadc-af36-4e49-8e61-c14d414a674c": {
+      "ts": 1798798969,
+      "at": "2027-01-01T18:22:49+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "PopOasis × Finch | 公测：创作并分享你的新年视频"
     }
   },
-  "updated_at": "2027-01-01T17:34:33+0800",
+  "updated_at": "2027-01-01T18:22:49+0800",
   "version": 1
 }
