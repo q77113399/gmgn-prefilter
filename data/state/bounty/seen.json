@@ -40095,8 +40095,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Independent Set Blitz: Fastest Exact Graph Solver"
+    },
+    "make.fun:boost-x-daily-20270102-2000": {
+      "ts": 1798834045,
+      "at": "2027-01-02T04:07:25+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2027-01-02T03:07:26+0800",
+  "updated_at": "2027-01-02T04:07:25+0800",
   "version": 1
 }
