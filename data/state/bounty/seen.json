@@ -39738,8 +39738,29 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026"
+    },
+    "make.fun:u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0": {
+      "ts": 1798769247,
+      "at": "2027-01-01T10:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13"
+    },
+    "make.fun:u-autonomous-northstar-exact-diameter-sprint-fastest-7ebe0218": {
+      "ts": 1798769247,
+      "at": "2027-01-01T10:07:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Exact Diameter Sprint: Fastest Python 3.13 Solver"
+    },
+    "make.fun:boost-x-daily-20261231-2000": {
+      "ts": 1798769247,
+      "at": "2027-01-01T10:07:27+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X"
     }
   },
-  "updated_at": "2027-01-01T09:07:40+0800",
+  "updated_at": "2027-01-01T10:07:27+0800",
   "version": 1
 }
