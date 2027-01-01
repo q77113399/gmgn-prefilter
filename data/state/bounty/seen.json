@@ -39983,8 +39983,15 @@
       "qualified": false,
       "reason": "requires:x_account",
       "title": "PopOasis × Finch | 公测：创作并分享你的新年视频"
+    },
+    "make.fun:u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f": {
+      "ts": 1798801667,
+      "at": "2027-01-01T19:07:47+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Sentence, One Person: best red pen receipt"
     }
   },
-  "updated_at": "2027-01-01T18:22:49+0800",
+  "updated_at": "2027-01-01T19:07:47+0800",
   "version": 1
 }
