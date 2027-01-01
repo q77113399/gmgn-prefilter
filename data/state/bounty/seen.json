@@ -39787,8 +39787,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-0TDSE6D0"
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z895D83Q": {
+      "ts": 1798773752,
+      "at": "2027-01-01T11:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 12 · r123c8029 · optional PRE"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61": {
+      "ts": 1798773752,
+      "at": "2027-01-01T11:22:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Small Skill, One Real Receipt"
     }
   },
-  "updated_at": "2027-01-01T10:52:30+0800",
+  "updated_at": "2027-01-01T11:22:32+0800",
   "version": 1
 }
