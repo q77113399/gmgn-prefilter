@@ -39801,8 +39801,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Small Skill, One Real Receipt"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AQYNFMR5": {
+      "ts": 1798778250,
+      "at": "2027-01-01T12:37:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:kyc",
+      "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22"
     }
   },
-  "updated_at": "2027-01-01T11:22:32+0800",
+  "updated_at": "2027-01-01T12:37:30+0800",
   "version": 1
 }
