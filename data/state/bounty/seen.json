@@ -40088,8 +40088,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, for a general crypto audience. Include one concrete example a…"
+    },
+    "make.fun:u-bryanphan-independent-set-blitz-fastest-exact-graph-9dbeaa5f": {
+      "ts": 1798830446,
+      "at": "2027-01-02T03:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Independent Set Blitz: Fastest Exact Graph Solver"
     }
   },
-  "updated_at": "2027-01-02T01:22:29+0800",
+  "updated_at": "2027-01-02T03:07:26+0800",
   "version": 1
 }
