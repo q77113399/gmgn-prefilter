@@ -39815,8 +39815,15 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
+    },
+    "make.fun:desk-spec-rego-20261225": {
+      "ts": 1798783643,
+      "at": "2027-01-01T14:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Rego in JavaScript desk round: Friday 25 December 2026"
     }
   },
-  "updated_at": "2027-01-01T13:50:10+0800",
+  "updated_at": "2027-01-01T14:07:23+0800",
   "version": 1
 }
