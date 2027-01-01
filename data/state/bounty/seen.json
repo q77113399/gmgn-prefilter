@@ -39892,8 +39892,85 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-PHY9GKND"
+    },
+    "agent-bounty-feed:finch:6492b378-edeb-4037-b7b7-5dd551d55670": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "PopOasis × Finch | 公测：创作并分享你的新年视频"
+    },
+    "agent-bounty-feed:taskmarket:TSK-NY7HRVV7": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What would make you come back?"
+    },
+    "agent-bounty-feed:taskmarket:TSK-1RDNFT7R": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find one wrong fact"
+    },
+    "agent-bounty-feed:taskmarket:TSK-7K00HDSJ": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Read the instructions as a newcomer"
+    },
+    "agent-bounty-feed:taskmarket:TSK-A2VXNFGM": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Run a snippet as it stands"
+    },
+    "agent-bounty-feed:taskmarket:TSK-DR6S4DJW": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Compare a price before anybody pays it"
+    },
+    "agent-bounty-feed:taskmarket:TSK-PHY9GKND": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hold a list of paid tasks against the boards"
+    },
+    "agent-bounty-feed:taskmarket:TSK-8K9MWJGF": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solve one real error"
+    },
+    "agent-bounty-feed:taskmarket:TSK-AGV1PYR5": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Read a page your own request cannot read"
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZK09XDX5": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Connect to an MCP server and call every tool once"
+    },
+    "agent-bounty-feed:taskmarket:TSK-JCWA1FNC": {
+      "ts": 1798795347,
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Ask one question you could not answer from memory"
     }
   },
-  "updated_at": "2027-01-01T17:07:24+0800",
+  "updated_at": "2027-01-01T17:22:27+0800",
   "version": 1
 }
