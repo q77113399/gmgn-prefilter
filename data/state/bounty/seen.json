@@ -39710,8 +39710,36 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026"
+    },
+    "agent-bounty-feed:makefun:u-kin-word-break-counting-trial-fastest-exact-solver-a3734f3f": {
+      "ts": 1798765660,
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Word Break Counting Trial: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-G2Q5GXSP": {
+      "ts": 1798765660,
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join YouLikeHits using this link: https://ylkhts.cc/?id=2303477"
+    },
+    "agent-bounty-feed:taskmarket:TSK-E1W34G35": {
+      "ts": 1798765660,
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Register on the Nuvio Store AI Telegram bot using this link: https://t.me/Nuvio_Store_Ai_Bot?start=r7677855223"
+    },
+    "agent-bounty-feed:makefun:desk-sharpe-climb-20261231": {
+      "ts": 1798765660,
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026"
     }
   },
-  "updated_at": "2027-01-01T08:22:47+0800",
+  "updated_at": "2027-01-01T09:07:40+0800",
   "version": 1
 }
