@@ -40074,8 +40074,22 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Graph Coloring Blitz: Exact Chromatic Solver"
+    },
+    "agent-bounty-feed:makefun:u-kin-grid-escape-sprint-fastest-exact-solver-wins-2cc01c15": {
+      "ts": 1798824149,
+      "at": "2027-01-02T01:22:29+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Grid Escape Sprint: Fastest Exact Solver Wins"
+    },
+    "agent-bounty-feed:taskmarket:TSK-6PMJ4ES6": {
+      "ts": 1798824149,
+      "at": "2027-01-02T01:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Write a short, original explainer (150-250 words) of how GenLayer validators reach consensus on subjective questions, for a general crypto audience. Include one concrete example a…"
     }
   },
-  "updated_at": "2027-01-02T01:07:27+0800",
+  "updated_at": "2027-01-02T01:22:29+0800",
   "version": 1
 }
