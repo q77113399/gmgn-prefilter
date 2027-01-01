@@ -39766,8 +39766,29 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-Z895D83Q"
+    },
+    "make.fun:u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61": {
+      "ts": 1798771950,
+      "at": "2027-01-01T10:52:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Small Skill, One Real Receipt"
+    },
+    "taskmarket:TSK-AQYNFMR5": {
+      "ts": 1798771950,
+      "at": "2027-01-01T10:52:30+0800",
+      "qualified": false,
+      "reason": "keyword:kyc",
+      "title": "TSK-AQYNFMR5"
+    },
+    "taskmarket:TSK-0TDSE6D0": {
+      "ts": 1798771950,
+      "at": "2027-01-01T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-0TDSE6D0"
     }
   },
-  "updated_at": "2027-01-01T10:37:23+0800",
+  "updated_at": "2027-01-01T10:52:30+0800",
   "version": 1
 }
