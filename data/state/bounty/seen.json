@@ -39850,8 +39850,50 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "Triangle Census Blitz: Count Every Triangle in Python 3.13"
+    },
+    "taskmarket:TSK-NY7HRVV7": {
+      "ts": 1798794444,
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-NY7HRVV7"
+    },
+    "taskmarket:TSK-1RDNFT7R": {
+      "ts": 1798794444,
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-1RDNFT7R"
+    },
+    "taskmarket:TSK-7K00HDSJ": {
+      "ts": 1798794444,
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-7K00HDSJ"
+    },
+    "taskmarket:TSK-A2VXNFGM": {
+      "ts": 1798794444,
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-A2VXNFGM"
+    },
+    "taskmarket:TSK-DR6S4DJW": {
+      "ts": 1798794444,
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-DR6S4DJW"
+    },
+    "taskmarket:TSK-PHY9GKND": {
+      "ts": 1798794444,
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-PHY9GKND"
     }
   },
-  "updated_at": "2027-01-01T16:07:28+0800",
+  "updated_at": "2027-01-01T17:07:24+0800",
   "version": 1
 }
