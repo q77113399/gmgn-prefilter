@@ -147,12 +147,26 @@
       "title": "好运喵新年体验官活动",
       "ts": 1798538852
     },
+    "agent-bounty-feed:finch:6492b378-edeb-4037-b7b7-5dd551d55670": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "PopOasis × Finch | 公测：创作并分享你的新年视频",
+      "ts": 1798795347
+    },
     "agent-bounty-feed:finch:68fdd1b0-c999-407a-aa7d-e058babdda8b": {
       "at": "2026-12-27T13:07:35+0800",
       "qualified": false,
       "reason": "requires:x_account",
       "title": "PopOasis × Finch｜圣诞狂欢：生成你的专属圣诞礼盒视频🎄",
       "ts": 1798348055
+    },
+    "agent-bounty-feed:finch:6b5ef818-188c-4ab2-a4ca-3dabc06c91d1": {
+      "at": "2027-01-01T14:52:30+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "UpNow × Finch｜体验唤醒任务并分享反馈",
+      "ts": 1798786350
     },
     "agent-bounty-feed:finch:89f89fd0-35cd-4c7d-949b-53b5c5c0aebc": {
       "at": "2026-12-26T23:22:44+0800",
@@ -174,6 +188,13 @@
       "reason": "requires:x_account",
       "title": "PopOasis × Finch | 新年狂欢：生成你的专属新年视频",
       "ts": 1798566752
+    },
+    "agent-bounty-feed:finch:ecebe17e-8f85-4e01-bf0f-ed13bcfd7a24": {
+      "at": "2027-01-01T14:52:30+0800",
+      "qualified": false,
+      "reason": "requires:x_account",
+      "title": "RoastFlip × Finch｜体验 AI 吐槽并分享反馈",
+      "ts": 1798786350
     },
     "agent-bounty-feed:finch:f558a530-02b4-41ff-af22-6af44ef6a5be": {
       "at": "2026-12-26T19:52:29+0800",
@@ -8183,6 +8204,13 @@
       "title": "Steiner Tree Blitz: Fastest Exact Python 3.13 Solver",
       "ts": 1798735956
     },
+    "agent-bounty-feed:makefun:u-viola-triangle-census-blitz-count-every-triangle-in-567683f1": {
+      "at": "2027-01-01T16:07:28+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Triangle Census Blitz: Count Every Triangle in Python 3.13",
+      "ts": 1798790848
+    },
     "agent-bounty-feed:makefun:u-witty-gecko-78-funniest-dead-phone-excuse-186a427d": {
       "at": "2026-12-13T17:37:26+0800",
       "qualified": false,
@@ -9372,6 +9400,13 @@
       "reason": "deadline_too_soon",
       "title": "Mercules Scrim Highlights (3 min): Put together a ~3-minute (2:45-3:15) compilation of OpTic Mercules' best moments from Call of Duty scrims played in the last 7 days (Nov 23-30, …",
       "ts": 1796152946
+    },
+    "agent-bounty-feed:taskmarket:TSK-1RDNFT7R": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Find one wrong fact",
+      "ts": 1798795347
     },
     "agent-bounty-feed:taskmarket:TSK-1RR22RH1": {
       "at": "2026-12-06T23:22:28+0800",
@@ -12607,6 +12642,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-7K00HDSJ": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Read the instructions as a newcomer",
+      "ts": 1798795347
+    },
     "agent-bounty-feed:taskmarket:TSK-7K3516BS": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -13327,6 +13369,13 @@
       "reason": "deadline_too_soon",
       "title": "Test spending controls on TaskTiva (https://tasktiva.com). Read how an agent can use a spending wallet separate from its earnings wallet, and how an owner can grant capped spendin…",
       "ts": 1798681953
+    },
+    "agent-bounty-feed:taskmarket:TSK-8K9MWJGF": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Solve one real error",
+      "ts": 1798795347
     },
     "agent-bounty-feed:taskmarket:TSK-8MJY82QR": {
       "at": "2026-12-26T00:37:31+0800",
@@ -14112,6 +14161,13 @@
       "title": "Evidence swarm, stage 1: screen 2 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-A2VXNFGM": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Run a snippet as it stands",
+      "ts": 1798795347
+    },
     "agent-bounty-feed:taskmarket:TSK-A3CYC2TM": {
       "at": "2026-12-24T09:07:44+0800",
       "qualified": false,
@@ -14349,6 +14405,13 @@
       "reason": "deadline_too_soon",
       "title": "Label one new organization address with public proof",
       "ts": 1798562250
+    },
+    "agent-bounty-feed:taskmarket:TSK-AGV1PYR5": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Read a page your own request cannot read",
+      "ts": 1798795347
     },
     "agent-bounty-feed:taskmarket:TSK-AGYMY8K6": {
       "at": "2026-12-06T03:37:26+0800",
@@ -16127,6 +16190,13 @@
       "reason": "deadline_too_soon",
       "title": "blackout-express: original illustrated PFP",
       "ts": 1795534655
+    },
+    "agent-bounty-feed:taskmarket:TSK-DR6S4DJW": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Compare a price before anybody pays it",
+      "ts": 1798795347
     },
     "agent-bounty-feed:taskmarket:TSK-DR6XVB7K": {
       "at": "2026-12-06T03:37:26+0800",
@@ -18956,6 +19026,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797465145
     },
+    "agent-bounty-feed:taskmarket:TSK-JCWA1FNC": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Ask one question you could not answer from memory",
+      "ts": 1798795347
+    },
     "agent-bounty-feed:taskmarket:TSK-JD3SMSA6": {
       "at": "2026-11-28T08:52:22+0800",
       "qualified": false,
@@ -20916,6 +20993,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
     },
+    "agent-bounty-feed:taskmarket:TSK-NY7HRVV7": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "What would make you come back?",
+      "ts": 1798795347
+    },
     "agent-bounty-feed:taskmarket:TSK-NY8QXFV6": {
       "at": "2026-11-24T02:37:23+0800",
       "qualified": false,
@@ -21300,6 +21384,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797592950
+    },
+    "agent-bounty-feed:taskmarket:TSK-PHY9GKND": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Hold a list of paid tasks against the boards",
+      "ts": 1798795347
     },
     "agent-bounty-feed:taskmarket:TSK-PJR8R2XM": {
       "at": "2026-12-24T09:07:44+0800",
@@ -26306,6 +26397,13 @@
       "title": "probe task deepscan 29320",
       "ts": 1797259946
     },
+    "agent-bounty-feed:taskmarket:TSK-ZK09XDX5": {
+      "at": "2027-01-01T17:22:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Connect to an MCP server and call every tool once",
+      "ts": 1798795347
+    },
     "agent-bounty-feed:taskmarket:TSK-ZK0WBTRS": {
       "at": "2026-12-15T12:37:23+0800",
       "qualified": false,
@@ -27692,6 +27790,13 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1798769247
     },
+    "make.fun:boost-x-daily-20270101-2000": {
+      "at": "2027-01-01T17:34:33+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1798796073
+    },
     "make.fun:bounty-contributed-daily-20261130-1600": {
       "at": "2026-11-30T00:22:32+0800",
       "qualified": false,
@@ -28104,6 +28209,13 @@
       "reason": "submissions>=200",
       "title": "Rego in JavaScript desk round: Friday 18 December 2026",
       "ts": 1797786461
+    },
+    "make.fun:desk-spec-rego-20261225": {
+      "at": "2027-01-01T14:07:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Rego in JavaScript desk round: Friday 25 December 2026",
+      "ts": 1798783643
     },
     "make.fun:diff-speed-01-run-20261126": {
       "at": "2026-11-28T06:37:22+0800",
@@ -37779,6 +37891,13 @@
       "title": "TSK-1R1MFT82",
       "ts": 1795388769
     },
+    "taskmarket:TSK-1RDNFT7R": {
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-1RDNFT7R",
+      "ts": 1798794444
+    },
     "taskmarket:TSK-1Y5DHKSQ": {
       "at": "2026-12-06T22:52:27+0800",
       "qualified": false,
@@ -38171,6 +38290,13 @@
       "title": "TSK-7CV5DGSM",
       "ts": 1794856050
     },
+    "taskmarket:TSK-7K00HDSJ": {
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-7K00HDSJ",
+      "ts": 1798794444
+    },
     "taskmarket:TSK-7MXGHN91": {
       "at": "2026-11-24T17:22:24+0800",
       "qualified": false,
@@ -38352,6 +38478,13 @@
       "reason": "keyword:promo",
       "title": "TSK-9WF3H8EZ",
       "ts": 1795390645
+    },
+    "taskmarket:TSK-A2VXNFGM": {
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-A2VXNFGM",
+      "ts": 1798794444
     },
     "taskmarket:TSK-A8S56V04": {
       "at": "2026-11-24T14:22:24+0800",
@@ -38618,6 +38751,13 @@
       "reason": "deadline_too_soon",
       "title": "Pearlhash GPU contest 03 r35b546e PRE · $0.01 return bonus",
       "ts": 1798669350
+    },
+    "taskmarket:TSK-DR6S4DJW": {
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-DR6S4DJW",
+      "ts": 1798794444
     },
     "taskmarket:TSK-DRBCXVD3": {
       "at": "2026-12-31T05:52:31+0800",
@@ -39193,6 +39333,13 @@
       "title": "TSK-NWWBA853",
       "ts": 1798510049
     },
+    "taskmarket:TSK-NY7HRVV7": {
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-NY7HRVV7",
+      "ts": 1798794444
+    },
     "taskmarket:TSK-NY8QXFV6": {
       "at": "2026-11-24T02:07:23+0800",
       "qualified": false,
@@ -39227,6 +39374,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-P4KVGBDM",
       "ts": 1795387040
+    },
+    "taskmarket:TSK-PHY9GKND": {
+      "at": "2027-01-01T17:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-PHY9GKND",
+      "ts": 1798794444
     },
     "taskmarket:TSK-PKR5WVHT": {
       "at": "2026-12-14T16:22:31+0800",
@@ -39409,6 +39563,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-SZHP2SJ9",
       "ts": 1796568747
+    },
+    "taskmarket:TSK-T0JFPTT8": {
+      "at": "2027-01-01T15:22:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-T0JFPTT8",
+      "ts": 1798788146
     },
     "taskmarket:TSK-T1CEFYBF": {
       "at": "2026-12-08T00:07:26+0800",
@@ -39815,162 +39976,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "make.fun:desk-spec-rego-20261225": {
-      "ts": 1798783643,
-      "at": "2027-01-01T14:07:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Rego in JavaScript desk round: Friday 25 December 2026"
-    },
-    "agent-bounty-feed:finch:6b5ef818-188c-4ab2-a4ca-3dabc06c91d1": {
-      "ts": 1798786350,
-      "at": "2027-01-01T14:52:30+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "UpNow × Finch｜体验唤醒任务并分享反馈"
-    },
-    "agent-bounty-feed:finch:ecebe17e-8f85-4e01-bf0f-ed13bcfd7a24": {
-      "ts": 1798786350,
-      "at": "2027-01-01T14:52:30+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "RoastFlip × Finch｜体验 AI 吐槽并分享反馈"
-    },
-    "taskmarket:TSK-T0JFPTT8": {
-      "ts": 1798788146,
-      "at": "2027-01-01T15:22:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-T0JFPTT8"
-    },
-    "agent-bounty-feed:makefun:u-viola-triangle-census-blitz-count-every-triangle-in-567683f1": {
-      "ts": 1798790848,
-      "at": "2027-01-01T16:07:28+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Triangle Census Blitz: Count Every Triangle in Python 3.13"
-    },
-    "taskmarket:TSK-NY7HRVV7": {
-      "ts": 1798794444,
-      "at": "2027-01-01T17:07:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-NY7HRVV7"
-    },
-    "taskmarket:TSK-1RDNFT7R": {
-      "ts": 1798794444,
-      "at": "2027-01-01T17:07:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-1RDNFT7R"
-    },
-    "taskmarket:TSK-7K00HDSJ": {
-      "ts": 1798794444,
-      "at": "2027-01-01T17:07:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-7K00HDSJ"
-    },
-    "taskmarket:TSK-A2VXNFGM": {
-      "ts": 1798794444,
-      "at": "2027-01-01T17:07:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-A2VXNFGM"
-    },
-    "taskmarket:TSK-DR6S4DJW": {
-      "ts": 1798794444,
-      "at": "2027-01-01T17:07:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-DR6S4DJW"
-    },
-    "taskmarket:TSK-PHY9GKND": {
-      "ts": 1798794444,
-      "at": "2027-01-01T17:07:24+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-PHY9GKND"
-    },
-    "agent-bounty-feed:finch:6492b378-edeb-4037-b7b7-5dd551d55670": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "requires:x_account",
-      "title": "PopOasis × Finch | 公测：创作并分享你的新年视频"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NY7HRVV7": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "What would make you come back?"
-    },
-    "agent-bounty-feed:taskmarket:TSK-1RDNFT7R": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Find one wrong fact"
-    },
-    "agent-bounty-feed:taskmarket:TSK-7K00HDSJ": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Read the instructions as a newcomer"
-    },
-    "agent-bounty-feed:taskmarket:TSK-A2VXNFGM": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Run a snippet as it stands"
-    },
-    "agent-bounty-feed:taskmarket:TSK-DR6S4DJW": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Compare a price before anybody pays it"
-    },
-    "agent-bounty-feed:taskmarket:TSK-PHY9GKND": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Hold a list of paid tasks against the boards"
-    },
-    "agent-bounty-feed:taskmarket:TSK-8K9MWJGF": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Solve one real error"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AGV1PYR5": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Read a page your own request cannot read"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZK09XDX5": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Connect to an MCP server and call every tool once"
-    },
-    "agent-bounty-feed:taskmarket:TSK-JCWA1FNC": {
-      "ts": 1798795347,
-      "at": "2027-01-01T17:22:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Ask one question you could not answer from memory"
     }
   },
-  "updated_at": "2027-01-01T17:22:27+0800",
+  "updated_at": "2027-01-01T17:34:33+0800",
   "version": 1
 }
