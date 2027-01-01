@@ -40067,8 +40067,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-6PMJ4ES6"
+    },
+    "make.fun:u-anhtan7d123-graph-coloring-blitz-exact-chromatic-6ac31a4a": {
+      "ts": 1798823247,
+      "at": "2027-01-02T01:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Graph Coloring Blitz: Exact Chromatic Solver"
     }
   },
-  "updated_at": "2027-01-02T00:52:25+0800",
+  "updated_at": "2027-01-02T01:07:27+0800",
   "version": 1
 }
