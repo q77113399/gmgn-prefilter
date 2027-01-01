@@ -39990,8 +39990,15 @@
       "qualified": false,
       "reason": "submissions>=200",
       "title": "One Sentence, One Person: best red pen receipt"
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-one-sentence-one-person-best-red-pen-a1b1da0f": {
+      "ts": 1798803447,
+      "at": "2027-01-01T19:37:27+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Sentence, One Person: best red pen receipt"
     }
   },
-  "updated_at": "2027-01-01T19:07:47+0800",
+  "updated_at": "2027-01-01T19:37:27+0800",
   "version": 1
 }
