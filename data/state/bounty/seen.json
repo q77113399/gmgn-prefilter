@@ -39703,8 +39703,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "The Wayin Receipt: One Line the Scout Reads First"
+    },
+    "make.fun:desk-sharpe-climb-20261231": {
+      "ts": 1798762967,
+      "at": "2027-01-01T08:22:47+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026"
     }
   },
-  "updated_at": "2027-01-01T07:52:34+0800",
+  "updated_at": "2027-01-01T08:22:47+0800",
   "version": 1
 }
