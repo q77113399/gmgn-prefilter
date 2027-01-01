@@ -39997,8 +39997,15 @@
       "qualified": false,
       "reason": "primary_rejected,submissions>=200",
       "title": "One Sentence, One Person: best red pen receipt"
+    },
+    "taskmarket:TSK-J084GTA1": {
+      "ts": 1798810646,
+      "at": "2027-01-01T21:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-J084GTA1"
     }
   },
-  "updated_at": "2027-01-01T19:37:27+0800",
+  "updated_at": "2027-01-01T21:37:26+0800",
   "version": 1
 }
