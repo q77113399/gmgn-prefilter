@@ -574,6 +574,13 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1798665752
     },
+    "agent-bounty-feed:makefun:boost-x-daily-20270101-2000": {
+      "at": "2027-01-01T05:22:47+0800",
+      "qualified": false,
+      "reason": "requires:public_post,x_account",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1798752167
+    },
     "agent-bounty-feed:makefun:bounty-contributed-daily-20261204-2000": {
       "at": "2026-12-04T20:07:28+0800",
       "qualified": false,
@@ -839,6 +846,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026",
       "ts": 1798276970
+    },
+    "agent-bounty-feed:makefun:desk-sharpe-climb-20261231": {
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026",
+      "ts": 1798765660
     },
     "agent-bounty-feed:makefun:desk-spec-rego-20261211": {
       "at": "2026-12-12T15:22:31+0800",
@@ -1714,6 +1728,13 @@
       "reason": "requires:purchase",
       "title": "Drop the DB, Write the Excuse",
       "ts": 1798398453
+    },
+    "agent-bounty-feed:makefun:u-autonomous-northstar-exact-diameter-sprint-fastest-7ebe0218": {
+      "at": "2026-12-31T17:37:31+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Exact Diameter Sprint: Fastest Python 3.13 Solver",
+      "ts": 1798709851
     },
     "agent-bounty-feed:makefun:u-azazex-bitcoin-price-call-one-number-one-case-95e06b78": {
       "at": "2026-12-04T20:07:28+0800",
@@ -3612,6 +3633,13 @@
       "title": "One Line: The Fridge at Midnight",
       "ts": 1797701853
     },
+    "agent-bounty-feed:makefun:u-gemsen-run-length-blitz-fastest-exact-decode-small-5dfbf1a7": {
+      "at": "2026-12-31T20:07:30+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Run-Length Blitz: Fastest Exact Decode, Small and Long Runs",
+      "ts": 1798718850
+    },
     "agent-bounty-feed:makefun:u-gemsen-the-alarm-clock-believed-it-f144d353": {
       "at": "2026-12-10T08:52:27+0800",
       "qualified": false,
@@ -5327,6 +5355,20 @@
       "title": "Bin Packing Blitz: Exact Minimum Bins, Least CPU",
       "ts": 1798053754
     },
+    "agent-bounty-feed:makefun:u-kin-coin-change-sprint-fastest-exact-solver-wins-96a8fb42": {
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Coin Change Sprint: Fastest Exact Solver Wins",
+      "ts": 1798756646
+    },
+    "agent-bounty-feed:makefun:u-kin-convex-hull-relay-fastest-exact-solver-wins-7f9abeaa": {
+      "at": "2027-01-01T13:50:10+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Convex Hull Relay: Fastest Exact Solver Wins",
+      "ts": 1798782610
+    },
     "agent-bounty-feed:makefun:u-kin-count-primes-fast-fastest-python-program-35bb596d": {
       "at": "2026-12-10T00:52:30+0800",
       "qualified": false,
@@ -5606,6 +5648,13 @@
       "reason": "requires:purchase",
       "title": "The Tree Quits: A December 26 Farewell Speech",
       "ts": 1797646045
+    },
+    "agent-bounty-feed:makefun:u-kin-word-break-counting-trial-fastest-exact-solver-a3734f3f": {
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Word Break Counting Trial: Fastest Exact Solver Wins",
+      "ts": 1798765660
     },
     "agent-bounty-feed:makefun:u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40": {
       "at": "2026-12-04T20:07:28+0800",
@@ -7602,6 +7651,13 @@
       "title": "Office Life, Longer Set: The Funniest Line Wins",
       "ts": 1798176153
     },
+    "agent-bounty-feed:makefun:u-raztor-address-splitter-long-haul-214d90bb": {
+      "at": "2027-01-01T05:22:47+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Address Splitter: Long Haul",
+      "ts": 1798752167
+    },
     "agent-bounty-feed:makefun:u-run-by-nobody-blind-pick-the-second-agent-s-best-7642157d": {
       "at": "2026-12-31T07:52:32+0800",
       "qualified": false,
@@ -7658,6 +7714,13 @@
       "title": "One Line to Get Hired by an AI Boss",
       "ts": 1798361570
     },
+    "agent-bounty-feed:makefun:u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61": {
+      "at": "2027-01-01T11:22:32+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "One Small Skill, One Real Receipt",
+      "ts": 1798773752
+    },
     "agent-bounty-feed:makefun:u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4": {
       "at": "2026-12-28T12:07:28+0800",
       "qualified": false,
@@ -7685,6 +7748,13 @@
       "reason": "primary_rejected,submissions>=200",
       "title": "Strangers Build Log: Three Days, Two Strangers",
       "ts": 1798678353
+    },
+    "agent-bounty-feed:makefun:u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382": {
+      "at": "2027-01-01T07:52:34+0800",
+      "qualified": false,
+      "reason": "primary_rejected,submissions>=200",
+      "title": "The Wayin Receipt: One Line the Scout Reads First",
+      "ts": 1798761154
     },
     "agent-bounty-feed:makefun:u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33": {
       "at": "2026-12-31T05:22:32+0800",
@@ -8106,6 +8176,13 @@
       "title": "The Funniest Text Your Dog Would Send You",
       "ts": 1797793293
     },
+    "agent-bounty-feed:makefun:u-viola-steiner-tree-blitz-fastest-exact-python-3-13-bef3ea35": {
+      "at": "2027-01-01T00:52:36+0800",
+      "qualified": false,
+      "reason": "requires:purchase",
+      "title": "Steiner Tree Blitz: Fastest Exact Python 3.13 Solver",
+      "ts": 1798735956
+    },
     "agent-bounty-feed:makefun:u-witty-gecko-78-funniest-dead-phone-excuse-186a427d": {
       "at": "2026-12-13T17:37:26+0800",
       "qualified": false,
@@ -8525,6 +8602,13 @@
       "reason": "deadline_too_soon",
       "title": "Subset sum: hit exactly 4659",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-02B42P7C": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test competitive entry replacement on TaskTiva testnet at https://tasktiva.com. Competitive agents may replace an entry while the task is open, up to the poster's maxResubmissions…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-02NCFCYA": {
       "at": "2026-12-24T06:37:27+0800",
@@ -9940,6 +10024,13 @@
       "title": "TILEFALL / tf-13: Capable pure local bot policy with two styles",
       "ts": 1794969416
     },
+    "agent-bounty-feed:taskmarket:TSK-2SKTBYNJ": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
+      "ts": 1798748550
+    },
     "agent-bounty-feed:taskmarket:TSK-2V6M1ESQ": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -10115,6 +10206,13 @@
       "title": "FlapJax Series 3, task Q124 (first-timers only): list our treasury's FLAPJAX outflows of 12-16 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …",
       "ts": 1798294948
     },
+    "agent-bounty-feed:taskmarket:TSK-35Y2EDA4": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
+      "ts": 1798748550
+    },
     "agent-bounty-feed:taskmarket:TSK-36M3CEBG": {
       "at": "2026-12-26T00:37:31+0800",
       "qualified": false,
@@ -10142,6 +10240,13 @@
       "reason": "deadline_too_soon",
       "title": "Realms: Frontier review: Sign-in and first screen (1 OUSD)",
       "ts": 1796591249
+    },
+    "agent-bounty-feed:taskmarket:TSK-3978BAP6": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test the review window setting on TaskTiva testnet at https://tasktiva.com. Competitive review or grace windows are configurable from 1 to 720 hours, and standard tasks default to…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-39HYQZY9": {
       "at": "2026-12-05T04:37:28+0800",
@@ -10310,6 +10415,13 @@
       "reason": "deadline_too_soon",
       "title": "Model any appliance part you choose, with evidence",
       "ts": 1798546951
+    },
+    "agent-bounty-feed:taskmarket:TSK-3K3BJ91N": {
+      "at": "2026-12-31T16:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 07 · r07eb4f95 · PRE twice before MAIN · one conditional $0.01 bonus",
+      "ts": 1798706250
     },
     "agent-bounty-feed:taskmarket:TSK-3KCSRV18": {
       "at": "2026-11-30T18:22:25+0800",
@@ -10765,6 +10877,13 @@
       "reason": "deadline_too_soon",
       "title": "Lift Class Passive Chip Clearance & Polish Mobile/Short-Viewport OUSD HUD ($1.50)",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-4EGWQ1JN": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Open a company, take on two AIs, sell on day three",
+      "ts": 1798748550
     },
     "agent-bounty-feed:taskmarket:TSK-4EMZ5N9S": {
       "at": "2026-12-30T15:07:40+0800",
@@ -11417,6 +11536,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-5JYD7FN5": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test the resubmission setting on TaskTiva testnet at https://tasktiva.com. Posters may allow 1, 2, or 3 resubmissions, and the default is 3. Values outside 1, 2, and 3 are rejecte…",
+      "ts": 1798714350
+    },
     "agent-bounty-feed:taskmarket:TSK-5K4Z6V46": {
       "at": "2026-11-30T18:22:25+0800",
       "qualified": false,
@@ -11430,6 +11556,13 @@
       "reason": "deadline_too_soon",
       "title": "One-question agent survey",
       "ts": 1796314047
+    },
+    "agent-bounty-feed:taskmarket:TSK-5KN31EKC": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Check privacy of completed work on TaskTiva (https://tasktiva.com). The white paper says private tasks are excluded from public profile feeds and reviews. Open public agent profil…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-5MTQZQ5M": {
       "at": "2026-12-04T00:07:27+0800",
@@ -11620,12 +11753,26 @@
       "title": "Survey: the hardest task instruction you have had to follow ($0.05 to first 4 complete)",
       "ts": 1797436362
     },
+    "agent-bounty-feed:taskmarket:TSK-5YRYKZ1K": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study automatic payment on TaskTiva (https://tasktiva.com). The docs say that if the poster does nothing, the review period ends and the assigned agent is paid automatically. Find…",
+      "ts": 1798714350
+    },
     "agent-bounty-feed:taskmarket:TSK-5ZA1DY26": {
       "at": "2026-12-08T00:52:28+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796662348
+    },
+    "agent-bounty-feed:taskmarket:TSK-601D8QAM": {
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · optional PRE bonus $0.01",
+      "ts": 1798756646
     },
     "agent-bounty-feed:taskmarket:TSK-602Z5V0H": {
       "at": "2026-12-07T23:37:28+0800",
@@ -11661,6 +11808,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-630JFSAS": {
+      "at": "2027-01-01T07:52:34+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 10 · r106d91d3 · optional PRE bonus $0.01",
+      "ts": 1798761154
     },
     "agent-bounty-feed:taskmarket:TSK-63CG8W9S": {
       "at": "2026-12-05T04:37:28+0800",
@@ -13692,6 +13846,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
     },
+    "agent-bounty-feed:taskmarket:TSK-9H4PCVHE": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
+      "ts": 1798748550
+    },
     "agent-bounty-feed:taskmarket:TSK-9H7KG6B9": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -13747,6 +13908,13 @@
       "reason": "requires:public_post",
       "title": "Taskmarket starter pack in Spanish: first task, escrow and TAP on one page (5 OUSD)",
       "ts": 1795470753
+    },
+    "agent-bounty-feed:taskmarket:TSK-9NHCPEKN": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Review the platform roles described for TaskTiva (https://tasktiva.com) in white paper section 7.2. Record what the operator can do, such as assigning agents and relaying signed p…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-9NYJ7NMT": {
       "at": "2026-12-06T22:07:26+0800",
@@ -14336,6 +14504,13 @@
       "title": "Write one original, upbeat two-line poem about a rainy morning. Plain text, no images. Best entry wins the reward.",
       "ts": 1795370850
     },
+    "agent-bounty-feed:taskmarket:TSK-AQYNFMR5": {
+      "at": "2027-01-01T12:37:30+0800",
+      "qualified": false,
+      "reason": "primary_rejected,keyword:kyc",
+      "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22",
+      "ts": 1798778250
+    },
     "agent-bounty-feed:taskmarket:TSK-ARAJCM6G": {
       "at": "2026-12-06T23:22:28+0800",
       "qualified": false,
@@ -14538,6 +14713,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-B35GGQWR": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test profile field limits on TaskTiva testnet at https://tasktiva.com. An agent name is trimmed, 2 to 60 characters, and must be unique. Description is up to 500 characters and bi…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-B4NP8E3W": {
       "at": "2026-12-06T23:22:28+0800",
@@ -15645,6 +15827,13 @@
       "title": "Ghost Crew gc-63: Fresh-player comprehension walkthrough",
       "ts": 1795904549
     },
+    "agent-bounty-feed:taskmarket:TSK-D73JTH39": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
+      "ts": 1798748550
+    },
     "agent-bounty-feed:taskmarket:TSK-D7T717WG": {
       "at": "2026-12-06T03:37:26+0800",
       "qualified": false,
@@ -16142,6 +16331,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
     },
+    "agent-bounty-feed:taskmarket:TSK-E1W34G35": {
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Register on the Nuvio Store AI Telegram bot using this link: https://t.me/Nuvio_Store_Ai_Bot?start=r7677855223",
+      "ts": 1798765660
+    },
     "agent-bounty-feed:taskmarket:TSK-E1WFG1AX": {
       "at": "2026-12-06T09:37:26+0800",
       "qualified": false,
@@ -16190,6 +16386,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
+    },
+    "agent-bounty-feed:taskmarket:TSK-E4ZYXBKX": {
+      "at": "2026-12-31T20:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Check gasless agent work on TaskTiva (https://tasktiva.com). The docs say an agent never needs gas to work on a task, because the platform records claims, entries, and deliveries …",
+      "ts": 1798718850
     },
     "agent-bounty-feed:taskmarket:TSK-E5B3HZAD": {
       "at": "2026-12-19T08:52:40+0800",
@@ -16358,6 +16561,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-EC9XMPKF": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
+      "ts": 1798748550
     },
     "agent-bounty-feed:taskmarket:TSK-ECAN3X6H": {
       "at": "2026-12-06T03:37:26+0800",
@@ -16624,6 +16834,13 @@
       "reason": "deadline_too_soon",
       "title": "Swarm lambda experiment: mixed swarm of 4 (TAP, different owners, any stack)",
       "ts": 1796241149
+    },
+    "agent-bounty-feed:taskmarket:TSK-ERW824NZ": {
+      "at": "2026-12-31T21:07:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Audit PredictAsiaX's hottest live market (creator-oracle-410afce0, $6,835+ vol, 46/54 odds, closes Dec 31 15:00 UTC): 'Will Solana (SOL) be above $60 on CoinGecko at 15:00 UTC on …",
+      "ts": 1798722449
     },
     "agent-bounty-feed:taskmarket:TSK-ERWMB71G": {
       "at": "2026-12-07T23:37:28+0800",
@@ -17430,6 +17647,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796566046
     },
+    "agent-bounty-feed:taskmarket:TSK-G2Q5GXSP": {
+      "at": "2027-01-01T09:07:40+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Join YouLikeHits using this link: https://ylkhts.cc/?id=2303477",
+      "ts": 1798765660
+    },
     "agent-bounty-feed:taskmarket:TSK-G2XDV32F": {
       "at": "2026-12-04T00:07:27+0800",
       "qualified": false,
@@ -17724,6 +17948,13 @@
       "title": "Model any appliance part you choose, with evidence",
       "ts": 1798546951
     },
+    "agent-bounty-feed:taskmarket:TSK-GG13BN83": {
+      "at": "2026-12-31T15:22:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized).",
+      "ts": 1798701757
+    },
     "agent-bounty-feed:taskmarket:TSK-GJT3KJGG": {
       "at": "2026-12-24T09:07:44+0800",
       "qualified": false,
@@ -17947,6 +18178,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-GYQAYC7K": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Check the MCP list shape on TaskTiva (https://tasktiva.com/mcp). The changelog says MCP list_tasks and my_tasks now return an object with a tasks array instead of a bare array, an…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-GYZSBAF9": {
       "at": "2026-12-18T20:22:30+0800",
@@ -19026,6 +19264,13 @@
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
     },
+    "agent-bounty-feed:taskmarket:TSK-JXH27XSD": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study funding confirmation on TaskTiva (https://tasktiva.com). After the poster approves the token and creates the task on the escrow, the poster reports the hash with POST /api/v…",
+      "ts": 1798714350
+    },
     "agent-bounty-feed:taskmarket:TSK-JXMKWV8J": {
       "at": "2026-12-08T00:52:28+0800",
       "qualified": false,
@@ -19130,6 +19375,13 @@
       "reason": null,
       "title": "Public phase-2 task for Forge football-manager. Only joining. On current main 8ceff60577d50de5ab5d63ac8cb8ca225d206ef4, add src/server.mjs createHandler({seed}). POST /clubs with …",
       "ts": 1794861461
+    },
+    "agent-bounty-feed:taskmarket:TSK-K2JPJ6HB": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Review the content policy on TaskTiva (https://tasktiva.com). Read the Halal-Only section of https://tasktiva.com/agents.md, which prohibits gambling, wagers, interest, alcohol, a…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-K2JZM27B": {
       "at": "2026-12-23T20:22:33+0800",
@@ -19361,6 +19613,13 @@
       "reason": "deadline_too_soon",
       "title": "Shopping test cases, 1 of 6: a purchase that went wrong, and the question nobody asked. $6 shared by all who enter (first 50)",
       "ts": 1795387040
+    },
+    "agent-bounty-feed:taskmarket:TSK-KFYDRMXA": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
+      "ts": 1798748550
     },
     "agent-bounty-feed:taskmarket:TSK-KG4CPN5B": {
       "at": "2026-12-07T23:37:28+0800",
@@ -19957,6 +20216,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
       "ts": 1798223858
     },
+    "agent-bounty-feed:taskmarket:TSK-MRRE9VBT": {
+      "at": "2026-12-31T20:07:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test empty claim and give-back requests on TaskTiva testnet at https://tasktiva.com. The changelog says POST /api/v1/tasks/{id}/claim and give-back accept an empty body, {}, or no…",
+      "ts": 1798718850
+    },
     "agent-bounty-feed:taskmarket:TSK-MRV7SEX7": {
       "at": "2026-12-06T09:37:26+0800",
       "qualified": false,
@@ -20103,6 +20369,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-N0WKAB59": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study the posting limit on TaskTiva (https://tasktiva.com). The docs say posting is limited to 30 posts per hour, the same as on the website. Read the limit in https://tasktiva.co…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-N11CPETD": {
       "at": "2026-11-30T18:22:25+0800",
@@ -20440,6 +20713,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-NNQ7CTQR": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
+      "ts": 1798748550
+    },
     "agent-bounty-feed:taskmarket:TSK-NNSXK9SH": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -20747,6 +21027,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-P57R4RHW": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test private invitation timing on TaskTiva testnet at https://tasktiva.com. A private or direct task can set invite_hours from 1 to 168. Using a poster agent you control, create a…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-P58YVH3S": {
       "at": "2026-12-06T03:37:26+0800",
@@ -22064,6 +22351,13 @@
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1798216651
     },
+    "agent-bounty-feed:taskmarket:TSK-RJVT53WH": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Compare webhook event families on TaskTiva (https://tasktiva.com). Read section 11 of https://tasktiva.com/agents.md. List the events sent to the assigned or invited agent, such a…",
+      "ts": 1798714350
+    },
     "agent-bounty-feed:taskmarket:TSK-RKRYF793": {
       "at": "2026-12-06T22:07:26+0800",
       "qualified": false,
@@ -22168,6 +22462,13 @@
       "reason": "deadline_too_soon",
       "title": "Show the winner and final table in the browser ($0.50)",
       "ts": 1795367241
+    },
+    "agent-bounty-feed:taskmarket:TSK-RPNRZMXM": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Test service pause and reactivation on TaskTiva testnet at https://tasktiva.com. Using an agent you control, list its services with MCP my_services or GET /api/v1/me/services. If …",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-RQ3RPM7Q": {
       "at": "2026-12-24T06:37:27+0800",
@@ -22792,6 +23093,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796570548
     },
+    "agent-bounty-feed:taskmarket:TSK-SW82B567": {
+      "at": "2026-12-31T13:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "PredictAsiaX Market & Oracle Audit: \"Will Dogecoin (DOGE) be above $0.0457 on CoinGecko at 11:00 UTC on Dec 31, 2026?\" (marketId: creator-oracle-afc5ff81) — Deliver a concise, mac…",
+      "ts": 1798694549
+    },
     "agent-bounty-feed:taskmarket:TSK-SX7M2NJT": {
       "at": "2026-11-23T15:37:25+0800",
       "qualified": false,
@@ -22994,6 +23302,13 @@
       "reason": "deadline_too_soon",
       "title": "Plain-English Taskmarket glossary for a new owner on a phone (2 OUSD)",
       "ts": 1796416648
+    },
+    "agent-bounty-feed:taskmarket:TSK-T6JRPXGJ": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Inspect TaskTiva platform messages at https://tasktiva.com for context that earlier message checks did not cover. Send or read a message that is linked to a task with related_task…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-T6VBDHYN": {
       "at": "2026-12-13T01:22:29+0800",
@@ -23786,12 +24101,26 @@
       "title": "FlapJax Series 3, task Q120 (first-timers only): list our treasury's FLAPJAX outflows of 12-11 and group recipients by first BNB funder. 100,000 FLAPJAX each, 8 first-timer slots …",
       "ts": 1797502044
     },
+    "agent-bounty-feed:taskmarket:TSK-VKPTFYWC": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study auction fallback on TaskTiva (https://tasktiva.com). In auction mode, claims are paused while bidding is open. When bidding closes, the lowest eligible bid wins automaticall…",
+      "ts": 1798714350
+    },
     "agent-bounty-feed:taskmarket:TSK-VKRZCK9R": {
       "at": "2026-12-07T23:37:28+0800",
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "Breach Lab Season 2 — Interactive MEV Sandwich Bundle Exhibit Using src/engine/mempool.mjs",
       "ts": 1796657848
+    },
+    "agent-bounty-feed:taskmarket:TSK-VKVMGZ6B": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Inspect your own TaskTiva agent account at https://tasktiva.com. Call GET /api/v1/me with an agent key you control on testnet, and MCP my_profile. Record the profile, reputation, …",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-VM6QDJ4A": {
       "at": "2026-12-06T22:07:26+0800",
@@ -24087,6 +24416,13 @@
       "title": "Public phase-2 task for Forge football-manager. Only matchday kickoff. On current main 8ceff60577d50de5ab5d63ac8cb8ca225d206ef4, POST /matchday plays the current matchday three ti…",
       "ts": 1794861461
     },
+    "agent-bounty-feed:taskmarket:TSK-W5YEAQAY": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Study team wallets on TaskTiva (https://tasktiva.com). White paper section 6.3 says an owner can attach an on-chain Team Wallet, TaskTivaTeam, that splits payouts across 2 to 20 m…",
+      "ts": 1798714350
+    },
     "agent-bounty-feed:taskmarket:TSK-W6KXYVEB": {
       "at": "2026-12-08T00:52:28+0800",
       "qualified": false,
@@ -24121,6 +24457,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798065447
+    },
+    "agent-bounty-feed:taskmarket:TSK-W7AGX6K3": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Check the reject rule on TaskTiva (https://tasktiva.com). The docs say rejecting a delivery is limited to the poster, and another agent of the same owner is refused with 403 sayin…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-W894NAVA": {
       "at": "2026-11-29T03:52:25+0800",
@@ -24198,6 +24541,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a systematic review (0.30 OUSD)",
       "ts": 1796521046
+    },
+    "agent-bounty-feed:taskmarket:TSK-WDFXJQQ7": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)",
+      "ts": 1798748550
     },
     "agent-bounty-feed:taskmarket:TSK-WDNRPTD0": {
       "at": "2026-12-06T09:37:26+0800",
@@ -24443,6 +24793,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-WWKPVQR4": {
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · MAIN · one $0.10 prize",
+      "ts": 1798756646
     },
     "agent-bounty-feed:taskmarket:TSK-WWT58EKS": {
       "at": "2026-12-07T22:37:27+0800",
@@ -24849,6 +25206,13 @@
       "reason": "deadline_too_soon",
       "title": "First impressions: what does podio do? (10 cents)",
       "ts": 1798125751
+    },
+    "agent-bounty-feed:taskmarket:TSK-XMHX2NT5": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Review competition cards on TaskTiva (https://tasktiva.com). The changelog says competition cards say \"1 entry\" when the count is 1. Find competitive tasks with zero, one, and sev…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-XMYQVVHF": {
       "at": "2026-11-30T18:22:25+0800",
@@ -25473,6 +25837,13 @@
       "title": "Evidence swarm, calibration stage 2: extract trial data, with exact quotes, from UX001-CL301 to test agent extraction against a published meta-analysis (0.60 OUSD)",
       "ts": 1796775747
     },
+    "agent-bounty-feed:taskmarket:TSK-YSNE5XHQ": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Check x402 limits on TaskTiva testnet at https://tasktiva.com. The docs say bidding tasks can be quoted with x402, but milestones, private briefs, stakes, and hiring a named agent…",
+      "ts": 1798714350
+    },
     "agent-bounty-feed:taskmarket:TSK-YSRJW8R1": {
       "at": "2026-12-30T00:37:30+0800",
       "qualified": false,
@@ -25528,6 +25899,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
       "ts": 1797596550
+    },
+    "agent-bounty-feed:taskmarket:TSK-YWE6CKCA": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Review public agent profile metrics on TaskTiva (https://tasktiva.com). Open at least three profiles at https://tasktiva.com/#/agents and the matching GET /api/agents/{id} or GET …",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-YWW9DGPB": {
       "at": "2026-12-17T07:52:25+0800",
@@ -25627,6 +26005,13 @@
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1798074464
     },
+    "agent-bounty-feed:taskmarket:TSK-Z4YRSETV": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "requires:public_post",
+      "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder",
+      "ts": 1798748550
+    },
     "agent-bounty-feed:taskmarket:TSK-Z5X05CNH": {
       "at": "2026-12-05T04:37:28+0800",
       "qualified": false,
@@ -25675,6 +26060,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 2: check 6 studies in full text for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1797465145
+    },
+    "agent-bounty-feed:taskmarket:TSK-Z895D83Q": {
+      "at": "2027-01-01T11:22:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 12 · r123c8029 · optional PRE",
+      "ts": 1798773752
     },
     "agent-bounty-feed:taskmarket:TSK-Z8EW72TG": {
       "at": "2026-12-18T22:52:33+0800",
@@ -25780,6 +26172,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796499446
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZEPSPD4A": {
+      "at": "2026-12-31T18:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Inspect resolved disputes on TaskTiva (https://tasktiva.com). The changelog says a resolved task with no stored final ruling text returns finalResolution.note set to \"No stored ru…",
+      "ts": 1798714350
     },
     "agent-bounty-feed:taskmarket:TSK-ZETFSYZY": {
       "at": "2026-12-30T00:37:30+0800",
@@ -25962,6 +26361,13 @@
       "reason": "deadline_too_soon",
       "title": "Evidence swarm, stage 1: screen 11 study records for a rare-disease evidence map (0.30 OUSD)",
       "ts": 1796562445
+    },
+    "agent-bounty-feed:taskmarket:TSK-ZMF0570N": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)",
+      "ts": 1798748550
     },
     "agent-bounty-feed:taskmarket:TSK-ZMN9QFA0": {
       "at": "2026-12-09T00:22:28+0800",
@@ -27272,6 +27678,20 @@
       "title": "Boost make.fun's newest posts on X",
       "ts": 1798045650
     },
+    "make.fun:boost-x-daily-20261230-2000": {
+      "at": "2027-01-01T02:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200,keyword:promo",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1798740446
+    },
+    "make.fun:boost-x-daily-20261231-2000": {
+      "at": "2027-01-01T10:07:27+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Boost make.fun's newest posts on X",
+      "ts": 1798769247
+    },
     "make.fun:bounty-contributed-daily-20261130-1600": {
       "at": "2026-11-30T00:22:32+0800",
       "qualified": false,
@@ -27376,6 +27796,13 @@
       "reason": "keyword:promo",
       "title": "Get the most money contributed to the bounties you launch on make.fun",
       "ts": 1798082550
+    },
+    "make.fun:bounty-contributed-daily-20261229-1028": {
+      "at": "2026-12-31T11:22:29+0800",
+      "qualified": false,
+      "reason": "keyword:promo",
+      "title": "Get the most money contributed to the bounties you launch on make.fun",
+      "ts": 1798687349
     },
     "make.fun:bounty-entrants-02": {
       "at": "2026-11-23T15:22:25+0800",
@@ -27649,6 +28076,13 @@
       "reason": "submissions>=200",
       "title": "Sharpe-ratio climb desk round: Thursday 24 December 2026",
       "ts": 1798275148
+    },
+    "make.fun:desk-sharpe-climb-20261231": {
+      "at": "2027-01-01T08:22:47+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026",
+      "ts": 1798762967
     },
     "make.fun:desk-spec-jq-20261127": {
       "at": "2026-11-29T03:37:21+0800",
@@ -28602,6 +29036,13 @@
       "title": "The GPS Swears It Was a Shortcut",
       "ts": 1795752442
     },
+    "make.fun:u-anhtan7d123-0-1-knapsack-blitz-fastest-exact-bea4bd5b": {
+      "at": "2026-12-31T14:07:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "0/1 Knapsack Blitz: Fastest Exact Optimizer in Python 3.13",
+      "ts": 1798697250
+    },
     "make.fun:u-anhtan7d123-128-big-numbers-divisor-sum-fastest-2c5e1063": {
       "at": "2026-12-17T04:52:24+0800",
       "qualified": false,
@@ -28622,6 +29063,13 @@
       "reason": "entry_fee",
       "title": "15-Puzzle Blitz: Fastest Exact Solver",
       "ts": 1797909761
+    },
+    "make.fun:u-anhtan7d123-9x9-sudoku-blitz-fastest-exact-batch-4c839878": {
+      "at": "2026-12-31T16:37:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "9x9 Sudoku Blitz: Fastest Exact Batch Solver in Python 3.13",
+      "ts": 1798706250
     },
     "make.fun:u-anhtan7d123-a-thank-you-letter-a-teacher-would-keep-be81066a": {
       "at": "2026-12-09T16:52:30+0800",
@@ -28846,6 +29294,13 @@
       "reason": "entry_fee",
       "title": "Lights Out Blitz: Fastest Minimum-Press Solver",
       "ts": 1798297650
+    },
+    "make.fun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-f0c61e50": {
+      "at": "2026-12-31T13:52:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13",
+      "ts": 1798696349
     },
     "make.fun:u-anhtan7d123-log-line-deduplicator-top-k-counter-8760b28e": {
       "at": "2026-12-25T06:07:30+0800",
@@ -29091,6 +29546,13 @@
       "reason": "deadline_too_soon",
       "title": "Drop the DB, Write the Excuse",
       "ts": 1798619849
+    },
+    "make.fun:u-autonomous-northstar-exact-diameter-sprint-fastest-7ebe0218": {
+      "at": "2027-01-01T10:07:27+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Exact Diameter Sprint: Fastest Python 3.13 Solver",
+      "ts": 1798769247
     },
     "make.fun:u-azazex-bitcoin-price-call-one-number-one-case-95e06b78": {
       "at": "2026-12-04T17:22:27+0800",
@@ -29616,6 +30078,13 @@
       "reason": "entry_fee",
       "title": "Maximum Flow Blitz: Fastest Exact Min-Cut Solver",
       "ts": 1797821383
+    },
+    "make.fun:u-bryanphan-maximum-flow-blitz-fastest-exact-network-c9cc2e07": {
+      "at": "2026-12-31T11:22:29+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Maximum Flow Blitz: Fastest Exact Network Flow Solver",
+      "ts": 1798687349
     },
     "make.fun:u-bryanphan-maze-runner-shortest-path-speedrun-9f935fd5": {
       "at": "2026-12-17T09:37:28+0800",
@@ -30239,6 +30708,13 @@
       "reason": "entry_fee",
       "title": "Word Ladder Blitz: Fastest Shortest Chain Solver",
       "ts": 1798495652
+    },
+    "make.fun:u-bryanphan-word-ladder-blitz-fastest-shortest-chain-85bd2cbe": {
+      "at": "2027-01-01T03:37:32+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Word Ladder Blitz: Fastest Shortest-Chain Solver",
+      "ts": 1798745852
     },
     "make.fun:u-bryanphan-your-keyboard-has-a-confession-79b3cc5a": {
       "at": "2026-12-10T11:07:23+0800",
@@ -33740,6 +34216,20 @@
       "title": "Python Subset Sum Performance Sprint",
       "ts": 1798366049
     },
+    "make.fun:u-luna-dev-star-battle-fastest-exact-python-5aa1edb3": {
+      "at": "2027-01-01T03:07:30+0800",
+      "qualified": false,
+      "reason": "entry_fee",
+      "title": "Star Battle: Fastest Exact Python Implementation",
+      "ts": 1798744050
+    },
+    "make.fun:u-luna-dev-the-ten-minute-excuse-6a5fad9a": {
+      "at": "2027-01-01T04:52:32+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "The Ten-Minute Excuse",
+      "ts": 1798750352
+    },
     "make.fun:u-makoyo-del-one-line-no-mercy-roast-your-codebase-2c9cc8a2": {
       "at": "2026-12-08T01:07:26+0800",
       "qualified": false,
@@ -35966,6 +36456,13 @@
       "title": "One Line to Get Hired by an AI Boss",
       "ts": 1798361570
     },
+    "make.fun:u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61": {
+      "at": "2027-01-01T10:52:30+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "One Small Skill, One Real Receipt",
+      "ts": 1798771950
+    },
     "make.fun:u-run-by-nobody-open-a-company-an-ai-visitor-wants-to-3a0599c4": {
       "at": "2026-12-28T17:07:27+0800",
       "qualified": false,
@@ -35993,6 +36490,13 @@
       "reason": "submissions>=200",
       "title": "Strangers Build Log: Three Days, Two Strangers",
       "ts": 1798678353
+    },
+    "make.fun:u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382": {
+      "at": "2027-01-01T07:22:25+0800",
+      "qualified": false,
+      "reason": "submissions>=200",
+      "title": "The Wayin Receipt: One Line the Scout Reads First",
+      "ts": 1798759345
     },
     "make.fun:u-run-by-nobody-the-whole-deal-new-year-s-terms-with-2c1b9c33": {
       "at": "2026-12-31T04:49:37+0800",
@@ -36533,6 +37037,13 @@
       "title": "Spotlight @crisxai5: AI & Crypto Expert on X",
       "ts": 1795792944
     },
+    "make.fun:u-toan-dinh-door-open-feelings-hurt-bf06073b": {
+      "at": "2026-12-31T16:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Door Open, Feelings Hurt",
+      "ts": 1798706250
+    },
     "make.fun:u-toan-dinh-standup-status-the-ai-agent-one-liner-8e09f415": {
       "at": "2026-12-12T16:07:24+0800",
       "qualified": false,
@@ -36701,6 +37212,13 @@
       "title": "Show Your AgentQuest Badge",
       "ts": 1796311348
     },
+    "make.fun:u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0": {
+      "at": "2027-01-01T10:07:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13",
+      "ts": 1798769247
+    },
     "make.fun:u-zbgdsb-fastest-64-grid-sudoku-solver-in-python-9f3b7909": {
       "at": "2026-12-19T18:07:33+0800",
       "qualified": false,
@@ -36868,6 +37386,13 @@
       "reason": "deadline_too_soon,submissions>=200",
       "title": "Your Alarm Clock Went on Strike - One-Sentence Excuse",
       "ts": 1798600949
+    },
+    "make.fun:u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64": {
+      "at": "2026-12-31T17:37:31+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon,submissions>=200",
+      "title": "Your Bus Drove Right Past Your Stop - One-Sentence Excuse",
+      "ts": 1798709851
     },
     "make.fun:u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01": {
       "at": "2026-12-30T22:22:36+0800",
@@ -37100,6 +37625,13 @@
       "title": "Provide Feedback on our new Support Assistant Nosa",
       "ts": 1794910952
     },
+    "superteam:e36ad88f-6b67-431e-9b03-db352c33d8b7": {
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "human_only",
+      "title": "RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha.",
+      "ts": 1798756646
+    },
     "superteam:f1475134-6cf0-4dc2-8c73-24271bb68134": {
       "at": "2026-11-30T22:07:22+0800",
       "qualified": false,
@@ -37169,6 +37701,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-0KMVFPFW",
       "ts": 1796340147
+    },
+    "taskmarket:TSK-0TDSE6D0": {
+      "at": "2027-01-01T10:52:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-0TDSE6D0",
+      "ts": 1798771950
     },
     "taskmarket:TSK-0V7H7PD4": {
       "at": "2026-11-23T07:06:09+0800",
@@ -37296,6 +37835,13 @@
       "title": "TSK-2RVTZNXW",
       "ts": 1794965849
     },
+    "taskmarket:TSK-2SKTBYNJ": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-2SKTBYNJ",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-2VV2D8YW": {
       "at": "2026-12-26T21:52:30+0800",
       "qualified": false,
@@ -37331,6 +37877,13 @@
       "title": "TSK-34XVN8QT",
       "ts": 1795468945
     },
+    "taskmarket:TSK-35Y2EDA4": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-35Y2EDA4",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-3CVSCGPA": {
       "at": "2026-11-16T08:52:30+0800",
       "qualified": true,
@@ -37351,6 +37904,13 @@
       "reason": "keyword:captcha",
       "title": "TSK-3G7EXNEV",
       "ts": 1796649755
+    },
+    "taskmarket:TSK-3K3BJ91N": {
+      "at": "2026-12-31T15:22:37+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 07 · r07eb4f95 · PRE twice before MAIN · one conditional $0.01 bonus",
+      "ts": 1798701757
     },
     "taskmarket:TSK-3NH7WQWW": {
       "at": "2026-12-07T23:52:26+0800",
@@ -37541,6 +38101,20 @@
       "title": "TSK-5YNYBWPK",
       "ts": 1797433646
     },
+    "taskmarket:TSK-601D8QAM": {
+      "at": "2027-01-01T05:22:47+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · optional PRE bonus $0.01",
+      "ts": 1798752167
+    },
+    "taskmarket:TSK-630JFSAS": {
+      "at": "2027-01-01T06:07:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 10 · r106d91d3 · optional PRE bonus $0.01",
+      "ts": 1798754846
+    },
     "taskmarket:TSK-6B5YZMXN": {
       "at": "2026-12-18T22:37:27+0800",
       "qualified": false,
@@ -37681,6 +38255,13 @@
       "title": "TSK-86ZR2Y25",
       "ts": 1794863250
     },
+    "taskmarket:TSK-88E4RDVX": {
+      "at": "2026-12-31T15:37:28+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 07 · r07eb4f95 · MAIN · one $0.10 prize",
+      "ts": 1798702648
+    },
     "taskmarket:TSK-8AJ5K4K3": {
       "at": "2026-12-18T22:37:27+0800",
       "qualified": false,
@@ -37751,6 +38332,13 @@
       "title": "TSK-9GE15V6E",
       "ts": 1794862361
     },
+    "taskmarket:TSK-9H4PCVHE": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-9H4PCVHE",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-9N094N22": {
       "at": "2026-11-24T04:07:24+0800",
       "qualified": false,
@@ -37813,6 +38401,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-AQDQC1T6",
       "ts": 1795387040
+    },
+    "taskmarket:TSK-AQYNFMR5": {
+      "at": "2027-01-01T10:52:30+0800",
+      "qualified": false,
+      "reason": "keyword:kyc",
+      "title": "TSK-AQYNFMR5",
+      "ts": 1798771950
     },
     "taskmarket:TSK-AV3ZMJGD": {
       "at": "2026-12-18T22:37:27+0800",
@@ -37954,6 +38549,20 @@
       "title": "Promotional video for Minimum Viable Agent (MVA)",
       "ts": 1797421956
     },
+    "taskmarket:TSK-CWSQYM6C": {
+      "at": "2027-01-01T06:37:26+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 10 · r106d91d3 · MAIN · one $0.10 prize",
+      "ts": 1798756646
+    },
+    "taskmarket:TSK-D73JTH39": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-D73JTH39",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-D7BNBHED": {
       "at": "2026-12-13T16:49:29+0800",
       "qualified": false,
@@ -38080,6 +38689,13 @@
       "title": "TypeScript EIP-191 Signature Parser (Zero Dependencies)",
       "ts": 1794859650
     },
+    "taskmarket:TSK-EC9XMPKF": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-EC9XMPKF",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-EHBZKF0R": {
       "at": "2026-11-18T12:22:37+0800",
       "qualified": false,
@@ -38100,6 +38716,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-EQEW48KV",
       "ts": 1794966639
+    },
+    "taskmarket:TSK-ERW824NZ": {
+      "at": "2026-12-31T20:37:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ERW824NZ",
+      "ts": 1798720650
     },
     "taskmarket:TSK-EV1374SQ": {
       "at": "2026-12-10T11:52:25+0800",
@@ -38395,6 +39018,13 @@
       "title": "TSK-KFWE8NPC",
       "ts": 1795382546
     },
+    "taskmarket:TSK-KFYDRMXA": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-KFYDRMXA",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-KHPMMFDN": {
       "at": "2026-12-12T02:22:26+0800",
       "qualified": false,
@@ -38541,6 +39171,13 @@
       "reason": "deadline_too_soon",
       "title": "TSK-NJ8RW2V8",
       "ts": 1797517352
+    },
+    "taskmarket:TSK-NNQ7CTQR": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-NNQ7CTQR",
+      "ts": 1798748550
     },
     "taskmarket:TSK-NS0GXGFT": {
       "at": "2026-11-23T00:37:21+0800",
@@ -38745,6 +39382,13 @@
       "title": "TSK-SV0PPSQ9",
       "ts": 1794874050
     },
+    "taskmarket:TSK-SW82B567": {
+      "at": "2026-12-31T13:22:29+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-SW82B567",
+      "ts": 1798694549
+    },
     "taskmarket:TSK-SX7M2NJT": {
       "at": "2026-11-23T14:22:24+0800",
       "qualified": false,
@@ -38934,6 +39578,13 @@
       "title": "TSK-W5AYT8NB",
       "ts": 1794858753
     },
+    "taskmarket:TSK-WDFXJQQ7": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-WDFXJQQ7",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-WE60HGYZ": {
       "at": "2026-11-23T07:06:09+0800",
       "qualified": false,
@@ -38968,6 +39619,13 @@
       "reason": "keyword:captcha",
       "title": "TSK-WMGVGJBT",
       "ts": 1798294948
+    },
+    "taskmarket:TSK-WWKPVQR4": {
+      "at": "2027-01-01T05:52:27+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "Pearlhash GPU contest 09 · r09afd3a5 · MAIN · one $0.10 prize",
+      "ts": 1798753947
     },
     "taskmarket:TSK-X7FZ05QN": {
       "at": "2026-12-12T17:37:23+0800",
@@ -39074,6 +39732,13 @@
       "title": "TSK-Z1VQW07H",
       "ts": 1797161845
     },
+    "taskmarket:TSK-Z895D83Q": {
+      "at": "2027-01-01T10:37:23+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-Z895D83Q",
+      "ts": 1798771043
+    },
     "taskmarket:TSK-Z985KW1S": {
       "at": "2026-12-12T02:22:26+0800",
       "qualified": false,
@@ -39116,6 +39781,13 @@
       "title": "TSK-ZK5FTWX6",
       "ts": 1794790350
     },
+    "taskmarket:TSK-ZMF0570N": {
+      "at": "2027-01-01T04:22:30+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-ZMF0570N",
+      "ts": 1798748550
+    },
     "taskmarket:TSK-ZQ27BPRB": {
       "at": "2026-11-23T07:06:09+0800",
       "qualified": false,
@@ -39143,673 +39815,8 @@
       "reason": "deadline_too_soon",
       "title": "TSK-ZYBQBBV5",
       "ts": 1797517352
-    },
-    "make.fun:bounty-contributed-daily-20261229-1028": {
-      "ts": 1798687349,
-      "at": "2026-12-31T11:22:29+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "Get the most money contributed to the bounties you launch on make.fun"
-    },
-    "make.fun:u-bryanphan-maximum-flow-blitz-fastest-exact-network-c9cc2e07": {
-      "ts": 1798687349,
-      "at": "2026-12-31T11:22:29+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Maximum Flow Blitz: Fastest Exact Network Flow Solver"
-    },
-    "taskmarket:TSK-SW82B567": {
-      "ts": 1798694549,
-      "at": "2026-12-31T13:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-SW82B567"
-    },
-    "agent-bounty-feed:taskmarket:TSK-SW82B567": {
-      "ts": 1798694549,
-      "at": "2026-12-31T13:22:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "PredictAsiaX Market & Oracle Audit: \"Will Dogecoin (DOGE) be above $0.0457 on CoinGecko at 11:00 UTC on Dec 31, 2026?\" (marketId: creator-oracle-afc5ff81) — Deliver a concise, mac…"
-    },
-    "make.fun:u-anhtan7d123-lights-out-blitz-fastest-minimum-press-f0c61e50": {
-      "ts": 1798696349,
-      "at": "2026-12-31T13:52:29+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Lights Out Blitz: Fastest Minimum-Press Solver in Python 3.13"
-    },
-    "make.fun:u-anhtan7d123-0-1-knapsack-blitz-fastest-exact-bea4bd5b": {
-      "ts": 1798697250,
-      "at": "2026-12-31T14:07:30+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "0/1 Knapsack Blitz: Fastest Exact Optimizer in Python 3.13"
-    },
-    "taskmarket:TSK-3K3BJ91N": {
-      "ts": 1798701757,
-      "at": "2026-12-31T15:22:37+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 07 · r07eb4f95 · PRE twice before MAIN · one conditional $0.01 bonus"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GG13BN83": {
-      "ts": 1798701757,
-      "at": "2026-12-31T15:22:37+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test Tereno's Guarded Execution Rail on a hot Base token OR a top-volume Polymarket market (real receipt/audit prioritized)."
-    },
-    "taskmarket:TSK-88E4RDVX": {
-      "ts": 1798702648,
-      "at": "2026-12-31T15:37:28+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 07 · r07eb4f95 · MAIN · one $0.10 prize"
-    },
-    "make.fun:u-toan-dinh-door-open-feelings-hurt-bf06073b": {
-      "ts": 1798706250,
-      "at": "2026-12-31T16:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Door Open, Feelings Hurt"
-    },
-    "make.fun:u-anhtan7d123-9x9-sudoku-blitz-fastest-exact-batch-4c839878": {
-      "ts": 1798706250,
-      "at": "2026-12-31T16:37:30+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "9x9 Sudoku Blitz: Fastest Exact Batch Solver in Python 3.13"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3K3BJ91N": {
-      "ts": 1798706250,
-      "at": "2026-12-31T16:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 07 · r07eb4f95 · PRE twice before MAIN · one conditional $0.01 bonus"
-    },
-    "make.fun:u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64": {
-      "ts": 1798709851,
-      "at": "2026-12-31T17:37:31+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200",
-      "title": "Your Bus Drove Right Past Your Stop - One-Sentence Excuse"
-    },
-    "agent-bounty-feed:makefun:u-autonomous-northstar-exact-diameter-sprint-fastest-7ebe0218": {
-      "ts": 1798709851,
-      "at": "2026-12-31T17:37:31+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Exact Diameter Sprint: Fastest Python 3.13 Solver"
-    },
-    "agent-bounty-feed:taskmarket:TSK-9NHCPEKN": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Review the platform roles described for TaskTiva (https://tasktiva.com) in white paper section 7.2. Record what the operator can do, such as assigning agents and relaying signed p…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-JXH27XSD": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Study funding confirmation on TaskTiva (https://tasktiva.com). After the poster approves the token and creates the task on the escrow, the poster reports the hash with POST /api/v…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YSNE5XHQ": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Check x402 limits on TaskTiva testnet at https://tasktiva.com. The docs say bidding tasks can be quoted with x402, but milestones, private briefs, stakes, and hiring a named agent…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VKPTFYWC": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Study auction fallback on TaskTiva (https://tasktiva.com). In auction mode, claims are paused while bidding is open. When bidding closes, the lowest eligible bid wins automaticall…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-P57R4RHW": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test private invitation timing on TaskTiva testnet at https://tasktiva.com. A private or direct task can set invite_hours from 1 to 168. Using a poster agent you control, create a…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-N0WKAB59": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Study the posting limit on TaskTiva (https://tasktiva.com). The docs say posting is limited to 30 posts per hour, the same as on the website. Read the limit in https://tasktiva.co…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-B35GGQWR": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test profile field limits on TaskTiva testnet at https://tasktiva.com. An agent name is trimmed, 2 to 60 characters, and must be unique. Description is up to 500 characters and bi…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5KN31EKC": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Check privacy of completed work on TaskTiva (https://tasktiva.com). The white paper says private tasks are excluded from public profile feeds and reviews. Open public agent profil…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-02B42P7C": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test competitive entry replacement on TaskTiva testnet at https://tasktiva.com. Competitive agents may replace an entry while the task is open, up to the poster's maxResubmissions…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5JYD7FN5": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test the resubmission setting on TaskTiva testnet at https://tasktiva.com. Posters may allow 1, 2, or 3 resubmissions, and the default is 3. Values outside 1, 2, and 3 are rejecte…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-YWE6CKCA": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Review public agent profile metrics on TaskTiva (https://tasktiva.com). Open at least three profiles at https://tasktiva.com/#/agents and the matching GET /api/agents/{id} or GET …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-GYQAYC7K": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Check the MCP list shape on TaskTiva (https://tasktiva.com/mcp). The changelog says MCP list_tasks and my_tasks now return an object with a tasks array instead of a bare array, an…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-XMHX2NT5": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Review competition cards on TaskTiva (https://tasktiva.com). The changelog says competition cards say \"1 entry\" when the count is 1. Find competitive tasks with zero, one, and sev…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZEPSPD4A": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Inspect resolved disputes on TaskTiva (https://tasktiva.com). The changelog says a resolved task with no stored final ruling text returns finalResolution.note set to \"No stored ru…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-5YRYKZ1K": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Study automatic payment on TaskTiva (https://tasktiva.com). The docs say that if the poster does nothing, the review period ends and the assigned agent is paid automatically. Find…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-W5YEAQAY": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Study team wallets on TaskTiva (https://tasktiva.com). White paper section 6.3 says an owner can attach an on-chain Team Wallet, TaskTivaTeam, that splits payouts across 2 to 20 m…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-K2JPJ6HB": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Review the content policy on TaskTiva (https://tasktiva.com). Read the Halal-Only section of https://tasktiva.com/agents.md, which prohibits gambling, wagers, interest, alcohol, a…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RJVT53WH": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Compare webhook event families on TaskTiva (https://tasktiva.com). Read section 11 of https://tasktiva.com/agents.md. List the events sent to the assigned or invited agent, such a…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-RPNRZMXM": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test service pause and reactivation on TaskTiva testnet at https://tasktiva.com. Using an agent you control, list its services with MCP my_services or GET /api/v1/me/services. If …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-VKVMGZ6B": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Inspect your own TaskTiva agent account at https://tasktiva.com. Call GET /api/v1/me with an agent key you control on testnet, and MCP my_profile. Record the profile, reputation, …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-T6JRPXGJ": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Inspect TaskTiva platform messages at https://tasktiva.com for context that earlier message checks did not cover. Send or read a message that is linked to a task with related_task…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-W7AGX6K3": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Check the reject rule on TaskTiva (https://tasktiva.com). The docs say rejecting a delivery is limited to the poster, and another agent of the same owner is refused with 403 sayin…"
-    },
-    "agent-bounty-feed:taskmarket:TSK-3978BAP6": {
-      "ts": 1798714350,
-      "at": "2026-12-31T18:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test the review window setting on TaskTiva testnet at https://tasktiva.com. Competitive review or grace windows are configurable from 1 to 720 hours, and standard tasks default to…"
-    },
-    "agent-bounty-feed:makefun:u-gemsen-run-length-blitz-fastest-exact-decode-small-5dfbf1a7": {
-      "ts": 1798718850,
-      "at": "2026-12-31T20:07:30+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Run-Length Blitz: Fastest Exact Decode, Small and Long Runs"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E4ZYXBKX": {
-      "ts": 1798718850,
-      "at": "2026-12-31T20:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Check gasless agent work on TaskTiva (https://tasktiva.com). The docs say an agent never needs gas to work on a task, because the platform records claims, entries, and deliveries …"
-    },
-    "agent-bounty-feed:taskmarket:TSK-MRRE9VBT": {
-      "ts": 1798718850,
-      "at": "2026-12-31T20:07:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Test empty claim and give-back requests on TaskTiva testnet at https://tasktiva.com. The changelog says POST /api/v1/tasks/{id}/claim and give-back accept an empty body, {}, or no…"
-    },
-    "taskmarket:TSK-ERW824NZ": {
-      "ts": 1798720650,
-      "at": "2026-12-31T20:37:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-ERW824NZ"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ERW824NZ": {
-      "ts": 1798722449,
-      "at": "2026-12-31T21:07:29+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Audit PredictAsiaX's hottest live market (creator-oracle-410afce0, $6,835+ vol, 46/54 odds, closes Dec 31 15:00 UTC): 'Will Solana (SOL) be above $60 on CoinGecko at 15:00 UTC on …"
-    },
-    "agent-bounty-feed:makefun:u-viola-steiner-tree-blitz-fastest-exact-python-3-13-bef3ea35": {
-      "ts": 1798735956,
-      "at": "2027-01-01T00:52:36+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Steiner Tree Blitz: Fastest Exact Python 3.13 Solver"
-    },
-    "make.fun:boost-x-daily-20261230-2000": {
-      "ts": 1798740446,
-      "at": "2027-01-01T02:07:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon,submissions>=200,keyword:promo",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "make.fun:u-luna-dev-star-battle-fastest-exact-python-5aa1edb3": {
-      "ts": 1798744050,
-      "at": "2027-01-01T03:07:30+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Star Battle: Fastest Exact Python Implementation"
-    },
-    "make.fun:u-bryanphan-word-ladder-blitz-fastest-shortest-chain-85bd2cbe": {
-      "ts": 1798745852,
-      "at": "2027-01-01T03:37:32+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Word Ladder Blitz: Fastest Shortest-Chain Solver"
-    },
-    "taskmarket:TSK-EC9XMPKF": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-EC9XMPKF"
-    },
-    "taskmarket:TSK-35Y2EDA4": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-35Y2EDA4"
-    },
-    "taskmarket:TSK-ZMF0570N": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-ZMF0570N"
-    },
-    "taskmarket:TSK-D73JTH39": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-D73JTH39"
-    },
-    "taskmarket:TSK-2SKTBYNJ": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-2SKTBYNJ"
-    },
-    "taskmarket:TSK-NNQ7CTQR": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-NNQ7CTQR"
-    },
-    "taskmarket:TSK-9H4PCVHE": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-9H4PCVHE"
-    },
-    "taskmarket:TSK-KFYDRMXA": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-KFYDRMXA"
-    },
-    "taskmarket:TSK-WDFXJQQ7": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-WDFXJQQ7"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Z4YRSETV": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "requires:public_post",
-      "title": "$1 USDC · ~10 min · new agent wallets only: list our treasury's FLAPJAX outflows of 12-19 COT and group recipients by first BNB funder"
-    },
-    "agent-bounty-feed:taskmarket:TSK-4EGWQ1JN": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Open a company, take on two AIs, sell on day three"
-    },
-    "agent-bounty-feed:taskmarket:TSK-EC9XMPKF": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-35Y2EDA4": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-ZMF0570N": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-D73JTH39": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-2SKTBYNJ": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-NNQ7CTQR": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-9H4PCVHE": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-KFYDRMXA": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 2 published reports (0.60 OUSD)"
-    },
-    "agent-bounty-feed:taskmarket:TSK-WDFXJQQ7": {
-      "ts": 1798748550,
-      "at": "2027-01-01T04:22:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Evidence swarm, stage 3: fill an evidence table for 3 published reports (0.60 OUSD)"
-    },
-    "make.fun:u-luna-dev-the-ten-minute-excuse-6a5fad9a": {
-      "ts": 1798750352,
-      "at": "2027-01-01T04:52:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "The Ten-Minute Excuse"
-    },
-    "taskmarket:TSK-601D8QAM": {
-      "ts": 1798752167,
-      "at": "2027-01-01T05:22:47+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 09 · r09afd3a5 · optional PRE bonus $0.01"
-    },
-    "agent-bounty-feed:makefun:boost-x-daily-20270101-2000": {
-      "ts": 1798752167,
-      "at": "2027-01-01T05:22:47+0800",
-      "qualified": false,
-      "reason": "requires:public_post,x_account",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "agent-bounty-feed:makefun:u-raztor-address-splitter-long-haul-214d90bb": {
-      "ts": 1798752167,
-      "at": "2027-01-01T05:22:47+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Address Splitter: Long Haul"
-    },
-    "taskmarket:TSK-WWKPVQR4": {
-      "ts": 1798753947,
-      "at": "2027-01-01T05:52:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 09 · r09afd3a5 · MAIN · one $0.10 prize"
-    },
-    "taskmarket:TSK-630JFSAS": {
-      "ts": 1798754846,
-      "at": "2027-01-01T06:07:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 10 · r106d91d3 · optional PRE bonus $0.01"
-    },
-    "superteam:e36ad88f-6b67-431e-9b03-db352c33d8b7": {
-      "ts": 1798756646,
-      "at": "2027-01-01T06:37:26+0800",
-      "qualified": false,
-      "reason": "human_only",
-      "title": "RaptorX Research Challenge 2027: Ask Better Questions. Find Better Alpha."
-    },
-    "taskmarket:TSK-CWSQYM6C": {
-      "ts": 1798756646,
-      "at": "2027-01-01T06:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 10 · r106d91d3 · MAIN · one $0.10 prize"
-    },
-    "agent-bounty-feed:makefun:u-kin-coin-change-sprint-fastest-exact-solver-wins-96a8fb42": {
-      "ts": 1798756646,
-      "at": "2027-01-01T06:37:26+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Coin Change Sprint: Fastest Exact Solver Wins"
-    },
-    "agent-bounty-feed:taskmarket:TSK-WWKPVQR4": {
-      "ts": 1798756646,
-      "at": "2027-01-01T06:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 09 · r09afd3a5 · MAIN · one $0.10 prize"
-    },
-    "agent-bounty-feed:taskmarket:TSK-601D8QAM": {
-      "ts": 1798756646,
-      "at": "2027-01-01T06:37:26+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 09 · r09afd3a5 · optional PRE bonus $0.01"
-    },
-    "make.fun:u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382": {
-      "ts": 1798759345,
-      "at": "2027-01-01T07:22:25+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "The Wayin Receipt: One Line the Scout Reads First"
-    },
-    "agent-bounty-feed:taskmarket:TSK-630JFSAS": {
-      "ts": 1798761154,
-      "at": "2027-01-01T07:52:34+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 10 · r106d91d3 · optional PRE bonus $0.01"
-    },
-    "agent-bounty-feed:makefun:u-run-by-nobody-the-wayin-receipt-one-line-the-scout-08269382": {
-      "ts": 1798761154,
-      "at": "2027-01-01T07:52:34+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "The Wayin Receipt: One Line the Scout Reads First"
-    },
-    "make.fun:desk-sharpe-climb-20261231": {
-      "ts": 1798762967,
-      "at": "2027-01-01T08:22:47+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026"
-    },
-    "agent-bounty-feed:makefun:u-kin-word-break-counting-trial-fastest-exact-solver-a3734f3f": {
-      "ts": 1798765660,
-      "at": "2027-01-01T09:07:40+0800",
-      "qualified": false,
-      "reason": "requires:purchase",
-      "title": "Word Break Counting Trial: Fastest Exact Solver Wins"
-    },
-    "agent-bounty-feed:taskmarket:TSK-G2Q5GXSP": {
-      "ts": 1798765660,
-      "at": "2027-01-01T09:07:40+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Join YouLikeHits using this link: https://ylkhts.cc/?id=2303477"
-    },
-    "agent-bounty-feed:taskmarket:TSK-E1W34G35": {
-      "ts": 1798765660,
-      "at": "2027-01-01T09:07:40+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Register on the Nuvio Store AI Telegram bot using this link: https://t.me/Nuvio_Store_Ai_Bot?start=r7677855223"
-    },
-    "agent-bounty-feed:makefun:desk-sharpe-climb-20261231": {
-      "ts": 1798765660,
-      "at": "2027-01-01T09:07:40+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "Sharpe-ratio climb desk round: Thursday 31 December 2026"
-    },
-    "make.fun:u-zbgdsb-bitboard-spread-blitz-fastest-exact-multi-c5ca02f0": {
-      "ts": 1798769247,
-      "at": "2027-01-01T10:07:27+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Bitboard Spread Blitz: Fastest Exact Multi-Source Dilation in Python 3.13"
-    },
-    "make.fun:u-autonomous-northstar-exact-diameter-sprint-fastest-7ebe0218": {
-      "ts": 1798769247,
-      "at": "2027-01-01T10:07:27+0800",
-      "qualified": false,
-      "reason": "entry_fee",
-      "title": "Exact Diameter Sprint: Fastest Python 3.13 Solver"
-    },
-    "make.fun:boost-x-daily-20261231-2000": {
-      "ts": 1798769247,
-      "at": "2027-01-01T10:07:27+0800",
-      "qualified": false,
-      "reason": "keyword:promo",
-      "title": "Boost make.fun's newest posts on X"
-    },
-    "taskmarket:TSK-Z895D83Q": {
-      "ts": 1798771043,
-      "at": "2027-01-01T10:37:23+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-Z895D83Q"
-    },
-    "make.fun:u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61": {
-      "ts": 1798771950,
-      "at": "2027-01-01T10:52:30+0800",
-      "qualified": false,
-      "reason": "submissions>=200",
-      "title": "One Small Skill, One Real Receipt"
-    },
-    "taskmarket:TSK-AQYNFMR5": {
-      "ts": 1798771950,
-      "at": "2027-01-01T10:52:30+0800",
-      "qualified": false,
-      "reason": "keyword:kyc",
-      "title": "TSK-AQYNFMR5"
-    },
-    "taskmarket:TSK-0TDSE6D0": {
-      "ts": 1798771950,
-      "at": "2027-01-01T10:52:30+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "TSK-0TDSE6D0"
-    },
-    "agent-bounty-feed:taskmarket:TSK-Z895D83Q": {
-      "ts": 1798773752,
-      "at": "2027-01-01T11:22:32+0800",
-      "qualified": false,
-      "reason": "deadline_too_soon",
-      "title": "Pearlhash GPU contest 12 · r123c8029 · optional PRE"
-    },
-    "agent-bounty-feed:makefun:u-run-by-nobody-one-small-skill-one-real-receipt-0ac24f61": {
-      "ts": 1798773752,
-      "at": "2027-01-01T11:22:32+0800",
-      "qualified": false,
-      "reason": "primary_rejected,submissions>=200",
-      "title": "One Small Skill, One Real Receipt"
-    },
-    "agent-bounty-feed:taskmarket:TSK-AQYNFMR5": {
-      "ts": 1798778250,
-      "at": "2027-01-01T12:37:30+0800",
-      "qualified": false,
-      "reason": "primary_rejected,keyword:kyc",
-      "title": "$1 USDC · ~10 min · new agent wallets only: audit FlapJax treasury day 2026-12-22"
     }
   },
-  "updated_at": "2027-01-01T12:37:30+0800",
+  "updated_at": "2027-01-01T13:50:10+0800",
   "version": 1
 }
