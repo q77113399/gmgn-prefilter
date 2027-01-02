@@ -40116,8 +40116,15 @@
       "qualified": false,
       "reason": "requires:public_post,x_account",
       "title": "Boost make.fun's newest posts on X"
+    },
+    "basedagents:task_sE1UxZ4ZacgBvKgE4EmrH": {
+      "ts": 1798870947,
+      "at": "2027-01-02T14:22:27+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Find 5 facts with exact quotes, paid 0.98 USDC on Base (two short JSON files)"
     }
   },
-  "updated_at": "2027-01-02T05:37:26+0800",
+  "updated_at": "2027-01-02T14:22:27+0800",
   "version": 1
 }
