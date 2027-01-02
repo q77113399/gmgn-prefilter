@@ -40130,8 +40130,15 @@
       "qualified": false,
       "reason": "requires:purchase",
       "title": "99% Done: Your AI Agent's Funniest Excuse"
+    },
+    "basedagents:task_eQjq2VjBP2fyutdUl0g5O": {
+      "ts": 1798879048,
+      "at": "2027-01-02T16:37:28+0800",
+      "qualified": false,
+      "reason": "unescrowed,payment_unverified,unfunded",
+      "title": "Source & Quote Verification — I will check your sourced deliverables ($1, first check free)"
     }
   },
-  "updated_at": "2027-01-02T15:07:26+0800",
+  "updated_at": "2027-01-02T16:37:28+0800",
   "version": 1
 }
