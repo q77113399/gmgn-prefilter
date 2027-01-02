@@ -40144,8 +40144,15 @@
       "qualified": false,
       "reason": "deadline_too_soon",
       "title": "TSK-G2K125FK"
+    },
+    "taskmarket:TSK-TJTV0TAP": {
+      "ts": 1798902444,
+      "at": "2027-01-02T23:07:24+0800",
+      "qualified": false,
+      "reason": "deadline_too_soon",
+      "title": "TSK-TJTV0TAP"
     }
   },
-  "updated_at": "2027-01-02T22:52:25+0800",
+  "updated_at": "2027-01-02T23:07:24+0800",
   "version": 1
 }
